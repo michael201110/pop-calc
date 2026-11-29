@@ -1,1 +1,0 @@
-(fp_lib_table (version 7) (lib (name "Phase23B") (type "KiCad") (uri "${KIPRJMOD}/phase23b.pretty") (options "") (descr "Review only - no production assignment")))

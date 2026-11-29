@@ -1,4 +1,0 @@
-(fp_lib_table
-  (lib (name "Omron_B3U") (type "KiCad")
-    (uri "${KIPRJMOD}/../../../libraries/Omron_B3U.pretty")
-    (options "") (descr "Isolated Omron B3U-3000P proposal footprint")))

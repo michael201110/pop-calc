@@ -18,7 +18,7 @@ TI's 4 µF minimum input capacitance is effective capacitance. The two 10 µF in
 
 Murata also lists a 22 µF, 10 V X5R 0603 alternative, [GRM188R61A226ME15D](https://www.digikey.com/en/products/detail/murata-electronics/GRM188R61A226ME15D/5026394). Its higher voltage rating alone does not establish its effective capacitance at 3.15 V. Obtain part-specific bias/temperature data before comparing or changing the review selection; neither capacitor is qualified against the 7 µF minimum yet.
 
-The native schematic is [panel-supply-review.kicad_sch](panel-supply-review.kicad_sch). U601 uses a locally embedded review symbol derived from KiCad's generic 10-pin pin layout; names and numbering follow TI's datasheet. It is assigned a candidate-only land in `TPS63802_Review.pretty`; the symbol and footprint libraries are local to this isolated proposal.
+The native schematic is [panel-supply-review.kicad_sch](../../../../docs/kicad-history.md#review-projects). U601 uses a locally embedded review symbol derived from KiCad's generic 10-pin pin layout; names and numbering follow TI's datasheet. It is assigned a candidate-only land in `TPS63802_Review.pretty`; the symbol and footprint libraries are local to this isolated proposal.
 
 ```text
 PANEL_PRE (2.85–4.4 V, switched by existing TPS22919 precursor) ─┬── U601 pin 10 VIN

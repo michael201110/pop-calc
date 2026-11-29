@@ -1,3 +1,0 @@
-(fp_lib_table
-  (lib (name "Phase27BacklightReview") (type "KiCad") (uri "${KIPRJMOD}/Phase27BacklightReview.pretty") (options "") (descr "UNAPPROVED Bourns backlight inductor land review"))
-)

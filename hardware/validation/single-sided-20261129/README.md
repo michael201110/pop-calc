@@ -4,10 +4,10 @@
 
 | Main board | SMT placements | Board footprints | KiCad results |
 |---|---:|---:|---|
-| Thin handheld | 236 front, 0 rear | 251 front, 0 rear | [DRC and parity](../../fabrication/thin-main-first-article/check/drc.json) · [Schematic ERC](../../fabrication/thin-main-first-article/check/erc.json) · [Placement delta](../../fabrication/thin-main-first-article/check/placement-delta.json) |
+| Thin handheld archive | 236 front, 0 rear | 251 front, 0 rear | [DRC and parity](../../fabrication/thin-main-first-article/check/drc.json) · [Schematic ERC](../../fabrication/thin-main-first-article/check/erc.json) · [Placement delta](../../fabrication/thin-main-first-article/check/placement-delta.json) |
 | Rev1 bench | 231 front, 0 rear | 245 front, 0 rear | [DRC and parity](../../fabrication/rev1-20261129-single-sided/main/check/drc.json) · [Schematic ERC](../../fabrication/rev1-20261129-single-sided/main/check/erc.json) · [Placement delta](../../fabrication/rev1-20261129-single-sided/main/check/placement-delta.json) |
 
-KiCad 10.0.5 reported zero DRC violations, zero unconnected items, zero schematic parity differences and zero ERC findings for either board. Both keep their four copper layers. The placement rule disallows footprints on B.Cu. Each Gerber package has a single front paste layer. The release checker compares CPL coordinates and rotations with native KiCad exports and checks the BOM, consignment list and archive hashes.
+KiCad 10.0.5 reported zero DRC violations, zero unconnected items, zero schematic parity differences and zero ERC findings for either board. Both keep their four copper layers. The placement rule disallows footprints on B.Cu. Each Gerber package has a single front paste layer. The release checker verifies Rev1's PCB, placements and package. The thin package remains the record of the V7 layout.
 
 J2 moved to the front of both boards. U15, U16, C100–C102 and R100 moved to the front of the thin board. The board comparison verified the existing pin nets and all copper outside the rerouted nets. The connector-to-fuse feed is now 0.60 mm wide. J60 is still hand-terminated on the thin board.
 

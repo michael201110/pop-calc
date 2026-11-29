@@ -88,7 +88,7 @@ Earlier cached search snippets showed different quantities and £0.59; the refre
 
 ## Review files and actual checks
 
-[Isolated native schematic](../hardware/rev1/proposals/phase27-usb/usb-connector-review.kicad_sch), [five-part comparison BOM](../hardware/rev1/proposals/phase27-usb/bom-review.csv), [17-terminal current/proposed net comparison](../hardware/rev1/proposals/phase27-usb/pin-net-review.csv), and [machine evidence](../hardware/rev1/proposals/phase27-usb/evidence/audit.json). The nonphysical X701 boundary is not another selected connector. Existing passive MPNs are explicitly unselected.
+[Isolated native schematic](kicad-history.md#review-projects), [five-part comparison BOM](../hardware/rev1/proposals/phase27-usb/bom-review.csv), [17-terminal current/proposed net comparison](../hardware/rev1/proposals/phase27-usb/pin-net-review.csv), and [machine evidence](../hardware/rev1/proposals/phase27-usb/evidence/audit.json). The nonphysical X701 boundary is not another selected connector. Existing passive MPNs are explicitly unselected.
 
 Reproduce from the repository root:
 

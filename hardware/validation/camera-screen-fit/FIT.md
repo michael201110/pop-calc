@@ -1,8 +1,8 @@
 # pop!calc fit clearance prototype
 
-25 November 2026 · [Offline assembly viewer](popcalc-camera-screen-fit.html) · [Editable KiCad prototype](prototype/popcalc.kicad_pro) · [Measured geometry](fit-check.json)
+25 November 2026 · [Offline assembly viewer](popcalc-camera-screen-fit.html) · [Archived KiCad prototype](../../../docs/kicad-history.md#fit-and-display-prototypes) · [Measured geometry](fit-check.json)
 
-The revised assembly clears the three reported interferences in CAD. The main-board changes are in the linked prototype. The camera motion check sampled every 0.5 mm from 0 to 8 mm. The display and camera mounting positions, board outline and Hall sensor locations use the audited assembly datum.
+The revised assembly clears the three reported interferences in CAD. The archived prototype contains the main-board changes for this fit study. The camera motion check sampled every 0.5 mm from 0 to 8 mm. The display and camera mounting positions, board outline and Hall sensor locations use the audited assembly datum.
 
 | Interference | Applied design change | CAD result |
 |---|---|---|

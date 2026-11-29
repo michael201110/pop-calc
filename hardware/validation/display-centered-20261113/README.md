@@ -2,7 +2,7 @@
 
 **Production update, 14 November 2026.** The Kyocera layout and updated TFT pin map are installed in the main KiCad project. This page records the earlier connector trials. See the [installed layout and fabrication files](../display-centered-20261114-production/README.md).
 
-**13 November 2026.** The [centered-display KiCad project](candidate-not-for-fabrication/popcalc.kicad_pro) passes native DRC, connectivity, schematic parity and ERC. The production Rev1 project and existing fabrication package use the battery-flip layout. The centered-display revision still needs connector mating verification.
+**13 November 2026.** The [archived centered-display KiCad project](../../../docs/kicad-history.md#fit-and-display-prototypes) passes native DRC, connectivity, schematic parity and ERC. The production Rev1 project and existing fabrication package use the battery-flip layout. The centered-display revision still needs connector mating verification.
 
 ## Glass position and clearance for a future enclosure
 

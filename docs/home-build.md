@@ -2,7 +2,7 @@
 
 [First-article release, current display interconnects, and exam-window sleeve](first-article-release.md)
 
-Start with the desktop calculator and two inexpensive print checks. Use the **audited Rev1 PCB and active Focus adapter** for an open-bench electrical build. Use the **slim enclosure and thin-redesign PCB** for the handheld development build. This keeps the working electronics stage independent of the two custom flexes that the slim handheld needs.
+Start with the desktop calculator and two inexpensive print checks. Use the **Rev1 PCB and rigid Focus adapter** for the current open-bench build. The V7 slim enclosure and its two custom flexes belong to the archived thin board layout. [KiCad source history](kicad-history.md)
 
 ![Slim enclosure CAD view](../hardware/mechanical/print-v7-exam/finished-assembly.png)
 
@@ -35,9 +35,9 @@ The assembler preview needs to match the native board, especially the front-side
 4. Power off to connect the display. Verify unpowered continuity through all required cable connections. Before connecting the panel, measure the adapter's 3.0 V VCI and 1.8 V IOVCC and verify reset and LED polarity. The panel needs its ST7701S two-lane initialization and landscape mapping. Record a working colour and text test before fitting an enclosure. [Panel specification](https://focuslcds.com/wp-content/uploads/2025/09/E30RA-I-MS550-N_Spec.pdf) · [Focus initialization](https://focuslcds.com/wp-content/uploads/Code/E30RA-I-MS550-N-2LANE-MIPI-CODE.txt)
 5. Add the speaker and camera only after the calculator milestone passes. Check each Hall channel before running the motor. GPIO52/U12 is retract and GPIO51/U13 is deploy. Check the limits with the speaker installed and playing. Leave portable power and charging for a separate qualification of the exact pack, harness and thermal control.
 
-## 4. Fit the handheld
+## 4. Slim handheld fit reference
 
-The [slim Neptune 4 enclosure](../hardware/mechanical/print-v7-exam/README.md) uses the [thin-redesign PCB](../hardware/validation/thin-redesign/README.md). Its **J61 pins 1 and 5** supply 1.8 V IOVCC and conditioned reset to the [passive display flex](../hardware/display-flex-thin/README.md). The **audited Rev1 PCB uses J61 pin 12** for host reset and supplies IOVCC from the active rigid adapter. Thin-redesign J60 uses flat solder lands for the [separate camera extension](../hardware/camera-flex-thin/README.md). Qualify the fit, continuity and signal integrity of each custom flex before closing the case.
+The [slim Neptune 4 enclosure](../hardware/mechanical/print-v7-exam/README.md) uses the [archived thin-redesign PCB](../hardware/validation/thin-redesign/README.md). Its **J61 pins 1 and 5** supply 1.8 V IOVCC and conditioned reset to the [passive display flex](../hardware/display-flex-thin/README.md). The **audited Rev1 PCB uses J61 pin 12** for host reset and supplies IOVCC from the active rigid adapter. Thin-redesign J60 uses flat solder lands for the [separate camera extension](../hardware/camera-flex-thin/README.md). Qualify the fit, continuity and signal integrity of each custom flex before closing the case.
 
 For a camera-free trial of the slim shell, use the [blank cap](../hardware/mechanical/print-v7-exam/18-inset-blank-cap.stl) in place of part 02. The wraparound sleeve covers both inset caps. Start with the USB-end coupon to check the cap fit, countersink access and plug before printing the complete sleeve. The slim model reserves a 63.5 × 81 × 2.8 mm nominal pouch body and 1.0 mm additional depth. A finished protected pack needs the correct envelope, leads and NTC plus at least 3 A continuous discharge for the full handheld envelope. The catalogue pack used for the dimensional study has a 2 A continuous rating. [Slim battery requirements](../hardware/docs/slim-portable-power.md)
 

@@ -1,6 +1,6 @@
 # PCB reliability pass before the first order
 
-These changes are in the current front-side main-board packages. They target two narrow copper joins shared by both boards and the thin board's 1.8 V display supply.
+These changes were applied to Rev1 and the archived thin board. They target two narrow copper joins shared by both boards and the thin board's 1.8 V display supply.
 
 | Finding | Change |
 |---|---|

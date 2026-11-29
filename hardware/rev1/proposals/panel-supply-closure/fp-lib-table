@@ -1,1 +1,0 @@
-(fp_lib_table (version 7) (lib (name "TPS63802_Review") (type "KiCad") (uri "${KIPRJMOD}/TPS63802_Review.pretty") (options "") (descr "Isolated DLA0010A review footprint derived from TI TPS63802 Rev D")))

@@ -1,8 +1,8 @@
-# Thin main board first article
+# Archived two-sided thin main board
 
 This fabrication package matches the KiCad board used for the 14.52 mm slim enclosure. The PCB integrates the 1.8 V display supply and reset conditioner. Its camera tail is hand-terminated at the J60 land row.
 
-[Main Gerber upload ZIP](popcalc-thin-gerbers.zip) · [KiCad project](../../validation/thin-redesign/pcb/popcalc.kicad_pro) · [Slim display flex RFQ](../../display-flex-thin/README.md)
+[Main Gerber upload ZIP](popcalc-thin-gerbers.zip) · [KiCad project](../../../docs/kicad-history.md#thin-main-board) · [Slim display flex RFQ](../../display-flex-thin/README.md)
 
 - Quote four-layer FR-4 on the original controlled-impedance stack at nominal 1.00 mm, ENIG, matching the controlled copper geometry and return planes. Use the same stack targets as the [audited Rev1 release](../../fabrication/rev1-20261125-pcb-audit/RELEASE.md).
 - Supply the [assembly BOM](assembly/popcalc-thin-bom-jlcpcb.csv), [machine placements](assembly/popcalc-thin-cpl-jlcpcb.csv) and [quote or consignment list](assembly/popcalc-thin-consignment.csv). Of 236 placements, 179 have catalogue codes and 57 fall on six quote or consignment lines. There are 229 top-side and seven bottom-side placements. J60 is a bare hand-termination land. Check the orientation of the bottom-side regulator and reset buffer in the assembly preview.

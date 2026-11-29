@@ -1,10 +1,10 @@
-# pop!calc thin redesign
+# pop!calc thin-redesign archive
 
-[Current first-article PCB package](../../fabrication/thin-main-first-article/README.md) · [V7 registration PCB STEP](fit/popcalc-thin-main-top-bar.step) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
+[Archived thin PCB package](../../fabrication/thin-main-first-article/README.md) · [V7 registration PCB STEP](fit/popcalc-thin-main-top-bar.step) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
 
-[Current editable Fusion assembly](../../mechanical/fusion360/V7/README.md) · [Thin front-side KiCad project](pcb/popcalc.kicad_pro)
+[Current editable Fusion assembly](../../mechanical/fusion360/V7/README.md) · [Restore the thin KiCad project](../../../docs/kicad-history.md#thin-main-board)
 
-The current thin board moves C14–C17 next to U4. The V7 registration STEP shows the earlier capacitor positions. The new footprints have a separate installed and insertion clearance check. [Current capacitor fit check](../pcb-power-display-20261129/cap-fit.json)
+The last thin board revision moved C14–C17 next to U4. The V7 registration STEP shows the earlier capacitor positions. The new footprints have a separate installed and insertion clearance check. [Capacitor fit check](../pcb-power-display-20261129/cap-fit.json)
 
 The sections below describe the V5 and V6 development studies. The current V7 build is 14.52 mm deep at the sleeve and uses the front-side PCB and battery lead routing in the [current validation record](../single-sided-20261129/README.md).
 
@@ -46,7 +46,7 @@ The [stock-camera fit study](../stock-camera/README.md) keeps the original Waves
 
 ## V6 circular keypad
 
-[Current first-article PCB package](../../fabrication/thin-main-first-article/README.md) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
+[Archived thin PCB package](../../fabrication/thin-main-first-article/README.md) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
 
 [Editable Fusion assembly](../../mechanical/fusion360/popcalc-wraparound-enclosure-v6-round-keys.f3d) · [Keypad preview](fit/round-keypad-preview.png) · [Key travel check](checks/round-keys.json)
 

@@ -1,1 +1,0 @@
-(fp_lib_table (version 7) (lib (name "DisplayClosure") (type "KiCad") (uri "${KIPRJMOD}/DisplayClosure.pretty") (options "") (descr "Isolated unapproved reset review")))

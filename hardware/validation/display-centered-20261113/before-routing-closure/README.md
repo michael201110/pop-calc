@@ -1,6 +1,6 @@
 # Centered Newhaven display and touch connector study
 
-**13 November 2026.** The production PCB remains the 12 November Rev1 battery-flip board. The [staged KiCad project](../candidate-not-for-fabrication/popcalc.kicad_pro) implements a candidate connector layout and pin map. The mechanical fit and board routing require further work before fabrication. The existing fabrication package corresponds to the production PCB and predates the centered-screen candidate.
+**13 November 2026.** The production PCB remains the 12 November Rev1 battery-flip board. The [staged KiCad project](../../../../docs/kicad-history.md#fit-and-display-prototypes) implements a candidate connector layout and pin map. The mechanical fit and board routing require further work before fabrication. The existing fabrication package corresponds to the production PCB and predates the centered-screen candidate.
 
 ## Glass position in the enclosure
 

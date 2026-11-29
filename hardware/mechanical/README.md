@@ -1,5 +1,7 @@
 # Enclosures and printable parts
 
+Use the bench fixtures for the current Rev1 PCB. The slim enclosure studies record their fit against the archived thin main board. [KiCad source history](../../docs/kicad-history.md)
+
 | Design | Use | PCB and display |
 |---|---|---|
 | [Home bench fixtures](home-bench/README.md) | Hold the Rev1 main PCB and screen for assembly checks and initial bring-up. | Front-side Rev1 main PCB and the separate rigid Focus adapter |

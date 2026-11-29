@@ -1,1 +1,0 @@
-(fp_lib_table (version 7) (lib (name "MotorLogicReview") (type "KiCad") (uri "${KIPRJMOD}/MotorLogicReview.pretty") (options "") (descr "TI example copper, review only")))

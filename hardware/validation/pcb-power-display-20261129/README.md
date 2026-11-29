@@ -1,6 +1,6 @@
 # PCB power and display review
 
-Both production KiCad main boards use this revision. Use the [Rev1 bench package](../../fabrication/rev1-20261129-single-sided/RELEASE.md) for a first assembled sample with the rigid Focus display adapter. Use the [thin handheld package](../../fabrication/thin-main-first-article/README.md) for the passive display and camera interconnects. Each package contains the matching Gerbers, drills, assembly data and bare-board test netlist.
+These changes are in the current Rev1 PCB and the archived thin layout. Use the Rev1 package for the first assembled sample with the rigid Focus display adapter. The thin archive records the corresponding artwork and assembly data for V7. [Rev1 bench package](../../fabrication/rev1-20261129-single-sided/RELEASE.md) · [Thin fabrication archive](../../fabrication/thin-main-first-article/README.md)
 
 ## 3.3 V and regulator layout
 

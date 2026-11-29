@@ -122,11 +122,6 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
     bom = load_csv(assembly / f"{prefix}-bom-jlcpcb.csv")
     consignment = load_csv(assembly / f"{prefix}-consignment.csv")
     require(len(bom) == counts["BOM_lines"], "BOM line count differs from the release")
-    if prefix == "popcalc-thin":
-        display_caps = next(item for item in bom if "C101" in item["Designator"].split(","))
-        require(set(display_caps["Designator"].split(",")) == {"C58", "C100", "C101"} and
-                display_caps["Manufacturer Part Number"] == "GRM188Z71A475KE15D" and
-                display_caps["LCSC Part #"] == "C913474", "Thin display capacitor sourcing differs")
     footprint_refs = {item["Designator"] for item in placements}
     bom_refs = [ref.strip() for item in bom for ref in item["Designator"].split(",")]
     missing = {ref.strip() for item in bom if not item["LCSC Part #"]
@@ -174,6 +169,34 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
         for name, path in expected.items():
             require(path.read_bytes() == archive.read(name), f"Stale Gerber export {name}")
     return counts["placements"], len(consigned), source_hash, (led_x, led_y), margin["fit_source_pcb_sha256"]
+
+
+def check_archived_thin(package):
+    checks = package / "check"
+    counts = load_json(checks / "release-counts.json")
+    margin = load_json(checks / "manufacturability.json")
+    archived_hash = counts["pcb_sha256"]
+    require(margin["pcb_sha256"] == archived_hash and
+            load_json(checks / "placement-delta.json")["pcb_sha256"] == archived_hash and
+            (checks / "board-sha256.txt").read_text().split()[0] == archived_hash,
+            "Archived thin artwork and fit evidence use different revisions")
+    check_ipc356(checks / "popcalc.ipc356")
+
+    assembly = package / "assembly"
+    placements = load_csv(assembly / "popcalc-thin-cpl-jlcpcb.csv")
+    require(len(placements) == counts["top"] == counts["placements"] and
+            counts["bottom"] == 0 and all(item["Layer"] == "Top" for item in placements),
+            "Archived thin CPL does not match its recorded assembly")
+    exam_led = next(item for item in placements if item["Designator"] == "D50")
+    led_xy = float(exam_led["Mid X"]), -float(exam_led["Mid Y"])
+    require((led_xy, float(exam_led["Rotation"])) == ((96.6, 26.5), 90),
+            "Archived D50 location or polarity changed")
+    bom = load_csv(assembly / "popcalc-thin-bom-jlcpcb.csv")
+    caps = next(item for item in bom if "C101" in item["Designator"].split(","))
+    require(set(caps["Designator"].split(",")) == {"C58", "C100", "C101"} and
+            caps["Manufacturer Part Number"] == "GRM188Z71A475KE15D" and
+            caps["LCSC Part #"] == "C913474", "Archived thin display capacitor sourcing differs")
+    return counts["placements"], archived_hash, led_xy, margin["fit_source_pcb_sha256"]
 
 
 def check_case(hardware, source_hash, led_xy):
@@ -321,20 +344,17 @@ def main():
         fabrication = hardware / "fabrication"
         thin = fabrication / "thin-main-first-article"
         bench = fabrication / "rev1-20261129-single-sided"
-        placements, consigned, pcb_hash, led_xy, fit_hash = check_board(
-            hardware / "validation/thin-redesign/pcb/popcalc.kicad_pcb",
-            thin, "popcalc-thin", thin / "popcalc-thin-gerbers.zip", (96.6, 26.5, 90),
-        )
-        bench_placements, _, bench_hash, _, _ = check_board(
+        placements, consigned, pcb_hash, _, _ = check_board(
             hardware / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
             (121.243344, 120.559269, 180),
         )
         check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356")
-        archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
         archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
-        check_power_display_evidence(hardware, pcb_hash, bench_hash, thin, bench / "main")
+        archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
+        thin_placements, thin_hash, led_xy, fit_hash = check_archived_thin(thin)
+        check_power_display_evidence(hardware, thin_hash, pcb_hash, thin, bench / "main")
         meshes, plates = check_case(hardware, fit_hash, led_xy)
-        fusion_version, fusion_parameters = check_fusion(hardware, fit_hash, placements)
+        fusion_version, fusion_parameters = check_fusion(hardware, fit_hash, thin_placements)
         image_count = check_images(ROOT / "firmware")
         archive_contents(hardware / "camera-flex-thin-quote.zip")
         check_display_flex(hardware)
@@ -342,14 +362,15 @@ def main():
         parser.exit(1, f"First-article check failed: {error}\n")
     summary = {"placements": placements, "quote_or_consignment": consigned,
                "print_meshes": meshes, "orca_projects": plates, "firmware_images": image_count,
-               "thin_pcb_sha256": pcb_hash, "thin_fit_reference_sha256": fit_hash, "rev1_pcb_sha256": bench_hash,
-               "rev1_placements": bench_placements, "rear_placements": 0,
+               "rev1_pcb_sha256": pcb_hash, "rev1_placements": placements, "rear_placements": 0,
+               "archived_thin_pcb_sha256": thin_hash, "archived_thin_placements": thin_placements,
+               "thin_fit_reference_sha256": fit_hash,
                "fusion_version": fusion_version, "fusion_user_parameters": fusion_parameters,
                "physical_tests_run": False}
     if options.json:
         print(json.dumps(summary, indent=2))
     else:
-        print(f"PASS — {placements} thin and {bench_placements} Rev1 front placements, "
+        print(f"PASS — {placements} Rev1 front placements, archived thin fit reference, "
               f"{meshes} meshes, {plates} Orca projects and {image_count} images.")
 
 

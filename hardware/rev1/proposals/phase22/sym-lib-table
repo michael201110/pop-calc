@@ -1,1 +1,0 @@
-(sym_lib_table (version 7) (lib (name "Phase22_Review") (type "KiCad") (uri "${KIPRJMOD}/sd-review.kicad_sym") (options "") (descr "Review-only manufacturer-pin-numbered functional blocks")))
