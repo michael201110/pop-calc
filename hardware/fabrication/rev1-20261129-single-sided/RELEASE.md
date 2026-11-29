@@ -1,10 +1,10 @@
 # Rev1 bench first article with front-side assembly
 
-**Ready for a first-article quote.** The schematic, stackup and package now agree on Rev1 front assembly, dated 29 November 2026. Use the main PCB with the rigid Focus adapter on an open bench.
+**Ready for a first-article quote with the specified U2 via treatment.** This Rev1 front-assembly package includes the solder-mask and via review. Use this ZIP and its checksum for the new quote. Use the main PCB with the rigid Focus adapter on an open bench.
 
 | Stage | Release gate |
 |---|---|
-| Bare-board first article | Get written CAM and stackup acceptance for these Gerbers. Agree the impedance coupon plan and electrical test before authorising fabrication. |
+| Bare-board first article | Get written CAM and stackup acceptance for these Gerbers, including the marked U2 fill and cap. Agree the impedance coupon plan and electrical test before authorising fabrication. |
 | Assembled first article | Approve exact part availability and consignment, overage, and the front placement preview. Assemble one sample for bring-up. |
 | Volume production | Hold pending fab test results and physical qualification of the assembled board and its interconnects. |
 
@@ -18,9 +18,11 @@
 
 ## Fabrication quote
 
+**Apply selective via-in-pad processing at U2.** Epoxy-fill, planarize and copper-cap the **0.300 mm plated SYS_RAW via** at Gerber/Excellon **X +119.040 mm, Y −74.760 mm** before ENIG. The native KiCad coordinates are **X 119.040 mm, Y 74.760 mm**. Confirm the exact drill center and treatment in CAM. The other vias use the specified mask tenting. [Marked fill/cap drawing](main/check/U2-via-fill.png) · [CAM coordinates](main/check/via-fill.csv) · [Mask clearance report](main/check/via-mask-review.json)
+
 Quote the main board at **85.00 × 163.70 mm, 1.00 mm nominal finished thickness, four-layer FR-4, ENIG, 1 oz outer copper and 0.5 oz inner copper**. Use JLC04101H-3313 or an agreed equivalent. The encoded KiCad stack sums to 0.9992 mm copper and dielectric, or 1.0192 mm with mask. Ask for the offered pressed stack, mask, finished copper and thickness tolerances.
 
-Request **100 Ω differential for DSI and CSI, 90 Ω differential for USB FS and 50 Ω single-ended for RF**. Agree test structures, layer references and acceptance tolerances for the offered stack. Ask CAM to review the 0.1191 mm MIPI minimum widths, the U4 0.15 mm local pad gaps and the copper-to-edge margin. Agree any CAM geometry changes before release. Request lot-specific coupon results and electrical test to the **1,489-record IPC-D-356**. The drill files contain 649 plated features including four slots and four unplated holes. [Current stackup and CAM notes](../../docs/pcb-stackup.md) · [Electrical test data](main/check/popcalc.ipc356) · [Drill report](main/check/drill-report.txt)
+Request **100 Ω differential for DSI and CSI, 90 Ω differential for USB FS and 50 Ω single-ended for RF**. Agree test structures, layer references and acceptance tolerances for the offered stack. Ask CAM to review the 0.1191 mm MIPI minimum widths, the U4 0.15 mm local pad gaps and the copper-to-edge margin. Agree any CAM geometry changes before release. Request lot-specific coupon results and electrical test to the **1,490-record IPC-D-356**. The drill files contain 650 plated features including four slots and four unplated holes. [Current stackup and CAM notes](../../docs/pcb-stackup.md) · [Electrical test data](main/check/popcalc.ipc356) · [Drill report](main/check/drill-report.txt)
 
 Quote the Focus adapter separately at **0.80 mm nominal, four-layer FR-4, ENIG**, with 1 oz outer copper, 0.5 oz inner copper and both inner layers as ground. Review 100 Ω differential on the adapter and its 40-way host cable. Use its separate 104-record electrical-test netlist. [Adapter test data](adapter/popcalc-focus-adapter.ipc356) · [Adapter pinout](../../focus-display-adapter/README.md) · [Straight host cable](../../focus-bench-cable/README.md)
 
@@ -51,12 +53,12 @@ Compare the assembler’s preview with the front drawing and pin-1 markings, esp
 
 J2 is on the front at KiCad X 61.880 mm, Y 86.100 mm, rotation 0°. Pin 1 faces the display and the mated leads exit toward the left board edge. Check pack positive, ground and thermistor on the actual mate. The V7 thin-board fit model gives **0.015 mm nominal from each lead to the J2 header** and **0.410 mm to the sleeve and PCB edge** with 0.98 mm wire insulation diameter. Verify full latch seating, maximum lead and overmold dimensions, bend radius and strain relief on the physical assembly before qualifying the battery. [Battery pinout](../../docs/battery-selection.md) · [Harness model results](../../validation/single-sided-20261129/fit-battery-harness.json)
 
-Bring up the first board from a current-limited regulated 3.3 V supply with the battery disconnected and JP1 open. Record rail and load-step results, boot, USB enumeration in both plug orientations, actual connector and cable continuity, display bring-up and J2 retention. Qualify the camera, Hall endpoints, speaker, battery and charging before signing off full operation. [Bench procedure](../../../docs/home-build.md) · [First-article acceptance guide](../../../docs/first-article-release.md)
+Bring up the first board at J3 from a current-limited regulated 3.3 V supply with JP3 on pins 2–3, the battery disconnected and JP1 open. The charger starts in 100 mA USB input mode. Verify SYS_RAW at TP9 separately before enabling the backlight or motor. Record rail and load-step results, boot, USB enumeration in both plug orientations, actual connector and cable continuity, display bring-up and J2 retention. Qualify the camera, Hall endpoints, speaker, battery and charging before signing off full operation. [Bench procedure](../../../docs/home-build.md) · [First-article acceptance guide](../../../docs/first-article-release.md)
 
 ## Release verification
 
-KiCad 10.0.5 reports **0 ERC violations, 0 DRC violations, 0 unconnected items and 0 schematic parity differences** under the project checks. A fresh export matched the audited artwork, drill data, placements and electrical test data. The regenerated schematic netlist records the repository source and has the same components and nets as the audited export. [KiCad project](../../popcalc.kicad_pro) · [Schematic netlist](main/check/schematic-netlist.xml) · [Source hashes](main/check/release-source.json) · [ERC](main/check/erc.json) · [DRC and parity](main/check/drc.json)
+KiCad 10.0.5 reports **0 ERC violations, 0 DRC violations, 0 unconnected items and 0 schematic parity differences** under the project checks. The new plots pass the drill-to-mask clearance check. The reviewed PCB and assembly records agree on all 231 front placements. The regenerated schematic netlist records the repository source and has the same components and nets as the audited export. [KiCad project](../../popcalc.kicad_pro) · [Schematic netlist](main/check/schematic-netlist.xml) · [Source hashes](main/check/release-source.json) · [ERC](main/check/erc.json) · [DRC and parity](main/check/drc.json)
 
 The current artwork includes strengthened 3.3 V feeds, local regulator bypass capacitors and DSI ground returns. The quoted process and assembled performance still need confirmation. [PCB power and display evidence](../../validation/pcb-power-display-20261129/README.md)
 
-The [29 November production audit](../../validation/production-audit-20261129/README.md) records the earlier package. Use the gates above for the current release.
+The [first-unit PCB review](../../validation/first-unit-pcb-review-20261129/README.md) covers the reflow correction, power and complete interface checks. The [production audit](../../validation/production-audit-20261129/README.md) records the earlier package.

@@ -1,5 +1,7 @@
 # Rev1 front-side PCB production audit — 29 November 2026
 
+This file records the earlier release checks. The current PCB and package include the later solder-mask and via corrections. [First-unit electrical and assembly review](../first-unit-pcb-review-20261129/README.md)
+
 ## Re-audit — commit `9522042`
 
 The release metadata was reconciled after the first audit. Current state:

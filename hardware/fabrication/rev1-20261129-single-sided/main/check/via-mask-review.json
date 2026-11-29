@@ -1,0 +1,260 @@
+{
+  "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
+  "previous_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "previous_vias_breaking_into_mask_openings": 13,
+  "previous_vias_under_0p10_mm_to_mask": 14,
+  "mask_and_drill_screen": {
+    "via_drills": 646,
+    "minimum_unfilled_drill_to_mask_mm": 0.11,
+    "filled_and_capped_vias_gerber_xy_mm": [
+      [
+        119.04,
+        -74.76
+      ]
+    ]
+  },
+  "moved_vias": [
+    {
+      "net": "/Display and touch/LCD_LED_K",
+      "from_mm": [
+        99.7,
+        71.9
+      ],
+      "to_mm": [
+        100.0,
+        72.0
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "B.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "AUDIO_EN",
+      "from_mm": [
+        82.8,
+        30.65
+      ],
+      "to_mm": [
+        82.8,
+        30.3
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "In2.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "+3V3",
+      "from_mm": [
+        80.45,
+        29.95
+      ],
+      "to_mm": [
+        80.55,
+        29.35
+      ],
+      "trace_layers": {
+        "F.Cu": 0.24,
+        "In2.Cu": 0.24
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "AUDIO_BCLK",
+      "from_mm": [
+        82.2,
+        33.1
+      ],
+      "to_mm": [
+        82.45,
+        33.1
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "In2.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "+3V3",
+      "from_mm": [
+        77.9,
+        29.85
+      ],
+      "to_mm": [
+        77.05,
+        29.85
+      ],
+      "trace_layers": {
+        "F.Cu": 0.24,
+        "In2.Cu": 0.24
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "/LCD_BL_PWM",
+      "from_mm": [
+        96.075,
+        48.525
+      ],
+      "to_mm": [
+        96.5,
+        48.5
+      ],
+      "trace_layers": {
+        "F.Cu": 0.15,
+        "B.Cu": 0.15
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "AUDIO_BCLK",
+      "from_mm": [
+        93.25,
+        40.55
+      ],
+      "to_mm": [
+        93.25,
+        41.45
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "In2.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "AUDIO_LRCLK",
+      "from_mm": [
+        92.25,
+        40.5
+      ],
+      "to_mm": [
+        92.25,
+        39.3
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "In2.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "GND",
+      "from_mm": [
+        89.565,
+        65.81
+      ],
+      "to_mm": [
+        89.55,
+        66.45
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2
+      },
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "GND",
+      "from_mm": [
+        125.031894,
+        77.938859
+      ],
+      "to_mm": [
+        125.25,
+        77.8
+      ],
+      "trace_layers": {
+        "F.Cu": 0.2002
+      },
+      "mask_clearance_floor_mm": 0.1351
+    },
+    {
+      "net": "/USB_EN2",
+      "from_mm": [
+        117.375,
+        72.15
+      ],
+      "to_mm": [
+        116.015,
+        71.67
+      ],
+      "trace_layers": {
+        "F.Cu": 0.15,
+        "B.Cu": 0.15,
+        "In2.Cu": 0.15
+      },
+      "added_segments": 8,
+      "mask_clearance_floor_mm": 0.135
+    },
+    {
+      "net": "AUDIO_EN",
+      "from_mm": [
+        90.25,
+        39.9
+      ],
+      "to_mm": [
+        90.25,
+        41.54
+      ],
+      "added_via_mm": [
+        90.53,
+        38.74
+      ],
+      "bridge_layer": "B.Cu",
+      "trace_layers": {
+        "F.Cu": 0.2,
+        "In2.Cu": 0.2
+      },
+      "added_segments": 3,
+      "mask_clearance_floor_mm": 0.12
+    },
+    {
+      "net": "/Power/CHG_DISABLE",
+      "from_mm": [
+        118.1,
+        71.2
+      ],
+      "to_mm": [
+        115.7,
+        71.02
+      ],
+      "bridge_layer": "In1.Cu",
+      "path_mm": [
+        [
+          116.6,
+          75.6
+        ],
+        [
+          115.44,
+          71.68
+        ],
+        [
+          115.52,
+          71.36
+        ],
+        [
+          115.7,
+          71.02
+        ]
+      ]
+    }
+  ],
+  "special_process": [
+    {
+      "part": "U2",
+      "net": "/SYS_RAW",
+      "x_mm": 119.04,
+      "y_mm": 74.76,
+      "drill_mm": 0.3,
+      "finish": "Epoxy filled, planarized and copper capped both faces"
+    }
+  ],
+  "high_speed_adjacent_reference_plane_samples_match": true,
+  "high_speed_via_nearest_ground_changes": [],
+  "supplier_approved": false,
+  "physical_tests_run": false
+}

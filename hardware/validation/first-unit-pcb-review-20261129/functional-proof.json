@@ -1,0 +1,38 @@
+{
+  "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
+  "schematic_components": 245,
+  "nets": 205,
+  "native_pad_nets_checked": 719,
+  "pad_net_and_footprint_pose_match": true,
+  "keypad_keys_traced": 49,
+  "all_40_display_host_pins_checked": true,
+  "dsi_lanes_traced_end_to_end": 6,
+  "release_parts_refs": 231,
+  "electrical_tests_on_hardware": false,
+  "high_speed_adjacent_reference_plane_samples_match": true,
+  "high_speed_via_nearest_ground_changes": [],
+  "width_screen": [
+    {
+      "trace_width_percent": 75,
+      "tracks": 6191,
+      "unconnected": 0,
+      "shorts": 0,
+      "remaining_rule_findings_by_type": {
+        "track_dangling": 2,
+        "track_width": 199
+      }
+    },
+    {
+      "trace_width_percent": 120,
+      "tracks": 6191,
+      "unconnected": 0,
+      "shorts": 0,
+      "remaining_rule_findings_by_type": {
+        "clearance": 506,
+        "copper_edge_clearance": 4,
+        "diff_pair_gap_out_of_range": 44,
+        "items_not_allowed": 24
+      }
+    }
+  ]
+}

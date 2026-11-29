@@ -6,7 +6,7 @@
   },
   "boards": {
     "rev1": {
-      "pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+      "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
       "pad_net_assignments_unchanged": true,
       "usb_on_both_connector_faces": true,
       "power_selector_and_capacitors": true,
@@ -17,7 +17,8 @@
         "host_reset": "/LCD_RESET_N",
         "input_1": "unconnected-(J61-Pin_1-Pad1)",
         "input_5": "unconnected-(J61-Pin_5-Pad5)"
-      }
+      },
+      "pre_via_review_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0"
     },
     "thin": {
       "pcb_sha256": "c95ed8451744be703387586c8fa9331457f1180207416e540fcb25b54717a206",

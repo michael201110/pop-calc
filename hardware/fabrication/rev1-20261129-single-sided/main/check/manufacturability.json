@@ -1,29 +1,29 @@
 {
-  "pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
   "fit_source_pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
-  "fit_fingerprint_sha256": "ce3ffa8283fd5e1cf12a8b6c3ab8135b17389fa978192a04d46809810fffe05d",
+  "fit_fingerprint_sha256": "48adceb22b6f012b6c8e2bc891ffaf11811c9756de6a4aa8ddda65d45e487fcb",
   "strain_screen_scope": "All signal, power and ground trace widths scaled on scratch copies. Copper fills, plated vias, pads and outline held nominal.",
   "width_screen": [
     {
       "trace_width_percent": 75,
-      "tracks": 6199,
+      "tracks": 6191,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
-        "track_width": 199,
-        "track_dangling": 2
+        "track_dangling": 2,
+        "track_width": 199
       }
     },
     {
       "trace_width_percent": 120,
-      "tracks": 6199,
+      "tracks": 6191,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
-        "items_not_allowed": 24,
-        "clearance": 504,
+        "clearance": 506,
         "copper_edge_clearance": 4,
-        "diff_pair_gap_out_of_range": 44
+        "diff_pair_gap_out_of_range": 44,
+        "items_not_allowed": 24
       }
     }
   ],
@@ -61,5 +61,7 @@
     "C16",
     "C17"
   ],
-  "tested_d356_records": 1489
+  "tested_d356_records": 1490,
+  "pre_via_review_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "via_mask_review": "via-mask-review.json"
 }

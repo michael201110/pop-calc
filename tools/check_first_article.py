@@ -9,6 +9,8 @@ import re
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
+from check_pcb_via_mask import check_via_mask
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -391,6 +393,16 @@ def main():
             (121.243344, 120.559269, 180),
         )
         check_rev1_schematic(hardware, bench / "main/check")
+        via_review = check_via_mask(hardware / "popcalc.kicad_pcb", bench / "main")
+        via_records = load_json(bench / "main/check/via-mask-review.json")
+        require(via_records["pcb_sha256"] == pcb_hash and
+                via_records["mask_and_drill_screen"] == via_review,
+                "The current drill and solder-mask review is out of date")
+        fill_callouts = load_csv(bench / "main/check/via-fill.csv")
+        fill_positions = sorted([float(row["Gerber X mm"]), float(row["Gerber Y mm"])]
+                                for row in fill_callouts)
+        require(fill_positions == via_review["filled_and_capped_vias_gerber_xy_mm"],
+                "The via fill and cap callout disagrees with the artwork")
         require(check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356") == 104,
                 "Focus adapter IPC-D-356 test record count differs from the release")
         archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
@@ -410,6 +422,8 @@ def main():
                "archived_thin_pcb_sha256": thin_hash, "archived_thin_placements": thin_placements,
                "thin_fit_reference_sha256": fit_hash,
                "fusion_version": fusion_version, "fusion_user_parameters": fusion_parameters,
+               "unfilled_via_to_mask_mm": via_review["minimum_unfilled_drill_to_mask_mm"],
+               "filled_and_capped_vias": len(fill_positions),
                "physical_tests_run": False}
     if options.json:
         print(json.dumps(summary, indent=2))
