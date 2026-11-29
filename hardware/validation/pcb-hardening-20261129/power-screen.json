@@ -1,0 +1,50 @@
+{
+  "main_3v3": {
+    "TPS63070_output_bank": [
+      "C13",
+      "C14",
+      "C15",
+      "C16"
+    ],
+    "bank_manufacturer_part": "Murata GRM21BC81C226ME44L",
+    "dc_curve_at_3v6_change_percent": -38,
+    "bank_capacitance_at_3v6_typical_uF": 54.56,
+    "capacitance_screen_uF": 24.51,
+    "screen_factors": {
+      "dc_bias_curve": 0.62,
+      "part_tolerance": 0.8,
+      "temperature": "0.78 at X6S limit",
+      "low_signal_sensitivity": 0.8,
+      "aging_sensitivity": 0.9
+    },
+    "comparison_uF": "18 at 1.8 µH upper no-current tolerance for selected L1. C17 excluded.",
+    "TPS63070_start_supply_min_from_data_sheet_V": 3.0,
+    "L1_1v5_uH": "XFL4020-152MEC 1.5 µH nominal",
+    "PSPICE_startup": "Vendor macro did not complete the transient in ngspice. Use the measured regulator steps in the first-article procedure."
+  },
+  "thin_display_1v8": {
+    "new_part": "GRM188Z71A475KE15D",
+    "assembly_code": "C913474",
+    "input_C100": {
+      "voltage_screen_V": 3.3,
+      "old_typical_dc_bias_change_percent": -27,
+      "new_typical_dc_bias_change_percent": -29
+    },
+    "output_C101": {
+      "voltage_screen_V": 1.85,
+      "old_typical_dc_bias_change_percent": -3,
+      "new_typical_dc_bias_change_percent": -10
+    },
+    "factors": {
+      "part_tolerance": 0.9,
+      "temperature": 0.85,
+      "low_signal_sensitivity": 0.6,
+      "aging_sensitivity": 0.9
+    },
+    "maximum_body_thickness_mm": 0.95,
+    "increase_over_old_maximum_mm": 0.05,
+    "nominal_body_thickness_mm": 0.8,
+    "neighbor_minimum_previous_nominal_clearance_mm": 3.68
+  },
+  "physical_tests_run": false
+}

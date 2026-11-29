@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
+  "pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
   "source_pcb_sha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
   "front_footprints": 245,
   "rear_footprints": 0,
@@ -26,5 +26,13 @@
     0.6
   ],
   "unchanged_pin_net_map": true,
-  "unchanged_unrelated_copper": true
+  "unchanged_unrelated_copper": true,
+  "previous_front_assembly_pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
+  "pcb_changes_after_placement_conversion": {
+    "F.Cu": [
+      "Direct USB_FS_DP junction at X124.350 Y177.000",
+      "U8.5 +3V3 routed to the pad center"
+    ],
+    "thin_only_bom": {}
+  }
 }

@@ -14,4 +14,8 @@ J2 is front-mounted at KiCad X 61.880 mm, Y 86.100 mm. Pin 1 is toward the displ
 
 The [KiCad project](../../popcalc.kicad_pro) enforces front-side footprint placement. Review the [DRC report](main/check/drc.json), [ERC report](main/check/erc.json) and [bare-board test netlist](main/check/popcalc.ipc356) before placing a first-article order.
 
+Use the [corrected electrical test netlist for the Focus adapter](adapter/popcalc-focus-adapter.ipc356) with the adapter artwork linked above.
+
+The latest artwork strengthens the J1 D+ junction and the U8 pin 5 feed. Both changes passed the whole-board copper-width screen. [PCB reliability evidence](../../validation/pcb-hardening-20261129/README.md)
+
 Use the [bench procedure](../../../docs/home-build.md) for inspection and initial rail checks. Battery and charge qualification, display operation and camera motion require an assembled sample.

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>D:\popcalc-offload\single-sided-20261129\thin\popcalc.kicad_sch</source>
-    <date>2026-11-29T07:54:30</date>
+    <source>D:\popcalc-offload\pcb-hardening-20261129\thin\popcalc.kicad_sch</source>
+    <date>2026-11-29T14:20:50</date>
     <tool>Eeschema 10.0.5</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -2319,16 +2319,16 @@
       </units>
     </comp>
     <comp ref="C100">
-      <value>2.2uF 10V X7R</value>
+      <value>4.7uF 10V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">GRM188R71A225KE15D</field>
+        <field name="MPN">GRM188Z71A475KE15D</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="GRM188R71A225KE15D"/>
+      <property name="MPN" value="GRM188Z71A475KE15D"/>
       <property name="Sheetname" value="Display and touch"/>
       <property name="Sheetfile" value="schematics/display.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2345,16 +2345,16 @@
       </units>
     </comp>
     <comp ref="C101">
-      <value>2.2uF 10V X7R</value>
+      <value>4.7uF 10V X7R</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <fields>
-        <field name="MPN">GRM188R71A225KE15D</field>
+        <field name="MPN">GRM188Z71A475KE15D</field>
         <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="MPN" value="GRM188R71A225KE15D"/>
+      <property name="MPN" value="GRM188Z71A475KE15D"/>
       <property name="Sheetname" value="Display and touch"/>
       <property name="Sheetfile" value="schematics/display.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>

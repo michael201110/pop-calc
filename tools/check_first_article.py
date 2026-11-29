@@ -30,6 +30,26 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def board_fit_fingerprint(native):
+    # STEP registration does not use track/zone graphics. Only the two specified
+    # same-envelope 0603 capacitors can change the footprint's electrical fields.
+    outline_and_footprints = re.sub(rb"(?ms)^\t\((?:segment|arc|zone)\s.*?^\t\)\n",
+                                   b"", native.replace(b"\r\n", b"\n"))
+
+    def capacitor(block):
+        if re.search(rb'(?m)^\t\t\(property "Reference" "C10[01]"', block[0]):
+            return re.sub(
+                rb'(?m)^(\t\t\(property "(?:Value|MPN)") "[^"\n]*"',
+                rb'\1 ""',
+                block[0],
+            )
+        return block[0]
+
+    geometry = re.sub(rb"(?ms)^\t\(footprint [^\n]+\n.*?^\t\)$", capacitor, outline_and_footprints)
+    tokens = re.findall(rb'"(?:\\.|[^"\\])*"|[()]|[^()\s"]+', geometry)
+    return sha256(b"\x00".join(tokens))
+
+
 def archive_contents(path, folder=None):
     checksum = path.with_suffix(".zip.sha256").read_text().split()[0]
     require(sha256(path.read_bytes()) == checksum, f"Checksum mismatch for {path.name}")
@@ -45,10 +65,19 @@ def archive_contents(path, folder=None):
     return len(members)
 
 
+def check_ipc356(path):
+    test_data = path.read_text(encoding="ascii").splitlines()
+    records = [row for row in test_data if row[:3] in ("317", "327", "367")]
+    require(records and test_data[-1] == "999" and all(
+        len(row) == 80 and row[71:73] == " S" and row[73] in "0123"
+        for row in records
+    ), f"Invalid IPC-D-356 test records in {path}")
+
+
 def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
     native = source.read_bytes()
     source_hash = sha256(native)
-    text = native.decode("utf-8")
+    text = native.decode("utf-8").replace("\r\n", "\n")
     copper = re.findall(r'(?m)^\t\t\(\d+ "([^"]+\.Cu)" \w+\)$', text)
     require(copper == ["F.Cu", "In1.Cu", "In2.Cu", "B.Cu"],
             f"Unexpected copper layers for {source}")
@@ -72,16 +101,32 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
     require(delta["front_footprints"] == len(layers) and delta["rear_footprints"] == 0 and
             counts["copper_layers"] == delta["copper_layers"] == len(copper),
             f"Footprint count or stack differs from {source}")
+    margin = load_json(check / "manufacturability.json")
+    require(margin["pcb_sha256"] == source_hash and
+            margin["fit_fingerprint_sha256"] == board_fit_fingerprint(native),
+            f"Fabrication margin or fit proof uses a different PCB than {source}")
+    sweeps = {result["trace_width_percent"]: result for result in margin["width_screen"]}
+    require(set(sweeps) == {75, 120} and all(
+        row["unconnected"] == row["shorts"] == 0 for row in sweeps.values()
+    ), f"Trace-width screen failed for {source}")
     drc = load_json(check / "drc.json")
     require(not any(drc[key] for key in ("violations", "unconnected_items", "schematic_parity")),
             f"DRC or connectivity check failed for {source}")
     erc = load_json(check / "erc.json")
     require(not any(sheet["violations"] for sheet in erc["sheets"]), f"ERC failed for {source}")
 
+    check_ipc356(check / "popcalc.ipc356")
+
     assembly = fabrication / "assembly"
     placements = load_csv(assembly / f"{prefix}-cpl-jlcpcb.csv")
     bom = load_csv(assembly / f"{prefix}-bom-jlcpcb.csv")
     consignment = load_csv(assembly / f"{prefix}-consignment.csv")
+    require(len(bom) == counts["BOM_lines"], "BOM line count differs from the release")
+    if prefix == "popcalc-thin":
+        display_caps = next(item for item in bom if "C101" in item["Designator"].split(","))
+        require(set(display_caps["Designator"].split(",")) == {"C58", "C100", "C101"} and
+                display_caps["Manufacturer Part Number"] == "GRM188Z71A475KE15D" and
+                display_caps["LCSC Part #"] == "C913474", "Thin display capacitor sourcing differs")
     footprint_refs = {item["Designator"] for item in placements}
     bom_refs = [ref.strip() for item in bom for ref in item["Designator"].split(",")]
     missing = {ref.strip() for item in bom if not item["LCSC Part #"]
@@ -128,7 +173,7 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
                 f"Invalid Gerber archive {gerber_zip}")
         for name, path in expected.items():
             require(path.read_bytes() == archive.read(name), f"Stale Gerber export {name}")
-    return counts["placements"], len(consigned), source_hash, (led_x, led_y)
+    return counts["placements"], len(consigned), source_hash, (led_x, led_y), margin["fit_source_pcb_sha256"]
 
 
 def check_case(hardware, source_hash, led_xy):
@@ -244,18 +289,19 @@ def main():
         fabrication = hardware / "fabrication"
         thin = fabrication / "thin-main-first-article"
         bench = fabrication / "rev1-20261129-single-sided"
-        placements, consigned, pcb_hash, led_xy = check_board(
+        placements, consigned, pcb_hash, led_xy, fit_hash = check_board(
             hardware / "validation/thin-redesign/pcb/popcalc.kicad_pcb",
             thin, "popcalc-thin", thin / "popcalc-thin-gerbers.zip", (96.6, 26.5, 90),
         )
-        bench_placements, _, bench_hash, _ = check_board(
+        bench_placements, _, bench_hash, _, _ = check_board(
             hardware / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
             (121.243344, 120.559269, 180),
         )
+        check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356")
         archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
         archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
-        meshes, plates = check_case(hardware, pcb_hash, led_xy)
-        fusion_version, fusion_parameters = check_fusion(hardware, pcb_hash, placements)
+        meshes, plates = check_case(hardware, fit_hash, led_xy)
+        fusion_version, fusion_parameters = check_fusion(hardware, fit_hash, placements)
         image_count = check_images(ROOT / "firmware")
         archive_contents(hardware / "camera-flex-thin-quote.zip")
         check_display_flex(hardware)
@@ -263,7 +309,7 @@ def main():
         parser.exit(1, f"First-article check failed: {error}\n")
     summary = {"placements": placements, "quote_or_consignment": consigned,
                "print_meshes": meshes, "orca_projects": plates, "firmware_images": image_count,
-               "thin_pcb_sha256": pcb_hash, "rev1_pcb_sha256": bench_hash,
+               "thin_pcb_sha256": pcb_hash, "thin_fit_reference_sha256": fit_hash, "rev1_pcb_sha256": bench_hash,
                "rev1_placements": bench_placements, "rear_placements": 0,
                "fusion_version": fusion_version, "fusion_user_parameters": fusion_parameters,
                "physical_tests_run": False}

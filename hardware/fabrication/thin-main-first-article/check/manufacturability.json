@@ -1,0 +1,50 @@
+{
+  "pcb_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e",
+  "fit_source_pcb_sha256": "1b7f3578e82d1efa1266343fcc75c7abae3483854a4018385a8ff55335dbc3e0",
+  "fit_fingerprint_sha256": "891a1fa35113b5a3c1f971afe4b64ec1b6f9221f9c053ccfd37ace1933aa88f2",
+  "strain_screen_scope": "All signal, power and ground trace widths scaled on scratch copies. Copper fills, plated vias, pads and outline held nominal.",
+  "width_screen": [
+    {
+      "trace_width_percent": 75,
+      "tracks": 6046,
+      "unconnected": 0,
+      "shorts": 0,
+      "remaining_rule_findings_by_type": {
+        "track_width": 199,
+        "track_dangling": 2
+      }
+    },
+    {
+      "trace_width_percent": 120,
+      "tracks": 6046,
+      "unconnected": 0,
+      "shorts": 0,
+      "remaining_rule_findings_by_type": {
+        "items_not_allowed": 24,
+        "clearance": 506,
+        "diff_pair_gap_out_of_range": 33
+      }
+    }
+  ],
+  "physical_tests_run": false,
+  "copper_joins": {
+    "J1_A6_USB_FS_DP": {
+      "location_mm": [
+        124.35,
+        177.0
+      ],
+      "trace_width_mm": 0.2002,
+      "before_nominal_edge_overlap_mm": 0.040364,
+      "after": "Shared track endpoint"
+    },
+    "U8_5_3V3_EN": {
+      "pad_center_mm": [
+        130.23829,
+        75.084581
+      ],
+      "trace_width_mm": 0.21021,
+      "before_nominal_edge_overlap_mm": 0.010103,
+      "after": "Track terminates at pad center"
+    }
+  }
+}
