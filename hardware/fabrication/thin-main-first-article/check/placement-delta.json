@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e",
+  "pcb_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
   "source_pcb_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
   "front_footprints": 251,
   "rear_footprints": 0,
@@ -132,6 +132,11 @@
     "thin_only_bom": {
       "C100": "GRM188Z71A475KE15D",
       "C101": "GRM188Z71A475KE15D"
-    }
-  }
+    },
+    "F.Cu and B.Cu": [
+      "Widened clear sections of BENCH_3V3 and REG_3V3 to as much as 0.65 mm on the existing centerlines",
+      "Refilled ground zones after resizing the two power feeds"
+    ]
+  },
+  "pre_power_width_pcb_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e"
 }

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "USB back trunk",
+    "base_width_mm": 0.155,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0889,
+    "grid_mm": 0.004,
+    "differential_ohm": 90.4
+  },
+  {
+    "name": "USB back trunk",
+    "base_width_mm": 0.155,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.004,
+    "differential_ohm": 92.4
+  },
+  {
+    "name": "CSI long sections",
+    "base_width_mm": 0.12,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0889,
+    "grid_mm": 0.004,
+    "differential_ohm": 101.72
+  },
+  {
+    "name": "CSI long sections",
+    "base_width_mm": 0.12,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.004,
+    "differential_ohm": 103.47
+  },
+  {
+    "name": "DSI sparse coupling",
+    "base_width_mm": 0.12,
+    "edge_gap_mm": 0.68,
+    "prepreg_mm": 0.0889,
+    "grid_mm": 0.004,
+    "differential_ohm": 110.28
+  },
+  {
+    "name": "DSI sparse coupling",
+    "base_width_mm": 0.12,
+    "edge_gap_mm": 0.68,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.004,
+    "differential_ohm": 113.64
+  },
+  {
+    "name": "Candidate 0.19-mm USB trunk",
+    "base_width_mm": 0.19,
+    "edge_gap_mm": 0.17,
+    "prepreg_mm": 0.0889,
+    "grid_mm": 0.004,
+    "differential_ohm": 80.09
+  },
+  {
+    "name": "Candidate 0.19-mm USB trunk",
+    "base_width_mm": 0.19,
+    "edge_gap_mm": 0.17,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.004,
+    "differential_ohm": 82.16
+  },
+  {
+    "name": "USB back trunk",
+    "base_width_mm": 0.155,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.0028,
+    "differential_ohm": 93.06
+  },
+  {
+    "name": "CSI long sections",
+    "base_width_mm": 0.12,
+    "edge_gap_mm": 0.205,
+    "prepreg_mm": 0.0994,
+    "grid_mm": 0.0028,
+    "differential_ohm": 103.75
+  }
+]

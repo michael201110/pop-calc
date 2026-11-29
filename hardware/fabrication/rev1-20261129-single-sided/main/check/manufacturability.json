@@ -1,12 +1,12 @@
 {
-  "pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
+  "pcb_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
   "fit_source_pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
   "fit_fingerprint_sha256": "dded263be78ff8b93054fe151460ea90f89040933a095f7b52617bde71e01097",
   "strain_screen_scope": "All signal, power and ground trace widths scaled on scratch copies. Copper fills, plated vias, pads and outline held nominal.",
   "width_screen": [
     {
       "trace_width_percent": 75,
-      "tracks": 5930,
+      "tracks": 5992,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
@@ -16,7 +16,7 @@
     },
     {
       "trace_width_percent": 120,
-      "tracks": 5930,
+      "tracks": 5992,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
@@ -46,5 +46,10 @@
       "before_nominal_edge_overlap_mm": 0.010103,
       "after": "Track terminates at pad center"
     }
+  },
+  "pre_power_width_pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
+  "dc_feed_path_milliohms": {
+    "J3_to_JP3": 85.15,
+    "U4_to_JP3": 164.67
   }
 }

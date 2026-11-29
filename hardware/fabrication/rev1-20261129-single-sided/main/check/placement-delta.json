@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
+  "pcb_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
   "source_pcb_sha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
   "front_footprints": 245,
   "rear_footprints": 0,
@@ -33,6 +33,11 @@
       "Direct USB_FS_DP junction at X124.350 Y177.000",
       "U8.5 +3V3 routed to the pad center"
     ],
-    "thin_only_bom": {}
-  }
+    "thin_only_bom": {},
+    "F.Cu and B.Cu": [
+      "Widened clear sections of BENCH_3V3 and REG_3V3 to as much as 0.65 mm on the existing centerlines",
+      "Refilled ground zones after resizing the two power feeds"
+    ]
+  },
+  "pre_power_width_pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099"
 }

@@ -18,4 +18,6 @@ Use the [corrected electrical test netlist for the Focus adapter](adapter/popcal
 
 The latest artwork strengthens the J1 D+ junction and the U8 pin 5 feed. Both changes passed the whole-board copper-width screen. [PCB reliability evidence](../../validation/pcb-hardening-20261129/README.md)
 
+The 3.3 V bench and onboard regulator feeds use wider copper on the latest main board. The resistive drop is about 85 mV and 165–171 mV per amp, respectively, before connector, shunt and return-path losses. Include the high-speed stackup notes with the fabrication quote. [PCB order checks and quote details](../../validation/pcb-order-check-20261129/README.md)
+
 Use the [bench procedure](../../../docs/home-build.md) for inspection and initial rail checks. Battery and charge qualification, display operation and camera motion require an assembled sample.

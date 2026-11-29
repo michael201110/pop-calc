@@ -1,0 +1,1232 @@
+{
+  "rev1": {
+    "source_pcb_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
+    "pairs": [
+      {
+        "pair": "USB",
+        "target_ohm": 90,
+        "positive_mm": {
+          "F.Cu": [
+            23.59,
+            0.887
+          ],
+          "B.Cu": [
+            128.69,
+            2.738
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            12.584,
+            1.365
+          ],
+          "B.Cu": [
+            132.65,
+            3.468
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 20.031
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.3
+              ],
+              "member_length_mm": 1.809
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.35000000000000003
+              ],
+              "member_length_mm": 0.956
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.405
+              ],
+              "member_length_mm": 0.391
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.225
+              ],
+              "member_length_mm": 0.356
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.23500000000000001
+              ],
+              "member_length_mm": 0.047
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": [
+                0.155,
+                0.155,
+                0.20500000000000002
+              ],
+              "member_length_mm": 124.343
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 4.346
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI clock",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            3.468,
+            0.953
+          ],
+          "B.Cu": [
+            13.594,
+            0.989
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            8.698,
+            1.391
+          ],
+          "B.Cu": [
+            8.426,
+            0.884
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 2.498
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.617
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.625
+              ],
+              "member_length_mm": 0.354
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 12.44
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.675
+              ],
+              "member_length_mm": 0.615
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.405
+              ],
+              "member_length_mm": 0.28
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.255
+              ],
+              "member_length_mm": 0.26
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI lane 0",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            14.696,
+            2.029
+          ],
+          "B.Cu": [
+            2.38,
+            1.904
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            7.329,
+            1.993
+          ],
+          "B.Cu": [
+            9.744,
+            1.912
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 13.686
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.577
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.6950000000000001
+              ],
+              "member_length_mm": 0.29
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 0.143
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 1.983
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.8250000000000001
+              ],
+              "member_length_mm": 0.397
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI lane 1",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            15.519,
+            0.953
+          ],
+          "B.Cu": [
+            1.324,
+            0.915
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            15.665,
+            1.038
+          ],
+          "B.Cu": [
+            1.257,
+            1.092
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 9.117
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.56
+              ],
+              "member_length_mm": 1.777
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.365
+              ],
+              "member_length_mm": 1.735
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.33
+              ],
+              "member_length_mm": 1.446
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 0.447
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.55
+              ],
+              "member_length_mm": 0.287
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.67
+              ],
+              "member_length_mm": 0.26
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 0.2
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.66
+              ],
+              "member_length_mm": 0.15
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.62
+              ],
+              "member_length_mm": 0.1
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 1.324
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI clock",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            38.792,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            38.792,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 27.743
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 7.249
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 3.442
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.43
+              ],
+              "member_length_mm": 0.359
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI lane 0",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            38.009,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            38.244,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 32.378
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 3.021
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 2.272
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.35000000000000003
+              ],
+              "member_length_mm": 0.338
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI lane 1",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            38.37,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            38.37,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 29.362
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 4.301
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.51
+              ],
+              "member_length_mm": 1.298
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.64
+              ],
+              "member_length_mm": 1.081
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.24
+              ],
+              "member_length_mm": 1.034
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.54
+              ],
+              "member_length_mm": 0.825
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.468
+            }
+          ]
+        }
+      }
+    ],
+    "rf": {
+      "F.Cu": [
+        15.271,
+        0.0
+      ]
+    }
+  },
+  "thin": {
+    "source_pcb_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
+    "pairs": [
+      {
+        "pair": "USB",
+        "target_ohm": 90,
+        "positive_mm": {
+          "F.Cu": [
+            23.59,
+            0.887
+          ],
+          "B.Cu": [
+            128.69,
+            2.738
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            12.584,
+            1.365
+          ],
+          "B.Cu": [
+            132.65,
+            3.468
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 20.031
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.3
+              ],
+              "member_length_mm": 1.809
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.35000000000000003
+              ],
+              "member_length_mm": 0.956
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.405
+              ],
+              "member_length_mm": 0.391
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.225
+              ],
+              "member_length_mm": 0.356
+            },
+            {
+              "geometry_mm": [
+                0.2,
+                0.2,
+                0.23500000000000001
+              ],
+              "member_length_mm": 0.047
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": [
+                0.155,
+                0.155,
+                0.20500000000000002
+              ],
+              "member_length_mm": 124.343
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 4.346
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI clock",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            3.468,
+            0.953
+          ],
+          "B.Cu": [
+            13.594,
+            0.989
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            8.698,
+            1.391
+          ],
+          "B.Cu": [
+            8.426,
+            0.884
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 2.498
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.617
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.625
+              ],
+              "member_length_mm": 0.354
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 12.44
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.675
+              ],
+              "member_length_mm": 0.615
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.405
+              ],
+              "member_length_mm": 0.28
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.255
+              ],
+              "member_length_mm": 0.26
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI lane 0",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            14.696,
+            2.029
+          ],
+          "B.Cu": [
+            2.38,
+            1.904
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            7.329,
+            1.993
+          ],
+          "B.Cu": [
+            9.744,
+            1.912
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 13.686
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.577
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.6950000000000001
+              ],
+              "member_length_mm": 0.29
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 0.143
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 1.983
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.8250000000000001
+              ],
+              "member_length_mm": 0.397
+            }
+          ]
+        }
+      },
+      {
+        "pair": "DSI lane 1",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            15.519,
+            0.953
+          ],
+          "B.Cu": [
+            1.324,
+            0.915
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            15.665,
+            1.038
+          ],
+          "B.Cu": [
+            1.257,
+            1.092
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 9.117
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.56
+              ],
+              "member_length_mm": 1.777
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.365
+              ],
+              "member_length_mm": 1.735
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.33
+              ],
+              "member_length_mm": 1.446
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 0.447
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.55
+              ],
+              "member_length_mm": 0.287
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.67
+              ],
+              "member_length_mm": 0.26
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 0.2
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.66
+              ],
+              "member_length_mm": 0.15
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.62
+              ],
+              "member_length_mm": 0.1
+            }
+          ],
+          "B.Cu": [
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 1.324
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI clock",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            39.677,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            39.661,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.21
+              ],
+              "member_length_mm": 18.476
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 9.158
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 7.199
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 3.442
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.22
+              ],
+              "member_length_mm": 0.497
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.215
+              ],
+              "member_length_mm": 0.447
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.43
+              ],
+              "member_length_mm": 0.359
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.225
+              ],
+              "member_length_mm": 0.099
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI lane 0",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            39.272,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            39.312,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 24.93
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.48
+              ],
+              "member_length_mm": 2.72
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.22
+              ],
+              "member_length_mm": 2.584
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 2.458
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.245
+              ],
+              "member_length_mm": 1.63
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.36
+              ],
+              "member_length_mm": 0.545
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.26
+              ],
+              "member_length_mm": 0.502
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.27
+              ],
+              "member_length_mm": 0.502
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.28500000000000003
+              ],
+              "member_length_mm": 0.502
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.25
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.255
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.265
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.275
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.28
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.29
+              ],
+              "member_length_mm": 0.402
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.35000000000000003
+              ],
+              "member_length_mm": 0.338
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.295
+              ],
+              "member_length_mm": 0.1
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.225
+              ],
+              "member_length_mm": 0.05
+            }
+          ]
+        }
+      },
+      {
+        "pair": "CSI lane 1",
+        "target_ohm": 100,
+        "positive_mm": {
+          "F.Cu": [
+            39.37,
+            0.0
+          ]
+        },
+        "negative_mm": {
+          "F.Cu": [
+            39.161,
+            0.0
+          ]
+        },
+        "parallel_spacing": {
+          "F.Cu": [
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.20500000000000002
+              ],
+              "member_length_mm": 21.215
+            },
+            {
+              "geometry_mm": "unpaired",
+              "member_length_mm": 9.633
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.275
+              ],
+              "member_length_mm": 2.336
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.24
+              ],
+              "member_length_mm": 1.388
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.51
+              ],
+              "member_length_mm": 1.298
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.64
+              ],
+              "member_length_mm": 1.081
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.54
+              ],
+              "member_length_mm": 0.825
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.88
+              ],
+              "member_length_mm": 0.468
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.23500000000000001
+              ],
+              "member_length_mm": 0.354
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.22
+              ],
+              "member_length_mm": 0.318
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.245
+              ],
+              "member_length_mm": 0.303
+            },
+            {
+              "geometry_mm": [
+                0.12,
+                0.12,
+                0.23
+              ],
+              "member_length_mm": 0.152
+            }
+          ]
+        }
+      }
+    ],
+    "rf": {
+      "F.Cu": [
+        15.271,
+        0.0
+      ]
+    }
+  }
+}

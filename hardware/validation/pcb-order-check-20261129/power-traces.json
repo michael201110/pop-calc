@@ -1,0 +1,220 @@
+{
+  "method": "Shortest-resistance trace path by pad-supported endpoints and via joins, with same-pad positions treated as one node. Buses and plane spreading outside the two changed nets are excluded.",
+  "temperature_c": 20,
+  "copper_resistivity_ohm_mm2_per_m": 0.01724,
+  "outer_copper_mm": 0.035,
+  "inner_copper_mm": 0.0152,
+  "series_via_estimate_ohms": 0.0011,
+  "excludes": [
+    "connector and shunt contact resistance",
+    "ground path",
+    "output-rail plane spreading",
+    "temperature rise",
+    "switching response"
+  ],
+  "physical_tests_run": false,
+  "boards": {
+    "thin": {
+      "before_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e",
+      "after_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
+      "bench_to_selector": {
+        "start": "J3",
+        "end": "JP3",
+        "before": {
+          "path_mm": 71.933,
+          "path_milliohms": 168.55
+        },
+        "after": {
+          "path_mm": 71.932,
+          "path_milliohms": 85.81
+        }
+      },
+      "converter_to_selector": {
+        "start": "U4",
+        "end": "JP3",
+        "before": {
+          "path_mm": 156.02,
+          "path_milliohms": 312.03
+        },
+        "after": {
+          "path_mm": 156.02,
+          "path_milliohms": 170.71
+        }
+      },
+      "remote_c17_to_selector": {
+        "start": "C17",
+        "end": "JP3",
+        "before": {
+          "path_mm": 108.476,
+          "path_milliohms": 254.18
+        },
+        "after": {
+          "path_mm": 108.476,
+          "path_milliohms": 128.89
+        }
+      },
+      "local_c13_to_selector": {
+        "start": "C13",
+        "end": "JP3",
+        "before": {
+          "path_mm": 157.391,
+          "path_milliohms": 312.55
+        },
+        "after": {
+          "path_mm": 157.391,
+          "path_milliohms": 171.75
+        }
+      },
+      "converter_output_to_capacitor": {
+        "C13": {
+          "path_mm": 2.395,
+          "path_milliohms": 1.82
+        },
+        "C14": {
+          "path_mm": 48.177,
+          "path_milliohms": 42.3
+        },
+        "C15": {
+          "path_mm": 50.737,
+          "path_milliohms": 44.24
+        },
+        "C16": {
+          "path_mm": 40.287,
+          "path_milliohms": 36.32
+        }
+      },
+      "revised_track_lengths_by_width_mm": {
+        "/Power/REG_3V3": {
+          "0.65": 104.32036567729158,
+          "0.31": 1.640808,
+          "0.56": 4.687286180452208,
+          "0.28": 2.385234,
+          "0.61": 2.8098618605342396,
+          "0.58": 6.40617315730203,
+          "0.21021": 18.391190349670797,
+          "0.59": 0.16970562748477142,
+          "0.6": 2.744284627484771,
+          "0.42": 2.227582,
+          "0.62": 1.5976450198781713,
+          "0.54": 2.385234,
+          "0.25": 3.1664989572864752,
+          "0.38": 2.199365275905244,
+          "0.34": 2.195577,
+          "0.43": 2.385234,
+          "0.53": 1.4816743777254167,
+          "0.55": 1.44,
+          "0.29": 2.334579,
+          "0.26": 2.195577
+        },
+        "/Power/BENCH_3V3": {
+          "0.65": 49.840005663088824,
+          "0.21021": 13.183352000000001,
+          "0.27": 2.398833,
+          "0.25": 4.50761,
+          "0.31": 2.064552,
+          "0.44": 1.8290490692646821
+        }
+      }
+    },
+    "rev1": {
+      "before_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
+      "after_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
+      "bench_to_selector": {
+        "start": "J3",
+        "end": "JP3",
+        "before": {
+          "path_mm": 71.933,
+          "path_milliohms": 168.55
+        },
+        "after": {
+          "path_mm": 71.932,
+          "path_milliohms": 85.15
+        }
+      },
+      "converter_to_selector": {
+        "start": "U4",
+        "end": "JP3",
+        "before": {
+          "path_mm": 156.02,
+          "path_milliohms": 312.03
+        },
+        "after": {
+          "path_mm": 156.02,
+          "path_milliohms": 164.67
+        }
+      },
+      "remote_c17_to_selector": {
+        "start": "C17",
+        "end": "JP3",
+        "before": {
+          "path_mm": 108.476,
+          "path_milliohms": 254.18
+        },
+        "after": {
+          "path_mm": 108.476,
+          "path_milliohms": 122.85
+        }
+      },
+      "local_c13_to_selector": {
+        "start": "C13",
+        "end": "JP3",
+        "before": {
+          "path_mm": 157.391,
+          "path_milliohms": 312.55
+        },
+        "after": {
+          "path_mm": 157.391,
+          "path_milliohms": 165.7
+        }
+      },
+      "converter_output_to_capacitor": {
+        "C13": {
+          "path_mm": 2.395,
+          "path_milliohms": 1.82
+        },
+        "C14": {
+          "path_mm": 48.177,
+          "path_milliohms": 42.3
+        },
+        "C15": {
+          "path_mm": 50.737,
+          "path_milliohms": 44.24
+        },
+        "C16": {
+          "path_mm": 40.287,
+          "path_milliohms": 36.32
+        }
+      },
+      "revised_track_lengths_by_width_mm": {
+        "/Power/REG_3V3": {
+          "0.65": 108.71151967729156,
+          "0.21021": 18.3911903496708,
+          "0.54": 2.385234,
+          "0.56": 4.687286180452208,
+          "0.38": 2.199365275905244,
+          "0.62": 1.5976450198781713,
+          "0.61": 2.8098618605342396,
+          "0.58": 6.406173157302028,
+          "0.59": 0.16970562748477142,
+          "0.43": 2.385234,
+          "0.41": 2.227582,
+          "0.28": 2.385234,
+          "0.6": 2.744284627484771,
+          "0.42": 0.9709219572864752,
+          "0.53": 1.4816743777254167,
+          "0.55": 1.44,
+          "0.36": 2.195577,
+          "0.31": 1.640808,
+          "0.29": 2.334579
+        },
+        "/Power/BENCH_3V3": {
+          "0.65": 51.6690547323535,
+          "0.27": 2.398833,
+          "0.21021": 13.183352000000001,
+          "0.25": 4.50761,
+          "0.31": 2.064552
+        }
+      }
+    }
+  }
+}
