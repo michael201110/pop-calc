@@ -1,0 +1,147 @@
+{
+  "fusion_document": "pop!calc V7 - Complete Parametric Calculator",
+  "user_parameters": 25,
+  "wake_button_protrusion_mm": 1.18,
+  "interfaces": [
+    {
+      "interface": [
+        "pcb",
+        "case"
+      ],
+      "within_group_hits": 22,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "pcb",
+        "battery"
+      ],
+      "within_group_hits": 18,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "pcb",
+        "screen"
+      ],
+      "within_group_hits": 34,
+      "cross_group_hits": [
+        {
+          "components": [
+            "J61 package solid 01",
+            "Low passive display flex to J61"
+          ],
+          "volume_mm3": 1.69125
+        },
+        {
+          "components": [
+            "J61 package solid 02",
+            "Low passive display flex to J61"
+          ],
+          "volume_mm3": 18.39394
+        }
+      ],
+      "volume_mm3": 20.08519
+    },
+    {
+      "interface": [
+        "pcb",
+        "speaker"
+      ],
+      "within_group_hits": 185,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "screen",
+        "case"
+      ],
+      "within_group_hits": 20,
+      "cross_group_hits": [
+        {
+          "components": [
+            "PET display trim",
+            "V7 wraparound sleeve"
+          ],
+          "volume_mm3": 0.000518
+        }
+      ],
+      "volume_mm3": 0.000518
+    },
+    {
+      "interface": [
+        "screen",
+        "keys"
+      ],
+      "within_group_hits": 114,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "keys",
+        "case"
+      ],
+      "within_group_hits": 102,
+      "cross_group_hits": [
+        {
+          "components": [
+            "SW45 TPU retainer",
+            "V7 wraparound sleeve"
+          ],
+          "volume_mm3": 0.097636
+        },
+        {
+          "components": [
+            "SW45 TPU retainer",
+            "V7 wraparound sleeve"
+          ],
+          "volume_mm3": 0.029379
+        }
+      ],
+      "volume_mm3": 0.127015
+    },
+    {
+      "interface": [
+        "camera",
+        "case"
+      ],
+      "within_group_hits": 166,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "camera",
+        "screen"
+      ],
+      "within_group_hits": 178,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "battery",
+        "case"
+      ],
+      "within_group_hits": 4,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    },
+    {
+      "interface": [
+        "speaker",
+        "case"
+      ],
+      "within_group_hits": 171,
+      "cross_group_hits": [],
+      "volume_mm3": 0
+    }
+  ],
+  "physical_tests_run": false,
+  "saved_cloud_version": 4,
+  "pcb_sha256": "1b7f3578e82d1efa1266343fcc75c7abae3483854a4018385a8ff55335dbc3e0"
+}

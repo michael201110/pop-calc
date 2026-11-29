@@ -1,5 +1,7 @@
 # pop!calc repository and Fusion audit — 28 November 2026
 
+The follow-up inspection found **25 named user parameters** in the same Fusion v3 document. The new clearance check reports three modeled contacts the original interference summary missed. The results below record the original audit. [Current front-side validation](../single-sided-20261129/README.md) · [Engineering handoff](../../../docs/AI_HANDOFF.md)
+
 ## Scope and method
 
 This audit covers the complete workspace and the live Fusion document **“pop!calc V7 - Complete Parametric Calculator v3”**. The baseline is the restored two-sided design, before the rejected single-sided conversion.

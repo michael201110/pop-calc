@@ -1,8 +1,8 @@
-> Current9 November2026: [four-layer unified Rev1 approved and implemented](four-layer-conversion.md). **Four layers are FINAL unless the designer explicitly revisits them.** Nominal1.0mm JLCPCB 4-layer JLC3313 class; factory stack/impedance unqualified. No placement,routing,vias,zones,outline,schematic or DRC-rule changes. Designer owns placement/routing/Fusion. Older two-layer/split-board statements below are historical. DESIGN IN PROGRESS; charging disabled.
+> Current9 November2026: four-layer unified Rev1 approved and implemented (archive reference `four-layer-conversion.md`). **Four layers are FINAL unless the designer explicitly revisits them.** Nominal1.0mm JLCPCB 4-layer JLC3313 class; factory stack/impedance unqualified. No placement,routing,vias,zones,outline,schematic or DRC-rule changes. Designer owns placement/routing/Fusion. Older two-layer/split-board statements below are historical. DESIGN IN PROGRESS; charging disabled.
 
 # Phase 7 board architecture
 
-**ENGINEERING PREVIEW — NOT RELEASED FOR MANUFACTURE.** Phase 6 assessment permits conditional board candidates, not final routing. See [Phase 6 summary](phase6-summary.md).
+**ENGINEERING PREVIEW — NOT RELEASED FOR MANUFACTURE.** Phase 6 assessment permits conditional board candidates, not final routing. See Phase 6 summary (archive reference `phase6-summary.md`).
 
 | Arrangement | Thickness and integration | Cost / routing / assembly | Service and reliability |
 | --- | --- | --- | --- |

@@ -19,4 +19,4 @@ The existing configuration does **not enable SPIRAM**. `SOC_SPIRAM_SUPPORTED` is
 
 The task watchdog remains enabled, initialized, five seconds, monitoring both idle tasks. Cooperative compute checkpoints yield through `vTaskDelay(1)` and enforce deadlines. No watchdog was disabled. Driver calls, startup storage loading and compatibility synchronous commands are not hard real-time. Hardware power states, display rails, camera, wireless isolation and physical sleep/wake remain unqualified.
 
-See [scheduling](phase14-scheduling.md), [memory](phase14-memory.md) and [bring-up](../../hardware/docs/phase14-bringup.md). Successful linking is the only target execution evidence in this phase; no firmware was flashed.
+See [scheduling](phase14-scheduling.md), [memory](phase14-memory.md) and bring-up (archive reference `../../hardware/docs/phase14-bringup.md`). Successful linking is the only target execution evidence in this phase; no firmware was flashed.

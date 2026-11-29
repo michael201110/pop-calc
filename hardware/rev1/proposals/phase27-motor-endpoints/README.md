@@ -1,6 +1,6 @@
 # Camera endpoint input study — isolated, unapproved
 
-**25 October packaging follow-up:** [actual part/force/native-Fusion findings](../../../../docs/phase27-stepper-driver.md) now constrain this proposal. The legacy exact D2LS variants are NO, not NC; D2F microload/force remains unqualified. Hall sensing requires a different harness/startup/power policy, not a contact substitution. Four envelope trials do not approve a sensor or mounting position. Derived native reopen passes; its STEP comparison is partial and blank capture is rejected. No changes to this isolated circuit or production architecture are implied.
+**25 October packaging follow-up:** actual part/force/native-Fusion findings (archive reference `../../../../docs/phase27-stepper-driver.md`) now constrain this proposal. The legacy exact D2LS variants are NO, not NC; D2F microload/force remains unqualified. Hall sensing requires a different harness/startup/power policy, not a contact substitution. Four envelope trials do not approve a sensor or mounting position. Derived native reopen passes; its STEP comparison is partial and blank capture is rejected. No changes to this isolated circuit or production architecture are implied.
 
 This is a real editable KiCad study of the missing direction/endpoint input to the existing timer/fault latch. It does **not** adopt NC switches, connectors, GPIOs, a motor, power rail or new production architecture. All18 study footprints remain unassigned. Obstruction/force sensing and a power-good supervisor are **not implemented** by this block.
 

@@ -1,0 +1,30 @@
+{
+  "pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
+  "source_pcb_sha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
+  "front_footprints": 245,
+  "rear_footprints": 0,
+  "copper_layers": 4,
+  "moved": {
+    "J2": {
+      "from": [
+        [
+          63.5,
+          87.0
+        ],
+        0.0
+      ],
+      "to": [
+        [
+          61.88,
+          86.1
+        ],
+        0.0
+      ]
+    }
+  },
+  "battery_feed_width_mm": [
+    0.6
+  ],
+  "unchanged_pin_net_map": true,
+  "unchanged_unrelated_copper": true
+}

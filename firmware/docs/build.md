@@ -8,7 +8,7 @@ No source flashing or device access is part of these commands. The locally downl
 
 Recovery verified Python 3.14.7 for the host scripts and Python 3.13.15 for IDF, Zig 0.15.2, ESP-IDF 6.1.0, RISC-V GCC 15.2.0 (esp-15.2.0_20251204), IDF CMake 4.0.3 and Ninja 1.12.1. Host preview/build/test Python code uses standard-library modules only: no pip dependencies, browser package manager or JavaScript math engine is required. Use Windows x86-64, Python 3.10+ for host scripts (3.14.7 tested) and an installed browser. Host CMake/CTest is optional (4.4.3 tested); `build_host.py` needs only Python and the pinned Zig download. Stop a running preview before rebuilding on Windows.
 
-For host-only setup, run only the Zig bootstrap, host build and preview commands below. Do not bootstrap over locally patched SDK/tool trees. Both vendor archives are now hash-pinned in the bootstrap: IDF's hash is the previous downloaded archive's recorded SHA-256, not an independently authenticated vendor checksum. The saved [IDF package lock](../tools/idf-python-requirements.txt), [SDK tool manifest](../../hardware/validation/handover-2026-10-20/idf-tools-manifest.json) and [recorded constraints](../../hardware/validation/handover-2026-10-20/idf-python-constraints.txt) retain the tested dependency versions.
+For host-only setup, run only the Zig bootstrap, host build and preview commands below. Do not bootstrap over locally patched SDK/tool trees. Both vendor archives are now hash-pinned in the bootstrap: IDF's hash is the previous downloaded archive's recorded SHA-256, not an independently authenticated vendor checksum. The saved [IDF package lock](../tools/idf-python-requirements.txt), [SDK tool manifest](../tools/idf-tools-manifest.json) and [recorded constraints](../tools/idf-python-constraints.txt) retain the tested dependency versions.
 
 From repository root:
 
@@ -20,14 +20,14 @@ $env:IDF_PATH = Join-Path (Get-Location) '.tools/idf'
 py -3.13 .tools/idf/tools/idf_tools.py install --targets esp32p4
 py -3.13 .tools/idf/tools/idf_tools.py install-python-env
 # Restore the recorded package set in the workspace-local IDF environment:
-& .tools/idf-tools/python_env/idf6.1_py3.13_env/Scripts/python.exe -m pip install -r firmware/tools/idf-python-requirements.txt -c hardware/validation/handover-2026-10-20/idf-python-constraints.txt
+& .tools/idf-tools/python_env/idf6.1_py3.13_env/Scripts/python.exe -m pip install -r firmware/tools/idf-python-requirements.txt -c firmware/tools/idf-python-constraints.txt
 python firmware/tools/build_host.py
 python firmware/tools/preview.py --port 8765
 ```
 
 Open http://127.0.0.1:8765 for the loopback-only native C++ UI preview. History, exact variables, settings and supported graph configurations use the native recoverable session journal; restarting restores successfully committed data. Set `POPCALC_SESSION_DIR` to choose the session location and `POPCALC_HOST_BINARY` to select `firmware/build-host-phase13/popcalc_host.exe` after a Phase 27 build. The server limits command sizes, validates host/origin and serves only fixed resources. Stop with Ctrl+C. It does not access any hardware or enable charging.
 
-In a second terminal, while the preview runs, execute `python firmware/tests/preview_test.py` and the additional live suites documented in [Phase 14](../../docs/phase14-handover.md). The historical Phase 9 checkpoints were 68 UI checks and 376 native assertions; current commands execute the expanded suites rather than assuming those counts. `python firmware/tools/build_host.py --phase13` builds native tests, the calculator host and `popcalc_photo_tool`, and runs all current native assertions. No target runtime or physical performance is inferred from a host pass.
+In a second terminal, while the preview runs, execute `python firmware/tests/preview_test.py` and the additional live suites documented in [the Phase 14 runtime summary](phase14-summary.md). The historical Phase 9 checkpoints were 68 UI checks and 376 native assertions; current commands execute the expanded suites rather than assuming those counts. `python firmware/tools/build_host.py --phase13` builds native tests, the calculator host and `popcalc_photo_tool`, and runs all current native assertions. No target runtime or physical performance is inferred from a host pass.
 
 Photo listing, baseline JPEG viewing, verification and deletion are available through physical-key Apps navigation. On Photos, EXACT opens the selected image; BACK closes the preview. Set `POPCALC_PHOTO_DIR` to choose a trusted host repository directory; otherwise it is beside the native session files with `.photos` appended. The separate host tool imports/exports original JPEG files while the preview is stopped. See [photo storage](../../docs/phase27-photo-storage.md) for supported JPEG encodings and limits. Camera capture, physical SPI flash/filesystem operation and USB-device transfer remain unavailable.
 

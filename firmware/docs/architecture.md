@@ -1,6 +1,6 @@
 # Firmware foundation
 
-Historical Phase9 architecture follows. Current extensions and limitations are documented in the [Phases11–12 handover](../../docs/phases11-12-handover.md), [capabilities](mathematical-capabilities.md) and [UI guide](calculator-ui-guide.md). The older “no exact/CAS” and single-curve descriptions below describe that checkpoint, not the current bounded implementation.
+Historical Phase9 architecture follows. Current extensions and limitations are documented in the Phases11–12 handover (archive reference `../../docs/phases11-12-handover.md`), [capabilities](mathematical-capabilities.md) and [UI guide](calculator-ui-guide.md). The older “no exact/CAS” and single-curve descriptions below describe that checkpoint, not the current bounded implementation.
 
 Portable C++17 implements calculator, input events, RGB565 raster UI and graph sampling. The host executable and ESP-IDF main link the same component sources; Python transports host preview commands and converts RGB PPM to PNG. Browser JavaScript does not evaluate expressions or draw substitute curves. ESP32-P4 remains the application processor. No C6 math offload or complete CAS is implemented.
 

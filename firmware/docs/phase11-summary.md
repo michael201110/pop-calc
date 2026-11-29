@@ -10,4 +10,4 @@ Application navigation, contextual keypad actions, function insertion menu, scro
 
 Rendering still redraws a full frame; graph sampling is now cached in Phase12. No DMA, partial-display driver, hardware buffer swapping or glyph atlas is claimed. Host preference storage is an explicit-write JSON adapter; history/user variables remain RAM-only and NVS user preferences are not wired. Restricted mode clears active mathematical data but remains a software development policy, not trusted exam approval.
 
-Final validation and exact commands are in [the consolidated handover](../../docs/phases11-12-handover.md). Resume with editor traversal/selection polish, persistent session transactions, dedicated settings/text-entry focus and measured target stack/heap budgets before claiming the full Phase11 brief complete.
+Final validation and exact commands are in the consolidated handover (archive reference `../../docs/phases11-12-handover.md`). Resume with editor traversal/selection polish, persistent session transactions, dedicated settings/text-entry focus and measured target stack/heap budgets before claiming the full Phase11 brief complete.

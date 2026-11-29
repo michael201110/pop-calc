@@ -1,0 +1,98 @@
+{
+  "pcb_sha256": "1b7f3578e82d1efa1266343fcc75c7abae3483854a4018385a8ff55335dbc3e0",
+  "subassemblies": [
+    "01 Enclosure and service hardware",
+    "02 Keypad - 49 keys",
+    "03 Focus LCD and display interconnect",
+    "04 Pop-up camera - retracted",
+    "05 Speaker and seal",
+    "06 Battery bay - fit reference",
+    "07 Main PCB - thin top-bar release"
+  ],
+  "front_placements": 236,
+  "rear_placements": 0,
+  "enclosure_parameters": {
+    "wall": "1 mm",
+    "body_width": "90.6 mm",
+    "body_depth": "14.52 mm",
+    "rear_plane": "5.65 mm",
+    "corner_radius": "4 mm",
+    "end_joint_clearance": "0.12 mm",
+    "cap_locator": "2.55 mm",
+    "function_key_diameter": "9.3 mm",
+    "number_key_diameter": "10.8 mm",
+    "key_clearance": "0.49 mm",
+    "cap_recess": "0.60 mm",
+    "end_face_span": "166.50 mm",
+    "case_length": "end_face_span + 2 * cap_recess",
+    "rim_bevel": "0.22 mm",
+    "cap_fit_clearance": "0.22 mm",
+    "cap_edge_bevel": "0.15 mm",
+    "end_screw_clearance": "1.84 mm",
+    "end_screw_pilot": "1.30 mm",
+    "exam_bore": "2.14 mm",
+    "wordmark_depth": "0.24 mm",
+    "wake_stem_start": "42.89 mm",
+    "wake_cap_front": "46.48 mm",
+    "wake_corner_radius": "0.34 mm",
+    "exam_guide_diameter": "1.75 mm",
+    "exam_guide_tip": "2.35 mm"
+  },
+  "timeline_groups": 22,
+  "timeline_warnings": 0,
+  "timeline_errors": 0,
+  "sketches": 94,
+  "under_constrained_sketches": [],
+  "registered_keys": 49,
+  "exam_light_guide_gap_mm": 0.2358,
+  "battery_harness_bodies": 4,
+  "battery_group_visible_in_fusion": true,
+  "solid_bodies": 746,
+  "materials": {
+    "Legend (reference)": 98,
+    "PETG (proxy: ABS Plastic)": 59,
+    "Electronics package (reference)": 109,
+    "Acrylic, Clear": 2,
+    "TPU 95A (proxy: Rubber, Black)": 6,
+    "FR4": 6,
+    "Brass": 1,
+    "Steel": 9,
+    "Glass, Cast, Clear": 2,
+    "PET trim (proxy: Polycarbonate, Clear)": 1,
+    "Polyimide flex (proxy: Polycarbonate, Clear)": 261,
+    "Neodymium magnet (proxy: Steel, Alloy)": 1,
+    "Aluminum": 1,
+    "PVC, Flexible": 189,
+    "Fit reference (reference)": 1
+  },
+  "occurrences": 1066,
+  "physical_tests_run": false,
+  "cloud_document": "pop!calc V7 - Complete Parametric Calculator",
+  "cloud_project": "Admin Project",
+  "lineage_id": "urn:adsk.wipprod:dm.lineage:Yfa_35zdR5qE-ek7F1lGhQ",
+  "cloud_version": 4,
+  "external_model_links": 0,
+  "files": {
+    "popcalc-v7-complete-front-assembly.f3d": {
+      "bytes": 16791075,
+      "sha256": "9687e5d371436948d8b0a8e21cb22bdf469657418fa403529d9e7b0a54575426"
+    },
+    "popcalc-v7-complete-front-assembly.step.zip": {
+      "bytes": 3112293,
+      "sha256": "b006697e08f428331f1431120dbe4596cf657aa7ac5a4e58c95f3aebbda5ec07",
+      "step_member": "popcalc-v7-complete-front-assembly.step",
+      "step_bytes": 21393644,
+      "step_sha256": "653deaa5100f17bf06f2386c42bca645a62de42884fc94e29c8bed28de885607"
+    }
+  },
+  "native_archive_reopen": {
+    "reopened_native_export": true,
+    "wall_test_mm": [
+      1.0,
+      1.03
+    ],
+    "sleeve_volume_change_mm3": 741.9444,
+    "cloud_document_active": "pop!calc V7 - Complete Parametric Calculator v4",
+    "cloud_version": 4
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "verified": "nominal CAD routing clearance",
+  "min_centreline_bend_radius_mm": 1.4,
+  "wire_outer_diameter_mm": 0.98,
+  "results": [
+    [
+      "Battery lead 1 - 26 AWG routing envelope",
+      [
+        [
+          "J2 mounted header",
+          0.015
+        ],
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          0.41
+        ],
+        [
+          "Main PCB substrate",
+          0.41
+        ]
+      ]
+    ],
+    [
+      "Battery lead 2 - 26 AWG routing envelope",
+      [
+        [
+          "J2 mounted header",
+          0.015
+        ],
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          0.41
+        ],
+        [
+          "Main PCB substrate",
+          0.41
+        ]
+      ]
+    ],
+    [
+      "Battery lead 3 - 26 AWG routing envelope",
+      [
+        [
+          "J2 mounted header",
+          0.015
+        ],
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          0.41
+        ],
+        [
+          "Main PCB substrate",
+          0.41
+        ]
+      ]
+    ],
+    [
+      "J2 mated connector envelope",
+      [
+        [
+          "SW1 actuator stem at 0.00 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.20 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.40 mm travel",
+          2.24769
+        ],
+        [
+          "SW4 actuator stem at 0.00 mm travel",
+          2.24769
+        ],
+        [
+          "SW4 actuator stem at 0.20 mm travel",
+          2.24769
+        ],
+        [
+          "SW4 actuator stem at 0.40 mm travel",
+          2.24769
+        ]
+      ]
+    ]
+  ],
+  "body_count": 4,
+  "hardware_qualified": false
+}

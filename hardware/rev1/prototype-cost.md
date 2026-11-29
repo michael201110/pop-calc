@@ -1,6 +1,6 @@
 # Preliminary R&D cost assessment
 
-Retain the earlier **USD 938–2,838 one-off planning allowance**, not a current supplier quote or production BOM. See [the original category calculation](../docs/rev-a-cost.md). That allowance includes four PCB types, assembly/setup, module, display, keyboard, power/pack/harness, unselected camera/mechanism, machined sleeve/cartridge/keys, logistics and rework. Instruments, paid engineering, certification and production tooling are excluded.
+Retain the earlier **USD 938–2,838 one-off planning allowance**, not a current supplier quote or production BOM. See the original category calculation (archive reference `../docs/rev-a-cost.md`). That allowance includes four PCB types, assembly/setup, module, display, keyboard, power/pack/harness, unselected camera/mechanism, machined sleeve/cartridge/keys, logistics and rework. Instruments, paid engineering, certification and production tooling are excluded.
 
 The Rev1 BOM has exact per-reference partitioning where defined and explicitly unknown prices/availability. No fresh full-kit quote, guaranteed stock, purchasing basket or order was obtained. Historical displayed display/switch prices are context, not guaranteed current procurement terms. The fuse and inductor still need exact ordering/lifecycle/current/temperature review, and the pack/camera/connector gaps prevent a credible exact prototype total. Four setups, the 85×106 mm keyboard board, six-layer main, fine-pitch assembly and repeated metal/mechanism spins dominate uncertainty.
 

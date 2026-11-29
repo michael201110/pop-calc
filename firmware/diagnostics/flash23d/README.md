@@ -36,4 +36,4 @@ Scratch whitelist in `main/policy.hpp`: base, address bits12..25,16/32/48MiB win
 
 Uniform/erased full-range reads alone cannot prove alias freedom. Scratch tests exercise the listed address bits and boundaries, not every possible memory defect. The host policy test covers range/overflow/whitelist,8 JTAG combinations, positive64MiB model and negative16/32MiB wrapping models; it does not execute SPI. Hardware timing numbers exist only when the app runs on a device. `SOFT_DIS_JTAG` is reported separately; security/HMAC may further restrict access.
 
-See [physical procedure](../../../hardware/docs/phase23d-flash-bringup.md). No actual flash, voltage, reset or sleep measurement has occurred.
+See physical procedure (archive reference `../../../hardware/docs/phase23d-flash-bringup.md`). No actual flash, voltage, reset or sleep measurement has occurred.

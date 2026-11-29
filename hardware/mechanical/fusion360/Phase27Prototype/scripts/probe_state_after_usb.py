@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(r'C:/Users/michael/Documents/GitHub/popcalc')
+ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / 'hardware/mechanical/fusion360/Phase26CSidePower/scripts'))
 from p26c_common import Power  # noqa: E402
 

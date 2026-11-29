@@ -1,10 +1,10 @@
-> Current architecture assessment: [Phase 6 summary](phase6-summary.md), [module revision/domain qualification](module-qualification.md) and [four-board PCB candidates](pcb-architecture.md). The historical NRW32 description below is not proof of a delivered module revision. A manufacturer-derived88-pad footprint is now assigned; complete circuitry and manufacture remain gated.
+> Current architecture assessment: Phase 6 summary (archive reference `phase6-summary.md`), [module revision/domain qualification](module-qualification.md) and [four-board PCB candidates](pcb-architecture.md). The historical NRW32 description below is not proof of a delivered module revision. A manufacturer-derived88-pad footprint is now assigned; complete circuitry and manufacture remain gated.
 
 > Phase 4 display reset: minimum 3.5 inches, HD preferred, touch optional, flexible enclosure. Older compact-display targets in this historical circuit analysis are superseded by [display selection](display-selection.md) and [mechanical constraints](mechanical-constraints.md). Existing circuitry/allocation remains unchanged.
 
 # Hardware architecture - Phase 3
 
-Status: initial battery-powered schematic foundation, 2026-10-19. Manufacturer pin/topology review and static connectivity checks are complete for the documented circuit; load stability, real parts, thermal behavior and enclosure fit are not established. See [verification matrix](hardware-verification.md).
+Status: initial battery-powered schematic foundation, 2026-10-19. Manufacturer pin/topology review and static connectivity checks are complete for the documented circuit; load stability, real parts, thermal behavior and enclosure fit are not established. See verification matrix (archive reference `hardware-verification.md`).
 
 ## Module and interconnect
 
@@ -45,10 +45,10 @@ Global +3V3/GND remain proper power nets. Other cross-sheet controls use hierarc
 
 The display is physically **LANDSCAPE**: native 480x800 would become 800x480. All three previous 3.5-inch touch assemblies are too wide (82.94-93mm), so the H035B22 recommendation for the enclosure is withdrawn. The [exact 2.8-inch H028A16 mechanical study](display-selection.md) uses a 69.2x50mm IPS/CTP assembly; SPI allocation and 320x240 resolution remain proposed tradeoffs, with no electrical replacement implemented. A complete approximately 2.8-inch 640x480 DSI/CTP assembly remains the preferred sourcing goal. Waveshare SKU22028 now has a vendor P4 driver path, but its complete dimensions have not been verified. A raw panel supply is separate from the P4 MIPI PHY supply.
 
-Preserve **162x77x13-14mm**. The former portrait height calculation is withdrawn. The [dimensioned front study](../mechanical/front-panel-1to1.svg) leaves 87.8mm for all49 keys; the preferred horizontal-navigation configuration occupies86.5mm. Geometric fit is demonstrated for this provisional layout, not comfort or 3D mechanism fit. Separate module/flex/battery regions, unknown camera/module dimensions, key travel and final cam seating remain constraints. At13mm the proposed insertion motion conflicts with the key/battery stack unless the carrier mechanism changes. Metal requires a qualified RF window. See [local sections, budgets and assembly assessment](mechanical-constraints.md).
+Preserve **162x77x13-14mm**. The former portrait height calculation is withdrawn. The dimensioned front study (archive reference `../mechanical/front-panel-1to1.svg`) leaves 87.8mm for all49 keys; the preferred horizontal-navigation configuration occupies86.5mm. Geometric fit is demonstrated for this provisional layout, not comfort or 3D mechanism fit. Separate module/flex/battery regions, unknown camera/module dimensions, key travel and final cam seating remain constraints. At13mm the proposed insertion motion conflicts with the key/battery stack unless the carrier mechanism changes. Metal requires a qualified RF window. See [local sections, budgets and assembly assessment](mechanical-constraints.md).
 
 ## Exam restrictions and next work
 
 C6 and P4 share module power. C6 reset is a firmware restriction, not an independently switched radio supply. Camera precursor power cut does not isolate every sensor rail or data/control backfeed. D50 is a software request indication, not trusted exam-state proof. Technical restrictions and examination-board approval remain separate work.
 
-Next: confirm module/land pattern and panel revision, select a protected pack/NTC and mechanical envelope, verify regulator/fuse/charge/transient operation, complete USB policy and panel/camera supplies/isolation, then build insertion CAD/mockups before placement or routing. [Detailed decisions](design-decisions.md), [ERC audit](erc-audit.md), [validation](validation.md).
+Next: confirm module/land pattern and panel revision, select a protected pack/NTC and mechanical envelope, verify regulator/fuse/charge/transient operation, complete USB policy and panel/camera supplies/isolation, then build insertion CAD/mockups before placement or routing. [Detailed decisions](design-decisions.md), ERC audit (archive reference `erc-audit.md`), [validation](validation.md).

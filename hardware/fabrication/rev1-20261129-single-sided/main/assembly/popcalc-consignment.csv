@@ -1,0 +1,7 @@
+Designators,Quantity,Manufacturer,Manufacturer Part Number,Description,Note
+"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21,SW22,SW23,SW24,SW25,SW26,SW27,SW28,SW29,SW30,SW31,SW32,SW33,SW34,SW35,SW36,SW37,SW38,SW39,SW40,SW41,SW42,SW43,SW44,SW45,SW46,SW47,SW48,SW49,SW50,SW51,SW52",52,Panasonic,EVP0AFB65,"Tactile switch 1.6 N, 0.65 mm, 3 x 2.6 mm, J-lead",Assign exact part by consignment or arrange separately with assembler. Confirm inventory and overage at quote.
+D50,1,Kingbright,APT1608SGC,"Green LED 0603, 565 nm",Assign exact part by consignment or arrange separately with assembler. Confirm inventory and overage at quote.
+U1,1,Waveshare,ESP32-P4-Module /SKU28101,"ESP32-P4 module V1.1, 88-pin, 25 x 25 mm",Assign exact part by consignment or arrange separately with assembler. Confirm inventory and overage at quote.
+J2,1,JST,BM03B-ADHSS-GAN-ETB(HF),JST ADH 3-position 1.3 mm top-entry header with side-feed cable,Assign exact part by consignment or arrange separately with assembler. Confirm inventory and overage at quote.
+SW53,1,C&K,JS102011SABN,Gold-contact C&K regulator OFF switch,Source the gold-contact part for the low-current REG_EN input.
+U401,1,Winbond,W25Q512JVEIM,"512Mbit WSON flash, programmable QE",Use the M variant with QE programmable and cleared at reset. Tape-and-reel order suffix TR is acceptable.

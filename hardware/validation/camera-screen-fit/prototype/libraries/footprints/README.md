@@ -1,4 +1,4 @@
-> Phase 6 update: official DXF/STEP retrieved and reviewed. `popcalc.pretty/Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod` now contains88 source-derived lands; all three U1 units are assigned. [Qualification](../../docs/module-qualification.md), [per-reference audit](../../validation/phase6/footprint-pad-audit.csv). This is geometry qualification, not a production release. The earlier retrieval limitation below is historical. Phase7 has conditional placed subsets.
+> Phase 6 update: official DXF/STEP retrieved and reviewed. `popcalc.pretty/Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod` now contains88 source-derived lands; all three U1 units are assigned. [Qualification](../../../../../docs/module-qualification.md), [per-reference audit](../../../../../rev1/footprint-pad-audit.csv). This is geometry qualification, not a production release. The earlier retrieval limitation below is historical. Phase7 has conditional placed subsets.
 
 # Footprint status
 

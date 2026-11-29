@@ -14,7 +14,7 @@ Start with the desktop calculator and two inexpensive print checks. Use the **au
 
 ## 2. Prepare the Rev1 electronics
 
-Use the [25 November first-article release](../hardware/fabrication/rev1-20261125-pcb-audit/RELEASE.md). Request separate quotes for the main PCB and the rigid Focus adapter, exact factory stackups and assembly. The main board uses 1.00 mm four-layer FR-4 with ENIG and two-sided assembly. The adapter is 0.80 mm four-layer FR-4 with ENIG. The optional Seltech speaker uses a separate 0.60 mm two-layer ENIG contact carrier.
+Use the [Front-side Rev1 first-article release](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md). Request separate quotes for the main PCB and the rigid Focus adapter, exact factory stackups and assembly. The main board uses 1.00 mm four-layer FR-4 with ENIG and front-side assembly. The adapter is 0.80 mm four-layer FR-4 with ENIG. The optional Seltech speaker uses a separate 0.60 mm two-layer ENIG contact carrier.
 
 | Item | Needed for |
 |---|---|
@@ -25,11 +25,11 @@ Use the [25 November first-article release](../hardware/fabrication/rev1-2026112
 | Camera head, guide/motor, magnet, qualified moving flex and matched sensor endpoint fixtures | Optional camera stage |
 | Protected, qualified LiPo pack with matched harness and thermal control | Portable power stage |
 
-The assembler preview needs to match the native board, especially the bottom J2, J61/J64 and both adapter connectors. Review the release BOM and consignment lines, then confirm current stock, feeder rotations and any substitutions with the assembler. Keep the built-up adapter and screen loose until their latch direction, flex lengths and mating faces are confirmed. [Focus adapter and pinout](../hardware/focus-display-adapter/README.md) · [Speaker carrier and wiring](../hardware/speaker-contact-carrier/README.md)
+The assembler preview needs to match the native board, especially the front-side J2, J61/J64 and both adapter connectors. Review the release BOM and consignment lines, then confirm current stock, feeder rotations and any substitutions with the assembler. Keep the built-up adapter and screen loose until their latch direction, flex lengths and mating faces are confirmed. [Focus adapter and pinout](../hardware/focus-display-adapter/README.md) · [Speaker carrier and wiring](../hardware/speaker-contact-carrier/README.md)
 
 ## 3. Inspect and bring up the first board
 
-1. Start with USB, battery, display, camera and motor disconnected. Confirm the bottom J2 orientation, exposed-pad joints, source select and pin 1 marks using the current release drawings. Inspect unpowered rail-to-ground resistance using the approved bench plan.
+1. Start with USB, battery, display, camera and motor disconnected. Confirm the front-side J2 orientation, exposed-pad joints, source select and pin 1 marks using the current release drawings. Inspect unpowered rail-to-ground resistance using the approved bench plan.
 2. Keep **JP1 open and the battery disconnected**. With all supplies off, the bench mode selects JP3 pins 2–3 for the regulated 3.3 V J3 input. Verify J3 pin order and the +3V3 test point TP13 against the released netlist. Use a current-limited bench supply and the documented power qualification procedure. Qualify USB VBUS isolation before attaching a host while bench-powered. [Power qualification](../hardware/docs/power-qualification.md)
 3. Identify the ESP32-P4 revision and programming interface. Use the [firmware guide](../firmware/README.md) to build and verify the diagnostic profile. Record the boot log and calculator result. Verify the matrix pins and diode direction before enabling physical scanning in a separate qualified matrix build. Leave the display disconnected during these tests.
 4. Power off to connect the display. Verify unpowered continuity through all required cable connections. Before connecting the panel, measure the adapter's 3.0 V VCI and 1.8 V IOVCC and verify reset and LED polarity. The panel needs its ST7701S two-lane initialization and landscape mapping. Record a working colour and text test before fitting an enclosure. [Panel specification](https://focuslcds.com/wp-content/uploads/2025/09/E30RA-I-MS550-N_Spec.pdf) · [Focus initialization](https://focuslcds.com/wp-content/uploads/Code/E30RA-I-MS550-N-2LANE-MIPI-CODE.txt)

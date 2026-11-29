@@ -2,7 +2,7 @@
 
 Target: **180 H x 95 W x 14 D mm**, zero plan-view body corner radius. Flat front/back and straight sides; only small edge chamfers/deburring permitted. Preserve 49 round keys in approved fx-991CW physical placement plus extra top-row key. The coordinate CSV has not changed. Minimum 3.5-inch landscape IPS; HD preferred, 800 x 480 development fallback; touch optional. Continuous sleeve, bottom service cap and removable electronics cartridge; camera deploys upward from top with rear-facing lens.
 
-Current primary assessment: [Phase 5 feasibility](phase5-mechanical-feasibility.md). Full dimensions and layer allocations: [internal stack-up](internal-stackup.md). [Seating mechanisms](seating-mechanisms.md), [display qualification](display-qualification.md), [battery comparison](battery-packaging.md), [editable CAD](../mechanical/cad/README.md), [drawings](../mechanical/phase5/README.md).
+Current primary assessment: Phase 5 feasibility (archive reference `phase5-mechanical-feasibility.md`). Full dimensions and layer allocations: internal stack-up (archive reference `internal-stackup.md`). Seating mechanisms (archive reference `seating-mechanisms.md`), display qualification (archive reference `display-qualification.md`), battery comparison (archive reference `battery-packaging.md`), editable CAD (archive reference `../mechanical/cad/README.md`), drawings (archive reference `../mechanical/phase5/README.md`).
 
 The assembled solid model remains 95 x 180 x 14 mm and rigid-body samples clear insertion, seating and deployment. **Overall CONDITIONAL**, not a proven complete assembly. Main/keyboard/USB PCB shapes are placeholders, not KiCad outlines. All native KiCad files remain unchanged; no routing started.
 
@@ -17,4 +17,4 @@ Critical constraints:
 - Body 14 mm includes nominal cap/lens surfaces, which are recessed 0.1 mm. Proud keycaps would increase overall thickness.
 - Bottom RF-transparent cap/window and selected antenna keepout are unresolved. Metal sleeve thermal paths, charging heat and cell temperature need measurements.
 
-The approved key geometry is not changed to conceal conflicts. An unrefined alignment tolerance example has zero key clearance; refined common datums and real cap/plunger trials are necessary. No subsystem earns PASS from a simplified component box alone. Preserve the earlier [Phase 4 assessment](../mechanical/history/phase4-mechanical-constraints.md) as history; its simplified switch/stack assumptions are superseded here.
+The approved key geometry is not changed to conceal conflicts. An unrefined alignment tolerance example has zero key clearance; refined common datums and real cap/plunger trials are necessary. No subsystem earns PASS from a simplified component box alone. Preserve the earlier Phase 4 assessment (archive reference `../mechanical/history/phase4-mechanical-constraints.md`) as history; its simplified switch/stack assumptions are superseded here.

@@ -1,7 +1,7 @@
 # pop!calc Rev1 audited first-article fabrication
 25 November 2026
 
-Use this release for the current main board, Focus display adapter and Seltech speaker carrier. The [whole-board audit](AUDIT.md) records the Hall input fix, ground returns, alignment marks, and corrected component choices.
+The main board artwork here records the 25 November audit. Use the [front-side Rev1 release](../rev1-20261129-single-sided/RELEASE.md) for the current main board. The Focus adapter and Seltech speaker carrier files are used by that release. The [whole-board audit](AUDIT.md) records the Hall input fix, ground returns, alignment marks, and corrected component choices.
 
 ## Fabrication files
 

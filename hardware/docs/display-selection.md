@@ -1,6 +1,6 @@
 > Phase19 current decision: HOTHMI non-touch LCD concept, minimum3.5-inch landscape. Exact model/documentation verification remains pending; previous named panels are leads, not newly finalised selections. See [current tracker](component-selection.md).
 
-> Phase5 qualification supersedes missing-data summaries below: manufacturer reference HPW10/HBP48/HFP48,VPW10/VBP20/VFP20,PCLK30MHz,two lanes is now visually verified. No-touch shop option is$18/listed in stock,without an exact SKU/revision guarantee. See [display qualification](display-qualification.md). Electrical release remains provisional.
+> Phase5 qualification supersedes missing-data summaries below: manufacturer reference HPW10/HBP48/HFP48,VPW10/VBP20/VFP20,PCLK30MHz,two lanes is now visually verified. No-touch shop option is$18/listed in stock,without an exact SKU/revision guarantee. See display qualification (archive reference `display-qualification.md`). Electrical release remains provisional.
 
 # Display selection — Phase 4 requirements reset
 
@@ -14,7 +14,7 @@ Use **HOTHMI TFT-H035B22WVIST8N20 V3-0**, without touch, as the best documented 
 
 An immediately orderable alternative is **Focus E35RD-MW420-C**: explicit two-lane DSI, full specifications/code, **US$85.69, eight listed in stock**. Its bonded touch assembly is much larger:96.30×60.16×4.46 mm in landscape. Study 101×188×14 mm;100 mm is marginal under the allocated rails/tolerances. Keeping bonded glass does not require touch firmware. Do not remove a bonded layer to claim bare-LCD dimensions.
 
-Best HD lead: **APTUS DBT035GEC20M043A**, native 720×1280, rotated 1280×720. Its published assembly is attractive but lane count, connector definition and complete drawing are missing. It is **unverified**, not an electrical substitute. There are not five fully verified available candidates; see [finalists](display-finalists.md).
+Best HD lead: **APTUS DBT035GEC20M043A**, native 720×1280, rotated 1280×720. Its published assembly is attractive but lane count, connector definition and complete drawing are missing. It is **unverified**, not an electrical substitute. There are not five fully verified available candidates; see finalists (archive reference `display-finalists.md`).
 
 ## Exact electrical evidence
 
@@ -34,4 +34,4 @@ P4 RGB support does not solve the present GPIO allocation:18/24data bits plus cl
 
 The HOTHMI drawing also cautions against long static patterns/image retention; obtain a suitable static-content duty specification and validate calculator idle behavior on the sample.
 
-No final FPC, LED driver, panel rails or footprint was added to KiCad. Existing precursor switch supplies neither 12 V nor 21 V backlights. Native files remain unchanged; their old compact-display annotations are superseded by these documents. See [performance](display-optimisation.md), [mechanics](mechanical-constraints.md), [decision gates](design-decisions.md).
+No final FPC, LED driver, panel rails or footprint was added to KiCad. Existing precursor switch supplies neither 12 V nor 21 V backlights. Native files remain unchanged; their old compact-display annotations are superseded by these documents. See performance (archive reference `display-optimisation.md`), [mechanics](mechanical-constraints.md), [decision gates](design-decisions.md).

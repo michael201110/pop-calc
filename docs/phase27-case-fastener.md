@@ -1,6 +1,6 @@
 # Phase 27 case-fastener candidate verification
 
-24 October 2026. **Retain the existing Westfield WF79382 lead for review; do not approve it yet.** The native fit correction executed successfully at 195 parameters/1,517 timeline entries; later USB opening work brings the current model to 1,526 entries and is being revalidated separately. No PCB or production schematic changes are part of this fastener review. This is the same M1.6×10 candidate already used by [the Phase26 construction script](../hardware/mechanical/fusion360/Phase26Prototype/scripts/engineer_shell_fastening.py), not a new fastening architecture.
+24 October 2026. **Retain the existing Westfield WF79382 lead for review; do not approve it yet.** The native fit correction executed successfully at 195 parameters/1,517 timeline entries; later USB opening work brings the current model to 1,526 entries and is being revalidated separately. No PCB or production schematic changes are part of this fastener review. This is the same M1.6×10 candidate already used by the Phase26 construction script (archive reference `../hardware/mechanical/fusion360/Phase26Prototype/scripts/engineer_shell_fastening.py`), not a new fastening architecture.
 
 ## Exact candidate and current availability
 

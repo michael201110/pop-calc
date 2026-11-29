@@ -1,4 +1,4 @@
-> Phase19B current authority: [electrical audit](phase19b-electrical-audit.md), [power](phase19b-power-verification.md), [interfaces](phase19b-interfaces.md), [tracker](component-selection.md). Historical findings below are retained; current ERC0/150,189 assigned /11 unassigned footprints. J5/L1 now have reviewed lands; camera114992267 is a replacement sensor without its carrier. Physical qualification remains open.
+> Phase19B current authority: electrical audit (archive reference `phase19b-electrical-audit.md`), power (archive reference `phase19b-power-verification.md`), interfaces (archive reference `phase19b-interfaces.md`), [tracker](component-selection.md). Historical findings below are retained; current ERC0/150,189 assigned /11 unassigned footprints. J5/L1 now have reviewed lands; camera114992267 is a replacement sensor without its carrier. Physical qualification remains open.
 
 # Processing module qualification — Phase 6
 

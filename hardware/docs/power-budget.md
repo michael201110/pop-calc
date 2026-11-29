@@ -1,4 +1,4 @@
-> Phase 6 qualification supersedes earlier certainty: see [power qualification](power-qualification.md), [battery selection](battery-selection.md) and reproducible [sensitivity calculations](../validation/phase6/power-sensitivity.json). The0.547A active/1.753A peak estimates and assumed80–90% efficiency are planning inputs. Charging remains disabled. Exact8N20 LED reference is12±1V/80mA, not the touch-variant55mA point. GPIO39–48 default1.8V domain must be configured/verified independently.
+> Phase 6 qualification supersedes earlier certainty: see [power qualification](power-qualification.md), [battery selection](battery-selection.md) and reproducible sensitivity calculations (archive reference `../validation/phase6/power-sensitivity.json`). The0.547A active/1.753A peak estimates and assumed80–90% efficiency are planning inputs. Charging remains disabled. Exact8N20 LED reference is12±1V/80mA, not the touch-variant55mA point. GPIO39–48 default1.8V domain must be configured/verified independently.
 
 > Phase 4 display reset: minimum 3.5 inches, HD preferred, touch optional, flexible enclosure. Older compact-display targets in this historical circuit analysis are superseded by [display selection](display-selection.md) and [mechanical constraints](mechanical-constraints.md). Existing circuitry/allocation remains unchanged.
 
@@ -16,7 +16,7 @@ Rebuild the budget using actual camera/display maxima, flash operating states, d
 
 ## Historical preliminary analysis
 
-Status: **datasheet-reviewed initial circuit, not measured hardware**. All currents and efficiencies below are planning assumptions unless explicitly identified as a datasheet condition. Run `python hardware/tools/power_estimates.py` to reproduce [the estimates](../validation/power-estimates.json).
+Status: **datasheet-reviewed initial circuit, not measured hardware**. All currents and efficiencies below are planning assumptions unless explicitly identified as a datasheet condition. Run `python hardware/tools/power_estimates.py` to reproduce the estimates (archive reference `../validation/power-estimates.json`).
 
 ## Implemented architecture
 

@@ -2,7 +2,7 @@
 
 # Host performance and memory — 20 October2026
 
-Actual results: [`validation/phase12/benchmarks.json`](../validation/phase12/benchmarks.json). Run `python firmware/tools/benchmark.py` with the preview running. Python standard library only. The script runs3 warmups then20 timed samples per case, records minimum/median/p95/maximum, checks arithmetic results or operation success, and performs65 additional independent Fraction/analytic comparisons. All pass. No HP Prime measurements or ESP32-P4 runtime figures are available.
+Actual results: `validation/phase12/benchmarks.json` (archive reference `../validation/phase12/benchmarks.json`). Run `python firmware/tools/benchmark.py` with the preview running. Python standard library only. The script runs3 warmups then20 timed samples per case, records minimum/median/p95/maximum, checks arithmetic results or operation success, and performs65 additional independent Fraction/analytic comparisons. All pass. No HP Prime measurements or ESP32-P4 runtime figures are available.
 
 Native Windows x86-64, Zig0.15.2 C++17 `-O1 -Wall -Wextra -Wpedantic`; Python3.14.7 transports. `steady_clock` measures command dispatch and application render; Python `perf_counter_ns` measures HTTP command roundtrip including native PPM output and transport. These are separate scopes; they exclude PNG retrieval/conversion/browser paint and physical key/display latency. Graph rendering includes sampling on a dirty cache, excludes sampling on a warm cache. Parse/evaluate are combined in dispatch; parser-only timing, cold process startup and peak allocation tracking remain uninstrumented.
 

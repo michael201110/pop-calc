@@ -5,6 +5,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
+import re
 from zipfile import BadZipFile, ZipFile
 
 
@@ -44,37 +45,90 @@ def archive_contents(path, folder=None):
     return len(members)
 
 
-def check_board(hardware):
-    releases = hardware / "fabrication"
-    fabrication = releases / "thin-main-first-article"
-    source = hardware / "validation/thin-redesign/pcb/popcalc.kicad_pcb"
-    source_hash = sha256(source.read_bytes())
-    counts = load_json(fabrication / "check/release-counts.json")
-    require(counts["pcb_sha256"] == source_hash, "Fabrication package uses a different thin PCB")
-    drc = load_json(fabrication / "check/drc.json")
-    erc = load_json(fabrication / "check/erc.json")
+def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
+    native = source.read_bytes()
+    source_hash = sha256(native)
+    text = native.decode("utf-8")
+    copper = re.findall(r'(?m)^\t\t\(\d+ "([^"]+\.Cu)" \w+\)$', text)
+    require(copper == ["F.Cu", "In1.Cu", "In2.Cu", "B.Cu"],
+            f"Unexpected copper layers for {source}")
+    footprints = re.findall(r"(?ms)^\t\(footprint [^\n]+\n(.*?)^\t\)$", text)
+    layers = [re.findall(r'(?m)^\t\t\(layer "([^"]+)"\)$', footprint)
+              for footprint in footprints]
+    require(layers and all(layer == ["F.Cu"] for layer in layers),
+            f"Footprint outside F.Cu on {source}")
+    rule = source.with_suffix(".kicad_dru").read_text(encoding="utf-8")
+    require(re.search(
+        r'\(rule "Front-side assembly"\s+\(layer B\.Cu\)\s+\(constraint disallow footprint\)\s*\)',
+        rule,
+    ), f"Missing front-side assembly rule on {source}")
+
+    check = fabrication / "check"
+    counts = load_json(check / "release-counts.json")
+    delta = load_json(check / "placement-delta.json")
+    require(counts["pcb_sha256"] == delta["pcb_sha256"] == source_hash and
+            (check / "board-sha256.txt").read_text().split()[0] == source_hash,
+            f"Fabrication package uses a different PCB than {source}")
+    require(delta["front_footprints"] == len(layers) and delta["rear_footprints"] == 0 and
+            counts["copper_layers"] == delta["copper_layers"] == len(copper),
+            f"Footprint count or stack differs from {source}")
+    drc = load_json(check / "drc.json")
     require(not any(drc[key] for key in ("violations", "unconnected_items", "schematic_parity")),
-            "Thin PCB DRC or connectivity check failed")
-    require(not any(sheet["violations"] for sheet in erc["sheets"]), "Thin schematic ERC failed")
+            f"DRC or connectivity check failed for {source}")
+    erc = load_json(check / "erc.json")
+    require(not any(sheet["violations"] for sheet in erc["sheets"]), f"ERC failed for {source}")
 
     assembly = fabrication / "assembly"
-    placements = load_csv(assembly / "popcalc-thin-cpl-jlcpcb.csv")
-    bom = load_csv(assembly / "popcalc-thin-bom-jlcpcb.csv")
-    consignment = load_csv(assembly / "popcalc-thin-consignment.csv")
+    placements = load_csv(assembly / f"{prefix}-cpl-jlcpcb.csv")
+    bom = load_csv(assembly / f"{prefix}-bom-jlcpcb.csv")
+    consignment = load_csv(assembly / f"{prefix}-consignment.csv")
     footprint_refs = {item["Designator"] for item in placements}
     bom_refs = [ref.strip() for item in bom for ref in item["Designator"].split(",")]
     missing = {ref.strip() for item in bom if not item["LCSC Part #"]
                for ref in item["Designator"].split(",")}
     consigned = {ref.strip() for item in consignment for ref in item["Designators"].split(",")}
-    require(len(placements) == len(footprint_refs) == len(bom_refs) == counts["placements"],
+    require(len(placements) == len(footprint_refs) == len(bom_refs) ==
+            counts["placements"] == counts["top"] and counts["bottom"] == 0,
             "Missing or duplicate PCB assembly reference")
-    require(set(bom_refs) == footprint_refs and "J60" not in footprint_refs, "BOM and CPL disagree")
+    require(set(bom_refs) == footprint_refs and not (set(counts["manual"]) & footprint_refs),
+            "BOM and CPL disagree")
     require(missing == consigned and len(missing) == counts["without_catalog_code"],
             "BOM and consignment list disagree")
-    led = next(item for item in placements if item["Designator"] == "D50")
-    require(led["Layer"] == "Top" and float(led["Rotation"]) == 90, "D50 polarity changed")
-    archive_contents(releases / "popcalc-thin-main-first-article.zip", fabrication)
-    return counts["placements"], len(consigned), source_hash, (float(led["Mid X"]), -float(led["Mid Y"]))
+    require(all(item["Layer"] == "Top" for item in placements), "CPL contains a rear placement")
+
+    native_rows = load_csv(assembly / "kicad-placement.csv")
+    native_placements = {row["Ref"]: row for row in native_rows}
+    require(len(native_rows) == len(native_placements) and
+            footprint_refs <= native_placements.keys() and
+            native_placements.keys() - footprint_refs <= set(counts["manual"]),
+            "KiCad placement export and CPL use different references")
+    for item in placements:
+        row = native_placements[item["Designator"]]
+        require(row["Side"] == "top" and all(
+            float(item[a]) == float(row[b])
+            for a, b in (("Mid X", "PosX"), ("Mid Y", "PosY"), ("Rotation", "Rot"))
+        ), f"Machine pose differs for {row['Ref']}")
+
+    def pose(designator):
+        item = next(item for item in placements if item["Designator"] == designator)
+        return float(item["Mid X"]), -float(item["Mid Y"]), float(item["Rotation"])
+
+    require(pose("J2") == (61.88, 86.1, 0), "J2 pose differs from the battery cable path")
+    led_x, led_y, led_angle = pose("D50")
+    require((led_x, led_y, led_angle) == exam_pose, "D50 location or polarity changed")
+
+    gerbers = list((fabrication / "gerbers").glob("*"))
+    drills = list((fabrication / "drill").glob("*.drl"))
+    expected = {path.name: path for path in gerbers + drills}
+    require(not (assembly / "back.pdf").exists() and
+            {name for name in expected if "Paste" in name} == {"popcalc-F_Paste.gtp"},
+            "Assembly package requires one stencil on the front")
+    with ZipFile(gerber_zip) as archive:
+        require(archive.testzip() is None and set(archive.namelist()) == expected.keys(),
+                f"Invalid Gerber archive {gerber_zip}")
+        for name, path in expected.items():
+            require(path.read_bytes() == archive.read(name), f"Stale Gerber export {name}")
+    return counts["placements"], len(consigned), source_hash, (led_x, led_y)
 
 
 def check_case(hardware, source_hash, led_xy):
@@ -100,6 +154,51 @@ def check_case(hardware, source_hash, led_xy):
                     f"Expected an editable 3MF project for {plate['plate']}")
     archive_contents(mechanical / "popcalc-v7-exam-neptune4.zip", case)
     return len(mesh_checks), len(plates)
+
+
+def check_fusion(hardware, source_hash, placements):
+    folder = hardware / "mechanical/fusion360/V7"
+    manifest = load_json(folder / "manifest.json")
+    require(manifest["pcb_sha256"] == source_hash and manifest["front_placements"] == placements and
+            manifest["rear_placements"] == 0, "Fusion archive references a different thin board")
+    require(manifest["enclosure_parameters"] and not any(
+        manifest[field] for field in ("external_model_links", "timeline_warnings",
+                                      "timeline_errors", "under_constrained_sketches")
+    ), "Fusion archive does not describe a healthy self-contained parametric design")
+    native = manifest["native_archive_reopen"]
+    require(native["reopened_native_export"] and native["cloud_version"] == manifest["cloud_version"] and
+            native["sleeve_volume_change_mm3"] > 0, "Native enclosure rebuild proof is missing")
+    files = manifest["files"]
+    require({Path(name).suffix for name in files} == {".f3d", ".zip"} and len(files) == 2,
+            "Expected a native Fusion archive and the full STEP")
+    for name, details in files.items():
+        item = folder / name
+        require(item.stat().st_size == details["bytes"] and
+                sha256(item.read_bytes()) == details["sha256"], f"Fusion archive changed: {name}")
+        if "step_member" in details:
+            member = details["step_member"]
+            with ZipFile(item) as archive:
+                require(archive.namelist() == [member] and archive.testzip() is None,
+                        "Invalid STEP archive")
+                require(sha256(archive.read(member)) == details["step_sha256"],
+                        "Full STEP differs from the recorded Fusion export")
+
+    validation = hardware / "validation/single-sided-20261129"
+    fit = load_json(validation / "fusion-clearance.json")
+    require(fit["pcb_sha256"] == source_hash and fit["saved_cloud_version"] == manifest["cloud_version"],
+            "Clearance check uses another Fusion or PCB revision")
+    require(len(fit["interfaces"]) == 11 and fit["wake_button_protrusion_mm"] == 1.18,
+            "Expected the cross-subassembly check and wake-button measurement")
+    require(not any(pair["cross_group_hits"] for pair in fit["interfaces"]
+                    if "battery" in pair["interface"] or set(pair["interface"]) == {"pcb", "case"}),
+            "A cross-group interference affects the converted thin PCB or battery harness")
+    insertion = load_json(validation / "front-part-insertion.json")
+    require(insertion["source_pcb_sha256"] == source_hash and not insertion["interferences"],
+            "The front SMT placement lacks matching sleeve-insertion evidence")
+    j2_access = load_json(validation / "j2-service-access.json")
+    require(j2_access["source_pcb_sha256"] == source_hash and not j2_access["interferences"],
+            "J2 service access lacks matching case-check evidence")
+    return manifest["cloud_version"], len(manifest["enclosure_parameters"])
 
 
 def check_images(firmware):
@@ -142,8 +241,21 @@ def main():
     options = parser.parse_args()
     hardware = ROOT / "hardware"
     try:
-        placements, consigned, pcb_hash, led_xy = check_board(hardware)
+        fabrication = hardware / "fabrication"
+        thin = fabrication / "thin-main-first-article"
+        bench = fabrication / "rev1-20261129-single-sided"
+        placements, consigned, pcb_hash, led_xy = check_board(
+            hardware / "validation/thin-redesign/pcb/popcalc.kicad_pcb",
+            thin, "popcalc-thin", thin / "popcalc-thin-gerbers.zip", (96.6, 26.5, 90),
+        )
+        bench_placements, _, bench_hash, _ = check_board(
+            hardware / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
+            (121.243344, 120.559269, 180),
+        )
+        archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
+        archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
         meshes, plates = check_case(hardware, pcb_hash, led_xy)
+        fusion_version, fusion_parameters = check_fusion(hardware, pcb_hash, placements)
         image_count = check_images(ROOT / "firmware")
         archive_contents(hardware / "camera-flex-thin-quote.zip")
         check_display_flex(hardware)
@@ -151,11 +263,15 @@ def main():
         parser.exit(1, f"First-article check failed: {error}\n")
     summary = {"placements": placements, "quote_or_consignment": consigned,
                "print_meshes": meshes, "orca_projects": plates, "firmware_images": image_count,
-               "thin_pcb_sha256": pcb_hash, "physical_tests_run": False}
+               "thin_pcb_sha256": pcb_hash, "rev1_pcb_sha256": bench_hash,
+               "rev1_placements": bench_placements, "rear_placements": 0,
+               "fusion_version": fusion_version, "fusion_user_parameters": fusion_parameters,
+               "physical_tests_run": False}
     if options.json:
         print(json.dumps(summary, indent=2))
     else:
-        print(f"PASS — {placements} placements, {meshes} meshes, {plates} Orca projects and {image_count} images.")
+        print(f"PASS — {placements} thin and {bench_placements} Rev1 front placements, "
+              f"{meshes} meshes, {plates} Orca projects and {image_count} images.")
 
 
 if __name__ == "__main__":

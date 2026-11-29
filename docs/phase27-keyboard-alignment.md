@@ -22,7 +22,7 @@ These are geometric demands on a switch, not proven mechanical travel or safe de
 
 The native file was actually reopened; both position parameters were exercised, all four clear/blocked stop cases passed, and zero pose was restored exactly. All three STEP exports were reopened and compared by empty bidirectional Boolean differences. Three STL meshes passed closed-edge/orientation/bounds checks. The inspection image was visually reviewed. The local pieces omit full-case stiffness and positive retention and are **not a self-supporting assembled rig**.
 
-![Source-matched SW10 key, transparent front and guide inspection](D:/popcalc-offload/phase27-v12-key-stack/single-key-native-inspection.png)
+![Source-matched SW10 key, transparent front and guide inspection](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-v12-key-stack/single-key-native-inspection.png)
 
 For a later bench fixture, secure the front/guide crops using independent measured tooling, preserving their source relative Z positions. Establish actual PCB copper, mounted switch top and stem-tip datums using dimensional metrology. First inspect unpowered fit and rest clearance without pressing the real switch. Obtain supplier closure-travel, maximum compression/force and height limits before applying a controlled press with measured force/displacement and a mechanical stop. Record the real actuation/release points with continuity measurement. Test both families and multiple mounted specimens; a single SW10 coupon does not qualify all49 keys. The intentionally colliding CAD poses are fault tests, not physical test commands. Do not load an unsupported0.8mm guide coupon or infer full-case strength from it.
 

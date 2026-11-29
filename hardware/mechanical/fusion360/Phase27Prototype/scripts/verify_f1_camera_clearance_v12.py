@@ -9,7 +9,7 @@ from pathlib import Path
 import adsk.core
 import adsk.fusion
 
-ROOT = Path(r'C:/Users/michael/Documents/GitHub/popcalc')
+ROOT = Path(__file__).resolve().parents[4]
 OUT = Path(r'D:/popcalc-offload/phase27-v12-motion/f1-clearance-sweep-v12-20261026-0612.json')
 PROGRESS = Path(r'D:/popcalc-offload/phase27-v12-motion/f1-clearance-sweep-v12-20261026-0612-progress.json')
 sys_path = ROOT / 'hardware/mechanical/fusion360/Phase26CSidePower/scripts'

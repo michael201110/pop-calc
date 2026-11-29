@@ -1,6 +1,6 @@
 > Phase19 schematic update: module pad81 / GPIO53 / existing net EXP_GPIO now serves J5 card detection (active LOW,10k pull-up; GCT MEM2085 switch closes to VSS). No physical module pad or SD GPIO has changed. GPIO39–44 retain all four data wires for compatibility, while initial SDMMC operation is1-bit only. IO-domain/reset qualification remains open.
 
-> Phase 6 current status: all88 external pads retain their exported-netlist allocation. [Domain-aware allocation CSV](gpio-allocation-phase6.csv) and [module qualification](module-qualification.md) supersede blanket3.3V assumptions. GPIO39–48 are ESP_LDO_VO4 controlled, default1.8V. Actual silicon lot is unresolved because archived/current V1.1 schematics differ. No GPIO reassignment was made.
+> Phase 6 current status: all88 external pads retain their exported-netlist allocation. Domain-aware allocation CSV (archive reference `gpio-allocation-phase6.csv`) and [module qualification](module-qualification.md) supersede blanket3.3V assumptions. GPIO39–48 are ESP_LDO_VO4 controlled, default1.8V. Actual silicon lot is unresolved because archived/current V1.1 schematics differ. No GPIO reassignment was made.
 
 > Phase 4 display reset: minimum 3.5 inches, HD preferred, touch optional, flexible enclosure. Older compact-display targets in this historical circuit analysis are superseded by [display selection](display-selection.md) and [mechanical constraints](mechanical-constraints.md). Existing circuitry/allocation remains unchanged.
 
@@ -127,13 +127,13 @@ The P4 flash bus is already connected inside the module; in-package PSRAM needs 
 | 87 | CHIP_PU | 1 | P4_EN | P4 enable/reset; 10k pullup and 1uF carrier RC, reset switch. |
 | 88 | GPIO0 | 1 | NC - intentionally unused on carrier | RESERVED: onboard 32.768kHz crystal; no carrier allocation. |
 
-[Machine-readable pad map](module-pin-map.csv) and [proposed GPIO plan](gpio-plan.json) accompany this table. Any peripheral change must be reflected in the native schematic and these allocations, followed by netlist audit and ERC.
+Machine-readable pad map (archive reference `module-pin-map.csv`) and proposed GPIO plan (archive reference `gpio-plan.json`) accompany this table. Any peripheral change must be reflected in the native schematic and these allocations, followed by netlist audit and ERC.
 
 ## Phase 2 power-control audit
 
 GPIO45/46/47 are externally available, non-strapping GPIOs in the reviewed V1.1 map. These three former spares are the only added processor allocations. GPIO0/1,6,14-19,54 and all strap policies remain unchanged; the 49-key sheet is byte-for-byte preserved. Charger controls require firmware and USB permission policy; neither hardware pullups nor a larger input current are assumed. LCD_PWR_EN connects through the top hierarchy to the display sheet. Camera GPIO31 now drives a real U5 power switch. No new RGB bus, panel clock, camera XCLK or extra C6 was allocated.
 
-The selected display family has VCI/IO tolerance and FPC revision conflicts. DSI lane signals are verified, but control levels and pullup choices remain provisional. See [verification matrix](hardware-verification.md) and [power design](power-budget.md).
+The selected display family has VCI/IO tolerance and FPC revision conflicts. DSI lane signals are verified, but control levels and pullup choices remain provisional. See verification matrix (archive reference `hardware-verification.md`) and [power design](power-budget.md).
 
 ## Phase 3 preservation
 

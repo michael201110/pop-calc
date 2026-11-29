@@ -14,7 +14,7 @@ Required bench equipment: a correctly rated isolated/current-limited regulated s
 
 ## Actual sourcing status
 
-[Reference-level parts review](../hardware/validation/phase27-j1-approved/prototype-parts-review.csv) is a historical snapshot, not the current production netlist or a released order BOM. Use the current [production BOM](../hardware/rev1/bom.csv), regenerate the review after the electrical audit, and verify exact orderable parts, fitted quantities and supplier availability. Test pads are not bought parts; required peripheral circuits remain incomplete. Historical CSV prices are UNKNOWN. The existing review commands are:
+Reference-level parts review (archive reference `../hardware/validation/phase27-j1-approved/prototype-parts-review.csv`) is a historical snapshot, not the current production netlist or a released order BOM. Use the current [production BOM](../hardware/rev1/bom.csv), regenerate the review after the electrical audit, and verify exact orderable parts, fitted quantities and supplier availability. Test pads are not bought parts; required peripheral circuits remain incomplete. Historical CSV prices are UNKNOWN. The existing review commands are:
 
 ```powershell
 python hardware/tools/phase27_electrical_audit.py --approved-j1
@@ -73,7 +73,7 @@ Begin on the identified Waveshare module or an explicitly reviewed core-only pop
 | TP9 / TP10 | SYS_RAW / REG_3V3 | Observe separate power-stage tests; not the bench input |
 | TP11 / TP12 / TP13 | PACK_P / GND / +3V3 | TP11 is after F1, distinct from J2 PACK_CONN_P |
 
-This map is taken from [current native connectivity](../hardware/validation/phase27-j1-approved/connectivity.json), not guessed connector photographs. Probe ground only at an appropriate verified ground point; a grounded scope clip can short an incorrectly referenced circuit.
+This map is taken from [current native connectivity](../hardware/rev1/connectivity.json), not guessed connector photographs. Probe ground only at an appropriate verified ground point; a grounded scope clip can short an incorrectly referenced circuit.
 
 ## Gate D — firmware, diagnosis and recovery
 
@@ -89,7 +89,7 @@ Add one approved subsystem at a time, power off for each wiring change, and reta
 
 1. Keyboard: confirm every physical identity and exact centre alignment; test normal/held/repeated/simultaneous input and recovery. The mechanically revised spacing must not be reverted to fit stale PCB coordinates.
 2. Display: only after final FPC/rails/reset/backlight approval; run colour/glyph/partial-update tests at conservative approved brightness. Do not power the LED string directly from 3.3 V.
-3. Flash: follow the existing [Phase 23D controlled fixture procedure](../hardware/docs/phase23d-flash-bringup.md) and [standalone diagnostic README](../firmware/diagnostics/flash23d/README.md) exactly. It supplies identification, guarded scratch regions, strap/CS/rail tests, address-boundary checks and safe recovery. Do not replace that with an unrestricted full-chip write test or attach independently powered endpoints.
+3. Flash: follow the existing Phase 23D controlled fixture procedure (archive reference `../hardware/docs/phase23d-flash-bringup.md`) and [standalone diagnostic README](../firmware/diagnostics/flash23d/README.md) exactly. It supplies identification, guarded scratch regions, strap/CS/rail tests, address-boundary checks and safe recovery. Do not replace that with an unrestricted full-chip write test or attach independently powered endpoints.
 4. Camera: only after the selected head's pinout, carrier, rails, clock, driver and flex are verified; first capture with the mechanism stationary. Keep a known image/checksum and record CSI errors before attempting motion.
 5. Motor: only after the actual motor/driver/end-stop/current-limit design is approved. Test drive-off defaults, both end states, obstruction and bounded stop on an external protected fixture before connecting the camera flex. A timeout alone is not a mechanical force limit.
 

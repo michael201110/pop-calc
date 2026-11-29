@@ -77,7 +77,7 @@ Latest routine selection25 October2026: existingR401–R40310k pull-ups nowYageo
 
 Production BOM coverage repaired25 October2026: both BOMs now contain all198 schematic references plus five external placeholders. Ten omitted flash-circuit rows were restored; their nine passive exactMPNs remain unresolved. U401 copies the existing exact device value. This does not adopt parts from isolated review BOMs, select new hardware or release purchasing. Recovery and verification: `D:/popcalc-offload/phase27-bom-reconcile/`; `hardware/tools/phase27_bom_reconcile.py`.
 
-Historical tracker, 25 October 2026. Existing production W25Q512JVEIM integration and owner-approved J1 are retained. R20-R26 plus R1-R10/R30-R45 now have routine exact-part metadata; no values/nets/PCB data changed. Isolated display/motor/sensor candidates remain unapproved. Four-layer unified PCB remains electrically unrouted; charging stays inhibited. Historical Phase23D research is retained in its [handover](../../docs/phase23d-handover.md).
+Historical tracker, 25 October 2026. Existing production W25Q512JVEIM integration and owner-approved J1 are retained. R20-R26 plus R1-R10/R30-R45 now have routine exact-part metadata; no values/nets/PCB data changed. Isolated display/motor/sensor candidates remain unapproved. Four-layer unified PCB remains electrically unrouted; charging stays inhibited. Historical Phase23D research is retained in its handover (archive reference `../../docs/phase23d-handover.md`).
 
 | Area | Current selection | Recommendation | Alternative | Cost evidence | Verified evidence | Mechanical requirements | Remaining risk | Sources | Exact approval needed |
 

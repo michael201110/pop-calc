@@ -1,0 +1,160 @@
+{
+  "interference": [],
+  "near": [
+    [
+      "J2",
+      [
+        [
+          "SW1 actuator stem at 0.00 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.20 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.40 mm travel",
+          2.24769
+        ]
+      ]
+    ],
+    [
+      "U15",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          3.83364
+        ]
+      ]
+    ],
+    [
+      "U16",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          3.68249
+        ]
+      ]
+    ],
+    [
+      "C100",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          4.48955
+        ]
+      ]
+    ],
+    [
+      "C101",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          4.1058
+        ]
+      ]
+    ],
+    [
+      "C102",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          4.1058
+        ]
+      ]
+    ],
+    [
+      "R100",
+      [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          5.41726
+        ]
+      ]
+    ],
+    [
+      "J2 mated plug envelope",
+      [
+        [
+          "SW1 actuator stem at 0.00 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.20 mm travel",
+          2.24769
+        ],
+        [
+          "SW1 actuator stem at 0.40 mm travel",
+          2.24769
+        ]
+      ]
+    ]
+  ],
+  "source": "KiCad per-reference STEP, V7 case, 49 stems at 0/0.2/0.4 mm, retainers, panel flex, and mated plug envelope",
+  "part_bounds": {
+    "J2": [
+      -40.17,
+      16.05,
+      1.0142,
+      -35.87,
+      21.75,
+      2.7642
+    ],
+    "U15": [
+      -36.7,
+      31.85,
+      1.0142,
+      -33.7,
+      34.35,
+      2.2142
+    ],
+    "U16": [
+      -31.6,
+      28.65,
+      1.0142,
+      -28.8,
+      31.55,
+      2.5642
+    ],
+    "C100": [
+      -34.8,
+      35.8,
+      1.0142,
+      -33.2,
+      36.6,
+      1.8142
+    ],
+    "C101": [
+      -32.6,
+      32.9,
+      1.0142,
+      -31.8,
+      34.5,
+      1.8142
+    ],
+    "C102": [
+      -29.0,
+      33.1,
+      1.0142,
+      -28.2,
+      34.7,
+      1.8142
+    ],
+    "R100": [
+      -25.7,
+      28.5,
+      1.0142,
+      -24.9,
+      30.1,
+      1.4642
+    ],
+    "J2 mated plug envelope": [
+      -40.17,
+      16.05,
+      2.7642,
+      -35.87,
+      21.75,
+      2.9142
+    ]
+  }
+}

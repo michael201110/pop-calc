@@ -5,7 +5,7 @@ from pathlib import Path
 import adsk.core
 import adsk.fusion
 
-SCRIPTS = Path('C:/Users/michael/Documents/GitHub/popcalc/hardware/mechanical/fusion360/Phase27Prototype/scripts')
+SCRIPTS = Path(__file__).resolve().parents[4] / 'hardware/mechanical/fusion360/Phase27Prototype/scripts'
 sys.path.insert(0, str(SCRIPTS))
 from audit_current_part_step_geometry import delta_set
 

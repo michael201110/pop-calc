@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / 'hardware/tools'))
 from kicad_native import Sheet, cache, children, library, one, q, sx
 
 DEST = ROOT / 'hardware/rev1/proposals/phase27-drv8833-motor-review'
-KPRO = Path.home() / 'Documents/GitHub/popcalc/hardware/popcalc.kicad_pro'
+KPRO = Path(__file__).resolve().parents[1] / 'hardware/popcalc.kicad_pro'
 
 
 def local_drv8833():

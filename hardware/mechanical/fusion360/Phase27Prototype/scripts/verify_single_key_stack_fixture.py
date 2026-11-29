@@ -6,7 +6,7 @@ from pathlib import Path
 import adsk.core
 import adsk.fusion
 
-ROOT=Path(r'C:/Users/michael/Documents/GitHub/popcalc')
+ROOT=Path(__file__).resolve().parents[4]
 OUT=Path(r'D:/popcalc-offload/phase27-v12-key-stack')
 sys.path.insert(0,str(ROOT/'hardware/mechanical/fusion360/Phase26CSidePower/scripts'))
 sys.path.insert(0,str(ROOT/'hardware/mechanical/fusion360/Phase27Prototype/scripts'))

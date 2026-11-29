@@ -9,7 +9,7 @@ from pathlib import Path
 import adsk.core
 import adsk.fusion
 
-ROOT = Path('C:/Users/michael/Documents/GitHub/popcalc')
+ROOT = Path(__file__).resolve().parents[4]
 OUT = Path('D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit')
 
 

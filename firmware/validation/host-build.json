@@ -2,7 +2,7 @@
   "build": "PASS",
   "tests": "PASS",
   "compiler": "0.15.2",
-  "seconds": 11.912,
+  "seconds": 39.35,
   "scope": "native Windows C++ host; no hardware results",
   "targets": [
     "popcalc_tests",

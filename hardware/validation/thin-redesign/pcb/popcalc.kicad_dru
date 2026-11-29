@@ -60,3 +60,7 @@
 (rule "USB neighbor control widths"
   (condition "A.Type == 'Track' && (A.NetName == '/MOTOR_IN1' || A.NetName == '/MOTOR_IN2' || A.NetName == '/Power/MON_GATE' || A.NetName == '/Power/REG_PFM')")
   (constraint track_width (min 0.15mm)))
+# Four copper layers. Land patterns and assembly placements stay on the front.
+(rule "Front-side assembly"
+  (layer B.Cu)
+  (constraint disallow footprint))

@@ -15,4 +15,4 @@ Open [the local preview](http://127.0.0.1:8765). Stop it before rebuilding its e
 
 ![Desktop preview with physical keypad layout](docs/preview-854x480.png)
 
-Native math, input and UI checks, preview integration tests and ESP32-P4 cross-build logs are generated under `validation/`. For the historical implementation, see [Phase 27](../docs/phase27-firmware.md) and the [Phase 14 handover](../docs/phase14-handover.md).
+Native math, input and UI checks, preview integration tests and ESP32-P4 cross-build logs are generated under `validation/`. For the historical implementation, see [Phase 27](../docs/phase27-firmware.md) and the [Phase 14 summary](docs/phase14-summary.md).

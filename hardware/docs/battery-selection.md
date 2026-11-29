@@ -16,7 +16,7 @@
 | 8 | **LiPol LP504561** | 5.0 × 45 × 61 mm; Molex 51021-0300 | 1850 mAh | 1.85 A continuous | 10 kΩ ±1%, B3435 | Molex 51021-0300 | Fits easily and has a documented NTC; current is marginal for the 2.6 A peak. |
 | — | **Soldered 333286** | Current listing 7.5 × 50 × 60 mm; older documents 5.7 × 49.8 × 81.1 mm | 3000 mAh | 3 A | No | JST-PH 2-pin | **Not recommended now.** The current Soldered listing is 7.5 mm thick and out of stock; the older 5.7 mm dimensions conflict with the live product page. Reichelt also shows it unavailable. |
 
-The LP525090 nominal pouch and rear J2 harness are included in the [assembly fit check](../validation/camera-screen-fit/FIT.md#rear-battery-fit).
+The earlier [fit study](../validation/camera-screen-fit/FIT.md#rear-battery-fit) used an LP525090 nominal pouch and a rear harness. Use the [front J2 cable route](../validation/single-sided-20261129/README.md#battery-cable-and-case-fit) for the current board.
 
 ### Recommended RFQ
 
@@ -31,7 +31,7 @@ Ask LiPol for **LP525090** and **LP554992** samples (catalog MOQ 5) with:
 
 The NTC is necessary but **not sufficient** for charging: the existing direct BQ24074 TS connection does not guarantee the pack's 0–45 °C window. Keep JP1 open and qualify a separate temperature-window circuit or revised charger before enabling charge.
 
-After the J2 move to B.Cu, the harness must match the mirrored pad order: **pad 1 `PACK_CONN_P`, pad 2 `GND`, pad 3 `PACK_NTC`**, with pad 1 toward +Y. The 1.30 mm pitch connector mates perpendicular to the back of the PCB and the leads exit parallel to it. Verify polarity, voltage drop and temperature rise on the exact harness and load profile before connecting a pack. The PCM pulse capability in the RFQ does not raise the ADH connector rating.
+J2 mounts on the front of both current boards. Its pin order is **pad 1 `PACK_CONN_P`, pad 2 `GND`, pad 3 `PACK_NTC`**, with pad 1 toward the display. The 1.30 mm connector mates perpendicular to the PCB with leads parallel to the board and facing its left edge. The slim case routes the leads through the gap at that edge to the rear pack bay. Verify polarity, voltage drop and temperature rise on the exact harness and load profile before connecting a pack. The PCM pulse capability in the RFQ does not raise the ADH connector rating.
 
 ### Why these and not the old lead
 
@@ -50,7 +50,7 @@ Evidence: [Soldered SKU 333286 listing](https://soldered.com/collections/batteri
 
 # Battery selection — Phase 6
 
-**No battery selected; charging remains disabled atJP1.** Carry forward [Phase5 packaging comparison](battery-packaging.md):finished protected pack max52x72x5.3mm,0.7mm swelling reserve,0.2mm insulation each face and side harness pocket. These are conditional packaging requirements,not measured cell limits.
+**No battery selected; charging remains disabled atJP1.** Carry forward Phase5 packaging comparison (archive reference `battery-packaging.md`):finished protected pack max52x72x5.3mm,0.7mm swelling reserve,0.2mm insulation each face and side harness pocket. These are conditional packaging requirements,not measured cell limits.
 
 LiPol LP5030681500mAh andLP5050602000mAh remain catalogue/RFQ leads. Their5mm nominal cells do not verify a finished PCM/NTC/connector maximum. Akyga AKY0105/LP5840705.8mm andAdafruit20117mm packs do not satisfy this stack's5.3mm thickness ceiling. Do not shrink swelling clearance to make them appear compatible.
 
@@ -63,7 +63,7 @@ The nominal605090 preference remains **unselected**. Current Fusion packaging us
 
 The current source has onlyU2.1 andJ2.3 onPACK_NTC. [TI SLUS810N8.5/9.3.6](https://www.ti.com/lit/ds/symlink/bq24074.pdf) specifies72–78µA bias,270–330mV hot and2.0–2.2V cold thresholds under its stated conditions. A constantB3380, assumed10kΩ at25°C model produces a nominal51.217°C hot trip, not45°C. This model is a warning counterexample, **not** the missing supplierR/T curve or a guaranteed temperature limit. The TI exampleRs/Rp network extends its direct-NTC window; it is not a justified way to tighten this charge range. No fixed resistor may replace the pack thermistor in production.
 
-Reproduce the source-bound resistance/corner report with `python hardware/tools/phase27_battery_ts.py` and eight analytical tests with `python hardware/tools/phase27_battery_ts_test.py`. Evidence and exact TI PDF hash are on`D:/popcalc-offload/phase27-battery-ts/`; the existing [VARTA proposal](../validation/phase27-continuation/battery/README.md) binds the exact pack datasheet. No production, PCB, Fusion, battery choice or charging state changed. Final R/T tolerances, sensor placement/thermal lag, temperature supervision, expansion, harness, load and physical qualification remain open. JP1 stays open/unfitted.
+Reproduce the source-bound resistance/corner report with `python hardware/tools/phase27_battery_ts.py` and eight analytical tests with `python hardware/tools/phase27_battery_ts_test.py`. Evidence and exact TI PDF hash are on`D:/popcalc-offload/phase27-battery-ts/`; the existing VARTA proposal (archive reference `../validation/phase27-continuation/battery/README.md`) binds the exact pack datasheet. No production, PCB, Fusion, battery choice or charging state changed. Final R/T tolerances, sensor placement/thermal lag, temperature supervision, expansion, harness, load and physical qualification remain open. JP1 stays open/unfitted.
 # Thin-pack research lead — 27 October 2026
 
 **Larger pack direction:** The owner prefers a higher-capacity generic-format pack. A [505090 listing](https://bihuade.com/products/37v-3000mah-polymer-lithium-battery-505090-for-video-communication-transmitter-module-camera-with-three-wires) advertises 3,000 mAh with protection and an optional three-wire thermistor variant, but exact supplied variant, finished dimensions, sensor curve, discharge rating and UK availability are unconfirmed. As a geometry-only screen, Fusion `pop!calc v12` tested a transient 50 × 90 × 5 mm box centred at X=42, Y=125 mm and Z=9.5 or 9.7 mm. Neither box intersected the checked visible non-battery solids; the battery, retention and placeholder objects were excluded. This is not a fit approval: it omits battery retention, protection circuit, harness, unmodelled PCB components, hidden geometry, swelling, tolerances and assembly motion. The actual finished pack has not been selected or measured; Fusion was not changed.

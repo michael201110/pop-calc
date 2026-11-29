@@ -6,7 +6,7 @@ import math
 import shutil
 from pathlib import Path
 import adsk.core
-ROOT=Path(r'C:/Users/michael/Documents/GitHub/popcalc')
+ROOT=Path(__file__).resolve().parents[4]
 OUT=ROOT/'hardware/mechanical/fusion360/Phase27Prototype'
 sys.path.insert(0,str(ROOT/'hardware/mechanical/fusion360/Phase26CSidePower/scripts'))
 from p26c_common import Power

@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-11-28T09:56:10+00:00"
+    "CreationDate": "2026-11-29T07:55:42+00:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "popcalc",
       "GUID": "706f7063-616c-4632-9e6b-696361645f70",
-      "Revision": "V5 engineering"
+      "Revision": "V7 front assembly"
     },
     "Size": {
       "X": 85.05,
@@ -66,11 +66,6 @@
     {
       "Path": "popcalc-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "popcalc-B_Paste.gbp",
-      "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {

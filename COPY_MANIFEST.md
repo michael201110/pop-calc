@@ -1,4 +1,6 @@
-# Copy manifest — `pop-calc`
+# 8 November 2026 copy manifest
+
+This is the record of the original workspace copy. See the [current hardware index](hardware/README.md) and [current handoff](docs/AI_HANDOFF.md) for the maintained project.
 
 **Created:** 8 November 2026  
 **Source:** `C:\Users\michael\Documents\GitHub\popcalc`  

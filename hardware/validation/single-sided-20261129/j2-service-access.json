@@ -1,0 +1,29 @@
+{
+  "source_pcb_sha256": "1b7f3578e82d1efa1266343fcc75c7abae3483854a4018385a8ff55335dbc3e0",
+  "sleeve_assembly_step_sha256": "09cc85cf8af36f5bba7625dfbd4b12e2e47d86b5637e5581b0e08fdff079a7d2",
+  "plug_envelope_mm": [
+    4.3,
+    5.7,
+    1.9
+  ],
+  "approach": "through the bare SW1 opening before the TPU collar and key are installed",
+  "approach_poses": 59,
+  "approach_lower_z_mm": 3.05,
+  "pusher_openings": [
+    "SW4",
+    "SW1"
+  ],
+  "pusher_diameter_mm": 1.0,
+  "pusher_case_axes_xy_mm": [
+    [
+      -37.0,
+      16.65
+    ],
+    [
+      -37.0,
+      21.15
+    ]
+  ],
+  "interferences": [],
+  "hardware_qualified": false
+}

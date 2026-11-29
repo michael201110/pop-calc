@@ -52,7 +52,7 @@ Actually reopened the specimen native in Fusion, recomputed its timeline, change
 
 Two initial validator failures are preserved in the normal timestamped logs: first the incorrect assumption that nearest clearance always equals vertical gap, then a Fusion API rejection of mixed persistent/temporary distance arguments. Both checks were corrected; the final native run passes without skipping those tests. No physical fit, friction, load or printer accuracy result is claimed.
 
-![Actual Fusion process specimens, one/two/three holes identify increasing slot gap](D:/popcalc-offload/phase27-v12-keeper-specimens/native-process-specimens.png)
+![Actual Fusion process specimens, one/two/three holes identify increasing slot gap](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-v12-keeper-specimens/native-process-specimens.png)
 
 For a later physical trial, make the specimens with the intended product material, build orientation, finishing and dimensional inspection process. Measure blade thickness, slot height, slot width and roof thickness before insertion; record actual clearances. Insert the common blade gently from the open side and compare drag, binding, repeatability and wear. Do not force a binding specimen or extrapolate local fit to whole-case strength. Record build settings and dimensional measurements with photographs. Any wider product slot increases guide freeplay and changes the roof/PCB envelope; it cannot be adopted before actual switch travel/overtravel and structural requirements are established. These specimens do not qualify the0.02 mm guide contact gap, rear-pin registration, roof load capacity or thermal/endurance behaviour.
 
@@ -98,9 +98,9 @@ Six revised component-height reservations are at `D:\popcalc-offload\phase27-gui
 
 Current native inspection views were generated and visually reviewed. They use exact cropped Fusion solids with transparency; the released view omits the rear and PCB after their removal:
 
-![v12 installed guide keeper, longitudinally relieved pin window](D:/popcalc-offload/phase27-guide-pin-relief/keeper-installed-native-cutaway.png)
+![v12 installed guide keeper, longitudinally relieved pin window](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-guide-pin-relief/keeper-installed-native-cutaway.png)
 
-![v12 keeper released4mm inward after rear and PCB removal](D:/popcalc-offload/phase27-guide-pin-relief/keeper-released-native-cutaway.png)
+![v12 keeper released4mm inward after rear and PCB removal](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-guide-pin-relief/keeper-released-native-cutaway.png)
 
 Evidence on the SD card includes `construction.json`, `service.json`, `dimensions.json`, `camera-delta.json`, `exports.json`, `reopen.json`, `mesh.json`, `publication.json`, `scope-summary.json` and `views.json`. The26-family current part set and native archives use established repository paths. The815-artifact full release remains an older checkpoint; parked firmware changes have not been presented as freshly validated.
 
@@ -144,9 +144,9 @@ Current native/part files use their established Phase26/Phase27 paths. New offlo
 
 Actual native inspection views (transparent, cropped solids; not separate product designs):
 
-![Installed keeper and locking pin — native inspection cutaway](D:/popcalc-offload/phase27-guide-keepers/keeper-installed-native-cutaway.png)
+![Installed keeper and locking pin — native inspection cutaway](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-guide-keepers/keeper-installed-native-cutaway.png)
 
-![Keeper released inward with rear and PCB omitted](D:/popcalc-offload/phase27-guide-keepers/keeper-released-native-cutaway.png)
+![Keeper released inward with rear and PCB omitted](../hardware/mechanical/fusion360/Phase27Prototype/views/archived/phase27-guide-keepers/keeper-released-native-cutaway.png)
 
 Safe verification on the saved current model:
 

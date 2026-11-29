@@ -2,7 +2,9 @@
 
 [Current first-article PCB package](../../fabrication/thin-main-first-article/README.md) · [Current populated PCB STEP](fit/popcalc-thin-main-top-bar.step) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
 
-[Editable Fusion assembly](../../mechanical/fusion360/popcalc-wraparound-enclosure-v5-thin.f3d) · [KiCad prototype](pcb/popcalc.kicad_pro)
+[Current editable Fusion assembly](../../mechanical/fusion360/V7/README.md) · [Thin front-side KiCad project](pcb/popcalc.kicad_pro)
+
+The sections below describe the V5 and V6 development studies. The current V7 build is 14.52 mm deep at the sleeve and uses the front-side PCB and battery lead routing in the [current validation record](../single-sided-20261129/README.md).
 
 V5 has a flat **15.42 mm body**, **16.16 mm over the provisional keys**, 1 mm wraparound walls and removable end caps. The maximum body depth is 3.20 mm less than V4. The 0.35 mm extension at the top gives the speaker room ahead of the glass. The Focus LCD remains centered.
 

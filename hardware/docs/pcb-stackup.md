@@ -56,7 +56,7 @@ Keep `popcalc:Texas_RNM0015A_TPS63070_2.5x3mm` unchanged. The [TI RNM0015A drawi
 
 Require factory confirmation of copper/mask tolerances and assembly process, then designer approval of a **local U4 pad-to-pad rule** limited to the demonstrated pad pairs/footprint. Keep general track/pad clearances and re-run positive/negative-control fixtures plus final-board DRC. **No exception, waiver or footprint shrink is applied now.**
 
-See [conversion report](four-layer-conversion.md) and [current machine-readable stack](../rev1/stackup.json). Rev1 remains **DESIGN IN PROGRESS**.
+See conversion report (archive reference `four-layer-conversion.md`) and [current machine-readable stack](../rev1/stackup.json). Rev1 remains **DESIGN IN PROGRESS**.
 
 ## Historical preliminary stack study — superseded
 

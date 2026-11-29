@@ -1,0 +1,11 @@
+{
+  "placements": 231,
+  "top": 231,
+  "bottom": 0,
+  "BOM_lines": 60,
+  "without_catalog_code": 57,
+  "manual": [],
+  "copper_layers": 4,
+  "pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
+  "hardware_qualified": false
+}

@@ -10,4 +10,4 @@ Final results: 1,081 native and 1,081 UBSan assertions, CTest 1/1, inherited 158
 
 Outstanding: identified board/PSRAM setup and heap/stack measurements; actual DSI controller/rotation/rails/backlight; physical keypad qualification; default NVS capacity; bounded driver/presentation latency; comprehensive allocation-failure handling; battery/power/camera and four mechanical failures. Full framebuffers cannot be assumed to fit while SPIRAM is disabled. No hardware or manufacturing readiness is declared.
 
-See the [consolidated handover](../../docs/phase14-handover.md) for inventory, commands, limitations and next steps.
+See the [consolidated handover](phase14-summary.md) for inventory, commands, limitations and next steps.
