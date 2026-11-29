@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>D:\popcalc-offload\pcb-hardening-20261129\rev1\popcalc.kicad_sch</source>
-    <date>2026-11-29T14:21:06</date>
+    <source>hardware/popcalc.kicad_sch</source>
+    <date>2026-11-29T18:12:19</date>
     <tool>Eeschema 10.0.5</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>pop!calc | hardware system overview</title>
+        <title>pop!calc Rev1 | hardware system overview</title>
         <company>pop!calc</company>
-        <rev>0.2 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>popcalc.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -24,12 +24,12 @@
     </sheet>
     <sheet number="2" name="/Processor/" tstamps="/0cfd365c-09cb-505b-a6b8-1d53aa1b5eb0/">
       <title_block>
-        <title>Processor | verified V1.1 module and Phase 2 power controls</title>
+        <title>Processor | Waveshare ESP32-P4 module and control nets</title>
         <company>pop!calc</company>
-        <rev>0.2 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>processor.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -44,10 +44,10 @@
       <title_block>
         <title>Battery power | charger, buck-boost and isolated bench input</title>
         <company>pop!calc</company>
-        <rev>0.2 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>power.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -62,10 +62,10 @@
       <title_block>
         <title>USB-C | USB 2.0 device / serial-JTAG</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>usb.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -80,10 +80,10 @@
       <title_block>
         <title>Display | Focus E30RA-I-MS550-N via raised adapter</title>
         <company>pop!calc</company>
-        <rev>0.2 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>display.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -98,10 +98,10 @@
       <title_block>
         <title>Keypad | 49-key diode matrix</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>keypad.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -116,10 +116,10 @@
       <title_block>
         <title>Camera | Waveshare 20869 OV5647, default-off 3.3V domain</title>
         <company>pop!calc</company>
-        <rev>0.2 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>camera.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -132,12 +132,12 @@
     </sheet>
     <sheet number="8" name="/Storage and expansion/" tstamps="/cba43332-600d-5ec6-ab3b-884ece75f274/">
       <title_block>
-        <title>Storage and expansion | SPI photo flash integrated (Phase 27)</title>
+        <title>Storage and expansion | SPI user-data flash</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-10-24</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>storage.kicad_sch</source>
-        <comment number="1" value="Phase 27 integrated; still DESIGN IN PROGRESS - see docs/phase27-electrical.md"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -152,10 +152,10 @@
       <title_block>
         <title>Debug | boot, reset and service access</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>debug.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -170,10 +170,10 @@
       <title_block>
         <title>Exam mode | software-requested MCU indicator, no external sense input</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-10-19</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>exam.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -186,12 +186,12 @@
     </sheet>
     <sheet number="11" name="/Motor drive/" tstamps="/f66d141b-a690-4085-83f6-2222d2211094/">
       <title_block>
-        <title>Motor drive | 3.0V DRV8837 H-bridge, 2-pin motor, diode-OR Hall endpoints, unqualified</title>
+        <title>Motor drive | 3.0V DRV8837 and separate Hall endpoints</title>
         <company>pop!calc</company>
-        <rev>0.1 - engineering draft</rev>
-        <date>2026-11-09</date>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>motor.kicad_sch</source>
-        <comment number="1" value="NOT FOR FABRICATION - unresolved interfaces documented in docs/"/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -206,10 +206,10 @@
       <title_block>
         <title>Mono speaker, upper bezel</title>
         <company>pop!calc</company>
-        <rev/>
-        <date/>
+        <rev>Rev1 front assembly</rev>
+        <date>2026-11-29</date>
         <source>speaker.kicad_sch</source>
-        <comment number="1" value=""/>
+        <comment number="1" value="First article only. Physical qualification pending."/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>

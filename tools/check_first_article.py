@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
+import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
 
@@ -72,6 +73,46 @@ def check_ipc356(path):
         len(row) == 80 and row[71:73] == " S" and row[73] in "0123"
         for row in records
     ), f"Invalid IPC-D-356 test records in {path}")
+    return len(records)
+
+
+def check_rev1_schematic(hardware, check):
+    root_schematic = hardware / "popcalc.kicad_sch"
+    sheets = [root_schematic, *sorted((hardware / "schematics").glob("*.kicad_sch"))]
+    board = hardware / "popcalc.kicad_pcb"
+    inputs = sheets + [
+        board, root_schematic.with_suffix(".kicad_pro"),
+        root_schematic.with_suffix(".kicad_dru"), hardware / "fp-lib-table",
+        hardware / "sym-lib-table", hardware / "libraries/symbols/popcalc.kicad_sym",
+    ]
+    relative_source = root_schematic.relative_to(ROOT).as_posix()
+    proof = load_json(check / "release-source.json")
+    require(proof["source"] == relative_source and proof["inputs_sha256"] == {
+        path.relative_to(ROOT).as_posix(): sha256(path.read_bytes()) for path in inputs
+    }, "Rev1 release provenance differs from the project source")
+
+    raw_netlist = (check / "schematic-netlist.xml").read_bytes()
+    require(proof["netlist_sha256"] == sha256(raw_netlist), "Rev1 netlist hash differs from the release")
+    netlist = ET.fromstring(raw_netlist)
+    require(netlist.findtext("design/source") == relative_source and
+            netlist.findtext("design/tool") == proof["tool"],
+            "Rev1 netlist source or exporter differs from the release")
+    title_blocks = netlist.findall("design/sheet/title_block")
+    require(len(title_blocks) == len(sheets) and
+            {block.findtext("source") for block in title_blocks} == {sheet.name for sheet in sheets},
+            "Rev1 netlist sheet set differs from the project")
+
+    board_title = re.search(
+        r"(?ms)^\t\(title_block\n(.*?)^\t\)", board.read_text(encoding="utf-8")
+    )
+    require(board_title is not None, "Rev1 board is missing its title block")
+    metadata = dict(re.findall(r'\((rev|date) "([^"]+)"\)', board_title[1]))
+    status = "First article only. Physical qualification pending."
+    require(metadata.keys() == {"rev", "date"} and all(
+        all(block.findtext(key) == value for key, value in metadata.items()) and
+        block.find(f"comment[@number='1'][@value='{status}']") is not None
+        for block in title_blocks
+    ), "Rev1 schematic title blocks disagree with the board or the first-article status")
 
 
 def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
@@ -115,7 +156,8 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
     erc = load_json(check / "erc.json")
     require(not any(sheet["violations"] for sheet in erc["sheets"]), f"ERC failed for {source}")
 
-    check_ipc356(check / "popcalc.ipc356")
+    require(check_ipc356(check / "popcalc.ipc356") == margin["tested_d356_records"],
+            f"IPC-D-356 test record count differs from the release for {source}")
 
     assembly = fabrication / "assembly"
     placements = load_csv(assembly / f"{prefix}-cpl-jlcpcb.csv")
@@ -348,7 +390,9 @@ def main():
             hardware / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
             (121.243344, 120.559269, 180),
         )
-        check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356")
+        check_rev1_schematic(hardware, bench / "main/check")
+        require(check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356") == 104,
+                "Focus adapter IPC-D-356 test record count differs from the release")
         archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
         archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
         thin_placements, thin_hash, led_xy, fit_hash = check_archived_thin(thin)
@@ -358,7 +402,7 @@ def main():
         image_count = check_images(ROOT / "firmware")
         archive_contents(hardware / "camera-flex-thin-quote.zip")
         check_display_flex(hardware)
-    except (OSError, ValueError, KeyError, StopIteration, BadZipFile) as error:
+    except (OSError, ValueError, KeyError, StopIteration, BadZipFile, ET.ParseError) as error:
         parser.exit(1, f"First-article check failed: {error}\n")
     summary = {"placements": placements, "quote_or_consignment": consigned,
                "print_meshes": meshes, "orca_projects": plates, "firmware_images": image_count,

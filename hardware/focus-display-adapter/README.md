@@ -23,7 +23,7 @@ The Focus E30RA-I-MS550-N is centered above the keys, with its native 480 × 854
 
 [50 mm straight flex artwork and supplier request](../focus-bench-cable/README.md)
 
-Use this active adapter with the [25 November audited main board](../fabrication/rev1-20261125-pcb-audit/RELEASE.md). The [slim enclosure prototype](../validation/thin-redesign/README.md) uses a different board and a passive display flex. Its display power and reset come from main J61 pins that are open on the audited main board.
+Use this active adapter with the [Rev1 front-assembly main board](../fabrication/rev1-20261129-single-sided/RELEASE.md). The [slim enclosure prototype](../validation/thin-redesign/README.md) uses a different board and a passive display flex. Its display power and reset come from main J61 pins that are open on the Rev1 bench board.
 
 For the powered open-bench test, request a sample cable with these requirements. Keep the main board and adapter accessible and support the cable in a broad bend away from the connector mouths.
 
@@ -37,8 +37,8 @@ The GCT 05-40-A-0050-A-4-06-4-G and 05-40-D-0050-A-4-06-4-G are order-one, 50 mm
 
 [Open the offline 3D fit viewer](../validation/camera-screen-fit/popcalc-camera-screen-fit.html). The modeled panel face is 9.40 mm above the main board’s front copper. The thin adapter sits with its top at +3.65 mm and its underside at +2.85 mm. The proposed left fold enters J2 at about +4.50 mm. The model gives 0.30 mm adapter-to-MCU clearance and 1.23 mm from the closed socket envelope to the rear of the maximum-thickness screen. The screen is at least 3.07 mm clear of the modeled camera over its 8 mm travel. The modeled host ribbon crosses F1 and projects beneath the SW2, SW3 and SW26 keycap envelopes. The clearance prototype rotates F1 and provides a relieved key actuator while preserving the Omron host fold. [Revised fit check and prototype](../validation/camera-screen-fit/FIT.md)
 
-Both projects passed KiCad 10.0.5 ERC, DRC, connectivity and schematic parity. The adapter has two internal ground planes. The three DSI pairs each have less than 0.01 mm copper length mismatch within the pair. The fabrication release lists their routed widths and gap ranges for the fab's impedance review.
+Both projects passed KiCad 10.0.5 ERC, DRC, connectivity and schematic parity. The adapter has two internal ground planes. The three DSI pairs each have less than 0.01 mm copper length mismatch within the pair. Use the routed widths and gap ranges for the adapter’s impedance review. [Current adapter fabrication callouts](../fabrication/rev1-20261129-single-sided/RELEASE.md#fabrication-quote)
 
 The first dry fit needs the real panel flex and socket to check seating, bend radius and latch access. Fit a support that holds the adapter clear of the MCU under tolerance and handling loads, and confirm host cable slack and first-row key travel. Before switching on the backlight, verify VCI, IOVCC, reset and polarity. Firmware must use the new panel’s two-lane ST7701S initialization and landscape orientation. [Focus LCDs initialization example](https://focuslcds.com/wp-content/uploads/Code/E30RA-I-MS550-N-2LANE-MIPI-CODE.txt)
 
-Use the Gerbers, assembly files and factory callouts in the [Focus display and speaker first-article release](../fabrication/rev1-20261125-pcb-audit/RELEASE.md).
+Use the Gerbers, assembly files and factory callouts in the [current Rev1 first-article release](../fabrication/rev1-20261129-single-sided/RELEASE.md).

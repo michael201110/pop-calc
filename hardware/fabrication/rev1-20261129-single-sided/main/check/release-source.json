@@ -1,0 +1,35 @@
+{
+  "source": "hardware/popcalc.kicad_sch",
+  "tool": "Eeschema 10.0.5",
+  "netlist_sha256": "4b14b7aca7c1f7d81ba615c09409e87b71c19383edc9de7c172ad449566c74eb",
+  "inputs_sha256": {
+    "hardware/popcalc.kicad_sch": "bdafbe965312f49075fdbd5ef741293d36ad2025f8864adcea97e9d1a9776271",
+    "hardware/schematics/camera.kicad_sch": "85659cae7eeca02a0d289ebb1e31335729a4ed04b9f98e6717885d044af6ec04",
+    "hardware/schematics/debug.kicad_sch": "aefe49497ec21b49a9de74dcb5348045294b58286cf98448030d14241e60ba7a",
+    "hardware/schematics/display.kicad_sch": "85877e496f31cee90872eac2350909d8d1f3f55af44ced7a2e3d057bcc156854",
+    "hardware/schematics/exam.kicad_sch": "991a8e2599bce094584c00540ca93a45bc1c112c1799c327ac732b0c9e8f3716",
+    "hardware/schematics/keypad.kicad_sch": "c49ee261c6aac1cada25674e4b9a158f3b3657f133e79f670cb14beb4f1bf98f",
+    "hardware/schematics/motor.kicad_sch": "cc7835d254f31d5537627a737353d5a76355878f2c0f7bc44a324c1ca914d19f",
+    "hardware/schematics/power.kicad_sch": "a0ee9015932751a063562f90058423e881345d8b432de28f93ede28a49e22879",
+    "hardware/schematics/processor.kicad_sch": "296f5d3341b9b29900c811d7b6dc5ca023fe51ba4a8f16757ccc83968eae1dd2",
+    "hardware/schematics/speaker.kicad_sch": "48c725568d50cce1e4b121ceb834b6994165d4ad53754b17f567a0b5c1a6215b",
+    "hardware/schematics/storage.kicad_sch": "be46df2d15f00f5873b121bdf1f7323e885b7321658886a32d10f8125ff11e55",
+    "hardware/schematics/usb.kicad_sch": "4eb80c6ce614411fcc49974800cab38b4b8aa7a438b05a0f746e1486a1805c8a",
+    "hardware/popcalc.kicad_pcb": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+    "hardware/popcalc.kicad_pro": "99a0eac7dcfb225f8b6f48d097e486fc68f7327fbca7ed685e3a56b0ee2fd0fb",
+    "hardware/popcalc.kicad_dru": "86c4cedf3dd5782903177ad48ae1f6e5f12e6782893eff5a237828a0bffa899c",
+    "hardware/fp-lib-table": "6a17b6f281f6090ae7d16bb45b8dedc7e04504d347454d40022e79f3bed5902c",
+    "hardware/sym-lib-table": "6e84e57e573d8ed24af765dbe85c5e2ed823fb43e9705fffa5b02055c559a5d0",
+    "hardware/libraries/symbols/popcalc.kicad_sym": "d3e59608e0aacac9e0e8e007097ac0fc760163ac883a8eacbaf7b911999d45e6"
+  },
+  "audited_release_sha256": "266f01c097b620be510c61a94346205a3d5a6fc7b7e22fe8aa0b7904f553eb2f",
+  "electrical_sections_identical": [
+    "components",
+    "libparts",
+    "libraries",
+    "nets"
+  ],
+  "schematic_sheets": 12,
+  "netlist_components": 245,
+  "netlist_nets": 205
+}

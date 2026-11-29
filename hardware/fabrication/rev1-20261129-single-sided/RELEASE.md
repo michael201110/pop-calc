@@ -1,23 +1,62 @@
 # Rev1 bench first article with front-side assembly
 
-Use the Rev1 main PCB with the rigid Focus adapter for open-bench bring-up. The main board has 231 assembly placements on the front. The nominal 1.00 mm four-layer FR-4, ENIG stack and the display, camera, key and USB connector datums follow the audited Rev1 board. [Stackup and impedance details](../rev1-20261125-pcb-audit/RELEASE.md)
+**Ready for a first-article quote.** The schematic, stackup and package now agree on Rev1 front assembly, dated 29 November 2026. Use the main PCB with the rigid Focus adapter on an open bench.
 
-[Complete Rev1 main board package](../popcalc-rev1-20261129-single-sided-fabrication.zip)
+| Stage | Release gate |
+|---|---|
+| Bare-board first article | Get written CAM and stackup acceptance for these Gerbers. Agree the impedance coupon plan and electrical test before authorising fabrication. |
+| Assembled first article | Approve exact part availability and consignment, overage, and the front placement preview. Assemble one sample for bring-up. |
+| Volume production | Hold pending fab test results and physical qualification of the assembled board and its interconnects. |
+
+[Complete Rev1 main board package](../popcalc-rev1-20261129-single-sided-fabrication.zip) · [SHA-256 checksum](../popcalc-rev1-20261129-single-sided-fabrication.zip.sha256)
 
 | Board | Gerbers | Assembly |
 |---|---|---|
-| Rev1 main | [Main Gerber ZIP](popcalc-main-gerbers.zip) | [BOM](main/assembly/popcalc-bom-jlcpcb.csv) · [Front-only CPL](main/assembly/popcalc-cpl-jlcpcb.csv) · [Consignment](main/assembly/popcalc-consignment.csv) · [Front drawing](main/assembly/front.pdf) |
-| Focus adapter | [Adapter Gerber ZIP](../rev1-20261125-pcb-audit/popcalc-focus-adapter-gerbers.zip) | [BOM](../rev1-20261125-pcb-audit/adapter/assembly/popcalc-focus-adapter-bom-jlcpcb.csv) · [CPL](../rev1-20261125-pcb-audit/adapter/assembly/popcalc-focus-adapter-cpl-jlcpcb.csv) |
+| Rev1 main | [Main Gerber ZIP](popcalc-main-gerbers.zip) | [BOM](main/assembly/popcalc-bom-jlcpcb.csv) · [Front CPL](main/assembly/popcalc-cpl-jlcpcb.csv) · [Sourcing](main/assembly/popcalc-sourcing.csv) · [Consignment](main/assembly/popcalc-consignment.csv) · [Front drawing](main/assembly/front.pdf) |
+| Focus adapter | [Adapter Gerber ZIP](../rev1-20261125-pcb-audit/popcalc-focus-adapter-gerbers.zip) | [BOM](../rev1-20261125-pcb-audit/adapter/assembly/popcalc-focus-adapter-bom-jlcpcb.csv) · [CPL](../rev1-20261125-pcb-audit/adapter/assembly/popcalc-focus-adapter-cpl-jlcpcb.csv) · [Front drawing](../rev1-20261125-pcb-audit/adapter/assembly/front.pdf) |
 | Speaker carrier | [Carrier Gerber ZIP](../rev1-20261125-pcb-audit/popcalc-speaker-carrier-gerbers.zip) | [Contact carrier and wiring](../../speaker-contact-carrier/README.md) |
 
-J2 is front-mounted at KiCad X 61.880 mm, Y 86.100 mm. Pin 1 is toward the display and the mated leads exit toward the left board edge. Verify the three positions against the wiring map on the actual cable. The connector-to-fuse feed is 0.60 mm wide. [Battery pinout](../../docs/battery-selection.md) · [Placement and routing delta](main/check/placement-delta.json)
+## Fabrication quote
 
-The [KiCad project](../../popcalc.kicad_pro) enforces front-side footprint placement. Review the [DRC report](main/check/drc.json), [ERC report](main/check/erc.json) and [bare-board test netlist](main/check/popcalc.ipc356) before placing a first-article order.
+Quote the main board at **85.00 × 163.70 mm, 1.00 mm nominal finished thickness, four-layer FR-4, ENIG, 1 oz outer copper and 0.5 oz inner copper**. Use JLC04101H-3313 or an agreed equivalent. The encoded KiCad stack sums to 0.9992 mm copper and dielectric, or 1.0192 mm with mask. Ask for the offered pressed stack, mask, finished copper and thickness tolerances.
 
-Use the [corrected electrical test netlist for the Focus adapter](adapter/popcalc-focus-adapter.ipc356) with the adapter artwork linked above.
+Request **100 Ω differential for DSI and CSI, 90 Ω differential for USB FS and 50 Ω single-ended for RF**. Agree test structures, layer references and acceptance tolerances for the offered stack. Ask CAM to review the 0.1191 mm MIPI minimum widths, the U4 0.15 mm local pad gaps and the copper-to-edge margin. Agree any CAM geometry changes before release. Request lot-specific coupon results and electrical test to the **1,489-record IPC-D-356**. The drill files contain 649 plated features including four slots and four unplated holes. [Current stackup and CAM notes](../../docs/pcb-stackup.md) · [Electrical test data](main/check/popcalc.ipc356) · [Drill report](main/check/drill-report.txt)
 
-The latest artwork strengthens the J1 D+ junction and the U8 pin 5 feed. Both changes passed the whole-board copper-width screen. [PCB reliability evidence](../../validation/pcb-hardening-20261129/README.md)
+Quote the Focus adapter separately at **0.80 mm nominal, four-layer FR-4, ENIG**, with 1 oz outer copper, 0.5 oz inner copper and both inner layers as ground. Review 100 Ω differential on the adapter and its 40-way host cable. Use its separate 104-record electrical-test netlist. [Adapter test data](adapter/popcalc-focus-adapter.ipc356) · [Adapter pinout](../../focus-display-adapter/README.md) · [Straight host cable](../../focus-bench-cable/README.md)
 
-The latest main board has parallel 3.3 V feeds, the C14–C17 capacitor bank beside the regulator, and updated display trace widths and ground-return vias. Use the matching Gerbers, drills and CPL together. [Current electrical and fabrication checks](../../validation/pcb-power-display-20261129/README.md)
+| Focus adapter pair | Route | Copper width (mm) | Sampled edge gap (mm) |
+|---|---|---:|---:|
+| CLK | Front | 0.12 | 0.18–1.23 |
+| Data 0 | Back with front launches | 0.12 back, 0.15 front | 0.33–2.00 on back |
+| Data 1 | Front | 0.12 | 0.18–0.81 |
 
-Use the [bench procedure](../../../docs/home-build.md) for inspection and initial rail checks. Battery and charge qualification, display operation and camera motion require an assembled sample.
+Review the released adapter Gerbers for the complete width, reference and gap profile through the fanouts and transitions.
+
+## Assembly quote
+
+The main board uses **one front stencil and 231 front placements**. The 60-line BOM has 174 catalog-mapped placements and 57 quote or consignment placements. Match the six lines below to the exact manufacturer parts. Confirm catalog stock, lot or revision as applicable, reel or tray orientation and required overage with the assembler.
+
+| Designators | Qty per board | Exact part to approve |
+|---|---:|---|
+| SW1–SW52 | 52 | Panasonic EVP-0AFB65, 0.65 mm, 1.6 N |
+| D50 | 1 | Kingbright APT1608SGC |
+| U1 | 1 | Waveshare ESP32-P4-Module SKU28101, V1.1 board with 88 pads. Confirm the supplied silicon revision for the diagnostic image. |
+| J2 | 1 | JST BM03B-ADHSS-GAN-ETB(HF) |
+| SW53 | 1 | C&K JS102011SABN, gold-contact variant |
+| U401 | 1 | Winbond W25Q512JVEIM. Confirm programmable-QE variant and packing. |
+
+Compare the assembler’s preview with the front drawing and pin-1 markings, especially U1, U4, U14, U401, J2, J61, J64 and both adapter sockets. Check D50 polarity, SW53 actuator orientation and the USB-C connector opening. The CPL contains native KiCad rotations. Approve the assembler's actual feeder mapping and keep U1 to one reflow cycle. [Module qualification](../../docs/module-qualification.md) · [Waveshare module assembly guidance](https://docs.waveshare.net/ESP32-P4-Module/)
+
+## J2 and first-article acceptance
+
+J2 is on the front at KiCad X 61.880 mm, Y 86.100 mm, rotation 0°. Pin 1 faces the display and the mated leads exit toward the left board edge. Check pack positive, ground and thermistor on the actual mate. The V7 thin-board fit model gives **0.015 mm nominal from each lead to the J2 header** and **0.410 mm to the sleeve and PCB edge** with 0.98 mm wire insulation diameter. Verify full latch seating, maximum lead and overmold dimensions, bend radius and strain relief on the physical assembly before qualifying the battery. [Battery pinout](../../docs/battery-selection.md) · [Harness model results](../../validation/single-sided-20261129/fit-battery-harness.json)
+
+Bring up the first board from a current-limited regulated 3.3 V supply with the battery disconnected and JP1 open. Record rail and load-step results, boot, USB enumeration in both plug orientations, actual connector and cable continuity, display bring-up and J2 retention. Qualify the camera, Hall endpoints, speaker, battery and charging before signing off full operation. [Bench procedure](../../../docs/home-build.md) · [First-article acceptance guide](../../../docs/first-article-release.md)
+
+## Release verification
+
+KiCad 10.0.5 reports **0 ERC violations, 0 DRC violations, 0 unconnected items and 0 schematic parity differences** under the project checks. A fresh export matched the audited artwork, drill data, placements and electrical test data. The regenerated schematic netlist records the repository source and has the same components and nets as the audited export. [KiCad project](../../popcalc.kicad_pro) · [Schematic netlist](main/check/schematic-netlist.xml) · [Source hashes](main/check/release-source.json) · [ERC](main/check/erc.json) · [DRC and parity](main/check/drc.json)
+
+The current artwork includes strengthened 3.3 V feeds, local regulator bypass capacitors and DSI ground returns. The quoted process and assembled performance still need confirmation. [PCB power and display evidence](../../validation/pcb-power-display-20261129/README.md)
+
+The [29 November production audit](../../validation/production-audit-20261129/README.md) records the earlier package. Use the gates above for the current release.

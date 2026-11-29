@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "board": "hardware/popcalc.kicad_pcb",
+  "board_title": "pop!calc Rev1 main PCB",
+  "board_revision": "Rev1 front assembly",
+  "board_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "package": "hardware/fabrication/rev1-20261129-single-sided",
+  "package_zip_sha256": "266f01c097b620be510c61a94346205a3d5a6fc7b7e22fe8aa0b7904f553eb2f",
+  "verdict": "PCB artwork CAD-clean; release package not production-ready. Conditional go for first article after metadata/stackup/supply-chain fixes; no-go for volume production before physical qualification.",
+  "counts": {
+    "board_footprints": 245,
+    "front_footprints": 245,
+    "rear_footprints": 0,
+    "assembly_placements": 231,
+    "rear_placements": 0,
+    "bom_lines": 60,
+    "catalog_placements": 174,
+    "consignment_placements": 57,
+    "copper_layers": 4,
+    "fiducials_per_side": 3,
+    "ipc356_records": 1489
+  },
+  "checks": {
+    "drc": "0 violations / 0 unconnected / 0 parity",
+    "erc": "0 violations",
+    "bom_cpl_sourcing": "231 = 231 = 231; 0 pose mismatches",
+    "gerber_drill_ipc": "package/folder exact; front stencil only; IPC 1489 records",
+    "power_feed": "J3-JP3 25.3 mOhm; U4-JP3 35.5 mOhm; 44/62 mV at 1.753 A",
+    "dsi": "97-104 ohm at 0.150 mm; pair skew < 0.08 mm",
+    "cap_fit": "C14-C17 no intersections; nearest stem 2.02 mm",
+    "pcb_insertion": "96 poses, 0 interferences",
+    "j2_access": "59 poses, 0 interferences",
+    "fusion": "25 parameters, 49 keys, 3 documented overlaps, 0 PCB-case/battery-case cross-group"
+  },
+  "blockers": [
+    {
+      "id": "PROD-01",
+      "severity": "critical",
+      "finding": "Root and child schematics still say 0.2 engineering draft / 2026-10-19 / NOT FOR FABRICATION; production netlist contains the flags. Root note still says 1.6 mm and no tracks/vias."
+    },
+    {
+      "id": "PROD-02",
+      "severity": "high",
+      "finding": "Package netlist source is D:\\popcalc-offload\\pcb-hardening-20261129\\rev1\\popcalc.kicad_sch, not the repository source."
+    },
+    {
+      "id": "PROD-03",
+      "severity": "high",
+      "finding": "hardware/docs/pcb-stackup.md says DESIGN IN PROGRESS / do not release as manufacturing specification, finish unselected, dielectric_constraints no, U4 not placed; board has ENIG, constraints yes, U4 placed."
+    },
+    {
+      "id": "PROD-04",
+      "severity": "high",
+      "finding": "No physical qualification: hardware_qualified false, physical_tests_run false, measured_on_hardware false, physical cable continuity false."
+    },
+    {
+      "id": "PROD-05",
+      "severity": "high",
+      "finding": "57 of 231 placements are consignment/quote-only: SW1-SW52, D50, U1, J2, SW53, U401."
+    },
+    {
+      "id": "PROD-06",
+      "severity": "high",
+      "finding": "Fab stackup and 90/100/50 ohm impedance are not confirmed by a fabricator; no coupon result."
+    },
+    {
+      "id": "PROD-07",
+      "severity": "medium-high",
+      "finding": "Battery harness lead-to-J2 header nominal clearance is 0.015 mm; validate actual harness tolerances."
+    },
+    {
+      "id": "PROD-08",
+      "severity": "medium",
+      "finding": "Linked 25 November release still contains bottom-J2 assembly instructions; new release uses front J2."
+    },
+    {
+      "id": "PROD-09",
+      "severity": "medium",
+      "finding": "120% trace-width stress: 504 clearance, 24 items-not-allowed, 4 copper-edge, 44 diff-pair-gap findings; 75% has 2 dangling tips. Nominal DRC is clean."
+    },
+    {
+      "id": "PROD-10",
+      "severity": "low",
+      "finding": "pcb-hardening README says 1,472 Rev1 IPC records; actual IPC has 1,489."
+    }
+  ],
+  "physical_tests_run": false,
+  "production_ready": false,
+  "first_article_order_ready_after": [
+    "fix schematic metadata and regenerate package",
+    "confirm fab stackup/impedance",
+    "approve consignment parts",
+    "resolve stackup/harness documentation"
+  ]
+}

@@ -16,7 +16,7 @@
 | 8 | **LiPol LP504561** | 5.0 × 45 × 61 mm; Molex 51021-0300 | 1850 mAh | 1.85 A continuous | 10 kΩ ±1%, B3435 | Molex 51021-0300 | Fits easily and has a documented NTC; current is marginal for the 2.6 A peak. |
 | — | **Soldered 333286** | Current listing 7.5 × 50 × 60 mm; older documents 5.7 × 49.8 × 81.1 mm | 3000 mAh | 3 A | No | JST-PH 2-pin | **Not recommended now.** The current Soldered listing is 7.5 mm thick and out of stock; the older 5.7 mm dimensions conflict with the live product page. Reichelt also shows it unavailable. |
 
-The earlier [fit study](../validation/camera-screen-fit/FIT.md#rear-battery-fit) used an LP525090 nominal pouch and a rear harness. Use the [front J2 cable route](../validation/single-sided-20261129/README.md#battery-cable-and-case-fit) for the current board.
+The earlier [fit study](../validation/camera-screen-fit/FIT.md#rear-battery-fit) used an LP525090 nominal pouch and a rear harness. J2 now mates from the front and the wires exit toward the left. In the V7 route model each lead has 0.015 mm nominal to the header and 0.410 mm to the PCB edge and sleeve. Use the supplier’s maximum harness dimensions and check the seated route on a sample. [Front J2 route](../validation/single-sided-20261129/README.md#battery-cable-and-case-fit)
 
 ### Recommended RFQ
 
