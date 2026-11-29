@@ -1,0 +1,6 @@
+# Use only after the GPIO, module reset and printed optical path checks.
+# A separate build directory avoids picking up development console settings.
+CONFIG_ESP_CONSOLE_NONE=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_POPCALC_EXAM_INDICATOR=y
+# CONFIG_POPCALC_SERIAL_DIAGNOSTICS is not set

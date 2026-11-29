@@ -1,0 +1,236 @@
+#include "pc/display.hpp"
+#include <algorithm>
+#include <array>
+#include <cctype>
+#include <cstdlib>
+#include <limits>
+#include <new>
+namespace pc {
+bool Framebuffer::allocate(int w, int h, std::size_t budget) {
+    if (w <= 0 || h <= 0 || w > 4096 || h > 4096)
+        return false;
+    auto count = static_cast<std::size_t>(w) * static_cast<std::size_t>(h);
+    if (count > budget / sizeof(uint16_t))
+        return false;
+    auto next = std::unique_ptr<uint16_t[]>(new (std::nothrow) uint16_t[count]);
+    if (!next)
+        return false;
+    pixels_ = std::move(next);
+    width_ = w;
+    height_ = h;
+    logical_width_ = w;
+    logical_height_ = h;
+    clear(0);
+    return true;
+}
+void Framebuffer::clear(uint16_t c) {
+    if(clip_x_ || clip_y_ || clip_w_<logical_width() || clip_h_<logical_height()) {
+        rect(clip_x_,clip_y_,clip_w_,clip_h_,c);return;
+    }
+    if (pixels_)
+        std::fill_n(pixels_.get(), std::size_t(width_) * height_, c);
+}
+void Framebuffer::pixel(int x, int y, uint16_t c) {
+    if(x<clip_x_ || y<clip_y_ || x>=clip_x_+clip_w_ || y>=clip_y_+clip_h_)return;
+    if (pixels_ && logical_width() == width_ && logical_height() == height_) {
+        if (x >= 0 && y >= 0 && x < width_ && y < height_)
+            pixels_[std::size_t(y) * width_ + x] = c;
+        return;
+    }
+    if (pixels_ && x >= 0 && y >= 0 && x < logical_width() && y < logical_height()) {
+        int x0 = int(int64_t(x) * width_ / logical_width()),
+            x1 = int(int64_t(x + 1) * width_ / logical_width());
+        int y0 = int(int64_t(y) * height_ / logical_height()),
+            y1 = int(int64_t(y + 1) * height_ / logical_height());
+        for (int yy = y0; yy < y1; ++yy)
+            for (int xx = x0; xx < x1; ++xx)
+                pixels_[std::size_t(yy) * width_ + xx] = c;
+    }
+}
+uint16_t Framebuffer::at(int x, int y) const {
+    return pixels_ && x >= 0 && y >= 0 && x < width_ && y < height_
+               ? pixels_[std::size_t(y) * width_ + x]
+               : 0;
+}
+void Framebuffer::rect(int x,int y,int w,int h,uint16_t color) {
+    if(!pixels_||w<=0||h<=0)return;
+    // A union of scaled logical pixels is exactly one contiguous physical span.
+    // Clip once, then fill rows instead of rechecking/scaling every pixel.
+    int64_t left=std::max<int64_t>({0,x,clip_x_}),top=std::max<int64_t>({0,y,clip_y_});
+    int64_t right=std::min<int64_t>({logical_width(),int64_t(x)+w,int64_t(clip_x_)+clip_w_});
+    int64_t bottom=std::min<int64_t>({logical_height(),int64_t(y)+h,int64_t(clip_y_)+clip_h_});
+    if(right<=left||bottom<=top)return;
+    int x0=int(left*width_/logical_width()),x1=int(right*width_/logical_width());
+    int y0=int(top*height_/logical_height()),y1=int(bottom*height_/logical_height());
+    for(int row=y0;row<y1;++row)std::fill_n(pixels_.get()+std::size_t(row)*width_+x0,x1-x0,color);
+}
+bool Framebuffer::blit_rgb565(const uint16_t *source, std::size_t count, int sw, int sh,
+                             int x, int y, int w, int h) {
+    if (!pixels_ || !source || sw<=0 || sh<=0 || sw>320 || sh>240 || w<=0 || h<=0 ||
+        count<std::size_t(sw)*std::size_t(sh)) return false;
+    const int lw=logical_width(),lh=logical_height();
+    const int64_t left=std::max<int64_t>({0,x,clip_x_});
+    const int64_t top=std::max<int64_t>({0,y,clip_y_});
+    const int64_t right=std::min<int64_t>({lw,int64_t(x)+w,int64_t(clip_x_)+clip_w_});
+    const int64_t bottom=std::min<int64_t>({lh,int64_t(y)+h,int64_t(clip_y_)+clip_h_});
+    if (right<=left || bottom<=top) return true;
+    // Calculate shared source-cell boundaries once. Mapping the same clipped
+    // logical boundaries as rect() preserves exact pixels at every resolution,
+    // including collapsed cells during downscaling. Stack storage:1284 bytes.
+    std::array<int,321> edges{};
+    for (int column=0;column<=sw;++column) {
+        const auto logical=std::clamp(int64_t(x)+int64_t(column)*w/sw,left,right);
+        edges[column]=int(logical*width_/lw);
+    }
+    int y0=int(top*height_/lh);
+    for (int row=0;row<sh;++row) {
+        const auto logical=std::clamp(int64_t(y)+int64_t(row+1)*h/sh,top,bottom);
+        const int y1=int(logical*height_/lh);
+        for (int yy=y0;yy<y1;++yy) {
+            auto *destination=pixels_.get()+std::size_t(yy)*width_;
+            for (int column=0;column<sw;++column)
+                std::fill_n(destination+edges[column],edges[column+1]-edges[column],
+                            source[std::size_t(row)*sw+column]);
+        }
+        y0=y1;
+    }
+    return true;
+}
+void Framebuffer::line(int x, int y, int xx, int yy, uint16_t c) {
+    if (!pixels_ || (x < 0 && xx < 0) || (y < 0 && yy < 0) ||
+        (x >= logical_width() && xx >= logical_width()) ||
+        (y >= logical_height() && yy >= logical_height()))
+        return;
+    // Endpoint clipping bounds work; graph sampling itself only supplies in-view endpoints.
+    x = std::clamp(x, 0, logical_width() - 1);
+    xx = std::clamp(xx, 0, logical_width() - 1);
+    y = std::clamp(y, 0, logical_height() - 1);
+    yy = std::clamp(yy, 0, logical_height() - 1);
+    int dx = std::abs(xx - x), sx = x < xx ? 1 : -1, dy = -std::abs(yy - y), sy = y < yy ? 1 : -1,
+        err = dx + dy;
+    for (;;) {
+        pixel(x, y, c);
+        if (x == xx && y == yy)
+            break;
+        int e = 2 * err;
+        if (e >= dy) {
+            err += dy;
+            x += sx;
+        }
+        if (e <= dx) {
+            err += dx;
+            y += sy;
+        }
+    }
+}
+namespace {
+// Compact original bitmap alphabet, five columns per glyph, seven rows.
+const uint8_t *glyph(char c) {
+    static const uint8_t letters[26][5] = {
+        {126, 9, 9, 9, 126},   {127, 73, 73, 73, 54}, {62, 65, 65, 65, 34},  {127, 65, 65, 34, 28},
+        {127, 73, 73, 73, 65}, {127, 9, 9, 9, 1},     {62, 65, 73, 73, 122}, {127, 8, 8, 8, 127},
+        {65, 65, 127, 65, 65}, {32, 64, 65, 63, 1},   {127, 8, 20, 34, 65},  {127, 64, 64, 64, 64},
+        {127, 2, 12, 2, 127},  {127, 2, 4, 8, 127},   {62, 65, 65, 65, 62},  {127, 9, 9, 9, 6},
+        {62, 65, 81, 33, 94},  {127, 9, 25, 41, 70},  {38, 73, 73, 73, 50},  {1, 1, 127, 1, 1},
+        {63, 64, 64, 64, 63},  {31, 32, 64, 32, 31},  {63, 64, 56, 64, 63},  {99, 20, 8, 20, 99},
+        {3, 4, 120, 4, 3},     {97, 81, 73, 69, 67}};
+    static const uint8_t digits[10][5] = {
+        {62, 81, 73, 69, 62},  {0, 66, 127, 64, 0},  {98, 81, 73, 73, 70}, {34, 65, 73, 73, 54},
+        {24, 20, 18, 127, 16}, {39, 69, 69, 69, 57}, {62, 73, 73, 73, 50}, {1, 113, 9, 5, 3},
+        {54, 73, 73, 73, 54},  {38, 73, 73, 73, 62}};
+    static const uint8_t blank[5] = {0, 0, 0, 0, 0};
+    c = static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+    if (c >= 'A' && c <= 'Z')
+        return letters[c - 'A'];
+    if (c >= '0' && c <= '9')
+        return digits[c - '0'];
+    static const uint8_t plus[5] = {8, 8, 62, 8, 8}, minus[5] = {8, 8, 8, 8, 8},
+                         eq[5] = {20, 20, 20, 20, 20}, dot[5] = {0, 96, 96, 0, 0},
+                         colon[5] = {0, 54, 54, 0, 0}, slash[5] = {64, 32, 16, 8, 4},
+                         lp[5] = {0, 28, 34, 65, 0}, rp[5] = {0, 65, 34, 28, 0},
+                         star[5] = {20, 8, 62, 8, 20}, hat[5] = {4, 2, 1, 2, 4},
+                         question[5] = {2, 1, 81, 9, 6};
+    static const uint8_t comma[5] = {0, 64, 32, 0, 0}, bang[5] = {0, 0, 95, 0, 0},
+                         percent[5] = {99, 19, 8, 100, 99}, underscore[5] = {64, 64, 64, 64, 64},
+                         lb[5] = {0, 127, 65, 65, 0}, rb[5] = {0, 65, 65, 127, 0};
+    switch (c) {
+    case '+':
+        return plus;
+    case '-':
+        return minus;
+    case '=':
+        return eq;
+    case '.':
+        return dot;
+    case ':':
+        return colon;
+    case '/':
+        return slash;
+    case '(':
+        return lp;
+    case ')':
+        return rp;
+    case '*':
+        return star;
+    case '^':
+        return hat;
+    case '?':
+        return question;
+    case ',':
+        return comma;
+    case '!':
+        return bang;
+    case '%':
+        return percent;
+    case '_':
+        return underscore;
+    case '[':
+        return lb;
+    case ']':
+        return rb;
+    default:
+        return blank;
+    }
+}
+} // namespace
+void Framebuffer::text(int x, int y, std::string_view s, uint16_t color, int scale, bool wrap) {
+    if (scale < 1 || scale > 8)
+        return;
+    int start = x;
+    for (std::size_t i = 0; i < s.size(); ++i) {
+        unsigned char c = s[i];
+        if (c == '\n') {
+            x = start;
+            y += 9 * scale;
+            continue;
+        }
+        if (c == 0xcf && i + 1 < s.size() && static_cast<unsigned char>(s[i + 1]) == 0x80) {
+            line(x, y + scale, x + 4 * scale, y + scale, color);
+            rect(x + scale, y + scale, scale, 6 * scale, color);
+            rect(x + 3 * scale, y + scale, scale, 6 * scale, color);
+            ++i;
+        } else if (c == 0xe2 && i + 2 < s.size() && static_cast<unsigned char>(s[i + 1]) == 0x88 &&
+                   static_cast<unsigned char>(s[i + 2]) == 0x9a) {
+            line(x, y + 4 * scale, x + scale, y + 6 * scale, color);
+            line(x + scale, y + 6 * scale, x + 2 * scale, y, color);
+            line(x + 2 * scale, y, x + 5 * scale, y, color);
+            i += 2;
+        } else {
+            auto bits = glyph(static_cast<char>(c));
+            for (int col = 0; col < 5; ++col)
+                for (int row = 0; row < 7; ++row)
+                    if (bits[col] & (1 << row))
+                        rect(x + col * scale, y + row * scale, scale, scale, color);
+        }
+        x += 6 * scale;
+        if (x > logical_width() - 6 * scale) {
+            if (!wrap)
+                return;
+            x = start;
+            y += 9 * scale;
+        }
+        if (y >= logical_height())
+            return;
+    }
+}
+} // namespace pc

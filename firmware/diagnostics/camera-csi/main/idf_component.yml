@@ -1,0 +1,4 @@
+dependencies:
+  espressif/esp_cam_sensor: "==2.7.0"
+  espressif/esp_sccb_intf: "==1.0.0"
+  idf: ">=6.1,<6.2"

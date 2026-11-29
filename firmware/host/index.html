@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pop!calc — firmware preview</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #e9eeec; color: #21312e; font: 15px system-ui, sans-serif; }
+main { max-width: 1160px; margin: 30px auto; padding: 20px; display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(270px, 1fr); gap: 32px; }
+h1 { font-size: 36px; letter-spacing: -.045em; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 5px 0 8px; }
+p { line-height: 1.5; }
+.screen { width: 100%; aspect-ratio: var(--frame-ratio, 5/3); object-fit: contain; border: 10px solid #252d2e; border-radius: 12px; background: #252d2e; display: block; image-rendering: pixelated; }
+.controls { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
+button, input, select { font: inherit; border: 1px solid #a5b5b0; border-radius: 6px; padding: 8px 10px; background: #f9fcfb; color: #21312e; }
+button, summary { cursor: pointer; }
+button:hover { background: #dce9e5; }
+:is(button,input,select,summary):focus-visible { outline: 2px solid #079586; outline-offset: 2px; }
+input { width: 100%; }
+#equals { color: #fff; background: #21574f; border-color: #21574f; }
+details { border-top: 1px solid #c6cfca; padding: 8px 0; }
+.shell { --key-width-mm: 90.6; --key-height-mm: 114; --key-origin-x-mm: 2.2; --key-origin-y-mm: 64; position: relative; width: 340px; max-width: 100%; aspect-ratio: var(--key-width-mm)/var(--key-height-mm); margin: 22px auto; background: #313840; border-radius: 14px; box-shadow: inset 0 0 0 1px #52606a, 0 10px 24px #23302c29; }
+.key { position: absolute; border-radius: 50%; border: 1px solid #283039; padding: 0; background: #47525b; color: #fff9ec; font-size: clamp(9px, 1.2vw, 11px); display: grid; place-items: center; box-shadow: 0 2px 0 #222a30; touch-action: manipulation; }
+.key-number { background: #596a74; font-size: 14px; }
+.key[data-switch="SW7"] { background: #985847; }
+.key[data-switch="SW27"], .key[data-switch="SW49"] { background: #2d6e77; }
+.key[data-switch="SW36"]::after { content: ""; position: absolute; bottom: 14%; background: #d8deda; width: 3px; height: 3px; border-radius: 50%; }
+.key:hover { filter: brightness(1.2); background-color: #53656f; }
+.key:active { transform: translateY(2px); box-shadow: none; }
+.muted { color: #4b605b; font-size: 13px; }
+#answer { min-height: 1.5em; font-weight: 600; }
+#history { max-height: 170px; overflow: auto; font: 13px ui-monospace, monospace; }
+#status { font: 12px ui-monospace, monospace; white-space: pre-wrap; background: #f6f8fa; padding: 12px; }
+@media (max-width: 760px) { main { grid-template-columns: minmax(0,1fr); margin: 0 auto; gap: 14px; } }
+</style>
+<main><section><h1>pop!calc</h1><p id="preview-mode" class="muted">Calculator preview runs locally in C++.</p>
+<img id="frame" class="screen" alt="Native calculator framebuffer" src="/frame.png">
+<div class="controls"><button data-command="home">Calculate</button><button id="graph">Graph</button><button data-command="settings">Settings</button><button data-command="keyboard">Key test</button><button data-command="diagnostics">Power</button><button data-command="side tap" title="Simulated side power button">Side button</button></div>
+<div class="controls"><button data-command="apps">Applications</button><button data-command="history">History</button><button data-command="functions">Functions</button><button data-command="toggle exact">Exact / Approx</button></div>
+<label for="expression">Expression / function</label><input id="expression" value="sin(pi/2)+2^3" maxlength="256" autocomplete="off" spellcheck="false">
+<div class="controls"><button id="equals">= Evaluate</button><button data-command="zoom 2">Zoom +</button><button data-command="zoom 0.5">Zoom −</button><button data-command="pan -1 0">←</button><button data-command="pan 1 0">→</button><button data-command="pan 0 1">↑</button><button data-command="pan 0 -1">↓</button></div>
+<div class="controls"><button data-command="degrees">Degrees</button><button data-command="radians">Radians</button><button data-command="sleep">Simulate sleep</button><button data-command="wake">Wake</button></div>
+<div class="controls"><button data-command="edit fraction">Fraction</button><button data-command="edit power">Power template</button><button data-command="edit up">Numerator / base</button><button data-command="edit down">Denominator / exponent</button><button data-command="history recall">Recall history</button><button data-command="history copy">Copy result</button></div>
+<details><summary>Display preferences</summary><div class="controls"><button data-command="format general">General</button><button data-command="format scientific">Scientific</button><button data-command="format engineering">Engineering</button><button data-command="precision 6">6 significant digits</button><button data-command="precision 12">12 significant digits</button><button data-command="save settings">Save preferences locally</button></div></details>
+<details><summary>Graph functions · four bounded curves</summary><div id="curves"></div><div class="controls"><button data-command="viewport reset">Reset viewport</button><button data-command="grid on">Grid on</button><button data-command="grid off">Grid off</button><button data-command="save graph">Save graph locally</button></div></details>
+<details><summary>Mathematics · supported symbolic and numerical subset</summary><div class="controls"><button data-command="equations">Equations</button><button data-command="matrices">Matrices</button><button data-command="statistics">Statistics</button></div><p class="muted">Uses the expression above. Symbolic variable x, radians. Numerical roots need a sign-changing bracket; extrema assume a unimodal interval.</p><div class="controls"><select id="operation"><option>simplify</option><option>diff</option><option>integrate</option><option>root</option><option>integral</option><option>derivative</option><option>minimum</option><option>maximum</option></select><input id="lo" type="number" value="0" aria-label="Lower interval endpoint or derivative point" style="width:85px"><input id="hi" type="number" value="2" aria-label="Upper interval endpoint" style="width:85px"><button id="toolrun">Run tool</button></div><pre id="toolresult" style="white-space:pre-wrap"></pre><p class="muted">Matrix defaults to 2 × 2: arrows select a cell, type an expression, = saves; EXACT inverts. Statistics: enter a value, = adds; EXACT computes statistics. Programming and file browsing are unavailable.</p><div class="controls"><button id="adddata">Add expression to data</button><button data-command="async stats">Calculate statistics</button><button data-command="async matrix inverse">Invert matrix</button><button data-command="async matrix transpose">Transpose matrix</button></div></details>
+<p id="answer"></p><div id="history"></div></section>
+<aside><h2>49-key physical map</h2><p class="muted">Approved key centres. Shift + Home opens applications; hold Home also works. Shift + ALPHA opens contextual tools; Shift + divide inserts a fraction. Shift + ANS opens history. Up/down navigate fraction slots; EXACT toggles results.</p><div class="shell" id="keys"></div><details><summary>Developer diagnostics</summary><div id="status"></div></details><p class="muted">Checked 64-bit exact rationals and bounded symbolic forms; binary64 approximation. Unsupported forms are identified. Graph timing describes host CPU work, not ESP32-P4 performance. Hardware charging, panel, radio and camera remain unavailable.</p></aside></main>
+<script>
+const input=document.querySelector('#expression');let pending=Promise.resolve();
+const physicalShortcuts = {};
+function update(s){const frame=document.querySelector('#frame');frame.src='/frame.png?t='+Date.now();frame.style.setProperty('--frame-ratio',s.render_width+'/'+s.render_height);document.querySelector('#preview-mode').textContent='Local C++ preview · '+s.render_width+' × '+s.render_height+' pixels';document.querySelector('#answer').textContent=s.result?('= '+s.result):s.message;document.querySelector('#history').replaceChildren(...s.history.slice().reverse().map(h=>{const p=document.createElement('p');p.textContent=h.expression+' = '+h.result;p.onclick=()=>{input.value=h.expression;send('expr '+h.expression)};return p}));document.querySelector('#status').textContent='Page: '+s.page+'\nAngles: '+(s.degrees?'degrees':'radians')+'\nSample + render: '+s.frame_ms.toFixed(3)+' ms (HOST)\nCompute: '+s.job_status+'\nSettings storage: '+s.storage_status+'\nPhotos: '+s.photo_status+' / '+s.photo_count+' files\nPhoto operation: '+s.photo_operation+' / completed '+s.photo_completed+'\nPhoto worker: '+(s.photo_running?'running':s.photo_queued?'queued':'idle')+' / cancel '+s.photo_cancel_requested+'\nPhoto IO: '+Number(s.photo_ms||0).toFixed(3)+' ms (HOST)\nPhoto job / repository: '+s.photo_job_bytes+' / '+s.photo_repository_bytes+' bytes (HOST object sizes)\nCamera: '+s.camera_motion+' / '+s.camera_motion_fault+'\nBattery: unavailable\nCharging: blocked\nHardware testing: none';}
+function send(command){pending=pending.then(async()=>{const r=await fetch('/api/command',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({command})});if(!r.ok)throw Error('Command rejected');const s=await r.json();update(s);document.querySelector('#toolresult').textContent=(s.tool_output||'')+'\n'+(s.tool_conditions||'');if(command.startsWith('edit ')||command.startsWith('history '))input.value=s.expression;return s}).catch(e=>{document.querySelector('#status').textContent=e.message});return pending;}
+document.querySelectorAll('[data-command]').forEach(b=>b.onclick=()=>send(b.dataset.command));document.querySelector('#equals').onclick=()=>send('calc '+input.value);document.querySelector('#graph').onclick=()=>send('graph '+(input.value||'sin(x)'));input.onkeydown=e=>{if(e.key==='Enter')send('calc '+input.value)};
+fetch('/keymap.json').then(r=>r.json()).then(keys=>{
+    const box=document.querySelector('#keys'),style=getComputedStyle(box);
+    const dimension=name=>Number(style.getPropertyValue('--key-'+name+'-mm'));
+    const width=dimension('width'),height=dimension('height');
+    const originX=dimension('origin-x'),originY=dimension('origin-y');
+    const legends={':SETTINGS':'set',':STORE':'sto',':EQUALS':'=',':BACK':'back',':CLEAR':'AC',':LEFT':'←',':RIGHT':'→',':UP':'↑',':DOWN':'↓',':EXACT':'exact',pi:'π','sqrt(':'√','*':'×','/':'÷','-':'−','*10^':'×10ⁿ'};
+    for(const k of keys) {
+        const button=document.createElement('button'),number=k.switch.slice(2);
+        const numberFamily=Number(k.width)>10,d=numberFamily?10.8:9.3;
+        button.className=numberFamily?'key key-number':'key';
+        button.style.left=(Number(k.centre_x_mm)-originX-d/2)/width*100+'%';
+        button.style.top=(Number(k.centre_y_mm)-originY-d/2)/height*100+'%';
+        button.style.width=d/width*100+'%';
+        button.style.height=d/height*100+'%';
+        button.dataset.switch=k.switch;
+        button.textContent=legends[k.action]||k.action.replace(/^:/,'').replace(/(.)\($/,'$1').toLowerCase();
+        button.title=k.switch+' / '+k.action+' / shift '+k.shifted+' / alpha '+k.alpha;
+        button.setAttribute('aria-label',k.action.replace(/^:/,'')+' ('+k.switch+')');
+        button.onclick=()=>send('tap '+number).then(s=>{if(s)input.value=s.expression});
+        if(!physicalShortcuts[k.action])physicalShortcuts[k.action]=number;
+        box.append(button);
+    }
+});
+fetch('/api/state').then(r=>r.json()).then(update);
+document.addEventListener('keydown',e=>{
+    if(e.target.matches('input,textarea,select') || (e.key==='Enter' && e.target.matches('button,summary')))return;
+    const keys={ArrowLeft:':LEFT',ArrowUp:':UP',Enter:':EQUALS',ArrowDown:':DOWN',ArrowRight:':RIGHT',Escape:':CLEAR',Backspace:':BACK'};
+    const number=physicalShortcuts[keys[e.key]];
+    if(number){e.preventDefault();send('tap '+number).then(s=>{if(s)input.value=s.expression});}
+});
+document.querySelector('#toolrun').onclick=()=>{const op=document.querySelector('#operation').value,a=document.querySelector('#lo').value,b=document.querySelector('#hi').value;send('async '+op+' '+(['root','integral','minimum','maximum'].includes(op)?a+' '+b+' ':op==='derivative'?a+' ':'')+input.value)};
+document.querySelector('#adddata').onclick=()=>send('data add '+input.value);
+for(let i=1;i<=4;i++){const row=document.createElement('div');row.className='controls';const field=document.createElement('input');field.placeholder='Y'+i+' expression';field.maxLength=256;field.style.width='55%';const button=document.createElement('button');button.textContent='Set Y'+i;button.onclick=()=>send('function '+i+' '+field.value);const show=document.createElement('button');show.textContent='Show';show.onclick=()=>send('show '+i+' 1');const hide=document.createElement('button');hide.textContent='Hide';hide.onclick=()=>send('show '+i+' 0');row.append(field,button,show,hide);document.querySelector('#curves').append(row);}
+setInterval(()=>send('status'),1500);
+</script></html>
