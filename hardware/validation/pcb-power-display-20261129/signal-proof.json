@@ -1,0 +1,533 @@
+{
+  "method": "Native signal centerlines and filled plane samples every approximately 0.055 mm. Samples at center and 0.2 mm to each side use the same positions in both revisions.",
+  "boards": {
+    "rev1": {
+      "before_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
+      "pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+      "dsi_routing": {
+        "/DSI_DATAP1": {
+          "length_mm": 16.84332,
+          "widened_length_mm": 14.85185,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 0.99454,
+            "0.12": 0.99693,
+            "0.135": 0.99693,
+            "0.14": 5.924,
+            "0.145": 5.22769,
+            "0.15": 2.70323
+          }
+        },
+        "/DSI_DATAN1": {
+          "length_mm": 16.92244,
+          "widened_length_mm": 15.8726,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 1.04984,
+            "0.13": 0.75187,
+            "0.135": 1.55035,
+            "0.14": 4.90849,
+            "0.145": 4.26422,
+            "0.15": 4.39767
+          }
+        },
+        "/DSI_CLKN": {
+          "length_mm": 17.12473,
+          "widened_length_mm": 17.12473,
+          "widths_mm_vs_length_mm": {
+            "0.13": 3.04661,
+            "0.135": 0.77782,
+            "0.14": 2.04379,
+            "0.145": 3.82947,
+            "0.15": 7.42704
+          }
+        },
+        "/DSI_CLKP": {
+          "length_mm": 17.06279,
+          "widened_length_mm": 17.06279,
+          "widths_mm_vs_length_mm": {
+            "0.13": 1.13333,
+            "0.14": 2.49634,
+            "0.145": 1.38715,
+            "0.15": 12.04597
+          }
+        },
+        "/DSI_DATAP0": {
+          "length_mm": 17.07556,
+          "widened_length_mm": 16.40525,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 0.67032,
+            "0.14": 0.625,
+            "0.145": 4.32962,
+            "0.15": 11.45063
+          }
+        },
+        "/DSI_DATAN0": {
+          "length_mm": 17.07268,
+          "widened_length_mm": 17.07268,
+          "widths_mm_vs_length_mm": {
+            "0.135": 0.67789,
+            "0.14": 0.6,
+            "0.145": 2.89341,
+            "0.15": 12.90138
+          }
+        }
+      },
+      "dsi_length_widened_percent": 96.4,
+      "return_ground_vias": [
+        {
+          "a": [
+            90.125,
+            67.39
+          ],
+          "b": [
+            90.125,
+            67.39
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        },
+        {
+          "a": [
+            93.93,
+            73.89
+          ],
+          "b": [
+            93.93,
+            73.89
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        },
+        {
+          "a": [
+            92.44275,
+            68.4967
+          ],
+          "b": [
+            92.44275,
+            68.4967
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        }
+      ],
+      "nearest_ground_via_distance_mm": [
+        {
+          "net": "/DSI_DATAP1",
+          "signal_via": [
+            90.8,
+            71.4
+          ],
+          "before_mm": 1.4849,
+          "after_mm": 1.4849
+        },
+        {
+          "net": "/DSI_DATAP1",
+          "signal_via": [
+            92.0,
+            71.1
+          ],
+          "before_mm": 0.7649,
+          "after_mm": 0.7649
+        },
+        {
+          "net": "/DSI_DATAN1",
+          "signal_via": [
+            90.538702,
+            70.26885
+          ],
+          "before_mm": 0.7342,
+          "after_mm": 0.7342
+        },
+        {
+          "net": "/DSI_DATAN1",
+          "signal_via": [
+            91.3,
+            70.84
+          ],
+          "before_mm": 0.7366,
+          "after_mm": 0.7366
+        },
+        {
+          "net": "/DSI_CLKN",
+          "signal_via": [
+            90.05,
+            71.42
+          ],
+          "before_mm": 1.8664,
+          "after_mm": 1.8664
+        },
+        {
+          "net": "/DSI_CLKN",
+          "signal_via": [
+            86.5525,
+            67.565
+          ],
+          "before_mm": 1.4233,
+          "after_mm": 1.4233
+        },
+        {
+          "net": "/DSI_CLKP",
+          "signal_via": [
+            90.55,
+            73.65
+          ],
+          "before_mm": 0.9,
+          "after_mm": 0.9
+        },
+        {
+          "net": "/DSI_CLKP",
+          "signal_via": [
+            87.66,
+            67.0
+          ],
+          "before_mm": 1.1656,
+          "after_mm": 1.1656
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            94.182751,
+            67.936699
+          ],
+          "before_mm": 1.3697,
+          "after_mm": 1.3697
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            92.992751,
+            67.936699
+          ],
+          "before_mm": 1.1263,
+          "after_mm": 0.7849
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            91.802751,
+            67.936699
+          ],
+          "before_mm": 0.7483,
+          "after_mm": 0.7483
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            90.612751,
+            67.936699
+          ],
+          "before_mm": 1.6381,
+          "after_mm": 0.7327
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            92.25,
+            69.2
+          ],
+          "before_mm": 1.2176,
+          "after_mm": 0.7292
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            94.5,
+            70.1
+          ],
+          "before_mm": 0.9179,
+          "after_mm": 0.9179
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            89.325,
+            67.31
+          ],
+          "before_mm": 1.5191,
+          "after_mm": 0.804
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            93.05,
+            73.65
+          ],
+          "before_mm": 1.6,
+          "after_mm": 0.9121
+        }
+      ],
+      "adjacent_ground_coverage_same_at_all_sample_profiles": true,
+      "measured_on_hardware": false
+    },
+    "thin": {
+      "before_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
+      "pcb_sha256": "c95ed8451744be703387586c8fa9331457f1180207416e540fcb25b54717a206",
+      "dsi_routing": {
+        "/DSI_DATAP1": {
+          "length_mm": 16.84332,
+          "widened_length_mm": 14.85185,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 0.99454,
+            "0.12": 0.99693,
+            "0.135": 0.99693,
+            "0.14": 5.924,
+            "0.145": 5.22769,
+            "0.15": 2.70323
+          }
+        },
+        "/DSI_DATAN1": {
+          "length_mm": 16.92244,
+          "widened_length_mm": 15.8726,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 1.04984,
+            "0.13": 0.75187,
+            "0.135": 1.55035,
+            "0.14": 4.90849,
+            "0.145": 4.26422,
+            "0.15": 4.39767
+          }
+        },
+        "/DSI_CLKN": {
+          "length_mm": 17.12473,
+          "widened_length_mm": 17.12473,
+          "widths_mm_vs_length_mm": {
+            "0.13": 3.04661,
+            "0.135": 0.77782,
+            "0.14": 2.04379,
+            "0.145": 3.82947,
+            "0.15": 7.42704
+          }
+        },
+        "/DSI_CLKP": {
+          "length_mm": 17.06279,
+          "widened_length_mm": 17.06279,
+          "widths_mm_vs_length_mm": {
+            "0.13": 1.13333,
+            "0.14": 2.49634,
+            "0.145": 1.38715,
+            "0.15": 12.04597
+          }
+        },
+        "/DSI_DATAP0": {
+          "length_mm": 17.07556,
+          "widened_length_mm": 16.40525,
+          "widths_mm_vs_length_mm": {
+            "0.1191": 0.67032,
+            "0.14": 0.625,
+            "0.145": 4.32962,
+            "0.15": 11.45063
+          }
+        },
+        "/DSI_DATAN0": {
+          "length_mm": 17.07268,
+          "widened_length_mm": 17.07268,
+          "widths_mm_vs_length_mm": {
+            "0.135": 0.67789,
+            "0.14": 0.6,
+            "0.145": 2.89341,
+            "0.15": 12.90138
+          }
+        }
+      },
+      "dsi_length_widened_percent": 96.4,
+      "return_ground_vias": [
+        {
+          "a": [
+            90.125,
+            67.39
+          ],
+          "b": [
+            90.125,
+            67.39
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        },
+        {
+          "a": [
+            93.93,
+            73.89
+          ],
+          "b": [
+            93.93,
+            73.89
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        },
+        {
+          "a": [
+            92.44275,
+            68.4967
+          ],
+          "b": [
+            92.44275,
+            68.4967
+          ],
+          "w": 0.5,
+          "hole": 0.3,
+          "layer": "ALL",
+          "net": "GND"
+        }
+      ],
+      "nearest_ground_via_distance_mm": [
+        {
+          "net": "/DSI_DATAP1",
+          "signal_via": [
+            90.8,
+            71.4
+          ],
+          "before_mm": 1.4849,
+          "after_mm": 1.4849
+        },
+        {
+          "net": "/DSI_DATAP1",
+          "signal_via": [
+            92.0,
+            71.1
+          ],
+          "before_mm": 0.7649,
+          "after_mm": 0.7649
+        },
+        {
+          "net": "/DSI_DATAN1",
+          "signal_via": [
+            90.538702,
+            70.26885
+          ],
+          "before_mm": 0.7342,
+          "after_mm": 0.7342
+        },
+        {
+          "net": "/DSI_DATAN1",
+          "signal_via": [
+            91.3,
+            70.84
+          ],
+          "before_mm": 0.7366,
+          "after_mm": 0.7366
+        },
+        {
+          "net": "/DSI_CLKN",
+          "signal_via": [
+            90.05,
+            71.42
+          ],
+          "before_mm": 1.8664,
+          "after_mm": 1.8664
+        },
+        {
+          "net": "/DSI_CLKN",
+          "signal_via": [
+            86.5525,
+            67.565
+          ],
+          "before_mm": 1.4233,
+          "after_mm": 1.4233
+        },
+        {
+          "net": "/DSI_CLKP",
+          "signal_via": [
+            90.55,
+            73.65
+          ],
+          "before_mm": 0.9,
+          "after_mm": 0.9
+        },
+        {
+          "net": "/DSI_CLKP",
+          "signal_via": [
+            87.66,
+            67.0
+          ],
+          "before_mm": 1.1656,
+          "after_mm": 1.1656
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            94.182751,
+            67.936699
+          ],
+          "before_mm": 1.3697,
+          "after_mm": 1.3697
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            92.992751,
+            67.936699
+          ],
+          "before_mm": 1.1263,
+          "after_mm": 0.7849
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            91.802751,
+            67.936699
+          ],
+          "before_mm": 0.7483,
+          "after_mm": 0.7483
+        },
+        {
+          "net": "/DSI_DATAP0",
+          "signal_via": [
+            90.612751,
+            67.936699
+          ],
+          "before_mm": 1.6381,
+          "after_mm": 0.7327
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            92.25,
+            69.2
+          ],
+          "before_mm": 1.2176,
+          "after_mm": 0.7292
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            94.5,
+            70.1
+          ],
+          "before_mm": 0.9179,
+          "after_mm": 0.9179
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            89.325,
+            67.31
+          ],
+          "before_mm": 1.5191,
+          "after_mm": 0.804
+        },
+        {
+          "net": "/DSI_DATAN0",
+          "signal_via": [
+            93.05,
+            73.65
+          ],
+          "before_mm": 1.6,
+          "after_mm": 0.9121
+        }
+      ],
+      "adjacent_ground_coverage_same_at_all_sample_profiles": true,
+      "measured_on_hardware": false
+    }
+  }
+}

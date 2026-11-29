@@ -280,6 +280,38 @@ def check_display_flex(hardware):
             "Display flex pair length mismatch")
 
 
+def check_power_display_evidence(hardware, thin_hash, rev1_hash, thin_package, rev1_package):
+    review = hardware / "validation/pcb-power-display-20261129"
+    signal = load_json(review / "signal-proof.json")["boards"]
+    pin_paths = load_json(review / "pin-paths.json")["boards"]
+    for key, digest in (("thin", thin_hash), ("rev1", rev1_hash)):
+        require(signal[key]["pcb_sha256"] == pin_paths[key]["pcb_sha256"] == digest,
+                f"Power and display evidence is out of date for {key}")
+
+    fit = load_json(review / "cap-fit.json")
+    case_step = hardware / "mechanical/print-v7-exam/cad/popcalc-v7-exam-case.step"
+    require(fit["source_pcb_sha256"] == thin_hash and
+            fit["case_step_sha256"] == sha256(case_step.read_bytes()),
+            "Capacitor clearance evidence uses another PCB or case")
+    parts = fit["results"]
+    require(set(parts) == {"C14", "C15", "C16", "C17"},
+            "Capacitor clearance evidence is missing a moved reference")
+    for ref, part in parts.items():
+        require(not part["intersections"] and part["swept_sleeve_intersection_mm3"] == 0,
+                f"Capacitor {ref} interferes with the case during installation")
+    for package, prefix in ((thin_package, "popcalc-thin"), (rev1_package, "popcalc")):
+        cpl = load_csv(package / "assembly" / f"{prefix}-cpl-jlcpcb.csv")
+        for pose in cpl:
+            ref = pose["Designator"]
+            if ref in parts:
+                part = parts[ref]
+                x, y = part["kiCad_at_mm"]
+                require(abs(float(pose["Mid X"]) - x) < 0.001 and
+                        abs(float(pose["Mid Y"]) + y) < 0.001 and
+                        (float(pose["Rotation"]) - part["rotation_deg"]) % 360 == 0,
+                        f"Assembly pose differs from the verified {ref} position")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="print the verification summary as JSON")
@@ -300,6 +332,7 @@ def main():
         check_ipc356(bench / "adapter/popcalc-focus-adapter.ipc356")
         archive_contents(fabrication / "popcalc-thin-main-first-article.zip", thin)
         archive_contents(fabrication / "popcalc-rev1-20261129-single-sided-fabrication.zip", bench)
+        check_power_display_evidence(hardware, pcb_hash, bench_hash, thin, bench / "main")
         meshes, plates = check_case(hardware, fit_hash, led_xy)
         fusion_version, fusion_parameters = check_fusion(hardware, fit_hash, placements)
         image_count = check_images(ROOT / "firmware")

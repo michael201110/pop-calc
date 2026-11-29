@@ -1,5 +1,5 @@
 Drill report for popcalc.kicad_pcb
-Created on 2026-11-29T14:21:13
+Created on 2026-11-29T16:00:40
 
 Copper Layer Stackup:
     =============================================================
@@ -12,11 +12,11 @@ Copper Layer Stackup:
 Drill file 'popcalc-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (254 holes))
+    T1  0.300mm  0.0118"  (271 holes))
     T2  0.300mm  0.0118"  (374 holes))
     T3  0.600mm  0.0236"  (4 holes)  (with 4 slots)
 
-    Total plated holes count 632
+    Total plated holes count 649
 
 
 Drill file 'popcalc-NPTH.drl' contains

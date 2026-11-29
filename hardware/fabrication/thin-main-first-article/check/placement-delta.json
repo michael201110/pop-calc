@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
+  "pcb_sha256": "c95ed8451744be703387586c8fa9331457f1180207416e540fcb25b54717a206",
   "source_pcb_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
   "front_footprints": 251,
   "rear_footprints": 0,
@@ -116,6 +116,70 @@
         ],
         0.0
       ]
+    },
+    "C17": {
+      "from": [
+        [
+          97.003215,
+          113.44255
+        ],
+        -90.0
+      ],
+      "to": [
+        [
+          131.48,
+          96.4
+        ],
+        90
+      ]
+    },
+    "C14": {
+      "from": [
+        [
+          96.07023,
+          110.110519
+        ],
+        180.0
+      ],
+      "to": [
+        [
+          133.46,
+          99.7
+        ],
+        0
+      ]
+    },
+    "C15": {
+      "from": [
+        [
+          99.790528,
+          115.138566
+        ],
+        -90.0
+      ],
+      "to": [
+        [
+          136.1,
+          95.96
+        ],
+        0
+      ]
+    },
+    "C16": {
+      "from": [
+        [
+          103.68217,
+          110.749191
+        ],
+        0.0
+      ],
+      "to": [
+        [
+          136.54,
+          99.04
+        ],
+        -90
+      ]
     }
   },
   "battery_feed_width_mm": [
@@ -136,7 +200,135 @@
     "F.Cu and B.Cu": [
       "Widened clear sections of BENCH_3V3 and REG_3V3 to as much as 0.65 mm on the existing centerlines",
       "Refilled ground zones after resizing the two power feeds"
+    ],
+    "3.3 V and DSI review": [
+      "Parallel copper paths from J3 and U4 to JP3 with source selection retained",
+      "C14 through C17 placed at the regulator output with the same BOM and pad connectivity",
+      "Six DSI traces adjusted in width on the original centerlines, three ground return vias added",
+      "Four capacitor reference legends and the SW12 legend repositioned"
     ]
   },
-  "pre_power_width_pcb_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e"
+  "pre_power_width_pcb_sha256": "c22a8bc0b82b7fef2b54d6100cb2d9c54cc126f8765e82448ddb08cd1649d74e",
+  "pre_power_display_pcb_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",
+  "added_electrical_vias": [
+    {
+      "net": "/Power/BENCH_3V3",
+      "x_mm": 56.1,
+      "y_mm": 110.2,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/BENCH_3V3",
+      "x_mm": 61.299486,
+      "y_mm": 43.404586,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 65.912499,
+      "y_mm": 45.508509,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 76.1,
+      "y_mm": 44.05,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 87.65,
+      "y_mm": 49.6,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 98.6,
+      "y_mm": 69.7,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 108.8,
+      "y_mm": 67.3,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 118.7,
+      "y_mm": 69.85,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 122.45,
+      "y_mm": 79.3,
+      "width_mm": 0.65,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "/Power/REG_3V3",
+      "x_mm": 133.169999,
+      "y_mm": 98.49,
+      "width_mm": 0.55,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 90.125,
+      "y_mm": 67.39,
+      "width_mm": 0.5,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 92.44275,
+      "y_mm": 68.4967,
+      "width_mm": 0.5,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 93.93,
+      "y_mm": 73.89,
+      "width_mm": 0.5,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 132.58,
+      "y_mm": 95.625,
+      "width_mm": 0.55,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 134.41,
+      "y_mm": 101.0,
+      "width_mm": 0.55,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 137.84,
+      "y_mm": 99.99,
+      "width_mm": 0.55,
+      "drill_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "x_mm": 138.15,
+      "y_mm": 95.96,
+      "width_mm": 0.55,
+      "drill_mm": 0.3
+    }
+  ]
 }

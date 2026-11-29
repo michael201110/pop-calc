@@ -1,0 +1,62 @@
+[
+  {
+    "width_mm": 0.12,
+    "edge_gap_mm": 0.205,
+    "thin_prepreg_ohms": 100.04,
+    "thick_prepreg_ohms": 104.53
+  },
+  {
+    "width_mm": 0.12,
+    "edge_gap_mm": 0.45,
+    "thin_prepreg_ohms": 106.65,
+    "thick_prepreg_ohms": 112.43
+  },
+  {
+    "width_mm": 0.12,
+    "edge_gap_mm": 0.68,
+    "thin_prepreg_ohms": 108.0,
+    "thick_prepreg_ohms": 114.07
+  },
+  {
+    "width_mm": 0.12,
+    "edge_gap_mm": 1.5,
+    "thin_prepreg_ohms": 108.41,
+    "thick_prepreg_ohms": 114.6
+  },
+  {
+    "width_mm": 0.135,
+    "edge_gap_mm": 0.45,
+    "thin_prepreg_ohms": 101.27,
+    "thick_prepreg_ohms": 106.96
+  },
+  {
+    "width_mm": 0.14,
+    "edge_gap_mm": 0.68,
+    "thin_prepreg_ohms": 100.4,
+    "thick_prepreg_ohms": 106.33
+  },
+  {
+    "width_mm": 0.145,
+    "edge_gap_mm": 1.5,
+    "thin_prepreg_ohms": 99.33,
+    "thick_prepreg_ohms": 105.34
+  },
+  {
+    "width_mm": 0.145,
+    "edge_gap_mm": 0.6,
+    "thin_prepreg_ohms": 98.28,
+    "thick_prepreg_ohms": 104.12
+  },
+  {
+    "width_mm": 0.15,
+    "edge_gap_mm": 1.5,
+    "thin_prepreg_ohms": 97.47,
+    "thick_prepreg_ohms": 103.44
+  },
+  {
+    "width_mm": 0.15,
+    "edge_gap_mm": 0.68,
+    "thin_prepreg_ohms": 97.55,
+    "thick_prepreg_ohms": 103.41
+  }
+]

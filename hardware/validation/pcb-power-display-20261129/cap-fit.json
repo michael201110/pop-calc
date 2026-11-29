@@ -1,0 +1,148 @@
+{
+  "case_step_sha256": "09cc85cf8af36f5bba7625dfbd4b12e2e47d86b5637e5581b0e08fdff079a7d2",
+  "scope": "Maximum-body rectangular volumes at measured board datum, +0.10 mm XY and +0.18 mm Z including solder. Static checks include installed keys through 0.40 mm travel, enclosure, screen and the flex. Continuous swept rectangular volumes check straight insertion from the USB end, with end caps and loose key guides removed.",
+  "physical_test": false,
+  "results": {
+    "C17": {
+      "kiCad_at_mm": [
+        131.48,
+        96.4
+      ],
+      "rotation_deg": 90,
+      "case_max_envelope_mm": [
+        33.08,
+        7.6,
+        1.0142,
+        34.28,
+        9.6,
+        2.1942
+      ],
+      "intersections": [],
+      "nearest": [
+        [
+          "SW7 actuator stem at 0.20 mm travel",
+          2.84228
+        ],
+        [
+          "SW7 actuator stem at 0.40 mm travel",
+          2.84228
+        ],
+        [
+          "SW7 actuator stem at 0.00 mm travel",
+          2.84464
+        ],
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          4.2842
+        ]
+      ],
+      "swept_sleeve_intersection_mm3": 0.0
+    },
+    "C14": {
+      "kiCad_at_mm": [
+        133.46,
+        99.7
+      ],
+      "rotation_deg": 0,
+      "case_max_envelope_mm": [
+        34.46,
+        4.45,
+        1.0142,
+        36.86,
+        6.15,
+        2.6442
+      ],
+      "intersections": [],
+      "nearest": [
+        [
+          "SW12 actuator stem at 0.00 mm travel",
+          2.02
+        ],
+        [
+          "SW12 actuator stem at 0.20 mm travel",
+          2.02
+        ],
+        [
+          "SW12 actuator stem at 0.40 mm travel",
+          2.02
+        ],
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          4.45179
+        ]
+      ],
+      "swept_sleeve_intersection_mm3": 0.0
+    },
+    "C15": {
+      "kiCad_at_mm": [
+        136.1,
+        95.96
+      ],
+      "rotation_deg": 0,
+      "case_max_envelope_mm": [
+        37.1,
+        8.19,
+        1.0142,
+        39.5,
+        9.89,
+        2.6442
+      ],
+      "intersections": [],
+      "nearest": [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          2.74393
+        ],
+        [
+          "SW7 actuator stem at 0.00 mm travel",
+          3.09783
+        ],
+        [
+          "SW7 actuator stem at 0.20 mm travel",
+          3.09783
+        ],
+        [
+          "SW7 actuator stem at 0.40 mm travel",
+          3.09783
+        ]
+      ],
+      "swept_sleeve_intersection_mm3": 0.0
+    },
+    "C16": {
+      "kiCad_at_mm": [
+        136.54,
+        99.04
+      ],
+      "rotation_deg": -90,
+      "case_max_envelope_mm": [
+        37.89,
+        4.76,
+        1.0142,
+        39.59,
+        7.16,
+        2.6442
+      ],
+      "intersections": [],
+      "nearest": [
+        [
+          "Sleeve - engraved pop!calc and exam port",
+          2.66286
+        ],
+        [
+          "SW12 actuator stem at 0.00 mm travel",
+          3.46549
+        ],
+        [
+          "SW12 actuator stem at 0.20 mm travel",
+          3.46549
+        ],
+        [
+          "SW12 actuator stem at 0.40 mm travel",
+          3.46549
+        ]
+      ],
+      "swept_sleeve_intersection_mm3": 0.0
+    }
+  },
+  "source_pcb_sha256": "c95ed8451744be703387586c8fa9331457f1180207416e540fcb25b54717a206"
+}

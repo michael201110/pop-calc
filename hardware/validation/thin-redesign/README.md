@@ -1,8 +1,10 @@
 # pop!calc thin redesign
 
-[Current first-article PCB package](../../fabrication/thin-main-first-article/README.md) · [Current populated PCB STEP](fit/popcalc-thin-main-top-bar.step) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
+[Current first-article PCB package](../../fabrication/thin-main-first-article/README.md) · [V7 registration PCB STEP](fit/popcalc-thin-main-top-bar.step) · [Display flex supplier request](../../display-flex-thin/README.md) · [Current enclosure with exam window](../../mechanical/print-v7-exam/README.md) · [Stock-tail camera extension](../stock-camera/README.md)
 
 [Current editable Fusion assembly](../../mechanical/fusion360/V7/README.md) · [Thin front-side KiCad project](pcb/popcalc.kicad_pro)
+
+The current thin board moves C14–C17 next to U4. The V7 registration STEP shows the earlier capacitor positions. The new footprints have a separate installed and insertion clearance check. [Current capacitor fit check](../pcb-power-display-20261129/cap-fit.json)
 
 The sections below describe the V5 and V6 development studies. The current V7 build is 14.52 mm deep at the sleeve and uses the front-side PCB and battery lead routing in the [current validation record](../single-sided-20261129/README.md).
 

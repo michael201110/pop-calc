@@ -1,5 +1,7 @@
 # Main-board power routing and impedance review
 
+This report records the earlier width-only revision. See the [current power and display review](../pcb-power-display-20261129/README.md) for the release files and revised figures.
+
 Both front-assembly main boards now have wider 3.3 V supply traces from J3 and U4 to the JP3 source selector. The traces stay on the existing centerlines and reach 0.65 mm where clearance permits. Footprint, pad, drill, outline and stack geometry match the previous release. The assembler BOMs, placements and consignment lists are byte-identical.
 
 | Copper path | Length | Prior drop at 1 A | Revised drop at 1 A |

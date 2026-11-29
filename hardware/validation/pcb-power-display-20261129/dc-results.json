@@ -1,0 +1,319 @@
+{
+  "model": "1-A resistive solve of native track intersections and widths, cylinder-plating resistance, and pad-supported joins. Excludes connector, shunt, return-plane and module-plane losses.",
+  "outer_mm": 0.035,
+  "inner_mm": 0.0152,
+  "via_plating_mm": 0.02,
+  "temperature_coefficient_per_c": 0.00393,
+  "boards": {
+    "rev1": {
+      "base": {
+        "J3 to JP3": {
+          "mohms_at_20C": 85.183,
+          "modeled_nodes": 43,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.14933,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.2102
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 162.747,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.28529,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.40159
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.574,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00276,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00389
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 40.377,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.07078,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.09963
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 42.317,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.07418,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.10442
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 34.398,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.0603,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08488
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 39.897,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06994,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.09845
+        }
+      },
+      "power-clear": {
+        "J3 to JP3": {
+          "mohms_at_20C": 25.324,
+          "modeled_nodes": 63,
+          "max_via_current_fraction": 0.707,
+          "at_1p753A_20C_drop_V": 0.04439,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.06249
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 35.466,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06217,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08752
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.574,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00276,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00389
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 33.252,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05829,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08205
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 34.825,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06105,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08594
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 28.887,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05064,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.07128
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 32.406,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05681,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.07997
+        }
+      },
+      "candidate": {
+        "J3 to JP3": {
+          "mohms_at_20C": 25.324,
+          "modeled_nodes": 63,
+          "max_via_current_fraction": 0.707,
+          "at_1p753A_20C_drop_V": 0.04439,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.06249
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 35.466,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06217,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08752
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.568,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00275,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00387
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 6.358,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01115,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01569
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 7.677,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01346,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01894
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 8.032,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01408,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01982
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 2.498,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00438,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00616
+        }
+      }
+    },
+    "thin": {
+      "base": {
+        "J3 to JP3": {
+          "mohms_at_20C": 85.844,
+          "modeled_nodes": 43,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.15048,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.21183
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 168.792,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.29589,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.41651
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.574,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00276,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00389
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 40.377,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.07078,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.09963
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 42.317,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.07418,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.10442
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 34.398,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.0603,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08488
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 39.897,
+          "modeled_nodes": 163,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06994,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.09845
+        }
+      },
+      "power-clear": {
+        "J3 to JP3": {
+          "mohms_at_20C": 25.38,
+          "modeled_nodes": 63,
+          "max_via_current_fraction": 0.709,
+          "at_1p753A_20C_drop_V": 0.04449,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.06263
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 35.702,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06259,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.0881
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.574,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00276,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00389
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 33.461,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05866,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08257
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 35.046,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06144,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08648
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 29.049,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05092,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.07168
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 32.627,
+          "modeled_nodes": 347,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.05719,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.08051
+        }
+      },
+      "candidate": {
+        "J3 to JP3": {
+          "mohms_at_20C": 25.38,
+          "modeled_nodes": 63,
+          "max_via_current_fraction": 0.709,
+          "at_1p753A_20C_drop_V": 0.04449,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.06263
+        },
+        "U4 to JP3": {
+          "mohms_at_20C": 35.702,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.06259,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.0881
+        },
+        "U4 to C13": {
+          "mohms_at_20C": 1.568,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00275,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00387
+        },
+        "U4 to C14": {
+          "mohms_at_20C": 6.358,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01115,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01569
+        },
+        "U4 to C15": {
+          "mohms_at_20C": 7.677,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01346,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01894
+        },
+        "U4 to C16": {
+          "mohms_at_20C": 8.032,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 1.0,
+          "at_1p753A_20C_drop_V": 0.01408,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.01982
+        },
+        "U4 to C17": {
+          "mohms_at_20C": 2.498,
+          "modeled_nodes": 368,
+          "max_via_current_fraction": 0.0,
+          "at_1p753A_20C_drop_V": 0.00438,
+          "at_1p753A_70C_85pct_copper_drop_V": 0.00616
+        }
+      }
+    }
+  }
+}

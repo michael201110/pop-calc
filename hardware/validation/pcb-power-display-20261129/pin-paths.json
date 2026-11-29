@@ -1,0 +1,84 @@
+{
+  "source_interconnect_shas": {
+    "open_bench_cable": "9fa39cc0f26c2e2e4b824941e3aadaad25499d0b7d48bf85f067f56b63efc7c5",
+    "rigid_focus_adapter": "d2832cfb4c306384a889120e22690dd3cbc8105f03cf2507d1a07725d1ddfcfc",
+    "thin_passive_interconnect": "ac7e4a4ad88ef5fa6c1cb995c6534bb49571b61f55460c7acefd8f2d04a0c718"
+  },
+  "boards": {
+    "rev1": {
+      "pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+      "pad_net_assignments_unchanged": true,
+      "usb_on_both_connector_faces": true,
+      "power_selector_and_capacitors": true,
+      "host_ports": {
+        "vci": "/Display and touch/LCD_TFT_VDD",
+        "led_anode": "/Display and touch/LCD_LED_A",
+        "led_cathode": "/Display and touch/LCD_LED_K",
+        "host_reset": "/LCD_RESET_N",
+        "input_1": "unconnected-(J61-Pin_1-Pad1)",
+        "input_5": "unconnected-(J61-Pin_5-Pad5)"
+      }
+    },
+    "thin": {
+      "pcb_sha256": "c95ed8451744be703387586c8fa9331457f1180207416e540fcb25b54717a206",
+      "pad_net_assignments_unchanged": true,
+      "usb_on_both_connector_faces": true,
+      "power_selector_and_capacitors": true,
+      "host_ports": {
+        "vci": "/Display and touch/LCD_TFT_VDD",
+        "led_anode": "/Display and touch/LCD_LED_A",
+        "led_cathode": "/Display and touch/LCD_LED_K",
+        "host_reset": "/LCD_RESET_N",
+        "input_1": "/Display and touch/LCD_IOVCC_1V8",
+        "input_5": "/Display and touch/PANEL_RESET_1V8_N"
+      }
+    }
+  },
+  "dsi_paths": [
+    {
+      "signal": "clock+",
+      "U1": 37,
+      "main_J61": 22,
+      "panel": 14,
+      "main_net": "/DSI_CLKP"
+    },
+    {
+      "signal": "clock-",
+      "U1": 36,
+      "main_J61": 21,
+      "panel": 15,
+      "main_net": "/DSI_CLKN"
+    },
+    {
+      "signal": "data 0+",
+      "U1": 38,
+      "main_J61": 28,
+      "panel": 17,
+      "main_net": "/DSI_DATAP0"
+    },
+    {
+      "signal": "data 0-",
+      "U1": 39,
+      "main_J61": 27,
+      "panel": 18,
+      "main_net": "/DSI_DATAN0"
+    },
+    {
+      "signal": "data 1+",
+      "U1": 34,
+      "main_J61": 25,
+      "panel": 11,
+      "main_net": "/DSI_DATAP1"
+    },
+    {
+      "signal": "data 1-",
+      "U1": 35,
+      "main_J61": 24,
+      "panel": 12,
+      "main_net": "/DSI_DATAN1"
+    }
+  ],
+  "power_pins_and_reset_verified_from_layout_nets": true,
+  "bench_flex_all_40_pin_numbers_match": true,
+  "physical_cable_continuity_test": false
+}
