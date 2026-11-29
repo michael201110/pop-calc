@@ -1,5 +1,7 @@
 # Rev1 first-unit PCB review
 
+[Final production audit](final-production-audit.md) records the independent export comparison and order gates for this revision.
+
 Use the [current Rev1 quote package](../../fabrication/rev1-20261129-single-sided/RELEASE.md) for one bench first article. It includes the via corrections from this review. The supplier must accept the single filled-and-capped via, stackup, electrical test and front assembly preview before fabrication.
 
 ## Reflow correction
