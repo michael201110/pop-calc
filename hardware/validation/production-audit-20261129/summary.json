@@ -1,12 +1,36 @@
 {
   "date": "2026-11-29",
+  "reaudit_commit": "9522042",
   "board": "hardware/popcalc.kicad_pcb",
   "board_title": "pop!calc Rev1 main PCB",
   "board_revision": "Rev1 front assembly",
   "board_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "schematic_sha256": "bdafbe965312f49075fdbd5ef741293d36ad2025f8864adcea97e9d1a9776271",
+  "netlist_sha256": "4b14b7aca7c1f7d81ba615c09409e87b71c19383edc9de7c172ad449566c74eb",
+  "release_source_sha256": "55e024ca1479fbe392f62f19c655b0f1557ea0091b40c97399e3e4b4cdc922d1",
   "package": "hardware/fabrication/rev1-20261129-single-sided",
-  "package_zip_sha256": "266f01c097b620be510c61a94346205a3d5a6fc7b7e22fe8aa0b7904f553eb2f",
-  "verdict": "PCB artwork CAD-clean; release package not production-ready. Conditional go for first article after metadata/stackup/supply-chain fixes; no-go for volume production before physical qualification.",
+  "package_zip_sha256": "d83b75ef2d902bc2d04c5a852f31eb508c8ed9b2ffba533ed89d16c1f51ab90f",
+  "verdict": "First-article package is internally consistent and ready for a first-article quote. Volume production remains gated by fab stackup/impedance results, consignment approval and physical qualification.",
+  "first_article_quote_ready": true,
+  "first_article_order_ready_after": [
+    "fabricator CAM/stackup/coupon acceptance",
+    "consignment and front-placement approval"
+  ],
+  "volume_production_ready": false,
+  "resolved": [
+    "PROD-01 schematic NOT FOR FABRICATION metadata",
+    "PROD-02 off-repo netlist provenance",
+    "PROD-03 stale stackup document",
+    "PROD-08 superseded rear-J2 instructions marked archival and linked to current front assembly",
+    "PROD-10 IPC record count note"
+  ],
+  "remaining": [
+    "PROD-04 physical qualification pending",
+    "PROD-05 57 consignment/quote placements need approval",
+    "PROD-06 fab stackup and impedance/coupon results not yet confirmed",
+    "PROD-07 0.015 mm nominal battery-lead-to-J2-header clearance needs physical harness validation",
+    "PROD-09 120%/75% width-screen margins require CAM review"
+  ],
   "counts": {
     "board_footprints": 245,
     "front_footprints": 245,
@@ -23,8 +47,12 @@
   "checks": {
     "drc": "0 violations / 0 unconnected / 0 parity",
     "erc": "0 violations",
+    "release_checker": "PASS (231 placements, 0 rear)",
+    "workspace_checker": "Verified 2058 files and all local Markdown links",
     "bom_cpl_sourcing": "231 = 231 = 231; 0 pose mismatches",
     "gerber_drill_ipc": "package/folder exact; front stencil only; IPC 1489 records",
+    "schematic_metadata": "All 12 sheets Rev1 front assembly, 2026-11-29; no NOT FOR FABRICATION",
+    "netlist_source": "hardware/popcalc.kicad_sch",
     "power_feed": "J3-JP3 25.3 mOhm; U4-JP3 35.5 mOhm; 44/62 mV at 1.753 A",
     "dsi": "97-104 ohm at 0.150 mm; pair skew < 0.08 mm",
     "cap_fit": "C14-C17 no intersections; nearest stem 2.02 mm",
@@ -32,64 +60,6 @@
     "j2_access": "59 poses, 0 interferences",
     "fusion": "25 parameters, 49 keys, 3 documented overlaps, 0 PCB-case/battery-case cross-group"
   },
-  "blockers": [
-    {
-      "id": "PROD-01",
-      "severity": "critical",
-      "finding": "Root and child schematics still say 0.2 engineering draft / 2026-10-19 / NOT FOR FABRICATION; production netlist contains the flags. Root note still says 1.6 mm and no tracks/vias."
-    },
-    {
-      "id": "PROD-02",
-      "severity": "high",
-      "finding": "Package netlist source is D:\\popcalc-offload\\pcb-hardening-20261129\\rev1\\popcalc.kicad_sch, not the repository source."
-    },
-    {
-      "id": "PROD-03",
-      "severity": "high",
-      "finding": "hardware/docs/pcb-stackup.md says DESIGN IN PROGRESS / do not release as manufacturing specification, finish unselected, dielectric_constraints no, U4 not placed; board has ENIG, constraints yes, U4 placed."
-    },
-    {
-      "id": "PROD-04",
-      "severity": "high",
-      "finding": "No physical qualification: hardware_qualified false, physical_tests_run false, measured_on_hardware false, physical cable continuity false."
-    },
-    {
-      "id": "PROD-05",
-      "severity": "high",
-      "finding": "57 of 231 placements are consignment/quote-only: SW1-SW52, D50, U1, J2, SW53, U401."
-    },
-    {
-      "id": "PROD-06",
-      "severity": "high",
-      "finding": "Fab stackup and 90/100/50 ohm impedance are not confirmed by a fabricator; no coupon result."
-    },
-    {
-      "id": "PROD-07",
-      "severity": "medium-high",
-      "finding": "Battery harness lead-to-J2 header nominal clearance is 0.015 mm; validate actual harness tolerances."
-    },
-    {
-      "id": "PROD-08",
-      "severity": "medium",
-      "finding": "Linked 25 November release still contains bottom-J2 assembly instructions; new release uses front J2."
-    },
-    {
-      "id": "PROD-09",
-      "severity": "medium",
-      "finding": "120% trace-width stress: 504 clearance, 24 items-not-allowed, 4 copper-edge, 44 diff-pair-gap findings; 75% has 2 dangling tips. Nominal DRC is clean."
-    },
-    {
-      "id": "PROD-10",
-      "severity": "low",
-      "finding": "pcb-hardening README says 1,472 Rev1 IPC records; actual IPC has 1,489."
-    }
-  ],
   "physical_tests_run": false,
-  "production_ready": false,
-  "first_article_order_ready_after": [
-    "fix schematic metadata and regenerate package",
-    "confirm fab stackup/impedance",
-    "approve consignment parts",
-    "resolve stackup/harness documentation"
-  ]
+  "hardware_qualified": false
 }

@@ -1,19 +1,21 @@
-# pop!calc Rev1 audited first-article fabrication
+# pop!calc Rev1 fabrication archive
 25 November 2026
 
-The main board artwork here records the 25 November audit. Use the [front-side Rev1 release](../rev1-20261129-single-sided/RELEASE.md) for the current main board. The Focus adapter and Seltech speaker carrier files are used by that release. The [whole-board audit](AUDIT.md) records the Hall input fix, ground returns, alignment marks, and corrected component choices.
+**Superseded main-board revision.** Use the [29 November Rev1 front-assembly release](../rev1-20261129-single-sided/RELEASE.md) for new orders and the placement preview. The current board has 231 front placements, including J2. The release is in `hardware/fabrication/rev1-20261129-single-sided`. The current release uses this archive's Focus adapter and Seltech speaker carrier files.
+
+The [whole-board audit](AUDIT.md) records the Hall input fix, ground returns, alignment marks, and corrected component choices.
 
 ## Fabrication files
 
 | Board | Gerber upload ZIP | Finished board | Assembly |
 |---|---|---|---|
-| Main | [popcalc-main-gerbers.zip](popcalc-main-gerbers.zip) | 85.00 × 163.70 mm, four-layer FR-4, 1.00 mm, ENIG | 231 SMT references, 230 top and J2 on the bottom |
+| Archived main | [popcalc-main-gerbers.zip](popcalc-main-gerbers.zip) | 85.00 × 163.70 mm, four-layer FR-4, 1.00 mm, ENIG | 231 SMT references, 230 top and J2 on the rear |
 | Focus adapter | [popcalc-focus-adapter-gerbers.zip](popcalc-focus-adapter-gerbers.zip) | 30.20 × 33.80 mm, four-layer FR-4, 0.80 mm, ENIG | Eight SMT references, all top |
 | Speaker carrier | [popcalc-speaker-carrier-gerbers.zip](popcalc-speaker-carrier-gerbers.zip) | 16.30 × 5.25 mm, two-layer FR-4, 0.60 mm, ENIG | Hand-wired spring contact board, no drills or stencil |
 
-Use each ZIP for its own board. The layout plot uses the full routed profile. The Gerber Job extents include the 0.05 mm outline stroke. Request electrical testing against the IPC-D-356 data. The main has 629 plated drill features including four slots, plus four unplated holes. The adapter has 24 plated holes. Select ENIG explicitly for all three quotes.
+The layout plot uses the full routed profile. The Gerber Job extents include the 0.05 mm outline stroke. The archived main has 629 plated drill features including four slots, plus four unplated holes. The adapter has 24 plated holes. The archived specifications required ENIG for all three boards.
 
-Quote the main on JLC04101H-3313 or an equivalent controlled-impedance stack with 1 oz outer and 0.5 oz inner copper. The target is 100 Ω differential for DSI and CSI, 90 Ω differential for USB FS, and 50 Ω for the RF feed. The KiCad nominal of 1.0192 mm includes the individual copper, dielectric and mask thicknesses. Have the fab confirm the offered material and coupon geometry.
+The archived main specified JLC04101H-3313 or an equivalent controlled-impedance stack with 1 oz outer and 0.5 oz inner copper. The target is 100 Ω differential for DSI and CSI, 90 Ω differential for USB FS, and 50 Ω for the RF feed. The KiCad nominal of 1.0192 mm includes the individual copper, dielectric and mask thicknesses. The 29 November release gives the current main-board quote and coupon requirements.
 
 For the adapter, quote a symmetric 0.8 mm four-layer stack with 1 oz outer copper and 0.5 oz inner copper. L2 and L3 are ground. Ask the fab to review the routed DSI geometry below for 100 Ω differential. Use an impedance-controlled 40-way host cable with the same 100 Ω target. [Stackup examples](https://cart.jlcpcb.com/client/template/placeOrder/impedance.html) · [JLCPCB impedance guide](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
 
@@ -29,14 +31,14 @@ Keep the carrier's notch routed and both contact lands flat and exposed. The nom
 
 ## Assembly
 
-- **Main** [BOM](main/assembly/popcalc-bom-jlcpcb.csv) · [Placement](main/assembly/popcalc-cpl-jlcpcb.csv) · [Consignment](main/assembly/popcalc-consignment.csv) · [Top](main/assembly/front.pdf) · [Bottom, viewed from below](main/assembly/back.pdf)
+- **Archived main** [BOM](main/assembly/popcalc-bom-jlcpcb.csv) · [Placement](main/assembly/popcalc-cpl-jlcpcb.csv) · [Consignment](main/assembly/popcalc-consignment.csv) · [Top](main/assembly/front.pdf) · [Bottom, viewed from below](main/assembly/back.pdf)
 - **Adapter** [BOM](adapter/assembly/popcalc-focus-adapter-bom-jlcpcb.csv) · [Placement](adapter/assembly/popcalc-focus-adapter-cpl-jlcpcb.csv) · [Top](adapter/assembly/front.pdf)
 
-The main assembly BOM has 60 lines. There are LCSC part numbers for 174 of 231 placements. The other 57 parts are on six quote or consignment lines, covering SW1–SW52, D50, U1, J2, SW53 and U401. Match those by the specified MPN in the assembler's order and confirm overage. The adapter BOM has seven lines and eight catalog placements. The two boards have separate BOMs and placement files. Schedule bottom J2 assembly first and the module on the final top-side reflow. Waveshare recommends that the module undergo only one reflow cycle. [Waveshare module assembly notes](https://docs.waveshare.net/ESP32-P4-Module/)
+The archived main assembly BOM has 60 lines. There are LCSC part numbers for 174 of 231 placements. The other 57 parts are on six quote or consignment lines, covering SW1–SW52, D50, U1, J2, SW53 and U401. The consignment list records the manufacturer part numbers for this revision. The adapter BOM has seven lines and eight catalog placements. The two boards have separate BOMs and placement files. The archived process fitted J2 on the rear before the front-side module reflow. Waveshare recommends that the module undergo only one reflow cycle. [Waveshare module assembly notes](https://docs.waveshare.net/ESP32-P4-Module/)
 
-J2 is a JST ADH 1.30 mm pitch top-entry header. The mated assembly is 1.90 mm high. The plug inserts perpendicular to the back of the PCB and the wire exit is parallel to it. Use the J2 mating harness details in the battery RFQ. [JST ADH drawing](https://www.jst-mfg.com/product/pdf/eng/eADH.pdf) · [Battery harness requirements](../../docs/battery-selection.md)
+J2 is a JST ADH 1.30 mm pitch top-entry header. The mated assembly is 1.90 mm high. On this archived revision the plug mated from the rear and its wires exited parallel to the PCB. The 29 November release gives the current front J2 orientation and harness fit. [JST ADH drawing](https://www.jst-mfg.com/product/pdf/eng/eADH.pdf) · [Battery harness requirements](../../docs/battery-selection.md)
 
-The main BOM sets R94 to 11.3 Ω ±1% for about 18.1 mA. Use exact SW53 JS102011SABN and U401 W25Q512JVEIM. C58 is Murata GRM188Z71A475KE15D (C913474). D52, D53 and R96 were removed after the camera sensors moved to separate GPIO51 and GPIO52 inputs. The Focus adapter cable uses J61 pin n to adapter J1 pin n. The panel slots into adapter J2. Before paying for assembly, confirm stock and pin 1 in the placement preview, with particular attention to the main bottom J2, U14, J61, J64, and the two adapter sockets. The CSV rotations are the native KiCad rotations. Successful catalog mapping confirms the part identity. Availability and feeder rotations are confirmed in the assembler's order workflow. [JLCPCB KiCad assembly file guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad)
+The main BOM sets R94 to 11.3 Ω ±1% for about 18.1 mA. Use exact SW53 JS102011SABN and U401 W25Q512JVEIM. C58 is Murata GRM188Z71A475KE15D (C913474). D52, D53 and R96 were removed after the camera sensors moved to separate GPIO51 and GPIO52 inputs. The Focus adapter cable uses J61 pin n to adapter J1 pin n. The panel slots into adapter J2. For new builds, follow the 29 November release's placement and pin-1 checks, including both adapter sockets. The CSV rotations are the native KiCad rotations. Successful catalog mapping confirms the part identity. Availability and feeder rotations are confirmed in the assembler's order workflow. [JLCPCB KiCad assembly file guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad)
 
 ## Verification and first article
 

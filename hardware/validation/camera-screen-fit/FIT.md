@@ -56,7 +56,7 @@ J2 uses a bottom-side JST ADH envelope with 1.90 mm mated height. The plug mates
 - The revised J63 leads measure about 39.8 and 41.1 mm on their modeled centerlines. Add allowance for the actual termination and strain relief. The J64 speaker leads are 15.6 and 12.5 mm before allowance. The highest modeled speaker gasket sits 0.23 mm below the maximum-thickness screen. [Speaker fit and tests](../../docs/speaker-prototype.md)
 - The RF exit, speaker duct and USB-C service plug remain selectable. The enclosure must provide restraint, bend allowance, key guidance and plug access. No enclosure was used for the clearance tests.
 
-The CAD and electrical checks support a prototype build. Material and cable sourcing, key guidance and a physical fit and cycle check are still required. The audited board remains the current production source. The native prototype STEP uses the KiCad socket proxies. The fit viewer uses the supplier dimensions for the J60 housing. [Audited fabrication package](../../fabrication/rev1-20261125-pcb-audit/RELEASE.md)
+The CAD and electrical checks support a prototype build. Material and cable sourcing, key guidance and a physical fit and cycle check are still required. The fit evidence reflects the earlier audited board. The native prototype STEP uses the KiCad socket proxies. The fit viewer uses the supplier dimensions for the J60 housing. [Current Rev1 fabrication package](../../fabrication/rev1-20261129-single-sided/RELEASE.md)
 
 ## Enclosure V4 and thickness study
 

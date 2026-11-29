@@ -1,6 +1,6 @@
 # Seltech speaker contact carrier
 
-The 0.60 mm two-layer carrier gives the Seltech CR1506L025YN8WPGDA springs two flat ENIG lands. The outline is 16.30 × 5.25 mm. The notch faces the top edge of the calculator and clears the modeled JST plug by 1.00 mm in plan along Y. Use the [KiCad project](popcalc-speaker-carrier.kicad_pro) or the [fabrication release](../fabrication/rev1-20261125-pcb-audit/RELEASE.md).
+The 0.60 mm two-layer carrier gives the Seltech CR1506L025YN8WPGDA springs two flat ENIG lands. The outline is 16.30 × 5.25 mm. The notch faces the top edge of the calculator and clears the modeled JST plug by 1.00 mm in plan along Y. Use the [KiCad project](popcalc-speaker-carrier.kicad_pro) or the [carrier Gerber ZIP](../fabrication/rev1-20261125-pcb-audit/popcalc-speaker-carrier-gerbers.zip).
 
 | Connection | Carrier feature | KiCad X, Y |
 |---|---|---|
