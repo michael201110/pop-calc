@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-26",
+  "function": "momentary sleep/wake request",
+  "separate_internal_service_OFF_retained": true,
+  "approved_GPIO": 36,
+  "module_pad": 63,
+  "replaces_proposed_GPIO": 48,
+  "approval_evidence": "Owner answered 'Go with the better option' to the explicit GPIO36-versus-GPIO48 approval question, then repeated that answer in the question reply.",
+  "approval_scope": "GPIO mapping and previously confirmed sleep/wake function only",
+  "production_pin_status": "Still NC; do not claim the button is integrated before the switch interface is resolved",
+  "production_schematic_integrated": false,
+  "switch_ground_land_mapping_confirmed": false,
+  "switch_footprint_approved": false,
+  "mechanical_fit_qualified": false,
+  "PCB_change_authorized": false,
+  "constraints": [
+    "Release button before and through joint-download reset strapping with GPIO35 LOW",
+    "Verify ROM UART printing policy for actual EFUSE_UART_PRINT_CONTROL settings; no eFuse changes authorized",
+    "GPIO36 wake is a Light-sleep implementation candidate; no Deep-sleep or hard-off wake claim",
+    "Preserve PCB placement, routing, layers, outline and Fusion geometry",
+    "Keep battery charging hardware-disabled"
+  ]
+}

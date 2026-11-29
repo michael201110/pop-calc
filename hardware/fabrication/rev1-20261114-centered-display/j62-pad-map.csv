@@ -1,0 +1,7 @@
+connector,board_pad,board_net,panel_pin,panel_signal,pad_x_mm,pad_y_mm
+J62,1,+3V3,1,VDD,106.75,68.45
+J62,2,GND,2,VSS,107.75,68.45
+J62,3,/CTRL_SCL,3,SCL,108.75,68.45
+J62,4,/CTRL_SDA,4,SDA,109.75,68.45
+J62,5,Open,5,/INT,110.75,68.45
+J62,6,/LCD_RESET_N,6,/RESET,111.75,68.45

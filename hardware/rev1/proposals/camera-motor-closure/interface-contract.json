@@ -1,0 +1,53 @@
+{
+  "status": "UNAPPROVED ISOLATED CIRCUIT; NOT PRODUCTION READY",
+  "selected_camera": "Seeed 114992267 IMX219-77 raw replacement head",
+  "selected_camera_numbered_connector_pinout": null,
+  "Pi_reference_head_pinout_is_selected_head_pinout": false,
+  "selected_motor": null,
+  "modeled_motor_envelopes": [
+    "generic 6x12x6 mm",
+    "DM06202R013028 6x15.15x6 mm reservation"
+  ],
+  "motor_driver_candidate": "STSPIN220, not adopted",
+  "aliases_applied": {
+    "DRIVER_DIR_3V3_BOUNDARY": "DRIVER_DIR",
+    "DRIVER_STEP_3V3_BOUNDARY": "DRIVER_STEP",
+    "STBY_3V3_PERMIT_BOUNDARY": "MOTOR_PERMIT_H",
+    "EN_FAULT_OD_INTERLOCK_BOUNDARY": "FAULT_RAW_OD_N",
+    "DRIVER_LOGIC_3V3_REVIEW": "LOGIC_3V3_REVIEW",
+    "PERMIT_LOGIC_3V3_REVIEW": "LOGIC_3V3_REVIEW",
+    "DRIVER_STBY_REQUEST": "ARM_3V3",
+    "DRIVER_DIR_3V3": "DRIVER_DIR",
+    "DRIVER_FAULT_FAST_N": "FAULT_FAST_N"
+  },
+  "removed_duplicate_or_unrelated_parts": {
+    "R607": "Use logic-stage R910, one 18k EN/FAULT pull-up.",
+    "C602": "Use logic-stage C905, one 10nF raw EN/FAULT capacitor.",
+    "R608": "Use timer R1006, one final-permit pull-down.",
+    "R609": "Use logic-stage R905, one driver STEP pull-down.",
+    "R610": "Use logic-stage R906, one driver DIR pull-down.",
+    "R1004": "Use logic-stage R907, one ARM/request pull-down.",
+    "R1205": "Use logic-stage R906 on the same direction net.",
+    "R1208": "Use timer R1005, one SAFETY_OK_FAST pull-down.",
+    "R911": "Side power button is a separate subsystem; excluded from motor review.",
+    "SW901": "Side power button is a separate subsystem; excluded from motor review."
+  },
+  "mapped_physical_pin_memberships": 208,
+  "physical_candidate_parts": 68,
+  "source_sha256": {
+    "hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch": "fac9d02298a05be7c5f29abfc71ab9b45586320aff226c44aaa4fdb93f1ae118",
+    "hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch": "fdefb680520a344342f3d73ecdfb34f4c00cfbb0691cd892ee35ee2c2574be71",
+    "hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch": "d6403a70ec882aae03c7b6cc546dbc6beb314eead1e3abcac794525f7648cb50",
+    "hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch": "a6ca002b35f4c271a1b175d5c53e49a4fc5bf12dfd47e68d8b34040750500891"
+  },
+  "boundaries_not_implemented": [
+    "numbered host GPIOs and IO-domain budget",
+    "actual motor/coils/current/rail",
+    "independent power-good and obstruction/force permit",
+    "qualified NC endpoint sensors/harness",
+    "sleep/reset/partial-power and timer-idle handshake",
+    "selected raw-camera pinout, rails, clock and moving flex"
+  ],
+  "physical_tested": false,
+  "production_adopted": false
+}

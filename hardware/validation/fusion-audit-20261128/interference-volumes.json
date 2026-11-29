@@ -1,0 +1,1850 @@
+[
+  {
+    "a": "07 Main PCB",
+    "b": "01 Enclosure",
+    "count": 22,
+    "total_volume_mm3": 471.453028,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 439.651052,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 03",
+        "volume_mm3": 23.603137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "JP3 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 1.141801,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 02",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 281",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 0.242133,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 02",
+        "two": "Body1",
+        "two_component": "U1 package solid 02",
+        "volume_mm3": 0.010448,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.004017,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.004017,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.004017,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.003957,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.003957,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 42",
+        "two": "Body1",
+        "two_component": "U1 package solid 48",
+        "volume_mm3": 0.003957,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 04",
+        "two": "Body1",
+        "two_component": "U1 package solid 02",
+        "volume_mm3": 0.001341,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 02",
+        "two": "Body1",
+        "two_component": "U1 package solid 03",
+        "volume_mm3": 0.001339,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 04",
+        "two": "Body1",
+        "two_component": "U1 package solid 03",
+        "volume_mm3": 0.000672,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 05",
+        "two": "Body1",
+        "two_component": "U1 package solid 05",
+        "volume_mm3": 0.00036,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "07 Main PCB",
+    "b": "06 Battery bay",
+    "count": 109,
+    "total_volume_mm3": 473.214261,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 439.651052,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 03",
+        "volume_mm3": 23.603137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J4 package solid 01",
+        "two": "Body1",
+        "two_component": "Protected pouch pack envelope - 63.5 x 81 x 2.8 mm",
+        "volume_mm3": 4.724715,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "JP3 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 1.141801,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 02",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Q3 package solid 01",
+        "two": "Body26",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.795187,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Q3 package solid 01",
+        "two": "Body26",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.791356,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 281",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 0.242133,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.095182,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.076326,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.073268,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.056983,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.050327,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.042084,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.032708,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.032708,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.031141,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.031141,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.030869,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.030869,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "07 Main PCB",
+    "b": "03 Focus LCD",
+    "count": 36,
+    "total_volume_mm3": 506.360853,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 439.651052,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 03",
+        "volume_mm3": 23.603137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 02",
+        "two": "Body32",
+        "two_component": "Low passive display flex to J61",
+        "volume_mm3": 18.39394,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body3",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 12.323137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Low passive display flex to J61",
+        "two": "Body1",
+        "two_component": "Local socket stiffener",
+        "volume_mm3": 2.582634,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body32",
+        "two_component": "Low passive display flex to J61",
+        "volume_mm3": 1.69125,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "JP3 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 1.141801,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 02",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body129",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body130",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body131",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body132",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body133",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body134",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body135",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body136",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body137",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body138",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body139",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "07 Main PCB",
+    "b": "05 Speaker",
+    "count": 185,
+    "total_volume_mm3": 466.416063,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 439.651052,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 03",
+        "volume_mm3": 23.603137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "JP3 package solid 01",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 1.141801,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "J61 package solid 01",
+        "two": "Body1",
+        "two_component": "J61 package solid 02",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 281",
+        "two": "Body1",
+        "two_component": "PCB laminate 1-001",
+        "volume_mm3": 0.242133,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body22",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.202383,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "New J64 wire 1",
+        "two": "Body8",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.136528,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body21",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.044909,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body20",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.037085,
+        "has_body": true
+      },
+      {
+        "one": "Body2",
+        "one_component": "New J64 wire 1",
+        "two": "Body8",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.024586,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body19",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.015868,
+        "has_body": true
+      },
+      {
+        "one": "Body21",
+        "one_component": "New J64 wire 1",
+        "two": "Body19",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.010595,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "U1 package solid 02",
+        "two": "Body1",
+        "two_component": "U1 package solid 02",
+        "volume_mm3": 0.010448,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body23",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.007447,
+        "has_body": true
+      },
+      {
+        "one": "Body21",
+        "one_component": "New J64 wire 1",
+        "two": "Body18",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.00737,
+        "has_body": true
+      },
+      {
+        "one": "Body4",
+        "one_component": "New J64 wire 1",
+        "two": "Body5",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006711,
+        "has_body": true
+      },
+      {
+        "one": "Body4",
+        "one_component": "New J64 wire 2",
+        "two": "Body5",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.006192,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "New J64 wire 1",
+        "two": "Body4",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006143,
+        "has_body": true
+      },
+      {
+        "one": "Body5",
+        "one_component": "New J64 wire 1",
+        "two": "Body6",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006143,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "New J64 wire 2",
+        "two": "Body4",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.006032,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "03 Focus LCD",
+    "b": "01 Enclosure",
+    "count": 21,
+    "total_volume_mm3": 26.575849,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body3",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 12.323137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Low passive display flex to J61",
+        "two": "Body1",
+        "two_component": "Local socket stiffener",
+        "volume_mm3": 2.582634,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body129",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body130",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body131",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body132",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body133",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body134",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body135",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body136",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body137",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body138",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body139",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body140",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.210001,
+        "has_body": true
+      },
+      {
+        "one": "Body128",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.063189,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "03 Focus LCD",
+    "b": "02 Keypad",
+    "count": 114,
+    "total_volume_mm3": 35.970037,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body3",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 12.323137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Low passive display flex to J61",
+        "two": "Body1",
+        "two_component": "Local socket stiffener",
+        "volume_mm3": 2.582634,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.9,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW31 Applied legend",
+        "volume_mm3": 0.595775,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW45 Applied legend",
+        "volume_mm3": 0.566007,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW32 Applied legend",
+        "volume_mm3": 0.562923,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW37 Applied legend",
+        "volume_mm3": 0.559458,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW35 Applied legend",
+        "volume_mm3": 0.508644,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW36 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW36 Applied legend",
+        "volume_mm3": 0.468862,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW41 Applied legend",
+        "volume_mm3": 0.463579,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW42 Applied legend",
+        "volume_mm3": 0.451119,
+        "has_body": true
+      },
+      {
+        "one": "Body129",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body130",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body131",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body132",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body133",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body134",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body135",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body136",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      },
+      {
+        "one": "Body137",
+        "one_component": "Original Focus tail - low fold envelope",
+        "two": "Body2",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 0.420002,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "02 Keypad",
+    "b": "01 Enclosure",
+    "count": 104,
+    "total_volume_mm3": 21.274417,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW31 Applied legend",
+        "volume_mm3": 0.595775,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW45 Applied legend",
+        "volume_mm3": 0.566007,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW32 Applied legend",
+        "volume_mm3": 0.562923,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW37 Applied legend",
+        "volume_mm3": 0.559458,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW35 Applied legend",
+        "volume_mm3": 0.508644,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW36 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW36 Applied legend",
+        "volume_mm3": 0.468862,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW41 Applied legend",
+        "volume_mm3": 0.463579,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW42 Applied legend",
+        "volume_mm3": 0.451119,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW30 Applied legend",
+        "volume_mm3": 0.371608,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW40 Applied legend",
+        "volume_mm3": 0.309116,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW01 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW07 Applied legend",
+        "volume_mm3": 0.277904,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW34 Applied legend",
+        "volume_mm3": 0.277873,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW33 Applied legend",
+        "volume_mm3": 0.27678,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW38 Applied legend",
+        "volume_mm3": 0.272301,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW01 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW15 Applied legend",
+        "volume_mm3": 0.248096,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "SW30 Domed keycap",
+        "two": "Body1",
+        "two_component": "SW48 Applied legend",
+        "volume_mm3": 0.230597,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "04 Pop-up camera",
+    "b": "01 Enclosure",
+    "count": 166,
+    "total_volume_mm3": 117.364177,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "Right guide rod",
+        "two": "Body1",
+        "two_component": "Camera chassis",
+        "volume_mm3": 27.174776,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Left guide rod",
+        "two": "Body1",
+        "two_component": "Camera chassis",
+        "volume_mm3": 23.698831,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "Waveshare OV5647 Camera B and stock tail",
+        "two": "Body1",
+        "two_component": "Camera head socket envelope",
+        "volume_mm3": 13.699,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Waveshare OV5647 Camera B and stock tail",
+        "two": "Body1",
+        "two_component": "Camera head socket envelope",
+        "volume_mm3": 8.96,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera cap with integrated magnet tab",
+        "two": "Body1",
+        "two_component": "Camera socket spine - flexible section",
+        "volume_mm3": 4.952393,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body83",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body84",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body85",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body86",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body87",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body88",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body82",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.763388,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Motor",
+        "two": "Body50",
+        "two_component": "Motor lead 1 - routing envelope",
+        "volume_mm3": 2.451521,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Motor",
+        "two": "Body50",
+        "two_component": "Motor lead 2 - routing envelope",
+        "volume_mm3": 2.421034,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Heat-set insert - 94459A120",
+        "two": "Body1",
+        "two_component": "Camera cap with integrated magnet tab",
+        "volume_mm3": 2.269293,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body80",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 1.334765,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "04 Pop-up camera",
+    "b": "03 Focus LCD",
+    "count": 178,
+    "total_volume_mm3": 132.186812,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "Right guide rod",
+        "two": "Body1",
+        "two_component": "Camera chassis",
+        "volume_mm3": 27.174776,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Left guide rod",
+        "two": "Body1",
+        "two_component": "Camera chassis",
+        "volume_mm3": 23.698831,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "Waveshare OV5647 Camera B and stock tail",
+        "two": "Body1",
+        "two_component": "Camera head socket envelope",
+        "volume_mm3": 13.699,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Hirose panel socket on passive flex",
+        "two": "Body3",
+        "two_component": "Hirose panel socket on passive flex",
+        "volume_mm3": 12.323137,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Waveshare OV5647 Camera B and stock tail",
+        "two": "Body1",
+        "two_component": "Camera head socket envelope",
+        "volume_mm3": 8.96,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera cap with integrated magnet tab",
+        "two": "Body1",
+        "two_component": "Camera socket spine - flexible section",
+        "volume_mm3": 4.952393,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body83",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body84",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body85",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body86",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body87",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body88",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.777143,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body82",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 2.763388,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Low passive display flex to J61",
+        "two": "Body1",
+        "two_component": "Local socket stiffener",
+        "volume_mm3": 2.582634,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Motor",
+        "two": "Body50",
+        "two_component": "Motor lead 1 - routing envelope",
+        "volume_mm3": 2.451521,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Motor",
+        "two": "Body50",
+        "two_component": "Motor lead 2 - routing envelope",
+        "volume_mm3": 2.421034,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Heat-set insert - 94459A120",
+        "two": "Body1",
+        "two_component": "Camera cap with integrated magnet tab",
+        "volume_mm3": 2.269293,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body80",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 1.334765,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Camera chassis",
+        "two": "Body81",
+        "two_component": "CSI rolling extension - retracted envelope",
+        "volume_mm3": 1.126096,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "Heat-set insert - 94459A120",
+        "two": "Body1",
+        "two_component": "Drive screw - 92005A036",
+        "volume_mm3": 1.118882,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "06 Battery bay",
+    "b": "01 Enclosure",
+    "count": 91,
+    "total_volume_mm3": 7.200153,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.095182,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.076326,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.073268,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.056983,
+        "has_body": true
+      },
+      {
+        "one": "Body29",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body30",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.050327,
+        "has_body": true
+      },
+      {
+        "one": "Body28",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body29",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.042084,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.032708,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.032708,
+        "has_body": true
+      },
+      {
+        "one": "Body26",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body27",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.031141,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 2 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 2 - fit envelope",
+        "volume_mm3": 0.031141,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.030869,
+        "has_body": true
+      },
+      {
+        "one": "Body27",
+        "one_component": "Battery lead 3 - fit envelope",
+        "two": "Body28",
+        "two_component": "Battery lead 3 - fit envelope",
+        "volume_mm3": 0.030869,
+        "has_body": true
+      },
+      {
+        "one": "Body2",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body3",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.010281,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body4",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.010281,
+        "has_body": true
+      },
+      {
+        "one": "Body4",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body5",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.010281,
+        "has_body": true
+      },
+      {
+        "one": "Body5",
+        "one_component": "Battery lead 1 - fit envelope",
+        "two": "Body6",
+        "two_component": "Battery lead 1 - fit envelope",
+        "volume_mm3": 0.010281,
+        "has_body": true
+      }
+    ]
+  },
+  {
+    "a": "05 Speaker",
+    "b": "01 Enclosure",
+    "count": 171,
+    "total_volume_mm3": 6.715731,
+    "largest": [
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 1 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 2 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 3 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "M1.6 x 4 end screw 4 - nominal",
+        "two": "V7 wraparound sleeve",
+        "two_component": "V7 wraparound sleeve",
+        "volume_mm3": 1.469087,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body22",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.202383,
+        "has_body": true
+      },
+      {
+        "one": "Body1",
+        "one_component": "New J64 wire 1",
+        "two": "Body8",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.136528,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body21",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.044909,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body20",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.037085,
+        "has_body": true
+      },
+      {
+        "one": "Body2",
+        "one_component": "New J64 wire 1",
+        "two": "Body8",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.024586,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body19",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.015868,
+        "has_body": true
+      },
+      {
+        "one": "Body21",
+        "one_component": "New J64 wire 1",
+        "two": "Body19",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.010595,
+        "has_body": true
+      },
+      {
+        "one": "Body22",
+        "one_component": "New J64 wire 1",
+        "two": "Body23",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.007447,
+        "has_body": true
+      },
+      {
+        "one": "Body21",
+        "one_component": "New J64 wire 1",
+        "two": "Body18",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.00737,
+        "has_body": true
+      },
+      {
+        "one": "Body4",
+        "one_component": "New J64 wire 1",
+        "two": "Body5",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006711,
+        "has_body": true
+      },
+      {
+        "one": "Body4",
+        "one_component": "New J64 wire 2",
+        "two": "Body5",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.006192,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "New J64 wire 1",
+        "two": "Body4",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006143,
+        "has_body": true
+      },
+      {
+        "one": "Body5",
+        "one_component": "New J64 wire 1",
+        "two": "Body6",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.006143,
+        "has_body": true
+      },
+      {
+        "one": "Body3",
+        "one_component": "New J64 wire 2",
+        "two": "Body4",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.006032,
+        "has_body": true
+      },
+      {
+        "one": "Body5",
+        "one_component": "New J64 wire 2",
+        "two": "Body6",
+        "two_component": "New J64 wire 2",
+        "volume_mm3": 0.006032,
+        "has_body": true
+      },
+      {
+        "one": "Body24",
+        "one_component": "New J64 wire 1",
+        "two": "Body25",
+        "two_component": "New J64 wire 1",
+        "volume_mm3": 0.005984,
+        "has_body": true
+      }
+    ]
+  }
+]

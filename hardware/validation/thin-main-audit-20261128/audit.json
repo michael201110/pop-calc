@@ -1,0 +1,104 @@
+{
+  "board_path": "hardware/validation/thin-redesign/pcb/popcalc.kicad_pcb",
+  "board_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
+  "package_path": "hardware/fabrication/thin-main-first-article",
+  "package_zip_sha256": "b0383ef4241a72a995f9cb32e84c57252a31fa284a86330965072c41d9b8148e",
+  "kicad_version": "10.0.5",
+  "drc": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "ignored_classes": [
+      "missing_courtyard",
+      "tuning_profile_track_geometries",
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch"
+    ]
+  },
+  "erc": {
+    "violations": 0
+  },
+  "board": {
+    "size_mm": [85.05, 163.75],
+    "outline_closed": true,
+    "outline_holes": 3,
+    "copper_layers": 4,
+    "thickness_mm": 1.0192,
+    "footprints": 251,
+    "smd": 237,
+    "tht": 0,
+    "front_footprints": 244,
+    "back_footprints": 7,
+    "front_smd": 230,
+    "back_smd": 7,
+    "keys_sw1_49": 49,
+    "pads": 872,
+    "nets": 207,
+    "tracks": 5878,
+    "vias": 646,
+    "zones": 4,
+    "unfilled_zones": 0,
+    "fiducials": [
+      {"x": 60.0, "y": 30.0, "cu_radius": 0.5, "mask_radius": 1.0},
+      {"x": 60.0, "y": 183.0, "cu_radius": 0.5, "mask_radius": 1.0},
+      {"x": 138.0, "y": 184.0, "cu_radius": 0.5, "mask_radius": 1.0}
+    ],
+    "camera_holes": [
+      {"x": 99.8, "y": 41.25, "radius": 1.1},
+      {"x": 137.8, "y": 30.6, "radius": 1.1},
+      {"x": 137.8, "y": 40.25, "radius": 1.1}
+    ]
+  },
+  "assembly": {
+    "cpl_rows": 236,
+    "cpl_top": 229,
+    "cpl_bottom": 7,
+    "bom_lines": 63,
+    "bom_refs": 236,
+    "cpl_bom_set_match": true,
+    "cpl_board_max_xy_error_mm": 0.0,
+    "cpl_board_max_rotation_error_deg": 0.0,
+    "catalogue_refs": 179,
+    "quote_or_consignment_refs": 57,
+    "consignment_lines": 6,
+    "bottom_refs": ["U16", "R100", "U15", "J2", "C100", "C101", "C102"],
+    "manual_land": ["J60"]
+  },
+  "models": {
+    "cpl_placements": 236,
+    "cpl_placements_modeled": 236,
+    "unmodeled_features": ["JP1", "TP1", "TP2", "TP3", "TP4", "TP5", "TP6", "TP7", "TP8", "TP9", "TP10", "TP11", "TP12", "TP13", "J60"],
+    "proxies": {
+      "J61": "Hirose FH12-40S-0.5SH proxy; actual Omron XF2M-4015-1A",
+      "J2": "JST GH SM03B-GHS-TB proxy; actual JST ADH BM03B-ADHSS-GAN-ETB(HF)"
+    }
+  },
+  "package": {
+    "files": 30,
+    "gerbers": 12,
+    "drill_files": 2,
+    "ipc356_present": true,
+    "front_pdf_present": true,
+    "back_pdf_present": true,
+    "zip_entries": 30,
+    "zip_sha256_matches": true,
+    "per_file_sha256_manifest": false
+  },
+  "check_first_article": {
+    "placements": 236,
+    "quote_or_consignment": 57,
+    "print_meshes": 19,
+    "orca_projects": 12,
+    "firmware_images": 6,
+    "physical_tests_run": false
+  },
+  "conditions": [
+    "hardware_qualified is false; physical first-article testing is pending",
+    "seven bottom-side placements require a two-sided assembly quote and orientation check",
+    "J61 and J2 are 3D proxies; exact connector drawings/samples needed",
+    "J60 is a hand-soldered camera land; process and strain relief unqualified",
+    "stale thin-redesign checks dated 26 November; package checks are current",
+    "supplier stackup, impedance coupon and assembly availability unconfirmed",
+    "battery pack and J2 harness not qualified"
+  ]
+}

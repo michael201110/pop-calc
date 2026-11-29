@@ -1,0 +1,185 @@
+{
+  "pins": {
+    "1": {
+      "net": "/PIN_01",
+      "length_mm": 45.96
+    },
+    "2": {
+      "net": "/PIN_02",
+      "length_mm": 45.96
+    },
+    "3": {
+      "net": "/PIN_03",
+      "length_mm": 45.96
+    },
+    "4": {
+      "net": "/PIN_04",
+      "length_mm": 45.96
+    },
+    "5": {
+      "net": "/PIN_05",
+      "length_mm": 45.96
+    },
+    "6": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "7": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "8": {
+      "net": "/PIN_08",
+      "length_mm": 45.96
+    },
+    "9": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "10": {
+      "net": "/PIN_10",
+      "length_mm": 45.96
+    },
+    "11": {
+      "net": "/PIN_11",
+      "length_mm": 45.96
+    },
+    "12": {
+      "net": "/PIN_12",
+      "length_mm": 45.96
+    },
+    "13": {
+      "net": "/PIN_13",
+      "length_mm": 45.96
+    },
+    "14": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "15": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "16": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "17": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "18": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "19": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "20": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "21": {
+      "net": "/DSI_CLK-",
+      "length_mm": 45.979804
+    },
+    "22": {
+      "net": "/DSI_CLK+",
+      "length_mm": 45.979804
+    },
+    "23": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "24": {
+      "net": "/DSI_DATA1-",
+      "length_mm": 45.979804
+    },
+    "25": {
+      "net": "/DSI_DATA1+",
+      "length_mm": 45.979804
+    },
+    "26": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "27": {
+      "net": "/DSI_DATA0-",
+      "length_mm": 45.979804
+    },
+    "28": {
+      "net": "/DSI_DATA0+",
+      "length_mm": 45.979804
+    },
+    "29": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "30": {
+      "net": "/PIN_30",
+      "length_mm": 45.96
+    },
+    "31": {
+      "net": "/PIN_31",
+      "length_mm": 45.96
+    },
+    "32": {
+      "net": "/PIN_32",
+      "length_mm": 45.96
+    },
+    "33": {
+      "net": "/PIN_33",
+      "length_mm": 45.96
+    },
+    "34": {
+      "net": "/PIN_34",
+      "length_mm": 45.96
+    },
+    "35": {
+      "net": "/PIN_35",
+      "length_mm": 45.96
+    },
+    "36": {
+      "net": "/PIN_36",
+      "length_mm": 45.96
+    },
+    "37": {
+      "net": "GND",
+      "length_mm": 45.96
+    },
+    "38": {
+      "net": "/PIN_38",
+      "length_mm": 45.96
+    },
+    "39": {
+      "net": "/PIN_39",
+      "length_mm": 45.96
+    },
+    "40": {
+      "net": "/PIN_40",
+      "length_mm": 45.96
+    }
+  },
+  "pairs": {
+    "DSI_CLK": [
+      21,
+      22
+    ],
+    "DSI_DATA1": [
+      24,
+      25
+    ],
+    "DSI_DATA0": [
+      27,
+      28
+    ]
+  },
+  "pair_gap_mm": 0.18,
+  "pair_trace_width_mm": 0.12,
+  "pair_skew_mm": {
+    "DSI_CLK": 0.0,
+    "DSI_DATA1": 0.0,
+    "DSI_DATA0": 0.0
+  }
+}

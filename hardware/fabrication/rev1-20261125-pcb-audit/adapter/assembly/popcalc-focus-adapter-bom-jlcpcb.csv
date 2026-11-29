@@ -1,0 +1,8 @@
+Comment,Designator,Footprint,Quantity,LCSC Part #,Manufacturer Part Number
+2.2uF 10V X7R 0603,"C1,C2",Capacitor_SMD:C_0603_1608Metric,2,C100082,CL10B225KP8NNNC
+100nF 50V X7R 0603,C3,Capacitor_SMD:C_0603_1608Metric,1,C14663,CC0603KRX7R9BB104
+Focus adapter host FFC 40P dual-contact,J1,FocusHost:Omron_XF2M-4015-1A_1x40-1MP_P0.5mm_Horizontal,1,C225713,XF2M-4015-1A
+Focus panel FPC 20P bottom contact,J2,Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,1,C596730,FH12-20S-0.5SH(55)
+10k 1% 0603,R1,Resistor_SMD:R_0603_1608Metric,1,C98220,RC0603FR-0710KL
+1.8V LDO SOT-23,U1,Package_TO_SOT_SMD:SOT-23,1,C150796,MCP1700T-1802E/TT
+Open-drain reset buffer SOT-23-5,U2,Package_TO_SOT_SMD:SOT-23-5,1,C7829,SN74LVC1G07DBVR

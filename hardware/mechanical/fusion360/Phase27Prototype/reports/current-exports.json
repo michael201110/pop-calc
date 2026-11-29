@@ -1,0 +1,684 @@
+{
+  "document": "pop!calc v12",
+  "version": 12,
+  "lineage": "urn:adsk.wipprod:dm.lineage:48iS-ZugTUeCWM-bcLYm7w",
+  "parameters": 217,
+  "timeline": 1706,
+  "native": "hardware\\mechanical\\fusion360\\Phase27Prototype\\native\\popcalc_phase27_review.f3d",
+  "canonical_native": "hardware\\mechanical\\fusion360\\Phase26Prototype\\native\\popcalc_phase26_prototype.f3d",
+  "parts": [
+    {
+      "part": "Front_Shell",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\front-shell-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\front-shell-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        0.0,
+        0.0,
+        0.6,
+        95.0,
+        180.0,
+        9.000000000000002
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY; material/process, vertical fit and switch overtravel unqualified",
+      "volume_mm3": 12374.740765092572,
+      "step_sha256": "8e9468d2f91ef2118a1ab73a51d21ae2da50d88abdf348b4b8c54a3a007e5ce5",
+      "stl_sha256": "86c807a13dbe76ad7db399b5da94c2da88035090111a2cb332448f4b988b830f",
+      "export_source_version": 12,
+      "verification": "Actual v12 STEP reopen and bidirectional native Boolean equivalence; mesh topology/bounds pass",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "8e9468d2f91ef2118a1ab73a51d21ae2da50d88abdf348b4b8c54a3a007e5ce5",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "Rear_Shell",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\rear-shell-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\rear-shell-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        0.0,
+        0.0,
+        3.2200000000000006,
+        95.0,
+        180.0,
+        14.000000000000002
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY; material, dimensions, switch stack and process qualification pending",
+      "volume_mm3": 17767.26939206199,
+      "step_sha256": "2a4c3a0917f402638182b7a583df75ee8372a6eae33440b6a8ba6ab3d3be069f",
+      "stl_sha256": "d1743471d66fc5a15b7ecebb243a271e9522905f9cd45a0b030db7e10b60a3da",
+      "export_source_version": 11,
+      "verification": "Fresh v11 native Boolean equivalence and STEP reopen; mesh validated",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "2a4c3a0917f402638182b7a583df75ee8372a6eae33440b6a8ba6ab3d3be069f",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26_KEYED_GUIDE_AND_HARDSTOP_FASTENING_PENDING",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\keyed-guide-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\keyed-guide-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        6.000000000000001,
+        63.50000000000001,
+        2.3000000000000003,
+        89.0,
+        177.70000000000005,
+        3.1000000000000005
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "ede375d3760b64acf1c5e70043d192ef59abf4e7b300affc38ab3fe8da3e1d57",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "quantity": 29,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\science-keycap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\science-keycap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        -5.0,
+        -5.0,
+        0.029999999999999992,
+        5.0,
+        5.0,
+        4.25
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "24bd81ca4275c9882a9b341cc6d3b1f028a2f5447326bdfa142bf550e6a6ea0c",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "quantity": 20,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\numeric-keycap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\numeric-keycap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        -6.000000000000001,
+        -6.000000000000001,
+        0.029999999999999992,
+        6.000000000000001,
+        6.000000000000001,
+        4.25
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "7761c98eb0bd3ea9a58e89b74abf852b8277bd1474ecde10a0d607b4835e7684",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "Removable_Bezel_PROVISIONAL",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\display-bezel-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\display-bezel-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        3.4999999999999964,
+        9.3,
+        0.6,
+        91.5,
+        62.300000000000004,
+        1.1
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "787b71b1265db6150e0352caf99c51ad7f517bdff08c4dc29b8e86bb63bb0b7f",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "Battery_SIDE_RETENTION_NO_POUCH_COMPRESSION",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\battery-side-retention-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\battery-side-retention-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        15.8,
+        79.0,
+        7.200000000000001,
+        68.20000000000002,
+        171.20000000000002,
+        13.200000000000001
+      ],
+      "bodies": 3,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "d00c0a40c79d9dfe8f9d8a76535ac339c799f07b4967248f909475bb81cf37aa",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "01_support_frame_PROVISIONAL",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-support-frame-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-support-frame-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        51.99999999999999,
+        0.6000000000000001,
+        6.800000000000001,
+        93.0,
+        50.00000000000001,
+        12.5
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "03e2d7c54fd30ed6ed33a7ea116514084644fffd75c596b4584ec0546d9063c5",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "03_moving_carriage",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-carriage-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-carriage-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        56.49999999999999,
+        1.0,
+        7.199999999999999,
+        88.0,
+        26.000000000000007,
+        11.700000000000001
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "a9b2896e94300e66810749303afe0dd53f549253545b1416d253dd813f06f6c4",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "07_removable_camera_bracket",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-head-bracket-and-cap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-head-bracket-and-cap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        65.0,
+        0.3,
+        8.0,
+        81.0,
+        17.500000000000004,
+        12.9
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "0c7d8b3a3c6707f4eadc2bf8ca68a7613a407766c1ac88d1890546b68fddbcfd",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "08_motor_mount_bracket",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-motor-bracket-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-motor-bracket-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        51.99999999999999,
+        34.500000000000014,
+        7.1,
+        66.0,
+        47.000000000000014,
+        12.6
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "b012d13f231176cf924a631826ba75130c01ab9d0a5da7428e67d1f7d49c0bcc",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "11_upper_mechanical_stop",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-top-stop-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-top-stop-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        85.5,
+        10.500000000000004,
+        7.1,
+        88.0,
+        12.000000000000002,
+        8.2
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "37c9b9aede88cb685f8754623026eba5292b4687d02f386f663e199290266bea",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "12_lower_mechanical_stop",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-bottom-stop-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-bottom-stop-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        85.5,
+        26.000000000000007,
+        7.1,
+        88.0,
+        27.500000000000004,
+        8.2
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "524f67a2aff66d662cf58e6badeb4b88c194a55e561c4ec88d7fbaec5c64d0b5",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "13_fixed_flex_clamp_base",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-fixed-flex-base-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-fixed-flex-base-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        67.4,
+        37.00000000000001,
+        7.1,
+        78.60000000000001,
+        39.00000000000001,
+        8.3
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "e6f8dc176fafed1b3a82f49a016dc6b9c1a91056fde42589c4b3fdafb2ce67fb",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "14_fixed_flex_clamp_cap",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-fixed-flex-cap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-fixed-flex-cap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        67.4,
+        37.00000000000001,
+        8.3,
+        78.60000000000001,
+        39.00000000000001,
+        9.100000000000001
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "3b205a0c622900158041c42c3c45359476c88f5f8305242b00a83e56239b7e18",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "13_moving_flex_clamp_base",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-moving-flex-base-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-moving-flex-base-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        67.4,
+        23.000000000000004,
+        10.9,
+        78.60000000000001,
+        25.000000000000004,
+        12.3
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "0e2ae6fa65bcafcf14afb23004f54a7d0c9eaf133942ade379ed6ee978fbc6e0",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "14_moving_flex_clamp_cap",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-moving-flex-cap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-moving-flex-cap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        67.4,
+        23.000000000000004,
+        12.3,
+        78.60000000000001,
+        25.000000000000004,
+        13.100000000000001
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "c846314aaa0a575733ec693730f0ef75fb7c9d020f4387a1715f554a90c9cf54",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "19_removable_CAMERA_END_KEEPER_PROVISIONAL_SHEET",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-end-keeper-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-end-keeper-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        64.44999999999999,
+        0.0,
+        6.6499999999999995,
+        81.55,
+        17.500000000000004,
+        14.000000000000002
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Reopened and bounds checked historically; fresh v12 exact solid comparison is NOT empty. See current_geometry_audit and keeper-surface-samples.json. No exact STEP equivalence claim.",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "09c82a5451a2b94bfd4da80eee623c9340bd67b6d05365839daa59772a97cba2",
+        "exact_empty_differences": false,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      },
+      "export_geometry_status": "PARTIAL: curved-surface translation discrepancy; finite samples do not establish continuous tolerance"
+    },
+    {
+      "part": "20_removable_MOTOR_CAP_PROVISIONAL",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-motor-cap-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-motor-cap-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        51.99999999999999,
+        36.00000000000001,
+        12.6,
+        66.0,
+        47.0,
+        13.100000000000001
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "39bf6137be14e5511b55afa9a6895756922cd08fc17820261e7d44aa2229de68",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26C_POWER_CAP_AND_PLUNGER",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-cap-and-plunger-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-cap-and-plunger-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        90.60000000000001,
+        53.50000000000001,
+        5.735,
+        94.9,
+        62.50000000000001,
+        7.935
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "6d6cec3dafd60f1de105f0e785a8606b5388e40f9a7d19180dcba02dec7dff9e",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26C_POWER_GUIDE_AND_MOUNT",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-guide-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-guide-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        91.8,
+        48.2,
+        4.434999999999999,
+        93.80000000000001,
+        67.80000000000001,
+        9.235
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "26478ce0754c38c3ce5caaa2b1c3137b75a518abbc64b9601f441d658263f8f9",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26C_POWER_REMOVABLE_INNER_RETAINER",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-inner-retainer-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-inner-retainer-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        91.55000000000001,
+        50.75,
+        4.4350000000000005,
+        92.95,
+        65.25,
+        9.235
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "4ca3c508efcadad51d5db04a278ed1dae7c42659d513e00e1c8e371f8f156f3c",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26C_POWER_REMOVABLE_CAPTURE_FORK_UNQUALIFIED",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-capture-fork-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-capture-fork-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        93.10000000000001,
+        52.75,
+        5.135,
+        93.4,
+        63.25,
+        8.535
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "89b0de53486d261ab5682e71c46fd9e725fae6b87597b54047bfebd3b0059885",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P26C_POWER_REMOVABLE_CAPTURE_GATE_REAR_CAPTURED",
+      "quantity": 1,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-capture-gate-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-capture-gate-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        92.6,
+        52.35,
+        8.685,
+        93.35,
+        63.650000000000006,
+        13.100000000000001
+      ],
+      "bodies": 1,
+      "status": "FIT STUDY ONLY; actual components/material/clearance/fastener qualification incomplete",
+      "export_source_version": 10,
+      "verification": "Unchanged source part; existing hash-verified v10 export/reopen evidence reused",
+      "current_source_equivalence": "v12 exact native comparison: unchanged family",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "d9a2173eab957e2cf551d3b63e189c7d4de984bceb9fe024e5a39fa36ed119fa",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "quantity": 3,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\left-guide-keeper-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\left-guide-keeper-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        2.1,
+        73.4,
+        3.1200000000000006,
+        7.0,
+        76.6,
+        3.7200000000000006
+      ],
+      "volume_mm3": 7.823999999999949,
+      "step_sha256": "3a3f4c1e72edf2091b12830ec7e13372111fc4004d0ffe4986075a33f1f77b33",
+      "stl_sha256": "e65ba85785701ecebe08fb718f87f2e4415185f81d2a16919278969fc413ac4d",
+      "status": "FIT STUDY; material/process, vertical fit and switch overtravel unqualified",
+      "bodies": 1,
+      "export_source_version": 12,
+      "verification": "Actual v12 STEP reopen and bidirectional native Boolean equivalence; mesh topology/bounds pass",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "3a3f4c1e72edf2091b12830ec7e13372111fc4004d0ffe4986075a33f1f77b33",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    },
+    {
+      "part": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "quantity": 3,
+      "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\right-guide-keeper-FIT-STUDY.step",
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\right-guide-keeper-FIT-STUDY.stl",
+      "component_bounds_mm": [
+        87.99999999999999,
+        73.4,
+        3.1200000000000006,
+        92.89999999999999,
+        76.6,
+        3.7200000000000006
+      ],
+      "volume_mm3": 7.823999999999987,
+      "step_sha256": "80bf04425fbaac880729b2f0581fc8671b9cc3deab58155389e1978dbe18c950",
+      "stl_sha256": "e38e82e41eedf3709d7fce16821f46dbe9463dc1e9a161baacb8340db1f26346",
+      "status": "FIT STUDY; material/process, vertical fit and switch overtravel unqualified",
+      "bodies": 1,
+      "export_source_version": 12,
+      "verification": "Actual v12 STEP reopen and bidirectional native Boolean equivalence; mesh topology/bounds pass",
+      "current_geometry_audit": {
+        "method": "Fresh native bidirectional solid-set differences against current saved v12",
+        "STEP_sha256": "80bf04425fbaac880729b2f0581fc8671b9cc3deab58155389e1978dbe18c950",
+        "exact_empty_differences": true,
+        "evidence": "D:/popcalc-offload/phase27-endpoint-space/keeper-export-audit/current-family-geometry.json"
+      }
+    }
+  ],
+  "manufacturing_release": false,
+  "verification_scope": "Fresh current v12 exact solid-set audit:25/26 product families pass; camera-end keeper differs on curved surface. Historical separate coupon/bounds/reopen evidence remains distinct. No manufacturing release.",
+  "delta_evidence": "D:\\popcalc-offload\\phase27-guide-pin-relief\\exports.json",
+  "prior_v10_manifest": "D:\\popcalc-offload\\phase27-guide-keepers\\v10-current-exports.json",
+  "prior_v11_manifest": "D:\\popcalc-offload\\phase27-guide-pin-relief\\before-current-exports.json",
+  "current_geometry_audit_summary": {
+    "product_families": 26,
+    "exact_pass": 25,
+    "nonempty_difference": 1,
+    "process_coupons_in_scope": false,
+    "product_geometry_modified": false,
+    "physical_tested": false
+  }
+}

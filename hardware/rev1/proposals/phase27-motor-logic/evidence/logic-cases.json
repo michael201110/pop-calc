@@ -1,0 +1,3975 @@
+{
+  "model": "Ideal static truth-table/netlist check only; rail=0 models GND, not an arbitrary brownout voltage",
+  "cases": [
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        0,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        0
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 0
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 0,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "A_TO_B",
+          "output": 1
+        },
+        {
+          "direction": "B_TO_A",
+          "output": 1
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    },
+    {
+      "rails_valid_A_B": [
+        1,
+        1
+      ],
+      "disable": 1,
+      "inputs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outputs": [
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        },
+        {
+          "direction": "HI_Z",
+          "output": 0
+        }
+      ]
+    }
+  ],
+  "analog_simulation": false,
+  "physical_tested": false
+}

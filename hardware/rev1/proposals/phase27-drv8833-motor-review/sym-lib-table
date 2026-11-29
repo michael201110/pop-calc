@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Review") (type "KiCad") (uri "${KIPRJMOD}/drv8833-review.kicad_sym") (options "") (descr "Isolated DRV8833, TPS61088, and TPS61085 review symbols")))

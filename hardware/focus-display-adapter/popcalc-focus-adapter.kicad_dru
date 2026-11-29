@@ -1,0 +1,5 @@
+(version 1)
+(rule "Focus adapter clearance" (constraint clearance (min 0.15mm)))
+(rule "Focus adapter width" (constraint track_width (min 0.12mm)))
+(rule "Focus adapter edge" (constraint edge_clearance (min 0.25mm)))
+(rule "Focus adapter drill" (constraint hole_size (min 0.25mm)))

@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-24",
+  "Microchip": {
+    "document": "DS20006006C, 2019-2024",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC5501-02-03-04-300mA-Single-Output-LDO-in-Small-Packages-DS20006006.pdf",
+    "sha256": "98db303190e6575f4c08d633df00883e1dcc28d22b6ce09c1490796883ad9017",
+    "cache": "D:/popcalc-offload/phase27-display-power/mic550x-DS20006006C.pdf",
+    "pages": [3,9,10,17],
+    "land_drawing": "C04-3149 Rev A",
+    "visual_checks": "Electrical table and land drawing rendered with bundled Poppler and inspected"
+  },
+  "TI": {
+    "document": "TPS61165 SLVS790E Rev E",
+    "url": "https://www.ti.com/lit/ds/symlink/tps61165.pdf",
+    "pages": [3,5],
+    "checks": "DBV pin map, input range and feedback-reference table read from official PDF"
+  },
+  "HOTHMI": {
+    "document": "TFT-H035B22 Series Rev0-1, 2026-06-11; selected variant drawing elsewhere in same archive",
+    "source": "hardware/datasheets/hothmi-st7701s.pdf",
+    "sha256": "36dc72bba3bc11280e9253a3383940a7a810640202af85eb61f84d1b36d19b5a",
+    "page": 15,
+    "checks": "LED table rendered with bundled Poppler and visually inspected; nominal data do not establish maximum allowable LED current"
+  },
+  "physical_tested": false
+}

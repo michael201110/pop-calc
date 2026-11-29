@@ -1,0 +1,536 @@
+{
+  "result": "PASS",
+  "meshes": [
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\front-shell-FIT-STUDY.stl",
+      "sha256": "86c807a13dbe76ad7db399b5da94c2da88035090111a2cb332448f4b988b830f",
+      "triangles": 21992,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.6000000238418579,
+        95.0,
+        180.0,
+        9.0
+      ],
+      "max_bounds_difference_mm": 2.384185793236071e-08,
+      "oriented_volume_mm3": 12381.615551141093
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\rear-shell-FIT-STUDY.stl",
+      "sha256": "d1743471d66fc5a15b7ecebb243a271e9522905f9cd45a0b030db7e10b60a3da",
+      "triangles": 9748,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        3.2200000286102295,
+        95.0,
+        180.0,
+        14.0
+      ],
+      "max_bounds_difference_mm": 2.8610228852699038e-08,
+      "oriented_volume_mm3": 17765.21398433427
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\keyed-guide-FIT-STUDY.stl",
+      "sha256": "3e229a45193635226a46bd033fae3a6d8c3274ac67265db74f71aefa31067a05",
+      "triangles": 8640,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        6.0,
+        63.5,
+        2.299999952316284,
+        89.0,
+        177.6999969482422,
+        3.0999999046325684
+      ],
+      "max_bounds_difference_mm": 3.051757857974735e-06,
+      "oriented_volume_mm3": 7410.005213332018
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\science-keycap-FIT-STUDY.stl",
+      "sha256": "19fd99f0e6741ba2d4179ae0581e0cc3e350989e185d161cef714fe4beda20b1",
+      "triangles": 4804,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        -5.0,
+        -4.999815940856934,
+        0.029999999329447746,
+        4.999263286590576,
+        4.999815940856934,
+        4.25
+      ],
+      "max_bounds_difference_mm": 0.0007367134094238281,
+      "oriented_volume_mm3": 142.90983365038096
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\numeric-keycap-FIT-STUDY.stl",
+      "sha256": "224bcbbf20d81ccd7285f4c8a373019212f24fee82ad87babf6cbefc20b681f8",
+      "triangles": 4832,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        -6.0,
+        -6.0,
+        0.029999999329447746,
+        6.0,
+        6.0,
+        4.25
+      ],
+      "max_bounds_difference_mm": 6.705522456740276e-10,
+      "oriented_volume_mm3": 209.13903649989084
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\display-bezel-FIT-STUDY.stl",
+      "sha256": "a41c801b79563f48b376f59367caa3d8b15adf47c80cb7d3eec46ee8d3206e37",
+      "triangles": 32,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        3.5,
+        9.300000190734863,
+        0.6000000238418579,
+        91.5,
+        62.29999923706055,
+        1.100000023841858
+      ],
+      "max_bounds_difference_mm": 7.629394573882564e-07,
+      "oriented_volume_mm3": 593.1199528503421
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\battery-side-retention-FIT-STUDY.stl",
+      "sha256": "c130072b6ee5f3203c6f336df13f1dd3f47081bbbe07b132847a9cb9f258dfec",
+      "triangles": 100,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        15.800000190734863,
+        79.0,
+        7.199999809265137,
+        68.19999694824219,
+        171.1999969482422,
+        13.199999809265137
+      ],
+      "max_bounds_difference_mm": 3.0517578295530257e-06,
+      "oriented_volume_mm3": 1078.3665363922698
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-support-frame-FIT-STUDY.stl",
+      "sha256": "2cbbd00def252d5d887d6fce2b45b9bc7c639cd653d33a72b7125ac591af71c6",
+      "triangles": 1308,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        52.0,
+        0.6000000238418579,
+        6.800000190734863,
+        93.0,
+        50.0,
+        12.5
+      ],
+      "max_bounds_difference_mm": 1.9073486257070726e-07,
+      "oriented_volume_mm3": 281.3915216155859
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-carriage-FIT-STUDY.stl",
+      "sha256": "4f32790585948cdba8631de2d117f7508d47e70940cf1d6acbd0c1ca412e86e3",
+      "triangles": 1646,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        56.5,
+        1.0,
+        7.199999809265137,
+        88.0,
+        26.0,
+        11.699999809265137
+      ],
+      "max_bounds_difference_mm": 1.907348643470641e-07,
+      "oriented_volume_mm3": 545.2640314885399
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-head-bracket-and-cap-FIT-STUDY.stl",
+      "sha256": "be4063b477fe7890cbbee9746f3502f8b88bf1058b7bea514f227e4c8183b6a9",
+      "triangles": 1056,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        65.0,
+        0.30000001192092896,
+        8.0,
+        81.0,
+        17.5,
+        12.899999618530273
+      ],
+      "max_bounds_difference_mm": 3.8146972691777137e-07,
+      "oriented_volume_mm3": 161.48327772933922
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-motor-bracket-FIT-STUDY.stl",
+      "sha256": "bfa3ec95a9c27494703c894f5bdc9e12846f54f680063399e5aec959fbd44fdb",
+      "triangles": 1968,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        52.0,
+        34.5,
+        7.099999904632568,
+        66.0,
+        47.0,
+        12.600000381469727
+      ],
+      "max_bounds_difference_mm": 3.8146972691777137e-07,
+      "oriented_volume_mm3": 509.4567296778519
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-top-stop-FIT-STUDY.stl",
+      "sha256": "46866d1c5104724330eee7da6e331bdcd09d146bb611694fab66734d708fc7d7",
+      "triangles": 12,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        85.5,
+        10.5,
+        7.099999904632568,
+        88.0,
+        12.0,
+        8.199999809265137
+      ],
+      "max_bounds_difference_mm": 1.9073486257070726e-07,
+      "oriented_volume_mm3": 4.124999642372131
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-bottom-stop-FIT-STUDY.stl",
+      "sha256": "f4c40dd6f78e78300ba31ef2f789fe41c1b7aa32926ff47c997308f4d0f081df",
+      "triangles": 12,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        85.5,
+        26.0,
+        7.099999904632568,
+        88.0,
+        27.5,
+        8.199999809265137
+      ],
+      "max_bounds_difference_mm": 1.9073486257070726e-07,
+      "oriented_volume_mm3": 4.124999642372131
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-fixed-flex-base-FIT-STUDY.stl",
+      "sha256": "0759cb2f030b850f3c7cb53110335e3a7486d946c9702540007547ab4f00a597",
+      "triangles": 684,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        67.4000015258789,
+        37.0,
+        7.099999904632568,
+        78.5999984741211,
+        39.0,
+        8.300000190734863
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 14.84309366205161
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-fixed-flex-cap-FIT-STUDY.stl",
+      "sha256": "0ef523796cbe40538910a504e32bb9f250f96211587b15e548ed0ac70480b2f8",
+      "triangles": 668,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        67.4000015258789,
+        37.0,
+        8.300000190734863,
+        78.5999984741211,
+        39.0,
+        9.100000381469727
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 15.095399080771868
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-moving-flex-base-FIT-STUDY.stl",
+      "sha256": "9cad4236acdceef5859f94d7cda260db7682aca448287750fd52083a86bbb5c9",
+      "triangles": 1008,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        67.4000015258789,
+        23.0,
+        10.899999618530273,
+        78.5999984741211,
+        25.0,
+        12.300000190734863
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 18.616946469405278
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-moving-flex-cap-FIT-STUDY.stl",
+      "sha256": "395aebf7907f6c4f6776a965002c8cf1fa8eb5d7cbe17b6d1572c0a4a3926ab6",
+      "triangles": 668,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        67.4000015258789,
+        23.0,
+        12.300000190734863,
+        78.5999984741211,
+        25.0,
+        13.100000381469727
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 15.095398245561865
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-end-keeper-FIT-STUDY.stl",
+      "sha256": "63e55872f9f825ea22ed6be911e176f1c3223d8eff081e15222ba09dae7d2590",
+      "triangles": 1204,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        64.44999694824219,
+        0.0,
+        6.650000095367432,
+        81.55000305175781,
+        17.5,
+        14.0
+      ],
+      "max_bounds_difference_mm": 3.051757815342171e-06,
+      "oriented_volume_mm3": 78.01996994112878
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\camera-motor-cap-FIT-STUDY.stl",
+      "sha256": "ea2139cb799f3fb8a4ea184397c77fd7ddbde0b7efc56efe7b459e22632e96cc",
+      "triangles": 692,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        52.0,
+        36.0,
+        12.600000381469727,
+        66.0,
+        47.0,
+        13.100000381469727
+      ],
+      "max_bounds_difference_mm": 3.8146972691777137e-07,
+      "oriented_volume_mm3": 52.48053012677766
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-cap-and-plunger-FIT-STUDY.stl",
+      "sha256": "128e3ce6251d353173d52f379f86d16e7f1ff367de66a11f1f0197459f14f51f",
+      "triangles": 4098,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        90.5999984741211,
+        53.5,
+        5.735000133514404,
+        94.9000015258789,
+        62.5,
+        7.934999942779541
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 31.601323938112984
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-guide-FIT-STUDY.stl",
+      "sha256": "ffc1a0b01e7eee5d3f9ec99155c27ed960a7ee083ba8ae5c5380c0e1a803b8dd",
+      "triangles": 1930,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        91.80000305175781,
+        48.20000076293945,
+        4.434999942779541,
+        93.80000305175781,
+        67.80000305175781,
+        9.234999656677246
+      ],
+      "max_bounds_difference_mm": 3.051757815342171e-06,
+      "oriented_volume_mm3": 38.395154802512415
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-inner-retainer-FIT-STUDY.stl",
+      "sha256": "8277c076382874284359aa32459eaee71e021cdf6dacb68bd7456fda5452b588",
+      "triangles": 2448,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        91.55000305175781,
+        50.75074768066406,
+        4.434999942779541,
+        92.94999694824219,
+        65.24929809570312,
+        9.234999656677246
+      ],
+      "max_bounds_difference_mm": 0.0007476806640625,
+      "oriented_volume_mm3": 27.39501417138391
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-capture-fork-FIT-STUDY.stl",
+      "sha256": "9b52d2ded5df1c718f4b68336351e8a8d440d95e36653c5eeb871bf2903bba9d",
+      "triangles": 660,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        93.0999984741211,
+        52.75,
+        5.135000228881836,
+        93.4000015258789,
+        63.25,
+        8.53499984741211
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 9.1832476246795
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\power-capture-gate-FIT-STUDY.stl",
+      "sha256": "dee491af796893d1ebf6a30b344571a2cf3192866bc1583d9633355d2155705b",
+      "triangles": 28,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        92.5999984741211,
+        52.349998474121094,
+        8.6850004196167,
+        93.3499984741211,
+        63.650001525878906,
+        13.100000381469727
+      ],
+      "max_bounds_difference_mm": 1.5258789076710855e-06,
+      "oriented_volume_mm3": 9.522760053636375
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\left-guide-keeper-FIT-STUDY.stl",
+      "sha256": "e65ba85785701ecebe08fb718f87f2e4415185f81d2a16919278969fc413ac4d",
+      "triangles": 32,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        2.0999999046325684,
+        73.4000015258789,
+        3.119999885559082,
+        7.0,
+        76.5999984741211,
+        3.7200000286102295
+      ],
+      "max_bounds_difference_mm": 1.5258789005656581e-06,
+      "oriented_volume_mm3": 7.823995525358037
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\right-guide-keeper-FIT-STUDY.stl",
+      "sha256": "e38e82e41eedf3709d7fce16821f46dbe9463dc1e9a161baacb8340db1f26346",
+      "triangles": 32,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        88.0,
+        73.4000015258789,
+        3.119999885559082,
+        92.9000015258789,
+        76.5999984741211,
+        3.7200000286102295
+      ],
+      "max_bounds_difference_mm": 1.5258789147765128e-06,
+      "oriented_volume_mm3": 7.824002048484384
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\GUIDE_1_DELTA_minus2_MEASURE_BEFORE_USE.stl",
+      "sha256": "c27c2c70f15f6a9d605597515dcef543ee779973d540bdfa7617d24a90667a87",
+      "triangles": 598,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 0.0,
+      "oriented_volume_mm3": 60.23273429787735
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\GUIDE_2_DELTA_minus1_MEASURE_BEFORE_USE.stl",
+      "sha256": "ef4df672695b962a838ba75a057858e0640ca5ae93d1e91bedbd94c2552aa9ab",
+      "triangles": 908,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 0.0,
+      "oriented_volume_mm3": 59.560705832188575
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\GUIDE_3_DELTA_plus0_MEASURE_BEFORE_USE.stl",
+      "sha256": "b5ea426c7307034fab582b4dd005ce26e1f8ae0dbce05cb0491fd1adb0ee7482",
+      "triangles": 1218,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 0.0,
+      "oriented_volume_mm3": 58.86867688771304
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\GUIDE_4_DELTA_plus1_MEASURE_BEFORE_USE.stl",
+      "sha256": "d312cf2f1fdf5ffcadaa74af996f58467642f5fdef7e074d9d9553f75e3864a5",
+      "triangles": 1528,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 0.0,
+      "oriented_volume_mm3": 58.156648742433276
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\GUIDE_5_DELTA_plus2_MEASURE_BEFORE_USE.stl",
+      "sha256": "d9bedb423f5508117610acf05704206274adf09126c51fb1903657c796ed0adc",
+      "triangles": 1838,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 0.0,
+      "oriented_volume_mm3": 57.424619542703745
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\FRONT_SCIENCE_HOLE_LADDER_GAPS_0P10_TO_0P30.stl",
+      "sha256": "f1e1e3910d7ad728319aa245ce975f1133db61336de04d2ee6d823aa581deea4",
+      "triangles": 1708,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        0.0,
+        12.0,
+        0.0,
+        65.0,
+        26.0,
+        1.0
+      ],
+      "max_bounds_difference_mm": 7.105427357601002e-15,
+      "oriented_volume_mm3": 563.2575699914306
+    },
+    {
+      "stl": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\print-fit\\INERT_50X90X6P2_PACK_SIZING_DUMMY_NOT_A_BATTERY.stl",
+      "sha256": "9a22af9c1d020d6c80b9bc29e287faf875f73b77bf9eeae25954239b4644730b",
+      "triangles": 12,
+      "nonmanifold_edges": 0,
+      "bounds_mm": [
+        75.0,
+        0.0,
+        0.0,
+        125.0,
+        90.0,
+        6.199999809265137
+      ],
+      "max_bounds_difference_mm": 1.907348643470641e-07,
+      "oriented_volume_mm3": 27899.999141693115
+    }
+  ],
+  "physical_testing": false,
+  "manufacturing_release": false,
+  "limitation": "Closed oriented mesh and dimension checks do not establish strength, printability or fit."
+}

@@ -1,0 +1,1748 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-motor-endpoints\\endpoint-review.kicad_sch")
+		(date "2026-10-25T01:55:55")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "UNAPPROVED NC endpoint study")
+				(company)
+				(rev "REVIEW ONLY")
+				(date "2026-10-25")
+				(source "endpoint-review.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1201")
+			(value "1nF FILTER STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d806294b-5e98-5815-b844-42d8a498d4fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1202")
+			(value "1nF FILTER STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c78021e-ceda-56e4-b329-f016c8727747")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1203")
+			(value "100nF LOCAL BYPASS / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "680ab8be-7f22-5074-9e62-73e3e6f44908")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1204")
+			(value "100nF LOCAL BYPASS / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "223177fd-efc1-552d-a263-28d02ab37f19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1205")
+			(value "100nF LOCAL BYPASS / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91f4aa9b-60c7-53e8-8878-7a76e7976fe8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1201")
+			(value "1k SERIES / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "66d1ef8b-f1be-5a45-b73c-b7401fe310f0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1202")
+			(value "10k DEFAULT STOP / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "76e3026e-34a8-57c2-83da-1d5b7f94423a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1203")
+			(value "1k SERIES / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7daaf5da-8073-56ad-8549-4e6b678a0adc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1204")
+			(value "10k DEFAULT STOP / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "79cc8733-33fc-5822-b992-e74cacd4d3bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1205")
+			(value "10k DEFAULT DIR / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8fec4bdb-e66f-51c1-a706-7df1c7e2f808")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1206")
+			(value "10k DEFAULT INHIBIT / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6163251c-8526-5958-ae1e-d747d1837b1f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1207")
+			(value "10k DEFAULT INHIBIT / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2a7c7d7-cec0-5494-95f0-f9c3ce6cb8cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1208")
+			(value "10k DEFAULT INHIBIT / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a4b4f3e7-cfa8-5156-b2fa-4a419ca0a13b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1201")
+			(value "UNSELECTED NC UPPER CONTACT")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_Open")
+				(description "Push button switch, push-to-open, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-closed pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d0d89304-9f50-5462-a3d9-cd97fd76e815")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1202")
+			(value "UNSELECTED NC LOWER CONTACT")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push_Open")
+				(description "Push button switch, push-to-open, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-closed pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c389abd-13ce-5bf6-a83f-3535459b4cc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1201")
+			(value "SN74LVC2G17DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC2G17DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EndpointReview")
+				(part "U1201_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC2G17DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b542af4-d5e9-5fb1-8294-682c78f9b311")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1202")
+			(value "74LVC1G157GW UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "74LVC1G157GW")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EndpointReview")
+				(part "U1202_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "74LVC1G157GW")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec8d8b33-103a-5aa8-a8cb-7da6536e5c32")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1203")
+			(value "SN74LVC1G11DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G11DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "EndpointReview")
+				(part "U1203_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G11DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "endpoint-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "endpoint-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "52ae87ca-4f8d-57f7-9763-3bd3c64bf4fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x05")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x05")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "EndpointReview")
+			(part "U1201_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC2G17DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "2A")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "2Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "1Y")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "EndpointReview")
+			(part "U1202_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G157GW")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "I1")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "I0")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "S")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "EndpointReview")
+			(part "U1203_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G11DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "C")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push_Open")
+			(description "Push button switch, push-to-open, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push_Open")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, push-to-open, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "EndpointReview")
+			(uri "${KIPRJMOD}/endpoint-review.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/DIRECTION_CLEAR_H")
+			(class "Default")
+			(node
+				(ref "U1202")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+			(node
+				(ref "U1203")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "/DOWN_CLEAR_H")
+			(class "Default")
+			(node
+				(ref "U1201")
+				(pin "4")
+				(pinfunction "2Y_4")
+				(pintype "output")
+			)
+			(node
+				(ref "U1202")
+				(pin "3")
+				(pinfunction "I0_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "/DOWN_CONTACT_RETURN")
+			(class "Default")
+			(node
+				(ref "R1203")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1202")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/DOWN_RAW")
+			(class "Default")
+			(node
+				(ref "C1202")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1203")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1204")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1201")
+				(pin "3")
+				(pinfunction "2A_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "/DRIVER_DIR_3V3")
+			(class "Default")
+			(node
+				(ref "R1205")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1202")
+				(pin "6")
+				(pinfunction "S_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/DRIVER_FAULT_FAST_N")
+			(class "Default")
+			(node
+				(ref "R1206")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1203")
+				(pin "3")
+				(pinfunction "B_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1201")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1202")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1203")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1204")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1205")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1202")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1204")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1205")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1206")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1207")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1208")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1201")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1202")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1203")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "8")
+			(name "/PERMIT_LOGIC_3V3_REVIEW")
+			(class "Default")
+			(node
+				(ref "C1203")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1204")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1205")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1201")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1202")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1201")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1202")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1203")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "9")
+			(name "/POWER_FORCE_OK_FAST_H")
+			(class "Default")
+			(node
+				(ref "R1207")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1203")
+				(pin "6")
+				(pinfunction "C_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "/SAFETY_OK_FAST")
+			(class "Default")
+			(node
+				(ref "R1208")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1203")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "11")
+			(name "/UP_CLEAR_H")
+			(class "Default")
+			(node
+				(ref "U1201")
+				(pin "6")
+				(pinfunction "1Y_6")
+				(pintype "output")
+			)
+			(node
+				(ref "U1202")
+				(pin "1")
+				(pinfunction "I1_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/UP_CONTACT_RETURN")
+			(class "Default")
+			(node
+				(ref "R1201")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1201")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/UP_RAW")
+			(class "Default")
+			(node
+				(ref "C1201")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1201")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1202")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1201")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "input")
+			)
+		)
+	)
+)

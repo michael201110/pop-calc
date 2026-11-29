@@ -1,0 +1,107 @@
+{
+  "/CSI_CLKN front": {
+    "length": 38.792,
+    "over_GND": 38.792,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/CSI_CLKP front": {
+    "length": 38.792,
+    "over_GND": 38.792,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/CSI_DATAN0 front": {
+    "length": 38.244,
+    "over_GND": 38.244,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/CSI_DATAN1 front": {
+    "length": 38.37,
+    "over_GND": 38.37,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/CSI_DATAP0 front": {
+    "length": 38.009,
+    "over_GND": 38.009,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/CSI_DATAP1 front": {
+    "length": 38.37,
+    "over_GND": 38.37,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_CLKN front": {
+    "length": 7.277,
+    "over_GND": 6.344,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_CLKP front": {
+    "length": 3.468,
+    "over_GND": 2.527,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAN0 front": {
+    "length": 6.885,
+    "over_GND": 5.081,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAN1 front": {
+    "length": 13.787,
+    "over_GND": 12.764,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAP0 front": {
+    "length": 13.261,
+    "over_GND": 11.436,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAP1 front": {
+    "length": 13.768,
+    "over_GND": 12.84,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/Processor/RF_ANT_50R front": {
+    "length": 15.271,
+    "over_GND": 15.271,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_CLKN back": {
+    "length": 7.866,
+    "over_GND": 6.964,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_CLKP back": {
+    "length": 11.665,
+    "over_GND": 10.761,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAN0 back": {
+    "length": 8.755,
+    "over_GND": 6.939,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAN1 back": {
+    "length": 1.257,
+    "over_GND": 0.147,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAP0 back": {
+    "length": 2.38,
+    "over_GND": 0.578,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/DSI_DATAP1 back": {
+    "length": 1.324,
+    "over_GND": 0.412,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/USB_FS_DM back": {
+    "length": 132.65,
+    "over_GND": 130.779,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  },
+  "/USB_FS_DP back": {
+    "length": 128.69,
+    "over_GND": 127.763,
+    "unsupported_away_from_vias_or_USB_connector": 0.0
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "button_variants": [
+    {
+      "stl_number": 14,
+      "rest_gap_mm": 0.1325,
+      "pad_travel_to_rim_mm": 0.58,
+      "nominal_travel_after_contact_mm": 0.4475
+    },
+    {
+      "stl_number": 16,
+      "rest_gap_mm": 0.2325,
+      "pad_travel_to_rim_mm": 0.58,
+      "nominal_travel_after_contact_mm": 0.3475
+    }
+  ],
+  "speaker_seal_mm": [
+    12.72,
+    4.55,
+    0.76
+  ],
+  "speaker_seal_wall_mm": 0.52,
+  "modeled_key_legends": 49,
+  "thickness_mm": {
+    "shell": 15.42,
+    "over_keys": 16.16
+  },
+  "switch_datasheet": "https://components.omron.com/system/files/2023-01/datasheet_pdf/A162-E1.pdf",
+  "physical_sample_tested": false,
+  "new_part_camera_poses_checked": 17,
+  "stationary_assembly_interferences": [],
+  "meshes": [
+    {
+      "name": "01-sleeve-side-down-with-breakaway-ribs.stl",
+      "closed": true,
+      "sha256": "9b6eb67b0f239925e7ebdbb293d29b6376da45ab9720e00d49417337f74f2456",
+      "triangles": 27692
+    },
+    {
+      "name": "02-top-cap-fitted-camera-opening.stl",
+      "closed": true,
+      "sha256": "1468c327ce7ae13a7b5b4be0db680d40006030bdb4d7d6cbdb1e425da79c8cbb",
+      "triangles": 4384
+    },
+    {
+      "name": "03-bottom-cap-recessed-usb-c.stl",
+      "closed": true,
+      "sha256": "1427953734d5532620d726482ec851d22f6ba1f7a6e4814dc8e9e7c20c0aca86",
+      "triangles": 4930
+    },
+    {
+      "name": "04-function-key-head-29.stl",
+      "closed": true,
+      "sha256": "39df6c0ba23dbd72962b10b4724408f564a6e1ec6db9c8886ea17aae03e3b5dc",
+      "triangles": 3861
+    },
+    {
+      "name": "05-number-key-head-20.stl",
+      "closed": true,
+      "sha256": "09e8f32da007e5df675a8c369251b8d0ab8ae277d14aadcba176375d0cbed523",
+      "triangles": 4083
+    },
+    {
+      "name": "06-function-key-retainer-TPU-29.stl",
+      "closed": true,
+      "sha256": "bd31053ea8a4647ec708d1b41fbf986103d19abd4d0a56da6c9a202eff3682f9",
+      "triangles": 1896
+    },
+    {
+      "name": "07-number-key-retainer-TPU-18.stl",
+      "closed": true,
+      "sha256": "d1ce13c6e57213b87e35062a30b0baef151be782aea37a6b1bddd49e7a403db3",
+      "triangles": 1896
+    },
+    {
+      "name": "08-corner-key-retainer-TPU-2.stl",
+      "closed": true,
+      "sha256": "6c6c805d37e839931ff09129bd2cf98785a9c4d84009a49dc7d54142be8c0793",
+      "triangles": 1884
+    },
+    {
+      "name": "09-straight-key-stem-48.stl",
+      "closed": true,
+      "sha256": "0f3a04dff65ead3b7d49bd50c3268e9d00142a33504b9e5e4ced90c16294dd09",
+      "triangles": 2372
+    },
+    {
+      "name": "10-SW3-offset-key-stem.stl",
+      "closed": true,
+      "sha256": "d347cfc858ce5c06e97f4e65b114e7ad091aecc61b2bd2a5dc14bf36abee9cbe",
+      "triangles": 2434
+    },
+    {
+      "name": "11-three-aperture-fit-coupon.stl",
+      "closed": true,
+      "sha256": "36507b981906f6e73de8c88496dd93b857ade9aff4c96d437f099ccf003f3dc3",
+      "triangles": 972
+    },
+    {
+      "name": "12-straight-stem-short-tip.stl",
+      "closed": true,
+      "sha256": "8cf3685c9d6bd47b9224f323f9badb95feefd0f385aac1e3c1223efe0a1f4d09",
+      "triangles": 2372
+    },
+    {
+      "name": "13-straight-stem-long-tip.stl",
+      "closed": true,
+      "sha256": "33cc9a8d929d37f910b00b8010b3ad0870c3f2cf6c783fcfbb50d91c662d699f",
+      "triangles": 2372
+    },
+    {
+      "name": "14-pocketed-pill-wake-button-TPU.stl",
+      "closed": true,
+      "sha256": "f660437da57190a7f91626151dd9a1e542b2f615d8d1cddfa0e2472a9f6b6089",
+      "triangles": 5620
+    },
+    {
+      "name": "15-speaker-seal-TPU.stl",
+      "closed": true,
+      "sha256": "b42f11fef3fd516691a63bc4fe28f0a527d965681464a33e0755f178c877fc21",
+      "triangles": 32
+    },
+    {
+      "name": "16-pocketed-pill-wake-button-short-nose-TPU.stl",
+      "closed": true,
+      "sha256": "c36d8d5b935cf5211df7b5ad53de64bc22f4314df2a4532aed2629c0ac07991d",
+      "triangles": 5620
+    }
+  ],
+  "display_trim_clear_of_active_area": true,
+  "display_trim_thickness_mm": 0.08,
+  "maximum_hardware_screw_head_installation_clearance_check": "screw heads checked against sleeve and both caps",
+  "wake_button_face": {
+    "profile": "Solid pill that seats inside the sidewall pocket",
+    "length_mm": 8.35,
+    "width_mm": 2.8,
+    "front_roundover_mm": 0.34,
+    "projection_mm": 1.18,
+    "cap_depth_mm": 1.22,
+    "cap_base_inside_wall_mm": 0.04,
+    "pocket_mm": [
+      8.95,
+      3.4,
+      0.74
+    ],
+    "variants_performed_camera_poses": 17,
+    "native_sleeve_volume_difference_mm3": 0.02419599867062061,
+    "native_pocket_region_volume_difference_mm3": 7.105427357601002e-13,
+    "temporary_print_ribs_at_switch_seat": 2
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "board_sha256": "7453bc5339f1c4e0e4d153686d2a51aa294cc7c745651ff7753e289e83d2cd7b",
+  "board_size_mm": [
+    85.05,
+    163.75
+  ],
+  "thickness_mm": 1.0192,
+  "layers": 4,
+  "finish": "ENIG",
+  "revision": "1.0 compact power",
+  "footprints": 246,
+  "front": 246,
+  "back": 0,
+  "smd": 232,
+  "tht": 0,
+  "unspecified": 14,
+  "dnp": 0,
+  "fiducials": 3,
+  "test_points": 13,
+  "track_widths_mm": {
+    "0.1191": 207,
+    "0.15": 289,
+    "0.1537": 64,
+    "0.2": 645,
+    "0.2002": 3538,
+    "0.2028": 11,
+    "0.2102": 306,
+    "0.22": 5,
+    "0.24": 2,
+    "0.25": 17,
+    "0.3": 3,
+    "0.34": 6,
+    "0.35": 4,
+    "0.36": 2,
+    "0.5": 2,
+    "0.52": 5,
+    "0.55": 143
+  },
+  "min_track_mm": 0.1191,
+  "vias": 567,
+  "min_via_mm": 0.5,
+  "min_drill_mm": 0.3,
+  "min_annular_mm": 0.1,
+  "drc": [
+    0,
+    0,
+    0
+  ],
+  "erc_default": {
+    "error": 0,
+    "warning": 0,
+    "exclusions": 0
+  },
+  "cpl_rows": 232,
+  "bom_groups": 59,
+  "bom_refs": 232,
+  "mapped_refs": 177,
+  "consign_refs": 55,
+  "consign_lines": 4,
+  "models_total": 232,
+  "model_kinds": {
+    "Exact library model": 164,
+    "Generated envelope": 56,
+    "Generic envelope": 11,
+    "Vendor STEP": 1
+  },
+  "pair_mismatch_mm": {
+    "/CSI_CLKP": 0.0,
+    "/CSI_DATAP0": 0.235,
+    "/CSI_DATAP1": 0.0,
+    "/DSI_CLKP": 0.132,
+    "/DSI_DATAP0": 0.156,
+    "/DSI_DATAP1": 0.0,
+    "/USB_FS_DP": 6.826
+  },
+  "usb_u1_to_esd_mm": 0.155,
+  "ground_reference_nets": 19,
+  "ground_reference_unsupported_mm": 0.0,
+  "rf_widths_mm": [
+    0.15
+  ],
+  "power": {
+    "U4_L1_centre_mm": 4.5,
+    "REG_L1_len_mm": 4.009,
+    "REG_L2_len_mm": 4.009,
+    "REG_FB_len_mm": 3.405,
+    "U9_L2_centre_mm": 4.918,
+    "U9_D51_centre_mm": 3.757,
+    "BL_SW_len_mm": 7.581,
+    "U4_EN_pad_net": "/Power/REG_EN"
+  },
+  "sw53_mm": [
+    92.3,
+    30.839
+  ],
+  "hall_mm": {
+    "U13": [
+      99.6,
+      26.05
+    ],
+    "U12": [
+      99.6,
+      34.05
+    ]
+  },
+  "findings": [
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "0 footprints on B.Cu; single-sided SMT",
+      "action": "None"
+    },
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "3 optical fiducials",
+      "action": "None"
+    },
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "3D models on all 232 physical footprints",
+      "action": "None"
+    },
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "177/232 refs mapped to LCSC; 55 refs on four consignment lines",
+      "action": "Ship exact SW1\u2013SW52, D50, U1, J2 or approve documented alternates"
+    },
+    {
+      "severity": "PASS",
+      "area": "Power",
+      "finding": "U4\u2013L1 4.50 mm; REG_L1/REG_L2 4.01/4.01 mm; FB 3.40 mm",
+      "action": "Layout now compact; measure efficiency/ripple/thermal on first article"
+    },
+    {
+      "severity": "PASS",
+      "area": "Power",
+      "finding": "U9\u2013L2 4.92 mm; BL_SW 7.58 mm",
+      "action": "Layout now compact; measure boost efficiency/EMI/thermal on first article"
+    },
+    {
+      "severity": "PASS",
+      "area": "High speed",
+      "finding": "DSI clock skew 0.132 mm; DSI data-0 skew 0.156 mm",
+      "action": "Within 0.254 mm guideline; verify eye/skew on first article"
+    },
+    {
+      "severity": "WARN",
+      "area": "High speed",
+      "finding": "DSI clock and data-0 still use short B.Cu crossings",
+      "action": "Verify reference-plane continuity and eye on first article"
+    },
+    {
+      "severity": "PASS",
+      "area": "High speed",
+      "finding": "CSI pairs \u22640.235 mm",
+      "action": "Within guideline"
+    },
+    {
+      "severity": "WARN",
+      "area": "High speed",
+      "finding": "USB FS U1-to-ESD pair 0.155 mm; total net difference 6.826 mm including Type-C fan-out",
+      "action": "FS is tolerant; verify enumeration and eye"
+    },
+    {
+      "severity": "PASS",
+      "area": "High speed",
+      "finding": "High-speed ground reference: 19 net/side records; 0.000 mm unsupported",
+      "action": "Keep the In1/In2 reference and return-via stitching in future revisions"
+    },
+    {
+      "severity": "PASS",
+      "area": "RF",
+      "finding": "RF trace width 0.150 mm (~50 \u03a9 on this stack)",
+      "action": "Verify VSWR/range on first article"
+    },
+    {
+      "severity": "PASS",
+      "area": "Mechanical",
+      "finding": "Camera guide holes at (99.8,41.25), (137.8,30.60), (137.8,40.25), r=1.1 mm; topmost 7.50 mm from top edge",
+      "action": "None"
+    },
+    {
+      "severity": "WARN",
+      "area": "Mechanical",
+      "finding": "SW53 at 92.30,30.84; moved 2.63 mm left",
+      "action": "Re-check enclosure/service opening and component heights"
+    },
+    {
+      "severity": "WARN",
+      "area": "Mechanical",
+      "finding": "Enclosure and PCB references remain concept/no-height-approval",
+      "action": "Physical height/service-opening check required"
+    }
+  ]
+}

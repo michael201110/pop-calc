@@ -1,0 +1,18 @@
+test_backwards_model_time_is_rejected (__main__.MotorPermitTests.test_backwards_model_time_is_rejected) ... ok
+test_disarm_removes_permit_before_window_expires (__main__.MotorPermitTests.test_disarm_removes_permit_before_window_expires) ... ok
+test_divider_initial_tolerance_not_near_polarity_boundary (__main__.MotorPermitTests.test_divider_initial_tolerance_not_near_polarity_boundary) ... ok
+test_explicit_rearm_after_window (__main__.MotorPermitTests.test_explicit_rearm_after_window) ... ok
+test_exported_netlist (__main__.MotorPermitTests.test_exported_netlist) ... ok
+test_fault_pulse_latches_until_explicit_disarm (__main__.MotorPermitTests.test_fault_pulse_latches_until_explicit_disarm) ... ok
+test_held_arm_times_out_without_firmware (__main__.MotorPermitTests.test_held_arm_times_out_without_firmware) ... ok
+test_injected_wiring_faults_are_rejected (__main__.MotorPermitTests.test_injected_wiring_faults_are_rejected) ... ok
+test_open_rset_counterexample_is_reported (__main__.MotorPermitTests.test_open_rset_counterexample_is_reported) ... ok
+test_open_safety_boundary_defaults_inhibited (__main__.MotorPermitTests.test_open_safety_boundary_defaults_inhibited) ... ok
+test_persistent_fault_blocks_new_arms (__main__.MotorPermitTests.test_persistent_fault_blocks_new_arms) ... ok
+test_rapid_retriggers_cannot_extend_active_window (__main__.MotorPermitTests.test_rapid_retriggers_cannot_extend_active_window) ... ok
+test_tolerance_corners_bound_frozen_mcu (__main__.MotorPermitTests.test_tolerance_corners_bound_frozen_mcu) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.020s
+
+OK

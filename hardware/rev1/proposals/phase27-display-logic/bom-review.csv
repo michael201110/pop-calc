@@ -1,0 +1,4 @@
+reference,candidate,footprint,status
+U801,MIC5504-3.1YMT; exact ordering suffix pending,Package_DFN_QFN:UDFN-4-1EP_1x1mm_P0.65mm_EP0.48x0.48mm,UNAPPROVED; LOGIC LOAD ONLY
+C801,>=1uF effective X5R/X7R; MPN pending,,UNASSIGNED LAND; DERATING/SELECTION REQUIRED
+C802,>=1uF effective X5R/X7R; MPN pending,,UNASSIGNED LAND; DERATING/SELECTION REQUIRED

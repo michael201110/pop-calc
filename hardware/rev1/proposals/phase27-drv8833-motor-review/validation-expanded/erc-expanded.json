@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T23:42:31",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/39ea5279-3a4b-5fd7-a417-643b2d74977f",
+            "violations": [
+                {
+                    "description": "Assigned footprint (cp_radial_d5.0mm_p2.00mm) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 0.4318,
+                                "y": 0.4826
+                            },
+                            "uuid": "b8925047-6401-51e8-b601-c458f9e3fb56"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (htssop-16-1ep_4.4x5mm_p0.65mm_ep3.4x5mm) doesn't match footprint filters (TSSOP*4.4x5mm*P0.65mm*)",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [DRV8833PWP]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.9906
+                            },
+                            "uuid": "5a2e06c3-a1f1-5963-812a-343812d6be68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        }
+    ],
+    "source": "drv8833-review.kicad_sch"
+}

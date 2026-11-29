@@ -1,0 +1,272 @@
+{
+  "status": "Request for supplier layout and samples. Physical and manufacturing approval pending.",
+  "camera": "Waveshare RPi FPC Camera (B), SKU 20869, integral OV5647 flex",
+  "step_axes": "KiCad X, negative KiCad Y, height Z from rear PCB datum, in mm",
+  "dxf_axes": "X transverse from moving connector centerline, Y developed length from end of stiffened launch, in mm",
+  "moving_socket": {
+    "reference_mpn": "HFW15R-1STE1H1LF",
+    "style": "15-way 1.00 mm bottom-contact tin non-ZIF",
+    "select_contact_face_and_plating_after_sample_check": true,
+    "maximum_modeled_mm": [
+      17.8,
+      5.6,
+      2.0
+    ],
+    "mount_z_mm": 1.9592,
+    "mouth_retracted_kicad_xy_mm": [
+      119.5,
+      54.4
+    ],
+    "mouth_deployed_kicad_xy_mm": [
+      119.5,
+      46.4
+    ],
+    "nominal_tongue_insertion_mm": 3.7,
+    "connector_tongue_thickness_mm": [
+      0.25,
+      0.35
+    ],
+    "launch_envelope_mm": [
+      18.1,
+      6.5,
+      0.38
+    ]
+  },
+  "rolling_body": {
+    "developed_yz_datum_length_mm": 33.5,
+    "modeled_free_thickness_mm": 0.12,
+    "max_width_mm": 16.0,
+    "neck_width_mm": 8.5,
+    "neck_jog_mm": 6.2,
+    "min_dynamic_neutral_radius_mm": 2.45,
+    "stroke_mm": 8.0,
+    "nominal_glass_gap_mm": 0.2
+  },
+  "fixed_termination": {
+    "reference": "J60 thin-redesign main board",
+    "pad_pitch_mm": 1.0,
+    "board_layers": [
+      "F.Cu",
+      "F.Mask"
+    ],
+    "modeled_tail_tip_kicad_xyz_mm": [
+      120.6,
+      48.65,
+      1.1342
+    ],
+    "nominal_land_overlap_mm": 1.85,
+    "modeled_tail_thickness_mm": 0.3,
+    "modeled_thickness_transition_dxf_y_mm": [
+      29.0,
+      29.45
+    ],
+    "pads": [
+      {
+        "pad": 1,
+        "net": "GND",
+        "kicad_xy_mm": [
+          113.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 2,
+        "net": "/CSI_DATAN0",
+        "kicad_xy_mm": [
+          114.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 3,
+        "net": "/CSI_DATAP0",
+        "kicad_xy_mm": [
+          115.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 4,
+        "net": "GND",
+        "kicad_xy_mm": [
+          116.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 5,
+        "net": "/CSI_DATAN1",
+        "kicad_xy_mm": [
+          117.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 6,
+        "net": "/CSI_DATAP1",
+        "kicad_xy_mm": [
+          118.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 7,
+        "net": "GND",
+        "kicad_xy_mm": [
+          119.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 8,
+        "net": "/CSI_CLKN",
+        "kicad_xy_mm": [
+          120.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 9,
+        "net": "/CSI_CLKP",
+        "kicad_xy_mm": [
+          121.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 10,
+        "net": "GND",
+        "kicad_xy_mm": [
+          122.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 11,
+        "net": "/Retractable camera/CAM_ENABLE",
+        "kicad_xy_mm": [
+          123.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 12,
+        "net": "unconnected-(J60-Pin_12-Pad12)",
+        "kicad_xy_mm": [
+          124.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 13,
+        "net": "/Retractable camera/CAM_I2C_SCL",
+        "kicad_xy_mm": [
+          125.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 14,
+        "net": "/Retractable camera/CAM_I2C_SDA",
+        "kicad_xy_mm": [
+          126.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      },
+      {
+        "pad": 15,
+        "net": "/Retractable camera/CAM_3V3",
+        "kicad_xy_mm": [
+          127.6,
+          49.5
+        ],
+        "size_xy_mm": [
+          0.6,
+          2.0
+        ]
+      }
+    ],
+    "pin_12": "Open on host PCB. Confirm module-specific function and oscillator.",
+    "moving_pin_mapping": "Bind actual connector pin order after seeing the conductive face and confirming continuity."
+  },
+  "impedance_ohms_differential": 100,
+  "pairs_by_j60_pad": [
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "conformance": [
+    "Return a marked harness drawing, connector part and plating, CSI stack and impedance evidence.",
+    "Provide installed radius and dynamic life evidence, full tolerance stack and the termination and retention method.",
+    "Validate the fit with actual display, camera and motor assembly before enclosing a powered system."
+  ],
+  "source_sha256": {
+    "hardware/mechanical/print-v6-inset-caps/cad/popcalc-inset-case.step": "5e0eabaf665a96bd2553854cbe11334a7af552f52ccc8a9ed19079c3b25eec41",
+    "hardware/validation/thin-redesign/pcb/popcalc.kicad_pcb": "1bae8ff73941e55a6b47c391a08aee8edf1d1f369ef7c72968c8c85d6ed512d1"
+  }
+}

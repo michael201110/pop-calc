@@ -1,0 +1,13 @@
+{
+  "placements": 245,
+  "schematic_pins": 719,
+  "motor_ports": [
+    "GPIO51",
+    "GPIO52"
+  ],
+  "track_items_before": 6545,
+  "track_items_after": 6474,
+  "dsi_return_before_mm": 6.455,
+  "dsi_return_after_mm": 1.866,
+  "rear_fiducials": 3
+}

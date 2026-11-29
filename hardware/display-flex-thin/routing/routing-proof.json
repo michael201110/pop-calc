@@ -1,0 +1,35 @@
+{
+  "native_drc_violations": 0,
+  "native_unconnected_items": 0,
+  "fold_has_no_vias": true,
+  "pad_map_verified": true,
+  "pairs": {
+    "DSI_D0": {
+      "positive_mm": 38.42408,
+      "negative_mm": 38.42409,
+      "planar_skew_mm": 0.0,
+      "width_in_fold_mm": 0.11,
+      "gap_in_fold_mm": 0.15
+    },
+    "DSI_CLK": {
+      "positive_mm": 38.33357,
+      "negative_mm": 38.33357,
+      "planar_skew_mm": 0.0,
+      "width_in_fold_mm": 0.11,
+      "gap_in_fold_mm": 0.15
+    },
+    "DSI_D1": {
+      "positive_mm": 41.13085,
+      "negative_mm": 41.13085,
+      "planar_skew_mm": 0.0,
+      "width_in_fold_mm": 0.11,
+      "gap_in_fold_mm": 0.15
+    }
+  },
+  "nominal_ground_hatch_mm": [
+    0.2,
+    0.5
+  ],
+  "physical_impedance_measured": false,
+  "supplier_stackup_accepted": false
+}

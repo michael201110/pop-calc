@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"{\\n  \\\"module\\\": \\\"CAM_MODULE_FLAT_V1\\\",\\n  \\\"occurrences\\\": [\\n    \\\"Waveshare RPi FPC Camera (B) for Raspberry Pi, OV5647, 5MP, Mini Size v2:2\\\",\\n    \\\"IND-GM-609-26.45-01 v2:2\\\"\\n  ],\\n  \\\"bodies\\\": [\\n    \\\"MOTOR_HOLE_REAR\\\",\\n    \\\"GUIDE_ROD_L\\\",\\n    \\\"GUIDE_ROD_R\\\",\\n    \\\"GUIDE_PIN_0\\\",\\n    \\\"GUIDE_PIN_1\\\",\\n    \\\"GUIDE_PIN_2\\\"\\n  ]\\n}\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

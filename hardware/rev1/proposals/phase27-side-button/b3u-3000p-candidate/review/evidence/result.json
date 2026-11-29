@@ -1,0 +1,142 @@
+{
+  "status": "ISOLATED NATIVE KICAD REVIEW PASS; MECHANICAL FIT UNQUALIFIED; NOT APPROVED",
+  "ERC_default": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "ERC_expanded": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "ERC_expanded_violations": [],
+  "pad_map": {
+    "R9501.1": "VDD_IO_4_3V3_REVIEW",
+    "R9501.2=C9501.1=SW9501.1": "POWER_REQUEST_N -> U1 pad63/GPIO36",
+    "C9501.2=R9502.2": "GND",
+    "SW9501.2=R9502.1": "BUTTON_TO_R9502"
+  },
+  "passives": {
+    "R9501": {
+      "mpn": "RC0603FR-072K2L",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "2": "POWER_REQUEST_N",
+        "1": "VDD_IO_4_3V3_REVIEW"
+      }
+    },
+    "R9502": {
+      "mpn": "RC0603FR-07330RL",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BUTTON_TO_R9502",
+        "2": "GND"
+      }
+    },
+    "C9501": {
+      "mpn": "CC0603KRX7R7BB104",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "2": "GND",
+        "1": "POWER_REQUEST_N"
+      }
+    }
+  },
+  "contact_design": {
+    "Omron_rated_load_mA_VDC": [
+      1,
+      50,
+      3,
+      12
+    ],
+    "pullup_ohm": 2200,
+    "series_ohm": 330,
+    "resistor_tolerance_percent": 1,
+    "rail_V_min_max": [
+      3.0,
+      3.5055
+    ]
+  },
+  "erc_expanded_project": "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-side-button\\b3u-3000p-candidate\\review\\evidence\\expanded-project\\gpio36-b3u-3000p-review.kicad_pro",
+  "reset_screen": {
+    "tau_ms_nominal_min_max": [
+      0.2178,
+      0.22219999999999998
+    ],
+    "time_to_VIH_min_nominal_ms": [
+      0.3019349118519121,
+      0.3080346070408396
+    ],
+    "fraction_at_3ms_nominal_min_max": [
+      0.9999986308906446,
+      0.9999989577249472
+    ],
+    "download_button_condition": "button released before CHIP_PU rises and throughout the 3ms tH interval; GPIO35 LOW requires GPIO36 HIGH"
+  },
+  "pressed_screen": {
+    "rail_V_min_max": [
+      3.0,
+      3.5055
+    ],
+    "node_voltage_V_min_max": [
+      0.38454898575744495,
+      0.4652503285151117
+    ],
+    "node_ratio_min_max": [
+      0.12818299525248167,
+      0.13272010512483573
+    ],
+    "contact_current_A_min_max": [
+      0.001174030446522913,
+      0.0013995688106360044
+    ],
+    "capacitor_initial_charge_current_A_max": 0.001609504132231405,
+    "assumptions": "3.0..3.5055V rail; ideal 1% resistors; 100nF nominal; no input leakage"
+  },
+  "physical_switch_pin_numbers": {
+    "pin1": "right land; NO contact to POWER_REQUEST_N",
+    "pin2": "left land; NO contact return through R9502 to GND",
+    "source": "Omron B3U datasheet page 3 top-view terminal arrangement"
+  },
+  "footprint_status": "isolated exact MPN candidate footprint assigned; manufacturer recommended pad centers x=\u00b11.7mm, pad size 0.8x1.7mm; KiCad 10 native footprint load and reserialization passed",
+  "footprint_native_load": {
+    "KiCad": "10.0.5 fp upgrade",
+    "returncode": 0,
+    "upgraded_native_file": "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-side-button\\b3u-3000p-candidate\\review\\evidence\\footprint-native-load\\SW_SPST_B3U-3000P.kicad_mod",
+    "pad_rows": [
+      [
+        "2",
+        -1.7,
+        0.0,
+        0.8,
+        1.7
+      ],
+      [
+        "1",
+        1.7,
+        0.0,
+        0.8,
+        1.7
+      ]
+    ]
+  },
+  "footprint_pinmap_comparison": {
+    "Omron_top_view": {
+      "left": "2",
+      "right": "1"
+    },
+    "KiCad_stock_source": {
+      "left": "1",
+      "right": "2"
+    },
+    "isolated_candidate": {
+      "left": "2",
+      "right": "1"
+    },
+    "reason": "two-terminal non-polarized SPST; candidate follows Omron top-view numbering for source traceability"
+  },
+  "switch_footprint_erc": "Native netlist includes Omron_B3U:SW_SPST_B3U-3000P on SW9501. Symbol pins map to the expected nets; isolated footprint pad numbers follow Omron drawing.",
+  "manual_rework": "Package is tiny; Omron datasheet does not state a hand-solder profile. Use magnification and controlled fine-tip/hot-air prototype rework.",
+  "board_outline_modified": false,
+  "production_modified": false,
+  "schematic_sha256": "ef018f80c9e074f0e6a955a2523b8fa54d3bd73489e70fc1823d2a483cc891a4"
+}

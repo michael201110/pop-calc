@@ -1,0 +1,464 @@
+[
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\front-shell-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      5.828670879282071e-15,
+      0.0,
+      0.5999999999999996,
+      95.0,
+      180.0,
+      9.0
+    ],
+    "max_bounds_difference_mm": 5.828670879282071e-15,
+    "sha256": "f614504151bf344a4a12ec90936496d60b8d12f6b15627267718d02d80513a59"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\rear-shell-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      4.716279450311944e-15,
+      0.0,
+      3.2200000000000006,
+      95.0,
+      180.0,
+      14.000000000000002
+    ],
+    "max_bounds_difference_mm": 4.716279450311944e-15,
+    "sha256": "2a4c3a0917f402638182b7a583df75ee8372a6eae33440b6a8ba6ab3d3be069f"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\keyed-guide-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      6.000000000000001,
+      63.50000000000001,
+      2.3,
+      89.0,
+      177.7,
+      3.1000000000000005
+    ],
+    "max_bounds_difference_mm": 5.684341886080802e-14,
+    "sha256": "ede375d3760b64acf1c5e70043d192ef59abf4e7b300affc38ab3fe8da3e1d57"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\science-keycap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      -5.0,
+      -5.0,
+      0.03,
+      5.0,
+      5.0,
+      4.25
+    ],
+    "max_bounds_difference_mm": 6.938893903907228e-18,
+    "sha256": "24bd81ca4275c9882a9b341cc6d3b1f028a2f5447326bdfa142bf550e6a6ea0c"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\numeric-keycap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      -6.000000000000001,
+      -6.000000000000001,
+      0.03,
+      6.000000000000001,
+      6.000000000000001,
+      4.25
+    ],
+    "max_bounds_difference_mm": 6.938893903907228e-18,
+    "sha256": "7761c98eb0bd3ea9a58e89b74abf852b8277bd1474ecde10a0d607b4835e7684"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\display-bezel-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      3.5000000000000004,
+      9.3,
+      0.6,
+      91.5,
+      62.300000000000004,
+      1.1
+    ],
+    "max_bounds_difference_mm": 3.9968028886505635e-15,
+    "sha256": "787b71b1265db6150e0352caf99c51ad7f517bdff08c4dc29b8e86bb63bb0b7f"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\battery-side-retention-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      15.8,
+      79.0,
+      7.200000000000001,
+      68.2,
+      171.20000000000002,
+      13.200000000000001
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "d00c0a40c79d9dfe8f9d8a76535ac339c799f07b4967248f909475bb81cf37aa"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-support-frame-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      52.0,
+      0.6,
+      6.800000000000001,
+      93.0,
+      50.0,
+      12.5
+    ],
+    "max_bounds_difference_mm": 7.105427357601002e-15,
+    "sha256": "03e2d7c54fd30ed6ed33a7ea116514084644fffd75c596b4584ec0546d9063c5"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-carriage-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      56.5,
+      1.0,
+      7.200000000000001,
+      88.0,
+      26.0,
+      11.7
+    ],
+    "max_bounds_difference_mm": 7.105427357601002e-15,
+    "sha256": "a9b2896e94300e66810749303afe0dd53f549253545b1416d253dd813f06f6c4"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-head-bracket-and-cap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      65.0,
+      0.3,
+      8.0,
+      81.0,
+      17.5,
+      12.9
+    ],
+    "max_bounds_difference_mm": 3.552713678800501e-15,
+    "sha256": "0c7d8b3a3c6707f4eadc2bf8ca68a7613a407766c1ac88d1890546b68fddbcfd"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-motor-bracket-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      52.0,
+      34.5,
+      7.1,
+      66.0,
+      47.0,
+      12.6
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "b012d13f231176cf924a631826ba75130c01ab9d0a5da7428e67d1f7d49c0bcc"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-top-stop-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      85.5,
+      10.5,
+      7.1,
+      88.0,
+      12.000000000000002,
+      8.2
+    ],
+    "max_bounds_difference_mm": 3.552713678800501e-15,
+    "sha256": "37c9b9aede88cb685f8754623026eba5292b4687d02f386f663e199290266bea"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-bottom-stop-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      85.5,
+      26.0,
+      7.1,
+      88.0,
+      27.5,
+      8.2
+    ],
+    "max_bounds_difference_mm": 7.105427357601002e-15,
+    "sha256": "524f67a2aff66d662cf58e6badeb4b88c194a55e561c4ec88d7fbaec5c64d0b5"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-fixed-flex-base-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      67.4,
+      37.0,
+      7.1,
+      78.6,
+      39.0,
+      8.3
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "e6f8dc176fafed1b3a82f49a016dc6b9c1a91056fde42589c4b3fdafb2ce67fb"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-fixed-flex-cap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      67.4,
+      37.0,
+      8.3,
+      78.6,
+      39.0,
+      9.1
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "3b205a0c622900158041c42c3c45359476c88f5f8305242b00a83e56239b7e18"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-moving-flex-base-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      67.4,
+      23.000000000000004,
+      10.9,
+      78.6,
+      25.0,
+      12.300000000000002
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "0e2ae6fa65bcafcf14afb23004f54a7d0c9eaf133942ade379ed6ee978fbc6e0"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-moving-flex-cap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      67.4,
+      23.000000000000004,
+      12.300000000000002,
+      78.6,
+      25.0,
+      13.100000000000001
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "c846314aaa0a575733ec693730f0ef75fb7c9d020f4387a1715f554a90c9cf54"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-end-keeper-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      64.45,
+      0.0,
+      6.65,
+      81.55,
+      17.5,
+      14.000000000000002
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "09c82a5451a2b94bfd4da80eee623c9340bd67b6d05365839daa59772a97cba2"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\camera-motor-cap-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      52.0,
+      36.0,
+      12.6,
+      66.0,
+      47.0,
+      13.100000000000001
+    ],
+    "max_bounds_difference_mm": 7.105427357601002e-15,
+    "sha256": "39bf6137be14e5511b55afa9a6895756922cd08fc17820261e7d44aa2229de68"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-cap-and-plunger-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      90.60000000000001,
+      53.50000000000001,
+      5.735,
+      94.9,
+      62.50000000000001,
+      7.935
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "6d6cec3dafd60f1de105f0e785a8606b5388e40f9a7d19180dcba02dec7dff9e"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-guide-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      91.8,
+      48.2,
+      4.4350000000000005,
+      93.80000000000001,
+      67.8,
+      9.235
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "26478ce0754c38c3ce5caaa2b1c3137b75a518abbc64b9601f441d658263f8f9"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-inner-retainer-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      91.55,
+      50.75,
+      4.4350000000000005,
+      92.95,
+      65.25,
+      9.235
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "4ca3c508efcadad51d5db04a278ed1dae7c42659d513e00e1c8e371f8f156f3c"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-capture-fork-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      93.10000000000001,
+      52.75,
+      5.135,
+      93.40000000000002,
+      63.25,
+      8.535
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "89b0de53486d261ab5682e71c46fd9e725fae6b87597b54047bfebd3b0059885"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\power-capture-gate-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      92.6,
+      52.35,
+      8.685,
+      93.35,
+      63.650000000000006,
+      13.100000000000001
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "d9a2173eab957e2cf551d3b63e189c7d4de984bceb9fe024e5a39fa36ed119fa"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\left-guide-keeper-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      2.1,
+      73.8,
+      3.1200000000000006,
+      7.000000000000001,
+      76.20000000000002,
+      3.7200000000000006
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "272b74c8957365158e211e5094e4a2b87bd45bacc6393208e327c3a2976a5263"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\right-guide-keeper-FIT-STUDY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      88.0,
+      73.8,
+      3.1200000000000006,
+      92.9,
+      76.20000000000002,
+      3.7200000000000006
+    ],
+    "max_bounds_difference_mm": 1.4210854715202004e-14,
+    "sha256": "83e7d8bcd3caa103da6777316a2e2d866e1e54ad957f3f51589d48ec99b9f434"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\GUIDE_1_DELTA_minus2_MEASURE_BEFORE_USE.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      8.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "c1dbb9e778f522fa83b4c3c130edb467d766132490b922505b6dde5876cf1d8c"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\GUIDE_2_DELTA_minus1_MEASURE_BEFORE_USE.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      8.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "d778af584b1fd92e94ab9fe54a80760be601af3b84c4202c09377b8e6d563bce"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\GUIDE_3_DELTA_plus0_MEASURE_BEFORE_USE.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      8.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "4589a7d64889ecb39e1ea4da657606f4c4116caabeb12bc41d484e3d095eb011"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\GUIDE_4_DELTA_plus1_MEASURE_BEFORE_USE.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      8.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "108195a16a4402851c8027fa099b6c390ee1089e1b4786c7eea6dbba6e006d11"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\GUIDE_5_DELTA_plus2_MEASURE_BEFORE_USE.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      8.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "891394a5d734f8efa217ab60a6f472c905a3035b469c738eb16b88fcbee07011"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\FRONT_SCIENCE_HOLE_LADDER_GAPS_0P10_TO_0P30.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      0.0,
+      12.000000000000002,
+      0.0,
+      65.0,
+      26.0,
+      1.0
+    ],
+    "max_bounds_difference_mm": 7.105427357601002e-15,
+    "sha256": "6d6917b84be1d27f6b1cb4f7b1e40206f8fbb6b00f8eeed2a0ecf60b19f58ef6"
+  },
+  {
+    "step": "hardware\\mechanical\\fusion360\\Phase27Prototype\\exports\\step\\INERT_50X90X6P2_PACK_SIZING_DUMMY_NOT_A_BATTERY.step",
+    "reopened_in_Fusion": true,
+    "bbox_mm": [
+      75.0,
+      0.0,
+      0.0,
+      125.0,
+      90.0,
+      6.200000000000001
+    ],
+    "max_bounds_difference_mm": 0.0,
+    "sha256": "b28cf75acfb46149e17c7e1ce7b9fdde64ce8ac75a9a3f1168384120609fae39"
+  }
+]

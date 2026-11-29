@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="101mm" height="190mm" viewBox="54.5 38 101 190">
+<title>pop!calc - expanded vertical keypad spacing review; PCB unchanged</title>
+<rect width="100%" height="100%" fill="white" />
+<text x="12" y="13" font-family="Arial,sans-serif" font-size="4" fill="#263c48" text-anchor="start">pop!calc / Phase 4 display reset / 1:1</text>
+<text x="12" y="20" font-family="Arial,sans-serif" font-size="3.3" fill="#263c48" text-anchor="start">HOTHMI 8N20 / 3.5 inch / no touch</text>
+<text x="12" y="26" font-family="Arial,sans-serif" font-size="3" fill="#263c48" text-anchor="start">800 x 480 / two-lane DSI</text>
+<text x="12" y="32" font-family="Arial,sans-serif" font-size="2.7" fill="#a26218" text-anchor="start">Documented fallback; timing / stock to confirm</text>
+<rect x="57.5" y="40" width="95.0" height="180.0" rx="0" fill="#f3f5f6" stroke="#294251" stroke-width="0.25" />
+<rect x="58.3" y="40.8" width="93.4" height="178.4" rx="0" fill="none" stroke="#a6b3bb" stroke-width="0.25" stroke-dasharray="1.4 0.8" />
+<text x="105.0" y="46" font-family="Arial,sans-serif" font-size="3.3" fill="#263c48" text-anchor="middle">pop!calc</text>
+<rect x="61.695" y="50" width="86.61" height="51.32" rx="0" fill="#d9e1e5" stroke="#294251" stroke-width="0.25" data-kind="panel-assembly" />
+<rect x="64.725" y="52.98" width="75.6" height="45.36" rx="0" fill="#203c4b" stroke="#31778f" stroke-width="0.25" data-kind="active-area" />
+<text x="67.725" y="60.98" font-family="Arial,sans-serif" font-size="3" fill="#e9f3f6" text-anchor="start">LANDSCAPE</text>
+<text x="67.725" y="66.97999999999999" font-family="Arial,sans-serif" font-size="3.2" fill="#e9f3f6" text-anchor="start">y = sin(x)</text>
+<path d="M67.725,90.34 L137.325,90.34" stroke="#a4cedf" stroke-width="0.25" fill="none" />
+<text x="67.725" y="95.34" font-family="Arial,sans-serif" font-size="2.3" fill="#e9f3f6" text-anchor="start">3.5+ inch / all 49 keys retained</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW1" data-matrix="1,1" cx="70.0" cy="111.02" r="4.5" />
+<text x="70.0" y="112.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S01</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW2" data-matrix="1,2" cx="84.0" cy="111.02" r="4.5" />
+<text x="84.0" y="112.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S02</text>
+<circle fill="#fff4df" stroke="#294251" stroke-width="0.25" data-switch="SW3" data-matrix="1,3" cx="98.0" cy="111.02" r="4.5" />
+<text x="98.0" y="112.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S03</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW4" data-matrix="1,4" cx="70.0" cy="122.52" r="4.5" />
+<text x="70.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S04</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW5" data-matrix="1,5" cx="84.0" cy="122.52" r="4.5" />
+<text x="84.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S05</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW6" data-matrix="1,6" cx="140.0" cy="111.02" r="4.5" />
+<text x="140.0" y="112.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S06</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW7" data-matrix="1,7" cx="140.0" cy="122.52" r="4.5" />
+<text x="140.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S07</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW8" data-matrix="2,1" cx="70.0" cy="134.01999999999998" r="4.5" />
+<text x="70.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S08</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW9" data-matrix="2,2" cx="84.0" cy="134.01999999999998" r="4.5" />
+<text x="84.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S09</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW10" data-matrix="2,3" cx="98.0" cy="134.01999999999998" r="4.5" />
+<text x="98.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S10</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW11" data-matrix="2,4" cx="126.0" cy="134.01999999999998" r="4.5" />
+<text x="126.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S11</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW12" data-matrix="2,5" cx="140.0" cy="134.01999999999998" r="4.5" />
+<text x="140.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S12</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW13" data-matrix="2,6" cx="70.0" cy="145.51999999999998" r="4.5" />
+<text x="70.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S13</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW14" data-matrix="2,7" cx="84.0" cy="145.51999999999998" r="4.5" />
+<text x="84.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S14</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW15" data-matrix="3,1" cx="98.0" cy="145.51999999999998" r="4.5" />
+<text x="98.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S15</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW16" data-matrix="3,2" cx="112.0" cy="145.51999999999998" r="4.5" />
+<text x="112.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S16</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW17" data-matrix="3,3" cx="126.0" cy="145.51999999999998" r="4.5" />
+<text x="126.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S17</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW18" data-matrix="3,4" cx="140.0" cy="145.51999999999998" r="4.5" />
+<text x="140.0" y="146.51999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S18</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW19" data-matrix="3,5" cx="70.0" cy="157.01999999999998" r="4.5" />
+<text x="70.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S19</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW20" data-matrix="3,6" cx="84.0" cy="157.01999999999998" r="4.5" />
+<text x="84.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S20</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW21" data-matrix="3,7" cx="98.0" cy="157.01999999999998" r="4.5" />
+<text x="98.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S21</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW22" data-matrix="4,1" cx="112.0" cy="157.01999999999998" r="4.5" />
+<text x="112.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S22</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW23" data-matrix="4,2" cx="126.0" cy="157.01999999999998" r="4.5" />
+<text x="126.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S23</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW24" data-matrix="4,3" cx="140.0" cy="157.01999999999998" r="4.5" />
+<text x="140.0" y="158.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">S24</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW25" data-matrix="4,4" cx="98.0" cy="122.52" r="4.5" />
+<text x="98.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">L</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW26" data-matrix="4,5" cx="112.0" cy="111.02" r="4.5" />
+<text x="112.0" y="112.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">U</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW27" data-matrix="4,6" cx="112.0" cy="122.52" r="4.5" />
+<text x="112.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">OK</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW28" data-matrix="4,7" cx="112.0" cy="134.01999999999998" r="4.5" />
+<text x="112.0" y="135.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">D</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW29" data-matrix="5,1" cx="126.0" cy="122.52" r="4.5" />
+<text x="126.0" y="123.52" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">R</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW30" data-matrix="5,2" cx="71.0" cy="170.01999999999998" r="5.5" />
+<text x="71.0" y="171.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">7</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW31" data-matrix="5,3" cx="88.0" cy="170.01999999999998" r="5.5" />
+<text x="88.0" y="171.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">8</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW32" data-matrix="5,4" cx="105.0" cy="170.01999999999998" r="5.5" />
+<text x="105.0" y="171.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">9</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW33" data-matrix="5,5" cx="122.0" cy="170.01999999999998" r="5.5" />
+<text x="122.0" y="171.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">/</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW34" data-matrix="5,6" cx="139.0" cy="170.01999999999998" r="5.5" />
+<text x="139.0" y="171.01999999999998" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">DEL</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW35" data-matrix="5,7" cx="71.0" cy="183.02" r="5.5" />
+<text x="71.0" y="184.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">4</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW36" data-matrix="6,1" cx="88.0" cy="183.02" r="5.5" />
+<text x="88.0" y="184.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">5</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW37" data-matrix="6,2" cx="105.0" cy="183.02" r="5.5" />
+<text x="105.0" y="184.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">6</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW38" data-matrix="6,3" cx="122.0" cy="183.02" r="5.5" />
+<text x="122.0" y="184.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">*</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW39" data-matrix="6,4" cx="139.0" cy="183.02" r="5.5" />
+<text x="139.0" y="184.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">(</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW40" data-matrix="6,5" cx="71.0" cy="196.02" r="5.5" />
+<text x="71.0" y="197.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">1</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW41" data-matrix="6,6" cx="88.0" cy="196.02" r="5.5" />
+<text x="88.0" y="197.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">2</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW42" data-matrix="6,7" cx="105.0" cy="196.02" r="5.5" />
+<text x="105.0" y="197.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">3</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW43" data-matrix="7,1" cx="122.0" cy="196.02" r="5.5" />
+<text x="122.0" y="197.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">- </text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW44" data-matrix="7,2" cx="139.0" cy="196.02" r="5.5" />
+<text x="139.0" y="197.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">)</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW45" data-matrix="7,3" cx="71.0" cy="209.02" r="5.5" />
+<text x="71.0" y="210.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">0</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW46" data-matrix="7,4" cx="88.0" cy="209.02" r="5.5" />
+<text x="88.0" y="210.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">.</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW47" data-matrix="7,5" cx="105.0" cy="209.02" r="5.5" />
+<text x="105.0" y="210.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">EXP</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW48" data-matrix="7,6" cx="122.0" cy="209.02" r="5.5" />
+<text x="122.0" y="210.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">+</text>
+<circle fill="#ffffff" stroke="#294251" stroke-width="0.25" data-switch="SW49" data-matrix="7,7" cx="139.0" cy="209.02" r="5.5" />
+<text x="139.0" y="210.02" font-family="Arial,sans-serif" font-size="2.7" fill="#263c48" text-anchor="middle">=</text>
+<path d="M59.5,216.0 L150.5,216.0" stroke="#647c89" stroke-width="0.25" fill="none" />
+<rect x="100.5" y="216.5" width="9" height="2.5" rx="0.6" fill="none" stroke="#ba7b22" stroke-width="0.25" />
+<text x="105.0" y="225.0" font-family="Arial,sans-serif" font-size="3" fill="#263c48" text-anchor="middle">95 W x 180 H x 14 D target mm</text>
+<text x="12" y="240.0" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Assembly 86.61 x 51.32 mm; active 75.60 x 45.36 mm.</text>
+<text x="12" y="244.1" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Solid grey = complete LCD / bonded glass; blue = active pixels.</text>
+<text x="12" y="248.2" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Active offset from exact V3-0 drawing; portrait panel rotated 90 degrees.</text>
+<text x="12" y="252.3" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Free flex not in body rectangle; fold / connector / insertion need supplier data.</text>
+<text x="12" y="256.4" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Rear camera / battery / RF / depth not proven by this front drawing.</text>
+<text x="12" y="260.5" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">CW topology: top D-pad; two science rows; four numeric rows. Square body.</text>
+<text x="12" y="264.6" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">S03 (gold): approved extra 49th position. Original map / matrix retained.</text>
+<text x="12" y="268.7" font-family="Arial,sans-serif" font-size="2.6" fill="#263c48" text-anchor="start">Sources and decision status: hardware/docs/display-finalists.md</text>
+<path d="M12,279 L112,279" stroke="#647c89" stroke-width="0.25" fill="none" />
+<path d="M12,277 L12,281" stroke="#647c89" stroke-width="0.25" fill="none" />
+<path d="M112,277 L112,281" stroke="#647c89" stroke-width="0.25" fill="none" />
+<text x="12" y="286" font-family="Arial,sans-serif" font-size="2.8" fill="#263c48" text-anchor="start">100 mm scale check / print 100%, disable fit-to-page</text>
+</svg>

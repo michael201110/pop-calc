@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"error\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 65, in <module>\\n  File \\\"<string>\\\", line 49, in run\\nAttributeError: 'Occurrence' object has no attribute 'isSuppressed'\\n\",\n    \"success\": false\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

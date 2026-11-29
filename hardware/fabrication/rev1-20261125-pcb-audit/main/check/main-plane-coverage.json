@@ -1,0 +1,140 @@
+[
+  {
+    "net": "/CSI_DATAN0",
+    "side": "F.Cu",
+    "centerline_mm": 38.2439,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/CSI_DATAP0",
+    "side": "F.Cu",
+    "centerline_mm": 38.0092,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/CSI_DATAN1",
+    "side": "F.Cu",
+    "centerline_mm": 38.3696,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/CSI_DATAP1",
+    "side": "F.Cu",
+    "centerline_mm": 38.3696,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/CSI_CLKN",
+    "side": "F.Cu",
+    "centerline_mm": 38.7922,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/CSI_CLKP",
+    "side": "F.Cu",
+    "centerline_mm": 38.7922,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/USB_FS_DP",
+    "side": "F.Cu",
+    "centerline_mm": 23.3702,
+    "outside_ground_mm": 0.901
+  },
+  {
+    "net": "/USB_FS_DP",
+    "side": "B.Cu",
+    "centerline_mm": 128.6898,
+    "outside_ground_mm": 2.6812
+  },
+  {
+    "net": "/USB_FS_DM",
+    "side": "F.Cu",
+    "centerline_mm": 12.5837,
+    "outside_ground_mm": 1.3525
+  },
+  {
+    "net": "/USB_FS_DM",
+    "side": "B.Cu",
+    "centerline_mm": 132.6498,
+    "outside_ground_mm": 3.3913
+  },
+  {
+    "net": "/Processor/RF_ANT_50R",
+    "side": "F.Cu",
+    "centerline_mm": 15.2711,
+    "outside_ground_mm": 0.0
+  },
+  {
+    "net": "/DSI_DATAP1",
+    "side": "F.Cu",
+    "centerline_mm": 15.5191,
+    "outside_ground_mm": 0.9529
+  },
+  {
+    "net": "/DSI_DATAP1",
+    "side": "B.Cu",
+    "centerline_mm": 1.3243,
+    "outside_ground_mm": 0.9119
+  },
+  {
+    "net": "/DSI_DATAN1",
+    "side": "F.Cu",
+    "centerline_mm": 15.665,
+    "outside_ground_mm": 1.0045
+  },
+  {
+    "net": "/DSI_DATAN1",
+    "side": "B.Cu",
+    "centerline_mm": 1.2574,
+    "outside_ground_mm": 1.1107
+  },
+  {
+    "net": "/DSI_CLKN",
+    "side": "F.Cu",
+    "centerline_mm": 8.6982,
+    "outside_ground_mm": 1.3756
+  },
+  {
+    "net": "/DSI_CLKN",
+    "side": "B.Cu",
+    "centerline_mm": 8.4265,
+    "outside_ground_mm": 0.9012
+  },
+  {
+    "net": "/DSI_CLKP",
+    "side": "F.Cu",
+    "centerline_mm": 3.4683,
+    "outside_ground_mm": 0.9415
+  },
+  {
+    "net": "/DSI_CLKP",
+    "side": "B.Cu",
+    "centerline_mm": 13.5945,
+    "outside_ground_mm": 0.9427
+  },
+  {
+    "net": "/DSI_DATAP0",
+    "side": "F.Cu",
+    "centerline_mm": 14.6956,
+    "outside_ground_mm": 1.9431
+  },
+  {
+    "net": "/DSI_DATAP0",
+    "side": "B.Cu",
+    "centerline_mm": 2.38,
+    "outside_ground_mm": 1.802
+  },
+  {
+    "net": "/DSI_DATAN0",
+    "side": "F.Cu",
+    "centerline_mm": 7.3286,
+    "outside_ground_mm": 1.8615
+  },
+  {
+    "net": "/DSI_DATAN0",
+    "side": "B.Cu",
+    "centerline_mm": 9.744,
+    "outside_ground_mm": 1.8146
+  }
+]

@@ -1,0 +1,779 @@
+{
+  "pcbSha256": {
+    "Main": "a00d4123d54482bb67d005645f5af6d7ed2327fe058b2471fda9e4db220ea439",
+    "Display adapter": "d2832cfb4c306384a889120e22690dd3cbc8105f03cf2507d1a07725d1ddfcfc",
+    "Speaker carrier": "4bfd9744a6175eb42ff4b6cc2b15bf2e37d335290ba2e57bcd1b52d710a01528"
+  },
+  "cameraSource": "pop!calc camera module v2",
+  "cameraFile": "camera-source.step",
+  "boardTop": 23.1,
+  "panelInset": 6.2,
+  "panelFace": [
+    60.965,
+    29.3,
+    134.635,
+    71.34
+  ],
+  "panelFaceAboveCopper": 9.4,
+  "frontCopper": 0.9642,
+  "panelKeyGap": 4.01,
+  "firstKeys": [
+    [
+      "SW1",
+      62.8,
+      80.35
+    ],
+    [
+      "SW2",
+      76.8,
+      80.35
+    ],
+    [
+      "SW3",
+      90.8,
+      80.35
+    ],
+    [
+      "SW6",
+      132.8,
+      80.35
+    ],
+    [
+      "SW26",
+      104.8,
+      80.35
+    ]
+  ],
+  "adapterGap": 0.2997,
+  "adapterRoofGap": 1.23,
+  "speakerGap": 0.232,
+  "host": {
+    "length": 23.233,
+    "bendRadius": 1.825,
+    "topMouth": [
+      89.8,
+      69.625,
+      5.25
+    ],
+    "mainMouth": [
+      89.8,
+      77.725,
+      1.6
+    ],
+    "keyPlan": [
+      "SW2",
+      "SW3",
+      "SW26"
+    ],
+    "turnBeyond": 82.15,
+    "pin1AtLowX": true,
+    "width": 20.5
+  },
+  "camera": {
+    "mouth": [
+      120.6,
+      55.5,
+      1.4000000000000004
+    ],
+    "stockFree": 10.75,
+    "extensionFree": 34.5,
+    "minimumBendRadius": 2.45,
+    "stockMovingModule": "Waveshare 20869",
+    "horizontalOffsetMm": 1.15,
+    "motorHousingMinXClearance": 1.1,
+    "straightDeficitDeployed": 5.4,
+    "hallAlignment": {
+      "0": {
+        "sensor": "U12",
+        "gpio": "GPIO52",
+        "center": [
+          99.85,
+          -33.95,
+          -2.4308
+        ],
+        "sensorPoint": [
+          99.6,
+          -34.05,
+          1.7642
+        ],
+        "xyError": 0.2693,
+        "planeGap": 3.395
+      },
+      "8": {
+        "sensor": "U13",
+        "gpio": "GPIO51",
+        "center": [
+          99.85,
+          -25.95,
+          -2.4308
+        ],
+        "sensorPoint": [
+          99.6,
+          -26.05,
+          1.7642
+        ],
+        "xyError": 0.2693,
+        "planeGap": 3.395
+      }
+    },
+    "mountCenters": [
+      [
+        99.8,
+        41.25
+      ],
+      [
+        137.8,
+        30.6
+      ],
+      [
+        137.8,
+        40.25
+      ]
+    ],
+    "mountDiameters": {
+      "board": 2.2,
+      "chassis": 2.0
+    }
+  },
+  "lengths": {
+    "speaker": [
+      15.6,
+      12.5
+    ],
+    "motor": [
+      39.8,
+      41.1
+    ],
+    "battery": [
+      27.9,
+      30.0,
+      32.1
+    ],
+    "rfShown": 7.6
+  },
+  "pack": {
+    "width": 50,
+    "length": 90,
+    "depth": 5.2,
+    "zGap": 0.75,
+    "model": "LiPol LP525090",
+    "capacityMah": 3000,
+    "voltageV": 3.7,
+    "bayDepth": 6.2,
+    "depthRemainder": 1.0,
+    "pouchBoundsKiCad": [
+      72.9,
+      84.5,
+      -5.95,
+      122.9,
+      174.5,
+      -0.75
+    ],
+    "bayBoundsKiCad": [
+      72.9,
+      84.5,
+      -6.95,
+      122.9,
+      174.5,
+      -0.75
+    ],
+    "rearBoardGap": 0.75,
+    "leftBoardMargin": 17.6,
+    "rightBoardMargin": 17.4,
+    "bottomBoardMargin": 12.3,
+    "cameraYClearance": 25.4,
+    "wireWithinLeftOutline": 0.66,
+    "connector": {
+      "header": "BM03B-ADHSS-GAN-ETB(HF)",
+      "plug": "ADHR-03V-H",
+      "matedHeight": 1.9,
+      "insertion": "normal to rear PCB surface",
+      "matedBoundsKiCad": [
+        59.25,
+        84.15,
+        -1.935,
+        63.55,
+        89.85,
+        -0.035
+      ],
+      "pins": [
+        {
+          "pin": 1,
+          "net": "PACK_CONN_P",
+          "y": 88.3,
+          "color": "#ec6064"
+        },
+        {
+          "pin": 2,
+          "net": "GND",
+          "y": 87,
+          "color": "#2c3e52"
+        },
+        {
+          "pin": 3,
+          "net": "PACK_NTC",
+          "y": 85.7,
+          "color": "#efc36d"
+        }
+      ]
+    },
+    "checks": {
+      "bodyHits": [],
+      "bayHits": [],
+      "wireHits": [],
+      "wirePairHits": [],
+      "cameraSampleCount": 17
+    },
+    "nominalDimensionsOnly": true
+  },
+  "poses": {
+    "0": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 64.464,
+      "chassisBoundaryY": 47.75,
+      "intendedMotorTerminalOverlap": []
+    },
+    "0.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 64.214,
+      "chassisBoundaryY": 47.25,
+      "intendedMotorTerminalOverlap": []
+    },
+    "1": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 63.964,
+      "chassisBoundaryY": 46.75,
+      "intendedMotorTerminalOverlap": []
+    },
+    "1.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 63.714,
+      "chassisBoundaryY": 46.25,
+      "intendedMotorTerminalOverlap": []
+    },
+    "2": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 63.464,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "2.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.8
+        }
+      ],
+      "straightShortfall": 0.0,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 63.214,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "3": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 8.16
+        }
+      ],
+      "straightShortfall": 0.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 62.964,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "3.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 7.36
+        }
+      ],
+      "straightShortfall": 0.9,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 62.714,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "4": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 6.56
+        }
+      ],
+      "straightShortfall": 1.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 62.464,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "4.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 5.76
+        }
+      ],
+      "straightShortfall": 1.9,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 62.214,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 4.96
+        }
+      ],
+      "straightShortfall": 2.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 61.964,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "5.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 4.16
+        }
+      ],
+      "straightShortfall": 2.9,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 61.714,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "6": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 3.36
+        }
+      ],
+      "straightShortfall": 3.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 61.464,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "6.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 2.56
+        }
+      ],
+      "straightShortfall": 3.9,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 61.214,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "7": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 1.76
+        }
+      ],
+      "straightShortfall": 4.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 60.964,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "7.5": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 0.96
+        }
+      ],
+      "straightShortfall": 4.9,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 60.714,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    },
+    "8": {
+      "panelGap": 3.065,
+      "panelHits": [],
+      "cameraHits": [],
+      "stockHits": [
+        {
+          "item": "Stock camera ribbon",
+          "against": "Main J60 Amphenol",
+          "mm3": 0.16
+        }
+      ],
+      "straightShortfall": 5.4,
+      "cableHits": {
+        "panel-flex": [],
+        "host-flex": [],
+        "speaker-wire": [],
+        "motor-wire": []
+      },
+      "longHits": [],
+      "loopCrownY": 60.464,
+      "chassisBoundaryY": 46.15,
+      "intendedMotorTerminalOverlap": []
+    }
+  },
+  "staticHits": {
+    "panel-flex": [],
+    "host-flex": [],
+    "speaker-wire": [],
+    "motor-wire": [],
+    "battery": [],
+    "battery-wire": [],
+    "rf": []
+  },
+  "keycap": {
+    "restUnderside": 6.4,
+    "minPressUnderside": 6.15,
+    "pressTravel": 0.25,
+    "stemDia": 1.7,
+    "SW3StemY": 83.85,
+    "SW3SwitchY": 80.35,
+    "SW3LeverThickness": 0.45,
+    "displayFlexClashes": [],
+    "fuseClashes": [],
+    "discToFlexMinZ": 0.83,
+    "leverToFlexMinZ": 0.35,
+    "stemToFlexMinY": 0.78,
+    "guideToFlexMinY": 0.43
+  },
+  "fuse": {
+    "position": [
+      82.1,
+      83.85
+    ],
+    "rotation": 0,
+    "nominalCableClearanceY": 0.38
+  },
+  "cameraRevision": 2,
+  "usbPlugTrial": {
+    "receptacle": "USB4105-GF-A",
+    "overmoldWidth": 13,
+    "overmoldHeight": 7,
+    "overmoldLength": 17,
+    "firstFaceY": 186.8
+  },
+  "cameraSourceVerified": "Fusion cloud STEP export matches the complete analysis STEP DATA section",
+  "cameraCloudStepSha256": "04c3cbe72e84ec9b2c986747bb90bd9893f2621413c903744030cc47aad09819",
+  "coordinateConvention": "KiCad X and Y in mm, Z front-positive. Magnet and sensor XYZ use STEP coordinates with STEP Y = -KiCad Y.",
+  "speakerClearanceReference": "Minimum clearance at maximum specified speaker and panel heights",
+  "baselineMainSha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
+  "validatedPcbDelta": {
+    "refChanges": {
+      "F1": {
+        "source": [
+          82.245006,
+          83.769659,
+          90.0
+        ],
+        "prototype": [
+          82.1,
+          83.85,
+          0.0
+        ]
+      },
+      "J60": {
+        "source": [
+          119.4,
+          49.5,
+          0.0
+        ],
+        "prototype": [
+          120.6,
+          49.5,
+          0.0
+        ]
+      }
+    },
+    "editedNets": [
+      "/CSI_CLKN",
+      "/CSI_CLKP",
+      "/CSI_DATAN0",
+      "/CSI_DATAN1",
+      "/CSI_DATAP0",
+      "/CSI_DATAP1",
+      "/Power/PACK_CONN_P",
+      "/Power/PACK_NTC",
+      "/Power/PACK_P",
+      "/Retractable camera/CAM_3V3",
+      "/Retractable camera/CAM_ENABLE",
+      "/Retractable camera/CAM_I2C_SCL",
+      "/Retractable camera/CAM_I2C_SDA",
+      "GND"
+    ],
+    "pairs": {
+      "CSI CLK": {
+        "original": [
+          38.7922,
+          38.7922
+        ],
+        "prototype": [
+          39.6768,
+          39.6608
+        ],
+        "absoluteSkew": 0.016
+      },
+      "CSI DATA0": {
+        "original": [
+          38.0092,
+          38.2439
+        ],
+        "prototype": [
+          39.2718,
+          39.3122
+        ],
+        "absoluteSkew": 0.0404
+      },
+      "CSI DATA1": {
+        "original": [
+          38.3696,
+          38.3696
+        ],
+        "prototype": [
+          39.3701,
+          39.1615
+        ],
+        "absoluteSkew": 0.2086
+      },
+      "DSI CLK": {
+        "original": [
+          17.0628,
+          17.1247
+        ],
+        "prototype": [
+          17.0628,
+          17.1247
+        ],
+        "absoluteSkew": 0.0619
+      },
+      "DSI DATA0": {
+        "original": [
+          17.0756,
+          17.0727
+        ],
+        "prototype": [
+          17.0756,
+          17.0727
+        ],
+        "absoluteSkew": 0.0029
+      },
+      "DSI DATA1": {
+        "original": [
+          16.8433,
+          16.9224
+        ],
+        "prototype": [
+          16.8433,
+          16.9224
+        ],
+        "absoluteSkew": 0.0791
+      }
+    }
+  }
+}

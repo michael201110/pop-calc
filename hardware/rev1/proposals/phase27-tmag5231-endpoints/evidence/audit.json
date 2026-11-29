@@ -1,0 +1,18 @@
+{
+  "result": "ISOLATED SENSOR CONNECTIVITY AND ERC PASS; STOP FUNCTION UNQUALIFIED",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "sensor_part": "TMAG5231C1GQDBZR",
+  "sensor_count": 2,
+  "physical_tested": false,
+  "production_or_pcb_changed": false,
+  "minimum_sampling_frequency_hz": 136,
+  "maximum_sampling_period_ms": 7.352941176470588,
+  "travel_at_12mm_per_s_sampling_only_mm": 0.08823529411764706,
+  "limitations": [
+    "Hall endpoint sensing is not an independent hardware stop or latched safety permit",
+    "Sensor power loss can leave a HIGH/inactive indication through the 100k host pull-ups",
+    "Existing 3-pin J52 lacks sensor supply conductor for two off-board Hall sensors; X5201 is nonphysical and no connector change is selected",
+    "Actual timing, filtering, driver braking/coast, magnet field and positioning, stray motor field, physical fit, reset and brownout remain unverified"
+  ]
+}

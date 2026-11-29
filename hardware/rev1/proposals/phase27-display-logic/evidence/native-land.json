@@ -1,0 +1,93 @@
+{
+  "status": "PIN/NUMBERED COPPER GEOMETRY PASS; NOT DFM RELEASE",
+  "manufacturer_drawing": "Microchip DS20006006C p17 C04-3149 RevA; rotated90deg relative to figure",
+  "pads": {
+    "1": {
+      "position_mm": [
+        -0.54,
+        -0.325
+      ],
+      "size_mm": [
+        0.22,
+        0.25
+      ],
+      "rotation_deg": 0.0,
+      "copper_bbox_mm": [
+        -0.65,
+        -0.45,
+        -0.18,
+        -0.2
+      ]
+    },
+    "2": {
+      "position_mm": [
+        -0.54,
+        0.325
+      ],
+      "size_mm": [
+        0.22,
+        0.25
+      ],
+      "rotation_deg": 0.0,
+      "copper_bbox_mm": [
+        -0.65,
+        0.2,
+        -0.25,
+        0.45
+      ]
+    },
+    "3": {
+      "position_mm": [
+        0.54,
+        0.325
+      ],
+      "size_mm": [
+        0.22,
+        0.25
+      ],
+      "rotation_deg": 0.0,
+      "copper_bbox_mm": [
+        0.25,
+        0.2,
+        0.65,
+        0.45
+      ]
+    },
+    "4": {
+      "position_mm": [
+        0.54,
+        -0.325
+      ],
+      "size_mm": [
+        0.22,
+        0.25
+      ],
+      "rotation_deg": 0.0,
+      "copper_bbox_mm": [
+        0.25,
+        -0.45,
+        0.65,
+        -0.2
+      ]
+    },
+    "5": {
+      "position_mm": [
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        0.48,
+        0.48
+      ],
+      "rotation_deg": 45.0,
+      "copper_bbox_mm": [
+        -0.339411,
+        -0.339411,
+        0.339411,
+        0.339411
+      ]
+    }
+  },
+  "source_sha256": "1ba9a67670cd00286b86074bb1d21ade2e4ba18f85ed177fcc3ffce2945ee2f8",
+  "PCB_created_or_saved": false
+}

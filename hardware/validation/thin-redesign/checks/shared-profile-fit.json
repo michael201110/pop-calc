@@ -1,0 +1,35 @@
+{
+  "positions": 49,
+  "press_depths_mm": [
+    0,
+    0.125,
+    0.25,
+    0.4
+  ],
+  "tested_poses": 196,
+  "hidden_clearance_trims": [
+    "SW45",
+    "SW49"
+  ],
+  "sleeve_intersections": [],
+  "front_plane_mm": 9.07,
+  "apex_mm": 9.81,
+  "master_corner_radius_mm": 4.0,
+  "checked_exterior_corner_edges": {
+    "sleeve": 16,
+    "top": 16,
+    "bottom": 16
+  },
+  "body_depth_mm": 15.42,
+  "over_keys_mm": 16.16,
+  "nominal_radial_running_clearance_mm": 0.3,
+  "minimum_aperture_web_mm": 1.6,
+  "minimum_flange_gap_mm": 1.1,
+  "minimum_side_curve_clearance_mm": 1.35,
+  "minimum_screen_opening_clearance_mm": 3.71,
+  "scope": "Cap skirt and sleeve travel. Actuation and manufacturing tolerances require a physical prototype.",
+  "cap_sleeve_overlap_mm3": {
+    "top": 0.0,
+    "bottom": 0.0
+  }
+}

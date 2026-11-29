@@ -1,0 +1,24 @@
+{
+  "status": "NATIVE REVIEW SCHEMATIC EXPORTED; CONNECTIVITY AND ERC RECORDED; NOT PRODUCTION",
+  "schematic": "hardware/rev1/proposals/phase27-hothmi7c20-backlight/hothmi-7c20-backlight-review.kicad_sch",
+  "schematic_sha256": "b2692174c0c84706e652b89ce81e808ea214c79c7ecd2b489c19cb63ec92cd0a",
+  "native_netlist_sha256": "90f69051fa805b006db9d7bb9f96318448ed0414494010fa51fb6d1f8db3c5ac",
+  "native_pin_net_assertions": 19,
+  "pin_net_passed": true,
+  "unconnected_panel_contacts_marked_no_connect": 18,
+  "component_mpn_footprint_pairs_checked": 7,
+  "default_erc_violation_count": 0,
+  "default_erc_violations": [],
+  "expanded_erc_violation_count": 0,
+  "expanded_erc_violations": [],
+  "production_modified": false,
+  "pcb_modified": false,
+  "physical_tested": false,
+  "remaining_gates": [
+    "HOTHMI continuous current and low-temperature feedback/current confirmation",
+    "SYS_RAW 2.85-4.4V guarantee measured at U701 under battery/load/transient conditions",
+    "inductor saturation and diode repetitive peak/thermal validation",
+    "SW overshoot with 39V maximum OVP versus 40V absolute maximum; open/short/startup/partial-power/off-leakage bring-up",
+    "mechanical/connector review"
+  ]
+}

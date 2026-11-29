@@ -1,0 +1,9 @@
+Designator,Value,Footprint,Schematic MPN,Manufacturer,Manufacturer Part Number,LCSC Part #,Assignment,Catalog
+C1,2.2uF 10V X7R,Capacitor_SMD:C_0603_1608Metric,CL10B225KP8NNNC,Samsung Electro-Mechanics,CL10B225KP8NNNC,C100082,Exact catalog MPN,https://www.lcsc.com/product-detail/C100082.html
+C2,2.2uF 10V X7R,Capacitor_SMD:C_0603_1608Metric,CL10B225KP8NNNC,Samsung Electro-Mechanics,CL10B225KP8NNNC,C100082,Exact catalog MPN,https://www.lcsc.com/product-detail/C100082.html
+C3,100nF 10V X7R,Capacitor_SMD:C_0603_1608Metric,CC0603KRX7R9BB104,Yageo,CC0603KRX7R9BB104,C14663,Exact catalog MPN,https://www.lcsc.com/product-detail/C14663.html
+J1,Omron XF2M-4015-1A,FocusHost:Omron_XF2M-4015-1A_1x40-1MP_P0.5mm_Horizontal,XF2M-4015-1A,Omron,XF2M-4015-1A,C225713,Exact catalog MPN,https://www.lcsc.com/product-detail/C225713.html
+J2,Hirose FH12-20S-0.5SH(55),Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,FH12-20S-0.5SH(55),Hirose,FH12-20S-0.5SH(55),C596730,Exact catalog MPN,https://www.lcsc.com/product-detail/C596730.html
+R1,10k 1%,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,Yageo,RC0603FR-0710KL,C98220,Exact catalog MPN,https://www.lcsc.com/product-detail/C98220.html
+U1,MCP1700T-1802E/TT,Package_TO_SOT_SMD:SOT-23,MCP1700T-1802E/TT,Microchip,MCP1700T-1802E/TT,C150796,Exact catalog MPN,https://www.lcsc.com/product-detail/C150796.html
+U2,SN74LVC1G07DBVR,Package_TO_SOT_SMD:SOT-23-5,SN74LVC1G07DBVR,Texas Instruments,SN74LVC1G07DBVR,C7829,Exact catalog MPN,https://www.lcsc.com/product-detail/C7829.html

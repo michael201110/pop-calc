@@ -1,0 +1,1 @@
+4bfd9744a6175eb42ff4b6cc2b15bf2e37d335290ba2e57bcd1b52d710a01528  popcalc-speaker-carrier.kicad_pcb

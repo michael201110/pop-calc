@@ -1,0 +1,142 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-25T01:45:39",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/82e56bbe-a91b-5ef3-9505-42216bd68779",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1001 [U1001_REVIEW]",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 0.5842
+                            },
+                            "uuid": "8d957006-5f1c-549c-a9dd-df65917f23b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1004 [U1004_REVIEW]",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 1.27
+                            },
+                            "uuid": "2e5a936b-cbcc-5b17-8c7d-7e1f1b59cd9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1007 [U1007_REVIEW]",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 1.9558
+                            },
+                            "uuid": "72534f2e-3f3a-54e9-ae78-a25dfb02afa5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1002 [U1002_REVIEW]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.5842
+                            },
+                            "uuid": "5f97b333-a1a6-5dcf-b93e-1f42a27b542c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1005 [U1005_REVIEW]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.27
+                            },
+                            "uuid": "83f88bfd-0414-5c3c-b5f1-8f1962143c51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1003 [U1003_REVIEW]",
+                            "pos": {
+                                "x": 3.302,
+                                "y": 0.5842
+                            },
+                            "uuid": "648b959f-d6cb-5fc9-9e8d-8a0553365874"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'DualTimerReview'",
+                    "items": [
+                        {
+                            "description": "Symbol U1006 [U1006_REVIEW]",
+                            "pos": {
+                                "x": 3.302,
+                                "y": 1.27
+                            },
+                            "uuid": "07a3de0d-f68e-5c5f-ad6a-3c7a9e0e4f4b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "dual-timer-review.kicad_sch"
+}

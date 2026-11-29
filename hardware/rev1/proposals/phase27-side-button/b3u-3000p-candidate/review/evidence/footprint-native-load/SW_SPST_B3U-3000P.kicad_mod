@@ -1,0 +1,177 @@
+(footprint "SW_SPST_B3U-3000P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Omron B3U-3000P; datasheet A162-E1-07 p3 recommended pads: 0.8x1.7 mm, centres +/-1.7 mm; Omron top-view pin numbering")
+	(tags "Omron B3U-3000P tactile side actuated SPST")
+	(property "Reference" "SW?"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(uuid "8cca207b-7e5b-473c-b7a2-455b0847ec68")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "B3U-3000P"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "f1828bdb-80e3-4313-b3ef-e44cf42668db")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abaa1c7f-f166-47a9-b305-23c9569e5735")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e473f66a-50e4-4270-a692-d916e4f199ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.5 -2.1)
+		(end -1 -1.72)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3aac92a3-2f4c-4e55-bacd-8ca04eec84dc")
+	)
+	(fp_line
+		(start -0.5 -2.1)
+		(end 0.5 -2.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b3d5b5d7-49ec-428a-8d92-95451272a458")
+	)
+	(fp_line
+		(start 0.5 -2.1)
+		(end 1 -1.72)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "db813573-0c49-4681-a2e5-be91933f873c")
+	)
+	(fp_line
+		(start -2.4 -1.65)
+		(end 2.4 -1.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "504f76e1-0789-44f5-8ad8-02142bd6614b")
+	)
+	(fp_line
+		(start -2.4 1.65)
+		(end -2.4 -1.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4003b3ea-baa8-4115-9659-628b2b457c53")
+	)
+	(fp_line
+		(start 2.4 -1.65)
+		(end 2.4 1.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "42192695-2ab0-409c-9ded-07005f3dcd0e")
+	)
+	(fp_line
+		(start 2.4 1.65)
+		(end -2.4 1.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f1dbab2e-4e12-4d40-aa36-223d2faf38ec")
+	)
+	(fp_line
+		(start -1.5 -1.25)
+		(end 1.5 -1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c04b16d2-3e9a-4323-a501-1c62fb43e812")
+	)
+	(fp_line
+		(start -1.5 1.25)
+		(end -1.5 -1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f83448c6-2e12-4db9-89e2-617207ec49a7")
+	)
+	(fp_line
+		(start 1.5 -1.25)
+		(end 1.5 1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e33971f1-0f7f-4404-bf82-8f99da07c1b6")
+	)
+	(fp_line
+		(start 1.5 1.25)
+		(end -1.5 1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "cbb7ed14-7561-4b95-8f96-468b98edaef9")
+	)
+	(pad "1" smd rect
+		(at 1.7 0)
+		(size 0.8 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c7f67da5-eaeb-436f-97dd-76378d0fb62b")
+	)
+	(pad "2" smd rect
+		(at -1.7 0)
+		(size 0.8 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "97fb25af-53e4-45b4-b910-fe480dab24f9")
+	)
+	(embedded_fonts no)
+)

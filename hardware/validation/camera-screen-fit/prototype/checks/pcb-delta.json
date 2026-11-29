@@ -1,0 +1,112 @@
+{
+  "refChanges": {
+    "F1": {
+      "source": [
+        82.245006,
+        83.769659,
+        90.0
+      ],
+      "prototype": [
+        82.1,
+        83.85,
+        0.0
+      ]
+    },
+    "J60": {
+      "source": [
+        119.4,
+        49.5,
+        0.0
+      ],
+      "prototype": [
+        120.6,
+        49.5,
+        0.0
+      ]
+    }
+  },
+  "editedNets": [
+    "/CSI_CLKN",
+    "/CSI_CLKP",
+    "/CSI_DATAN0",
+    "/CSI_DATAN1",
+    "/CSI_DATAP0",
+    "/CSI_DATAP1",
+    "/Power/PACK_CONN_P",
+    "/Power/PACK_NTC",
+    "/Power/PACK_P",
+    "/Retractable camera/CAM_3V3",
+    "/Retractable camera/CAM_ENABLE",
+    "/Retractable camera/CAM_I2C_SCL",
+    "/Retractable camera/CAM_I2C_SDA",
+    "GND"
+  ],
+  "pairs": {
+    "CSI CLK": {
+      "original": [
+        38.7922,
+        38.7922
+      ],
+      "prototype": [
+        39.6768,
+        39.6608
+      ],
+      "absoluteSkew": 0.016
+    },
+    "CSI DATA0": {
+      "original": [
+        38.0092,
+        38.2439
+      ],
+      "prototype": [
+        39.2718,
+        39.3122
+      ],
+      "absoluteSkew": 0.0404
+    },
+    "CSI DATA1": {
+      "original": [
+        38.3696,
+        38.3696
+      ],
+      "prototype": [
+        39.3701,
+        39.1615
+      ],
+      "absoluteSkew": 0.2086
+    },
+    "DSI CLK": {
+      "original": [
+        17.0628,
+        17.1247
+      ],
+      "prototype": [
+        17.0628,
+        17.1247
+      ],
+      "absoluteSkew": 0.0619
+    },
+    "DSI DATA0": {
+      "original": [
+        17.0756,
+        17.0727
+      ],
+      "prototype": [
+        17.0756,
+        17.0727
+      ],
+      "absoluteSkew": 0.0029
+    },
+    "DSI DATA1": {
+      "original": [
+        16.8433,
+        16.9224
+      ],
+      "prototype": [
+        16.8433,
+        16.9224
+      ],
+      "absoluteSkew": 0.0791
+    }
+  }
+}

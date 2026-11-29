@@ -1,0 +1,1756 @@
+{
+  "status": "CANDIDATE FIT GEOMETRY; NOT FASTENER/STRENGTH APPROVAL",
+  "before_native": "D:\\popcalc-offload\\phase27-fastener-fit\\popcalc_before_fastener_fit.f3d",
+  "parameters": 217,
+  "timeline": 1706,
+  "changed_physical_components": [
+    "Front_Shell",
+    "Rear_Shell"
+  ],
+  "other_89_physical_parts_preserved": true,
+  "head_seat_z_mm": 12.350000000000001,
+  "head_max_height_mm": 1.42,
+  "maximum_head_top_z_mm": 13.77,
+  "nominal_head_to_exterior_mm": 0.23,
+  "longest_tip_z_mm": 2.06,
+  "pilot_floor_z_mm": 1.8,
+  "longest_tip_floor_gap_mm": 0.26,
+  "front_skin_preserved_mm": 1.0,
+  "pilot_floor_to_front_exterior_mm": 1.2,
+  "rear_bore_mm": 2.3,
+  "maximum_underhead_diameter_mm": 2.1,
+  "nominal_radial_neck_gap_mm": 0.1,
+  "nominal_boss_radial_wall_mm": 0.65,
+  "minimum_head_ideal_bearing_annulus_mm2": 2.4504422698,
+  "front_pilot_depth_mm": 5.3,
+  "major_thread_engagement_range_mm": [
+    4.46,
+    5.04
+  ],
+  "screw_head_and_shaft_interferences_excluding_intentional_front_pilot": [],
+  "physical_interferences": [],
+  "after_physical": [
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+01_support_frame_PROVISIONAL:1",
+      "name": "01_support_frame_PROVISIONAL",
+      "bbox_mm": [
+        51.99999999999999,
+        0.6000000000000001,
+        6.800000000000001,
+        93.0,
+        50.00000000000001,
+        12.5
+      ],
+      "body_volumes_mm3": [
+        281.3198976832917
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+02_fixed_linear_guides_UNSELECTED:1",
+      "name": "02_fixed_linear_guides_UNSELECTED",
+      "bbox_mm": [
+        62.25,
+        1.5000000000000002,
+        9.249999999999998,
+        83.75,
+        31.0,
+        10.750000000000002
+      ],
+      "body_volumes_mm3": [
+        52.13080309550833,
+        52.130803095506614
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+03_moving_carriage:1",
+      "name": "03_moving_carriage",
+      "bbox_mm": [
+        56.49999999999999,
+        1.0,
+        7.199999999999999,
+        88.0,
+        26.000000000000007,
+        11.700000000000001
+      ],
+      "body_volumes_mm3": [
+        545.1808873128814
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+04_lead_screw_THREAD_ENVELOPE_UNSELECTED:1",
+      "name": "04_lead_screw_THREAD_ENVELOPE_UNSELECTED",
+      "bbox_mm": [
+        58.199999999999996,
+        0.20000000000000004,
+        9.2,
+        59.8,
+        34.0,
+        10.8
+      ],
+      "body_volumes_mm3": [
+        67.9589322824577
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+05_travelling_nut_UNSELECTED:1",
+      "name": "05_travelling_nut_UNSELECTED",
+      "bbox_mm": [
+        56.49999999999999,
+        18.000000000000004,
+        8.0,
+        61.49999999999999,
+        22.0,
+        12.000000000000002
+      ],
+      "body_volumes_mm3": [
+        67.4336293856404
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+06_Seeed114992267_HEAD_PLACEHOLDER:1",
+      "name": "06_Seeed114992267_HEAD_PLACEHOLDER",
+      "bbox_mm": [
+        65.99999986268267,
+        0.40000000000000013,
+        8.0,
+        80.0,
+        14.400000000000002,
+        13.0
+      ],
+      "body_volumes_mm3": [
+        817.1830762484295
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+07_removable_camera_bracket:1",
+      "name": "07_removable_camera_bracket",
+      "bbox_mm": [
+        65.0,
+        0.3,
+        8.0,
+        81.0,
+        17.500000000000004,
+        12.9
+      ],
+      "body_volumes_mm3": [
+        161.44975390847566
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+08_motor_mount_bracket:1",
+      "name": "08_motor_mount_bracket",
+      "bbox_mm": [
+        51.99999999999999,
+        34.500000000000014,
+        7.1,
+        66.0,
+        47.000000000000014,
+        12.6
+      ],
+      "body_volumes_mm3": [
+        509.39003935459857
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+09_motor_gearbox_ENVELOPE_UNSELECTED:1",
+      "name": "09_motor_gearbox_ENVELOPE_UNSELECTED",
+      "bbox_mm": [
+        56.0,
+        34.0,
+        7.000000000000002,
+        61.99999999999999,
+        46.00000000000001,
+        12.999999999999998
+      ],
+      "body_volumes_mm3": [
+        284.3141351498881
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+10_coupling_ENVELOPE_UNSELECTED:1",
+      "name": "10_coupling_ENVELOPE_UNSELECTED",
+      "bbox_mm": [
+        57.49999999999999,
+        32.00000000000001,
+        8.499999999999996,
+        60.5,
+        36.00000000000001,
+        11.500000000000004
+      ],
+      "body_volumes_mm3": [
+        15.707963267949863
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+11_upper_mechanical_stop:1",
+      "name": "11_upper_mechanical_stop",
+      "bbox_mm": [
+        85.5,
+        10.500000000000004,
+        7.1,
+        88.0,
+        12.000000000000002,
+        8.2
+      ],
+      "body_volumes_mm3": [
+        4.1249999999999964
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+12_lower_mechanical_stop:1",
+      "name": "12_lower_mechanical_stop",
+      "bbox_mm": [
+        85.5,
+        26.000000000000007,
+        7.1,
+        88.0,
+        27.500000000000004,
+        8.2
+      ],
+      "body_volumes_mm3": [
+        4.1249999999999964
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+13_fixed_flex_clamp_base:1",
+      "name": "13_fixed_flex_clamp_base",
+      "bbox_mm": [
+        67.4,
+        37.00000000000001,
+        7.1,
+        78.60000000000001,
+        39.00000000000001,
+        8.3
+      ],
+      "body_volumes_mm3": [
+        14.838849917653592
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+14_fixed_flex_clamp_cap:1",
+      "name": "14_fixed_flex_clamp_cap",
+      "bbox_mm": [
+        67.4,
+        37.00000000000001,
+        8.3,
+        78.60000000000001,
+        39.00000000000001,
+        9.100000000000001
+      ],
+      "body_volumes_mm3": [
+        15.092566611769074
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+13_moving_flex_clamp_base:1",
+      "name": "13_moving_flex_clamp_base",
+      "bbox_mm": [
+        67.4,
+        23.000000000000004,
+        10.9,
+        78.60000000000001,
+        25.000000000000004,
+        12.3
+      ],
+      "body_volumes_mm3": [
+        18.611991570595816
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+14_moving_flex_clamp_cap:1",
+      "name": "14_moving_flex_clamp_cap",
+      "bbox_mm": [
+        67.4,
+        23.000000000000004,
+        12.3,
+        78.60000000000001,
+        25.000000000000004,
+        13.100000000000001
+      ],
+      "body_volumes_mm3": [
+        15.092566611769074
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+15_dynamic_flex_PLACEHOLDER:1",
+      "name": "15_dynamic_flex_PLACEHOLDER",
+      "bbox_mm": [
+        70.0,
+        24.000000000000004,
+        7.95,
+        76.0,
+        50.05000000000001,
+        12.05
+      ],
+      "body_volumes_mm3": [
+        24.169911184307722
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+16_dynamic_flex_CLEARANCE_ENVELOPE:1",
+      "name": "16_dynamic_flex_CLEARANCE_ENVELOPE",
+      "bbox_mm": [
+        69.75,
+        24.000000000000004,
+        7.7,
+        76.25,
+        50.30000000000001,
+        12.3
+      ],
+      "body_volumes_mm3": [
+        157.1044226980007
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+17_camera_tail_exit_PLACEHOLDER:1",
+      "name": "17_camera_tail_exit_PLACEHOLDER",
+      "bbox_mm": [
+        70.0,
+        14.400000000000004,
+        11.950000000000001,
+        76.0,
+        24.000000000000004,
+        12.05
+      ],
+      "body_volumes_mm3": [
+        5.7600000000000025
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+18_camera_tail_exit_CLEARANCE:1",
+      "name": "18_camera_tail_exit_CLEARANCE",
+      "bbox_mm": [
+        69.75,
+        14.400000000000004,
+        11.7,
+        76.25,
+        24.000000000000004,
+        12.3
+      ],
+      "body_volumes_mm3": [
+        37.440000000000055
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+19_removable_CAMERA_END_KEEPER_PROVISIONAL_SHEET:1",
+      "name": "19_removable_CAMERA_END_KEEPER_PROVISIONAL_SHEET",
+      "bbox_mm": [
+        64.44999999999999,
+        0.0,
+        6.6499999999999995,
+        81.55,
+        17.500000000000004,
+        14.000000000000002
+      ],
+      "body_volumes_mm3": [
+        78.033978388123
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+20_removable_MOTOR_CAP_PROVISIONAL:1",
+      "name": "20_removable_MOTOR_CAP_PROVISIONAL",
+      "bbox_mm": [
+        51.99999999999999,
+        36.00000000000001,
+        12.6,
+        66.0,
+        47.0,
+        13.100000000000001
+      ],
+      "body_volumes_mm3": [
+        52.47610657883052
+      ]
+    },
+    {
+      "path": "Pop_Up_Camera_Phase24B_EDITABLE_EMBEDDED:1+popcalc_phase24_camera_review:1+21_KEEPER_FASTENER_HEAD_SPACE_STUDY_UNSELECTED:1",
+      "name": "21_KEEPER_FASTENER_HEAD_SPACE_STUDY_UNSELECTED",
+      "bbox_mm": [
+        67.25,
+        14.450000000000001,
+        12.6,
+        78.75,
+        16.95,
+        13.100000000000001
+      ],
+      "body_volumes_mm3": [
+        2.4543692606171383,
+        2.4543692606171383
+      ]
+    },
+    {
+      "path": "Enclosure_180x95x14_SPLIT_SHELL_CONCEPT:1+Front_Shell:1",
+      "name": "Front_Shell",
+      "bbox_mm": [
+        0.0,
+        0.0,
+        0.6,
+        95.0,
+        180.0,
+        9.000000000000002
+      ],
+      "body_volumes_mm3": [
+        12374.740765092572
+      ]
+    },
+    {
+      "path": "Enclosure_180x95x14_SPLIT_SHELL_CONCEPT:1+Rear_Shell:1",
+      "name": "Rear_Shell",
+      "bbox_mm": [
+        0.0,
+        0.0,
+        3.2200000000000006,
+        95.0,
+        180.0,
+        14.000000000000002
+      ],
+      "body_volumes_mm3": [
+        17767.26939206199
+      ]
+    },
+    {
+      "path": "Display_Assembly_HOTHMI_V3_0:1+Removable_Bezel_PROVISIONAL:1",
+      "name": "Removable_Bezel_PROVISIONAL",
+      "bbox_mm": [
+        3.4999999999999964,
+        9.3,
+        0.6,
+        91.5,
+        62.300000000000004,
+        1.1
+      ],
+      "body_volumes_mm3": [
+        593.1200000000008
+      ]
+    },
+    {
+      "path": "Display_Assembly_HOTHMI_V3_0:1+Cover_Lens_UNSELECTED_0p5mm:1",
+      "name": "Cover_Lens_UNSELECTED_0p5mm",
+      "bbox_mm": [
+        7.025000000000001,
+        12.880000000000003,
+        0.6,
+        83.025,
+        58.64,
+        1.1
+      ],
+      "body_volumes_mm3": [
+        1738.8799999999999
+      ]
+    },
+    {
+      "path": "Display_Assembly_HOTHMI_V3_0:1+HOTHMI_MAX_RIGID_ENVELOPE_86p81x51p52x3p8:1",
+      "name": "HOTHMI_MAX_RIGID_ENVELOPE_86p81x51p52x3p8",
+      "bbox_mm": [
+        4.094999999999995,
+        10.0,
+        1.15,
+        90.905,
+        61.52000000000001,
+        4.95
+      ],
+      "body_volumes_mm3": [
+        16995.314560000003
+      ]
+    },
+    {
+      "path": "Display_Assembly_HOTHMI_V3_0:1+Display_Bezel_BOND_ALLOCATION_UNSELECTED:1",
+      "name": "Display_Bezel_BOND_ALLOCATION_UNSELECTED",
+      "bbox_mm": [
+        3.5000000000000004,
+        16.0,
+        1.1,
+        91.5,
+        56.0,
+        1.1500000000000001
+      ],
+      "body_volumes_mm3": [
+        0.12500000000000008,
+        0.12500000000000008,
+        0.1250000000000019,
+        0.1250000000000019
+      ]
+    },
+    {
+      "path": "Battery_Assembly_605090_UNSELECTED_PACK:1+Nominal_605090_50x90x6_NOT_FINISHED_PACK:1",
+      "name": "Nominal_605090_50x90x6_NOT_FINISHED_PACK",
+      "bbox_mm": [
+        17.0,
+        80.0,
+        7.000000000000001,
+        67.0,
+        170.0,
+        13.000000000000004
+      ],
+      "body_volumes_mm3": [
+        27000.000000000007
+      ]
+    },
+    {
+      "path": "Battery_Assembly_605090_UNSELECTED_PACK:1+Battery_SIDE_RETENTION_NO_POUCH_COMPRESSION:1",
+      "name": "Battery_SIDE_RETENTION_NO_POUCH_COMPRESSION",
+      "bbox_mm": [
+        15.8,
+        79.0,
+        7.200000000000001,
+        68.20000000000002,
+        171.20000000000002,
+        13.200000000000001
+      ],
+      "body_volumes_mm3": [
+        423.36000000000047,
+        423.36000000000985,
+        231.64799999999502
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Updated_Key_Legends_and_HIDDEN_OLD_REFERENCES:1+Editable_Legends_UPDATED_SPACING:1",
+      "name": "Editable_Legends_UPDATED_SPACING",
+      "bbox_mm": [
+        10.034533027932046,
+        69.86999978542327,
+        -2.236442220951674e-16,
+        84.81198833920061,
+        170.20922206759454,
+        0.030000000000000145
+      ],
+      "body_volumes_mm3": [
+        0.012008635062615625,
+        0.01590916493658588,
+        0.013685860230620489,
+        0.04420848358383664,
+        0.013685861204507313,
+        0.014090715472410498,
+        0.0073911606282139886,
+        0.041594891081749706,
+        0.016176173899775444,
+        0.048496568598601804,
+        0.03959571070955213,
+        0.023725861013199408,
+        0.04966926291868395,
+        0.060207214956076754,
+        0.012008635062615625,
+        0.047910157939792586,
+        0.030925516096588886,
+        0.010233333481462607,
+        0.0073911606282139886,
+        0.009855637714942132,
+        0.017051221941524242,
+        0.015281462689184632,
+        0.01435996426763507,
+        0.009845153437690572,
+        0.013527389543873553,
+        0.01628914204986463,
+        0.040111911632967394,
+        0.014115819663516941,
+        0.02371934160448736,
+        0.016176173899775444,
+        0.021056694730585895,
+        0.017783322891080342,
+        0.009855637714942118,
+        0.005755461752414707,
+        0.010602209144414822,
+        0.033331773087888504,
+        0.046215568643971076,
+        0.014090723525238555,
+        0.013650625298995618,
+        0.010233338800676745,
+        0.010233336431388644,
+        0.009845166098213738,
+        0.015281447244221967,
+        0.015909161971091386,
+        0.014090718958201126,
+        0.014090713015141742,
+        0.015281440337442841,
+        0.015281451513313721,
+        0.006203100085258484,
+        0.011798880037747764,
+        0.009855637714942118,
+        0.015632908612486257,
+        0.014359976068624204,
+        0.00892741472929969,
+        0.021748408742289095,
+        0.01628914673252517,
+        0.004169364599375226,
+        0.0008126727434518699,
+        0.01060220874577513,
+        0.008787538533950019,
+        0.015047255333672462,
+        0.018771146183314914,
+        0.047705534955585945,
+        0.01948567932429459,
+        0.015036583686188413,
+        0.016289146348179535,
+        0.01628914501408828,
+        0.016289150879006474,
+        0.014359971324340364,
+        0.023725861013199505,
+        0.0027513886426735476,
+        0.042890999268636265,
+        0.009855636396098431,
+        0.01563290840538522,
+        0.012058043380587073,
+        0.006924846969519382,
+        0.01409071716480128,
+        0.017783322487676397,
+        0.015909170524521347,
+        0.015632907645272934,
+        0.009845157658499156,
+        0.012058043931376555,
+        0.03022463872365799,
+        0.012008635062615625,
+        0.05737888879835251,
+        0.030442462782052464,
+        0.04809633741858841,
+        0.023719341604487215,
+        0.04407516619633768,
+        0.013527389543873718,
+        0.024500375837063725,
+        0.03976392973262147,
+        0.013650627101291682,
+        0.009855635077254728,
+        0.0159091649365859,
+        0.0031032480524499917,
+        0.014359968478280525,
+        0.022063823048918078,
+        0.012008635062615625
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW1_SHIFT_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:31",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        66.02,
+        0.029999999999999992,
+        17.5,
+        76.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW2_ALPHA_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:32",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        21.5,
+        66.02,
+        0.029999999999999992,
+        31.5,
+        76.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW3_HOME_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:33",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        35.5,
+        66.02,
+        0.029999999999999992,
+        45.5,
+        76.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW4_sin_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:34",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        77.51999999999998,
+        0.029999999999999992,
+        17.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW5_cos_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:35",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        21.5,
+        77.51999999999998,
+        0.029999999999999992,
+        31.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW6_BACK_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:36",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        77.5,
+        66.02,
+        0.029999999999999992,
+        87.5,
+        76.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW7_AC_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:37",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        77.5,
+        77.51999999999998,
+        0.029999999999999992,
+        87.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW8_ln_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:38",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        89.02,
+        0.029999999999999992,
+        17.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW9_log_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:39",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        21.5,
+        89.02,
+        0.029999999999999992,
+        31.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW10_ROOT_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:40",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        35.5,
+        89.02,
+        0.029999999999999992,
+        45.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW11_POW_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:41",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        63.5,
+        89.02,
+        0.029999999999999992,
+        73.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW12_/_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:42",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        77.5,
+        89.02,
+        0.029999999999999992,
+        87.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW13_(_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:43",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        100.52,
+        0.029999999999999992,
+        17.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW14_)_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:44",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        21.5,
+        100.52,
+        0.029999999999999992,
+        31.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW15_pi_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:45",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        35.5,
+        100.52,
+        0.029999999999999992,
+        45.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW16_e_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:46",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        49.5,
+        100.52,
+        0.029999999999999992,
+        59.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW17_STO_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:47",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        63.5,
+        100.52,
+        0.029999999999999992,
+        73.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW18_*_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:48",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        77.5,
+        100.52,
+        0.029999999999999992,
+        87.5,
+        110.52,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW19_tan_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:49",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        112.02,
+        0.029999999999999992,
+        17.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW20_GRAPH_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:50",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        21.5,
+        112.02,
+        0.029999999999999992,
+        31.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW21_SET_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:51",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        35.5,
+        112.02,
+        0.029999999999999992,
+        45.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW22_-_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:52",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        49.5,
+        112.02,
+        0.029999999999999992,
+        59.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW23_ans_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:53",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        63.5,
+        112.02,
+        0.029999999999999992,
+        73.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW24_x_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:54",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        77.5,
+        112.02,
+        0.029999999999999992,
+        87.5,
+        122.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW25_L_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:55",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        35.5,
+        77.51999999999998,
+        0.029999999999999992,
+        45.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW26_U_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:56",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        49.5,
+        66.02,
+        0.029999999999999992,
+        59.5,
+        76.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW27_=_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:57",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        49.5,
+        77.51999999999998,
+        0.029999999999999992,
+        59.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW28_D_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:58",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        49.5,
+        89.02,
+        0.029999999999999992,
+        59.5,
+        99.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW29_R_SPACED:1+KEYCAP_SCIENCE_FAMILY_PARAMETRIC:59",
+      "name": "KEYCAP_SCIENCE_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        63.5,
+        77.51999999999998,
+        0.029999999999999992,
+        73.5,
+        87.51999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        142.9456775483063
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW30_7_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:22",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        124.02,
+        0.029999999999999992,
+        19.5,
+        136.01999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW31_8_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:23",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        24.499999999999996,
+        124.02,
+        0.029999999999999992,
+        36.5,
+        136.01999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW32_9_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:24",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        41.5,
+        124.02,
+        0.029999999999999992,
+        53.5,
+        136.01999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW33_(_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:25",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        58.5,
+        124.02,
+        0.029999999999999992,
+        70.5,
+        136.01999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW34_)_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:26",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        75.5,
+        124.02,
+        0.029999999999999992,
+        87.5,
+        136.01999999999998,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW35_4_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:27",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        137.02,
+        0.029999999999999992,
+        19.5,
+        149.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW36_5_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:28",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        24.499999999999996,
+        137.02,
+        0.029999999999999992,
+        36.5,
+        149.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW37_6_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:29",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        41.5,
+        137.02,
+        0.029999999999999992,
+        53.5,
+        149.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW38_*_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:30",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        58.5,
+        137.02,
+        0.029999999999999992,
+        70.5,
+        149.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW39_/_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:31",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        75.5,
+        137.02,
+        0.029999999999999992,
+        87.5,
+        149.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW40_1_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:32",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        150.02,
+        0.029999999999999992,
+        19.5,
+        162.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW41_2_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:33",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        24.499999999999996,
+        150.02,
+        0.029999999999999992,
+        36.5,
+        162.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW42_3_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:34",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        41.5,
+        150.02,
+        0.029999999999999992,
+        53.5,
+        162.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW43_-_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:35",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        58.5,
+        150.02,
+        0.029999999999999992,
+        70.5,
+        162.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW44_EXACT_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:36",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        75.5,
+        150.02,
+        0.029999999999999992,
+        87.5,
+        162.02,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW45_0_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:37",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        7.5,
+        163.01999999999998,
+        0.029999999999999992,
+        19.5,
+        175.02000000000004,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW46_._SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:38",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        24.499999999999996,
+        163.01999999999998,
+        0.029999999999999992,
+        36.5,
+        175.02000000000004,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW47_EXP_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:39",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        41.5,
+        163.01999999999998,
+        0.029999999999999992,
+        53.5,
+        175.02000000000004,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW48_+_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:40",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        58.5,
+        163.01999999999998,
+        0.029999999999999992,
+        70.5,
+        175.02000000000004,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+Individual_Round_Keycaps_UPDATED_SPACING:1+SW49_=_SPACED:1+KEYCAP_NUMERIC_FAMILY_PARAMETRIC:41",
+      "name": "KEYCAP_NUMERIC_FAMILY_PARAMETRIC",
+      "bbox_mm": [
+        75.5,
+        163.01999999999998,
+        0.029999999999999992,
+        87.5,
+        175.02000000000004,
+        4.25
+      ],
+      "body_volumes_mm3": [
+        209.18959492639883
+      ]
+    },
+    {
+      "path": "Keyboard_49_USER_UPDATED_VERTICAL_SPACING_PCB_SYNC_PENDING:1+P26_KEYED_GUIDE_AND_HARDSTOP_FASTENING_PENDING:1",
+      "name": "P26_KEYED_GUIDE_AND_HARDSTOP_FASTENING_PENDING",
+      "bbox_mm": [
+        6.000000000000001,
+        63.50000000000001,
+        2.3000000000000003,
+        89.0,
+        177.70000000000005,
+        3.1000000000000005
+      ],
+      "body_volumes_mm3": [
+        7409.955965438355
+      ]
+    },
+    {
+      "path": "Unified_PCB_REFERENCE_SUBSTRATE_ONLY_NO_HEIGHT_APPROVAL:1+REFERENCE_current_UNIFIED_PCB_SUBSTRATE_NO_COMPONENT_HEIGHTS:1+current-unified-substrate-kicad 1:1+popcalc_PCB:1",
+      "name": "popcalc_PCB",
+      "bbox_mm": [
+        5.0,
+        13.999999999999996,
+        5.044999999999977,
+        90.0,
+        177.50000000000003,
+        6.554999999999977
+      ],
+      "body_volumes_mm3": [
+        20985.225000000013
+      ]
+    },
+    {
+      "path": "Unified_PCB_REFERENCE_SUBSTRATE_ONLY_NO_HEIGHT_APPROVAL:1+U1_MANUFACTURER_BBOX_ANALYSIS_NOT_MAXIMUM_TOLERANCE:1",
+      "name": "U1_MANUFACTURER_BBOX_ANALYSIS_NOT_MAXIMUM_TOLERANCE",
+      "bbox_mm": [
+        8.000036429999998,
+        31.00003643000001,
+        6.654999999999999,
+        32.999963570000006,
+        55.99996357000002,
+        9.955280612539926
+      ],
+      "body_volumes_mm3": [
+        2062.6633599327038
+      ]
+    },
+    {
+      "path": "Unified_PCB_REFERENCE_SUBSTRATE_ONLY_NO_HEIGHT_APPROVAL:1+F1_045102p5MRL_MAX_BODY_3p1mm_ALLOC_EXISTING_PCB_POSITION:1",
+      "name": "F1_045102p5MRL_MAX_BODY_3p1mm_ALLOC_EXISTING_PCB_POSITION",
+      "bbox_mm": [
+        56.85000000000001,
+        46.53,
+        6.555,
+        63.150000000000006,
+        49.47,
+        9.655000000000001
+      ],
+      "body_volumes_mm3": [
+        57.41819999999992
+      ]
+    },
+    {
+      "path": "P26C_POWER_CAP_AND_PLUNGER:1",
+      "name": "P26C_POWER_CAP_AND_PLUNGER",
+      "bbox_mm": [
+        90.60000000000001,
+        53.50000000000001,
+        5.735,
+        94.9,
+        62.50000000000001,
+        7.935
+      ],
+      "body_volumes_mm3": [
+        31.609674185449737
+      ]
+    },
+    {
+      "path": "P26C_POWER_GUIDE_AND_MOUNT:1",
+      "name": "P26C_POWER_GUIDE_AND_MOUNT",
+      "bbox_mm": [
+        91.8,
+        48.2,
+        4.434999999999999,
+        93.80000000000001,
+        67.80000000000001,
+        9.235
+      ],
+      "body_volumes_mm3": [
+        38.39211225895897
+      ]
+    },
+    {
+      "path": "P26C_POWER_REMOVABLE_INNER_RETAINER:1",
+      "name": "P26C_POWER_REMOVABLE_INNER_RETAINER",
+      "bbox_mm": [
+        91.55000000000001,
+        50.75,
+        4.4350000000000005,
+        92.95,
+        65.25,
+        9.235
+      ],
+      "body_volumes_mm3": [
+        27.397335279024908
+      ]
+    },
+    {
+      "path": "P26C_POWER_REMOVABLE_CAPTURE_FORK_UNQUALIFIED:1",
+      "name": "P26C_POWER_REMOVABLE_CAPTURE_FORK_UNQUALIFIED",
+      "bbox_mm": [
+        93.10000000000001,
+        52.75,
+        5.135,
+        93.4,
+        63.25,
+        8.535
+      ],
+      "body_volumes_mm3": [
+        9.18411482736831
+      ]
+    },
+    {
+      "path": "P26C_POWER_RETURN_SPRING_ENVELOPE_UNSELECTED:1",
+      "name": "P26C_POWER_RETURN_SPRING_ENVELOPE_UNSELECTED",
+      "bbox_mm": [
+        91.95,
+        56.800000000000004,
+        5.635,
+        93.10000000000001,
+        59.20000000000001,
+        8.035
+      ],
+      "body_volumes_mm3": [
+        2.2760838775259087
+      ]
+    },
+    {
+      "path": "P26C_POWER_REMOVABLE_CAPTURE_GATE_REAR_CAPTURED:1",
+      "name": "P26C_POWER_REMOVABLE_CAPTURE_GATE_REAR_CAPTURED",
+      "bbox_mm": [
+        92.6,
+        52.35,
+        8.685,
+        93.35,
+        63.650000000000006,
+        13.100000000000001
+      ],
+      "body_volumes_mm3": [
+        9.5227499999999
+      ]
+    },
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        73.4,
+        3.1200000000000006,
+        7.0,
+        76.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        73.4,
+        3.1200000000000006,
+        92.89999999999999,
+        76.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    },
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        114.4,
+        3.1200000000000006,
+        7.0,
+        117.59999999999998,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        162.40000000000003,
+        3.1200000000000006,
+        7.0,
+        165.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        114.4,
+        3.1200000000000006,
+        92.89999999999999,
+        117.59999999999998,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        162.40000000000003,
+        3.1200000000000006,
+        92.89999999999999,
+        165.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    }
+  ],
+  "limitations": [
+    "case/process tolerances not qualified",
+    "thread manufacture and effective engagement unqualified",
+    "root web and bearing strength unqualified",
+    "underhead form not modelled; full rear passage clears diameter bound",
+    "recess radial head gap remains0.10mm",
+    "driver nose/torque/endurance unqualified",
+    "605090 rear conflict and44 PCB key offsets unchanged"
+  ],
+  "document": "pop!calc v12",
+  "version": 12,
+  "initial_fit_timeline": 1517,
+  "initial_fit_report": "hardware\\mechanical\\fusion360\\Phase27Prototype\\reports\\case-fastener-fit-initial.json",
+  "initial_fit_report_sha256": "3c675fd709f06b9ed1c1a299b1357d9b9bc4b880a33c51aad9d58363b3462ba6",
+  "additional_guide_keepers": [
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        73.4,
+        3.1200000000000006,
+        7.0,
+        76.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        73.4,
+        3.1200000000000006,
+        92.89999999999999,
+        76.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    },
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        114.4,
+        3.1200000000000006,
+        7.0,
+        117.59999999999998,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "name": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        2.1,
+        162.40000000000003,
+        3.1200000000000006,
+        7.0,
+        165.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999949
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        114.4,
+        3.1200000000000006,
+        92.89999999999999,
+        117.59999999999998,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    },
+    {
+      "path": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "name": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED",
+      "bbox_mm": [
+        87.99999999999999,
+        162.40000000000003,
+        3.1200000000000006,
+        92.89999999999999,
+        165.6,
+        3.7200000000000006
+      ],
+      "body_volumes_mm3": [
+        7.823999999999987
+      ]
+    }
+  ],
+  "six_candidate_screw_bounds_mm": [
+    [
+      1.2999999999999994,
+      4.3999999999999995,
+      2.060000000000001,
+      4.5,
+      7.6,
+      13.77
+    ],
+    [
+      1.2999999999999994,
+      88.4,
+      2.060000000000001,
+      4.5,
+      91.6,
+      13.77
+    ],
+    [
+      1.2999999999999994,
+      172.39999999999998,
+      2.060000000000001,
+      4.5,
+      175.6,
+      13.77
+    ],
+    [
+      90.49999999999999,
+      4.3999999999999995,
+      2.060000000000001,
+      93.69999999999999,
+      7.6,
+      13.77
+    ],
+    [
+      90.49999999999999,
+      88.4,
+      2.060000000000001,
+      93.69999999999999,
+      91.6,
+      13.77
+    ],
+    [
+      90.49999999999999,
+      172.39999999999998,
+      2.060000000000001,
+      93.69999999999999,
+      175.6,
+      13.77
+    ]
+  ],
+  "measured_pilot_depth_mm": 5.300000000000001,
+  "measured_root_web_depth_mm": 5.25,
+  "native": "hardware\\mechanical\\fusion360\\Phase27Prototype\\native\\popcalc_phase27_review.f3d",
+  "native_sha256": "4529fa2d77b8cb144fa91225264cea6d5202321f4143d33c2bb355de868d138e",
+  "current_model_read_only": true,
+  "physical_tested": false
+}

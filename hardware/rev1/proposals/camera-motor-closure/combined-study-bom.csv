@@ -1,0 +1,69 @@
+reference,source_group,source_file,value,MPN,footprint,production_approved
+C601,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,22nF TOFF RC STUDY,UNSELECTED,Capacitor_SMD:C_0603_1608Metric,False
+C603,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,1nF STBY STUDY,UNSELECTED,Capacitor_SMD:C_0603_1608Metric,False
+C604,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,2.2uF >=16V LOCAL STUDY,UNSELECTED,,False
+C605,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,22uF >=16V BULK STUDY,UNSELECTED,,False
+C606,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,100nF REF FILTER STUDY,UNSELECTED,Capacitor_SMD:C_0603_1608Metric,False
+R601,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,1.50R 1% >=0.1W STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+R602,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,1.50R 1% >=0.1W STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+R603,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,200k 1% CURRENT STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+R604,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,10k 1% CURRENT STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+R605,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,47k TOFF STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+R606,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,1k TOFF RC STUDY,UNSELECTED,Resistor_SMD:R_0603_1608Metric,False
+U601,driver,hardware/rev1/proposals/phase27-stepper/stepper-review.kicad_sch,STSPIN220 CANDIDATE,STSPIN220,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm,False
+C901,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100nF STUDY,UNSELECTED,,False
+C902,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100nF STUDY,UNSELECTED,,False
+C903,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100nF STUDY,UNSELECTED,,False
+C904,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100nF STUDY,UNSELECTED,,False
+C905,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,10nF EXISTING DRIVER RC STUDY,UNSELECTED,,False
+R901,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,47k STUDY,UNSELECTED,,False
+R902,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,47k STUDY,UNSELECTED,,False
+R903,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,47k STUDY,UNSELECTED,,False
+R904,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100k STUDY,UNSELECTED,,False
+R905,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100k STUDY,UNSELECTED,,False
+R906,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100k STUDY,UNSELECTED,,False
+R907,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,100k STUDY,UNSELECTED,,False
+R908,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,47k STUDY,UNSELECTED,,False
+R909,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,47k STUDY,UNSELECTED,,False
+R910,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,18k EXISTING DRIVER RC STUDY,UNSELECTED,,False
+U901,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,SN74AVC4T774PWR CANDIDATE,SN74AVC4T774PWR,MotorLogicReview:TI_PW0016A_REVIEW,False
+U902,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,SN74LVC1G17DBVR CANDIDATE,SN74LVC1G17DBVR,MotorLogicReview:TI_DBV0005A_REVIEW,False
+U903,logic,hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch,SN74LVC1G17DBVR CANDIDATE,SN74LVC1G17DBVR,MotorLogicReview:TI_DBV0005A_REVIEW,False
+C1001,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1002,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1003,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1004,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1005,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1006,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+C1007,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100nF LOCAL BYPASS / MPN UNSELECTED,UNSELECTED,,False
+R1001,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100k 1% RSET STUDY,UNSELECTED,,False
+R1002,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,1M 1% DIV TOP STUDY,UNSELECTED,,False
+R1003,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,887k 1% DIV BOTTOM STUDY,UNSELECTED,,False
+R1005,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,4.7k OPEN INPUT = INHIBIT STUDY,UNSELECTED,,False
+R1006,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,4.7k PERMIT DEFAULT-OFF STUDY,UNSELECTED,,False
+R1007,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,100k 1% INDEPENDENT B RSET STUDY,UNSELECTED,,False
+R1008,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,1M 1% INDEPENDENT B DIV TOP STUDY,UNSELECTED,,False
+R1009,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,887k 1% INDEPENDENT B DIV BOTTOM STUDY,UNSELECTED,,False
+U1001,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,LTC6993IS6-1#TRMPBF UNAPPROVED,LTC6993IS6-1#TRMPBF,,False
+U1002,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,SN74LVC1G74DCTR UNAPPROVED,SN74LVC1G74DCTR,,False
+U1003,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,SN74LVC1G32DBVR UNAPPROVED,SN74LVC1G32DBVR,,False
+U1004,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,SN74LVC2G04DBVR UNAPPROVED,SN74LVC2G04DBVR,,False
+U1005,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,SN74LVC1G11DBVR UNAPPROVED,SN74LVC1G11DBVR,,False
+U1006,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,LTC6993IS6-1#TRMPBF UNAPPROVED,LTC6993IS6-1#TRMPBF,,False
+U1007,timer,hardware/rev1/proposals/phase27-motor-permit/dual-timer/dual-timer-review.kicad_sch,SN74LVC1G08DBVR UNAPPROVED,SN74LVC1G08DBVR,,False
+C1201,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,1nF FILTER STUDY,UNSELECTED,,False
+C1202,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,1nF FILTER STUDY,UNSELECTED,,False
+C1203,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,100nF LOCAL BYPASS / MPN PENDING,UNSELECTED,,False
+C1204,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,100nF LOCAL BYPASS / MPN PENDING,UNSELECTED,,False
+C1205,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,100nF LOCAL BYPASS / MPN PENDING,UNSELECTED,,False
+R1201,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,1k SERIES / MPN PENDING,UNSELECTED,,False
+R1202,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,10k DEFAULT STOP / MPN PENDING,UNSELECTED,,False
+R1203,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,1k SERIES / MPN PENDING,UNSELECTED,,False
+R1204,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,10k DEFAULT STOP / MPN PENDING,UNSELECTED,,False
+R1206,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,10k DEFAULT INHIBIT / MPN PENDING,UNSELECTED,,False
+R1207,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,10k DEFAULT INHIBIT / MPN PENDING,UNSELECTED,,False
+SW1201,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,UNSELECTED NC UPPER CONTACT,UNSELECTED,,False
+SW1202,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,UNSELECTED NC LOWER CONTACT,UNSELECTED,,False
+U1201,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,SN74LVC2G17DBVR UNAPPROVED,SN74LVC2G17DBVR,,False
+U1202,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,74LVC1G157GW UNAPPROVED,74LVC1G157GW,,False
+U1203,endpoints,hardware/rev1/proposals/phase27-motor-endpoints/endpoint-review.kicad_sch,SN74LVC1G11DBVR UNAPPROVED,SN74LVC1G11DBVR,,False

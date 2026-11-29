@@ -1,0 +1,21 @@
+{
+  "source": "a00d4123d54482bb67d005645f5af6d7ed2327fe058b2471fda9e4db220ea439",
+  "prototype": "1bae8ff73941e55a6b47c391a08aee8edf1d1f369ef7c72968c8c85d6ed512d1",
+  "originalTrackAndViaGeometriesPreserved": 6482,
+  "mipiGeometryPreserved": 319,
+  "addedTrackAndViaGeometries": 73,
+  "internalSignalTrackGeometries": 14,
+  "addedL2TrackGeometries": 0,
+  "J60SignalPadsPreserved": 15,
+  "J61NewFunctions": {
+    "1": [
+      "unconnected-(J61-Pin_1-Pad1)",
+      "/Display and touch/LCD_IOVCC_1V8"
+    ],
+    "5": [
+      "unconnected-(J61-Pin_5-Pad5)",
+      "/Display and touch/PANEL_RESET_1V8_N"
+    ]
+  },
+  "auditedBoardHash": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d"
+}

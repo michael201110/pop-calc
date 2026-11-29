@@ -1,0 +1,5 @@
+CONFIG_IDF_TARGET="esp32p4"
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=32768
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+# No guessed PSRAM timing, DSI init, LDO4 switching or hosted transport.
+# Actual silicon must match the selected explicit revision profile before flashing.

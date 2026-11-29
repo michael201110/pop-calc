@@ -1,0 +1,12 @@
+reference,value,MPN,footprint,status
+C501,4.7uF >=10V STUDY,UNSELECTED,,REVIEW ONLY; not approved or production
+C502,1uF >=50V STUDY,UNSELECTED,,REVIEW ONLY; not approved or production
+C503,220nF STUDY,UNSELECTED,,REVIEW ONLY; not approved or production
+C504,100nF LOCAL CANDIDATE,UNSELECTED,Capacitor_SMD:C_0603_1608Metric,REVIEW ONLY; not approved or production
+C505,100nF LOCAL CANDIDATE,UNSELECTED,Capacitor_SMD:C_0603_1608Metric,REVIEW ONLY; not approved or production
+D501,40V CLASS; I/MPN TBD,UNSELECTED,,REVIEW ONLY; not approved or production
+J501,FH12-20S-0.5SH(55) CANDIDATE,FH12-20S-0.5SH(55),Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,REVIEW ONLY; not approved or production
+L501,22uH STUDY; Isat/RMS/MPN TBD,UNSELECTED,,REVIEW ONLY; not approved or production
+R501,2.61R 1% >=0.1W CANDIDATE,UNSELECTED,Resistor_SMD:R_0603_1608Metric,REVIEW ONLY; not approved or production
+R502,47k CTRL OFF CANDIDATE,UNSELECTED,Resistor_SMD:R_0603_1608Metric,REVIEW ONLY; not approved or production
+U501,TPS61165DBVR CANDIDATE,TPS61165DBVR,Package_TO_SOT_SMD:SOT-23-6,REVIEW ONLY; not approved or production

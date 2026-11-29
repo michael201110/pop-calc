@@ -1,0 +1,43 @@
+{
+  "slicer": "OrcaSlicer 2.5.2 portable CLI",
+  "machine": "Elegoo Neptune 4",
+  "nozzle_mm": 0.2,
+  "nominal_layer_mm": 0.1,
+  "first_layer_mm": 0.12,
+  "bed_mm": [
+    225,
+    225,
+    265
+  ],
+  "nominal_line_width_mm": 0.22,
+  "complete_layout": true,
+  "plate_projects": [
+    {
+      "plate": "01-rev1-main-pcb-cradle.3mf",
+      "material": "PETG",
+      "objects": 1,
+      "part_quantities": {
+        "1": 1
+      },
+      "estimated_minutes": 191,
+      "filament_g": 10.65,
+      "layer_count": 80,
+      "support_g": 0.0,
+      "slicer_warnings": []
+    },
+    {
+      "plate": "02-focus-panel-bench-rest.3mf",
+      "material": "PETG",
+      "objects": 1,
+      "part_quantities": {
+        "2": 1
+      },
+      "estimated_minutes": 44,
+      "filament_g": 2.54,
+      "layer_count": 34,
+      "support_g": 0.0,
+      "slicer_warnings": []
+    }
+  ],
+  "hardware_print_tested": false
+}

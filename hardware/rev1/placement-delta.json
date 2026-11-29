@@ -1,0 +1,98 @@
+[
+  {
+    "reference": "TP1",
+    "board": "main",
+    "x_mm": 35,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP2",
+    "board": "main",
+    "x_mm": 40,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP3",
+    "board": "main",
+    "x_mm": 45,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP4",
+    "board": "main",
+    "x_mm": 50,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP5",
+    "board": "main",
+    "x_mm": 55,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP6",
+    "board": "main",
+    "x_mm": 60,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP7",
+    "board": "main",
+    "x_mm": 65,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "TP8",
+    "board": "main",
+    "x_mm": 70,
+    "y_mm": 59,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "F1",
+    "board": "main",
+    "x_mm": 60,
+    "y_mm": 48,
+    "back": true,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "U3",
+    "board": "usb",
+    "x_mm": 57,
+    "y_mm": 168.5,
+    "back": false,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "R6",
+    "board": "usb",
+    "x_mm": 37,
+    "y_mm": 166.5,
+    "back": false,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  },
+  {
+    "reference": "R7",
+    "board": "usb",
+    "x_mm": 37,
+    "y_mm": 170,
+    "back": false,
+    "status": "electrically mapped candidate placement; final assembly/height/procurement pending"
+  }
+]

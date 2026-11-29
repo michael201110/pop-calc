@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "EndpointReview") (type "KiCad") (uri "${KIPRJMOD}/endpoint-review.kicad_sym") (options "") (descr "Unapproved NC endpoint logic")))

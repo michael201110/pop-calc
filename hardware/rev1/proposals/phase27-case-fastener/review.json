@@ -1,0 +1,73 @@
+{
+  "retrieved_UTC": "2026-10-24T12:43:58.406329+00:00",
+  "candidate": "Westfield WF79382",
+  "existing_source": "hardware/mechanical/fusion360/Phase26Prototype/scripts/engineer_shell_fastening.py",
+  "part_URL": "https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/Machine-Screw-Pozi-Pan-M1.6x10-A2-Stainless.html",
+  "supplier_drawing_URL": "https://www.westfieldfasteners.co.uk/Standards/ScrewBolt-PoziPan-M.pdf",
+  "dimensions_mm": {
+    "thread_major_nominal": 1.6,
+    "thread_pitch": 0.35,
+    "underhead_length_nominal": 10,
+    "length_min": 9.71,
+    "length_max": 10.29,
+    "head_diameter_min": 2.9,
+    "head_diameter_max": 3.2,
+    "head_height_min": 1.18,
+    "head_height_max": 1.42,
+    "underhead_transition_da_max": 2.1,
+    "underhead_unthreaded_a_max": 0.7
+  },
+  "drive": "PZ0 / Z0",
+  "material": "A2 stainless; supplier DIN7985Z dimensional table",
+  "stock_displayed": 830,
+  "prices_GBP": {
+    "4_ex_VAT": 0.99,
+    "4_inc_VAT": 1.19,
+    "6_ex_VAT": 1.48,
+    "6_inc_VAT": 1.78,
+    "8_ex_VAT": 1.98,
+    "8_inc_VAT": 2.38
+  },
+  "source_price_method": "Read-only supplier public calculate/gather_qtys interfaces referenced by its page JavaScript. No add/order/contact operation.",
+  "model_allocation_mm": {
+    "recess_diameter": 3.4,
+    "head_seat_Z": 12.5,
+    "exterior_Z": 14,
+    "pilot_floor_Z": 2.2,
+    "boss_join_Z": 7.1,
+    "through_bore": 1.8,
+    "pilot_bore": 1.25,
+    "boss_diameter": 3.6
+  },
+  "calculated_mm": {
+    "max_head_top_Z": 13.92,
+    "head_top_margin_before_case_error": 0.08,
+    "radial_head_clearance_before_hole_error": 0.1,
+    "longest_screw_tip_Z": 2.21,
+    "shortest_screw_tip_Z": 2.79,
+    "longest_screw_pilot_floor_margin": 0.01,
+    "gross_engagement_min": 4.31,
+    "gross_engagement_max": 4.89
+  },
+  "actual_current_native_geometry_measured_by_this_review": false,
+  "supplier_drawing_visual_reviewed": true,
+  "internal_thread_not_qualified": true,
+  "driver_tool_envelope_not_qualified": true,
+  "torque_pullout_creep_not_qualified": true,
+  "CAD_changed": false,
+  "production_changed": false,
+  "physical_tests": false,
+  "purchase_made": false,
+  "release": "CANDIDATE ONLY; nominal bottoming and head margins inadequate for approval without full tolerance check",
+  "sources": {
+    "dimensions-page2.png": "546856f5309b2c0e7cd593ec20bf67f24dbb9a921a9eac8b4b159a4321e91e17",
+    "public-price-1.txt": "4dcf69097036cc5cd08da443449394b1f5d5e415d23237efbe1747f04fc6e640",
+    "public-price-4.txt": "999e9d3bc59c6cce37071491ddd63073344d4e73986c7498825fafe534b250f6",
+    "public-price-6.txt": "89a9712e98b523a1551d9deb8de9724b8721927a88876a2b6e4bbb093d8719ee",
+    "public-price-8.txt": "0bc013b09da0d630a3a8bd2a1bcf26a2879a13353b2e016e4212617a75e086a9",
+    "public-sale-quantities.txt": "cedcb566c0c3afd2c1f190a9cd8467cd12d8e4a40163037fc68e112c8dce3fef",
+    "westfield-dimensions.pdf": "67cdb99ce06cac80aa815e854462e6549fc97ca148fbe6953f3b8715a0f5b3c6",
+    "westfield-dimensions.txt": "21fdf87e4c829680e465223c8dc40ec5d0b995be8a7522ec31ed586425a9d5df",
+    "westfield-drawing.png": "7d2ca30256e5ce6226cde03628d6da1fbf722c7a030d691ccaca5761e35bbd83"
+  }
+}

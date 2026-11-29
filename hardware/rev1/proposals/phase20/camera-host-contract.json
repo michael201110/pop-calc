@@ -1,0 +1,134 @@
+{
+  "selected": "Seeed114992267 IMX219-77",
+  "reservations": [
+    {
+      "existing_net": "CSI_DATAP0",
+      "module_pad": "42",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CSI_DATAN0",
+      "module_pad": "41",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CSI_DATAP1",
+      "module_pad": "46",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CSI_DATAN1",
+      "module_pad": "45",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CSI_CLKP",
+      "module_pad": "43",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CSI_CLKN",
+      "module_pad": "44",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CTRL_SDA",
+      "module_pad": "25",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CTRL_SCL",
+      "module_pad": "26",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CAM_RESET_N",
+      "module_pad": "54",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CAM_PWDN",
+      "module_pad": "53",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CAM_PWR_EN",
+      "module_pad": "58",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    },
+    {
+      "existing_net": "CAM_POSITION_N",
+      "module_pad": "79",
+      "selected_sensor_contact": "UNKNOWN; not inferred from Pi reference",
+      "boundary": "Host reservation verified; selected Seeed114992267 head/carrier endpoint not verified"
+    }
+  ],
+  "support_reference": "Pi V2.1 has1.2/1.8/2.8V,24MHz and30-contact raw connector; not selected-head pinout",
+  "unallocated": [
+    "XCLK source/GPIO",
+    "motor/driver outputs",
+    "second independent limit input"
+  ],
+  "reference_crosswalk_not_selected_head": [
+    {
+      "host_net": "CSI_DATAN1",
+      "module_pad": "45",
+      "Pi_reference_J2_contact": 20,
+      "selected_Seeed_contact_verified": false
+    },
+    {
+      "host_net": "CSI_DATAP1",
+      "module_pad": "46",
+      "Pi_reference_J2_contact": 21,
+      "selected_Seeed_contact_verified": false
+    },
+    {
+      "host_net": "CSI_DATAN0",
+      "module_pad": "41",
+      "Pi_reference_J2_contact": 23,
+      "selected_Seeed_contact_verified": false
+    },
+    {
+      "host_net": "CSI_DATAP0",
+      "module_pad": "42",
+      "Pi_reference_J2_contact": 24,
+      "selected_Seeed_contact_verified": false
+    },
+    {
+      "host_net": "CSI_CLKN",
+      "module_pad": "44",
+      "Pi_reference_J2_contact": 26,
+      "selected_Seeed_contact_verified": false
+    },
+    {
+      "host_net": "CSI_CLKP",
+      "module_pad": "43",
+      "Pi_reference_J2_contact": 27,
+      "selected_Seeed_contact_verified": false
+    }
+  ],
+  "clock_distinction": "Pi reference J2 contact7 MCLK is24MHz input, NOT the differential MIPI clock on contacts26/27. No XCLK GPIO/oscillator selected.",
+  "routing": "Two CSI data pairs plus clock; preserve polarity and continuous return. Reference routing targets are not verified end-to-end module/flex timing; widths require an actual fabrication stack-up.",
+  "reference_MIPI_targets": {
+    "differential_ohms": 100,
+    "tolerance_percent": 10,
+    "intra_pair_skew_mm": 0.254,
+    "inter_pair_skew_mm": 0.762,
+    "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32p4/pcb-layout-design-esp32p4.html#mipi",
+    "PCB_rules_applied": false,
+    "two_layer_feasibility_verified": false
+  },
+  "cable": "Dynamic bend radius/stroke/cycles AND CSI impedance must be supported by the same selected assembly; connector mismatch unresolved",
+  "live_wiring_changes": false
+}

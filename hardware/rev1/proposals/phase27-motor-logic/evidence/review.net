@@ -1,0 +1,2016 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-motor-logic\\motor-logic-review.kicad_sch")
+		(date "2026-10-24T20:33:30")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Phase27 isolated motor-logic correction")
+				(company)
+				(rev "UNAPPROVED")
+				(date "2026-10-24")
+				(source "motor-logic-review.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C901")
+			(value "100nF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0e967496-a515-5508-b67d-c9fcc58ff856")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C902")
+			(value "100nF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1b3e233e-4f16-575f-9dc2-c09ce58bfe0f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C903")
+			(value "100nF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "80f3a68e-aab3-5b08-83dc-4a6e0d9e9c2d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C904")
+			(value "100nF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3c15411-c133-5e94-9abd-512629b300c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C905")
+			(value "10nF EXISTING DRIVER RC STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7154c0c9-3036-5815-a29e-dc92e8adce95")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R901")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "374bbb73-d309-5f9e-a3ce-972dd4650175")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R902")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b98cc413-183b-5af7-a3a8-dffaf6aa6b17")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R903")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "057b34a8-6a6a-571a-a6cc-ef5b1b683df2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R904")
+			(value "100k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae6545a0-3b93-525d-a666-ccf601ab5977")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R905")
+			(value "100k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89ca371d-12f6-53d7-a980-bb8923f8ee4f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R906")
+			(value "100k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a5ac399-d4b8-54ce-9b90-bdb1b3a58b27")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R907")
+			(value "100k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "65619e40-dce2-5cb6-9082-6586a17560b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R908")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fa3a4acb-6c3a-58c5-863d-81ad01518e87")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R909")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "41b3d18b-b726-5b2f-8eb2-b8b2a1d9a05f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R910")
+			(value "18k EXISTING DRIVER RC STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "926dcc40-fd95-5363-afcd-e8a375ab230a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R911")
+			(value "47k STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0bdd2cae-6d6f-5a87-9caf-c260bcdb5242")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW901")
+			(value "NO SIDE CONTACT / MPN PENDING")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6907801b-01b1-59f9-9866-7388d8578761")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U901")
+			(value "SN74AVC4T774PWR CANDIDATE")
+			(footprint "MotorLogicReview:TI_PW0016A_REVIEW")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf")
+			(fields
+				(field
+					(name "MPN") "SN74AVC4T774PWR")
+				(field
+					(name "Footprint") "MotorLogicReview:TI_PW0016A_REVIEW")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "MotorLogicReview")
+				(part "SN74AVC4T774_PW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74AVC4T774PWR")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3b05e7b6-18eb-52b5-aa2b-d9955660b885")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U902")
+			(value "SN74LVC1G17DBVR CANDIDATE")
+			(footprint "MotorLogicReview:TI_DBV0005A_REVIEW")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G17DBVR")
+				(field
+					(name "Footprint") "MotorLogicReview:TI_DBV0005A_REVIEW")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "MotorLogicReview")
+				(part "SN74LVC1G17_DBV")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G17DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cba59d7f-a32c-5c98-9fb5-1309d805ebf7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U903")
+			(value "SN74LVC1G17DBVR CANDIDATE")
+			(footprint "MotorLogicReview:TI_DBV0005A_REVIEW")
+			(datasheet "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G17DBVR")
+				(field
+					(name "Footprint") "MotorLogicReview:TI_DBV0005A_REVIEW")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "MotorLogicReview")
+				(part "SN74LVC1G17_DBV")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G17DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "motor-logic-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "motor-logic-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "728f8a0e-1495-5d64-b4d6-6a684b4edb37")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x03")
+			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x03")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x05")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x05")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x07")
+			(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x07")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "MotorLogicReview")
+			(part "SN74AVC4T774_PW")
+			(docs "https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74AVC4T774_PW")
+				(field
+					(name "Footprint") "MotorLogicReview:TI_PW0016A_REVIEW")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "DIR1")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "DIR2")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "A1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "A2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "A3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "A4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "DIR3")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "DIR4")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "~{OE}")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "B4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "B3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "B2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "B1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "VCCB")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "VCCA")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "MotorLogicReview")
+			(part "SN74LVC1G17_DBV")
+			(docs "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G17_DBV")
+				(field
+					(name "Footprint") "MotorLogicReview:TI_DBV0005A_REVIEW")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "MotorLogicReview")
+			(uri "${KIPRJMOD}/motor-logic-review.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/DRIVER_DIR")
+			(class "Default")
+			(node
+				(ref "R906")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "13")
+				(pinfunction "B2_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "2")
+			(name "/DRIVER_STBY_REQUEST")
+			(class "Default")
+			(node
+				(ref "R907")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "12")
+				(pinfunction "B3_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "/DRIVER_STEP")
+			(class "Default")
+			(node
+				(ref "R905")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "14")
+				(pinfunction "B1_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "/FAULT_FAST_N")
+			(class "Default")
+			(node
+				(ref "U901")
+				(pin "11")
+				(pinfunction "B4_11")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U902")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "5")
+			(name "/FAULT_RAW_OD_N")
+			(class "Default")
+			(node
+				(ref "C905")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R910")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U902")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C901")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C902")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C903")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C904")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C905")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R901")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R902")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R903")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R904")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R905")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R906")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R907")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW901")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U901")
+				(pin "8")
+				(pinfunction "DIR4_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U902")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U903")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "7")
+			(name "/HOST_DIR")
+			(class "Default")
+			(node
+				(ref "R902")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "4")
+				(pinfunction "A2_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/HOST_FAULT_N")
+			(class "Default")
+			(node
+				(ref "R904")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/HOST_STBY_REQUEST")
+			(class "Default")
+			(node
+				(ref "R903")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "5")
+				(pinfunction "A3_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/HOST_STEP")
+			(class "Default")
+			(node
+				(ref "R901")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "3")
+				(pinfunction "A1_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/HOST_TRANSLATE_OE_N")
+			(class "Default")
+			(node
+				(ref "R908")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U903")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/IO_1V8_REVIEW")
+			(class "Default")
+			(node
+				(ref "C901")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C904")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R908")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R909")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R911")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "1")
+				(pinfunction "DIR1_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U901")
+				(pin "16")
+				(pinfunction "VCCA_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U901")
+				(pin "2")
+				(pinfunction "DIR2_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U901")
+				(pin "7")
+				(pinfunction "DIR3_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U903")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "13")
+			(name "/LOGIC_3V3_REVIEW")
+			(class "Default")
+			(node
+				(ref "C902")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C903")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R910")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "15")
+				(pinfunction "VCCB_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U902")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "14")
+			(name "/OE_FAST_N")
+			(class "Default")
+			(node
+				(ref "R909")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U901")
+				(pin "9")
+				(pinfunction "~{OE}_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U903")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "15")
+			(name "/SIDE_REQUEST_N")
+			(class "Default")
+			(node
+				(ref "R911")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW901")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(U902-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U902")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(U903-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U903")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "no_connect")
+			)
+		)
+	)
+)

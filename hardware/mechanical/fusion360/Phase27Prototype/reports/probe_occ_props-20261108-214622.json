@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"[\\n  {\\n    \\\"name\\\": \\\"Waveshare RPi FPC Camera (B) for Raspberry Pi, OV5647, 5MP, Mini Size v2:2\\\",\\n    \\\"isLightBulbOn\\\": true,\\n    \\\"isVisible\\\": true,\\n    \\\"isSelectable\\\": true,\\n    \\\"isActive\\\": false,\\n    \\\"isReferencedComponent\\\": true\\n  },\\n  {\\n    \\\"name\\\": \\\"IND-GM-609-26.45-01 v2:2\\\",\\n    \\\"isLightBulbOn\\\": true,\\n    \\\"isVisible\\\": true,\\n    \\\"isSelectable\\\": true,\\n    \\\"isActive\\\": false,\\n    \\\"isReferencedComponent\\\": true\\n  }\\n]\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

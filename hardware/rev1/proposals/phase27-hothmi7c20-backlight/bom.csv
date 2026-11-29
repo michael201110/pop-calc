@@ -1,0 +1,8 @@
+ref,value,manufacturer,mpn,package,source,status
+U1,TPS61169 WLED boost driver,Texas Instruments,TPS61169DCKR,SC-70-5,https://www.digikey.com/en/products/detail/texas-instruments/TPS61169DCKR/5048578,candidate; DigiKey stock checked 2026-10-26
+L1,10uH +/-20%,Coilcraft,LPS4018-103MRC,4.0x4.0x1.8mm,https://www.coilcraft.com/en-us/products/power/shielded-inductors/ferrite-drum/lps/lps4018/lps4018-103/,candidate; manufacturer direct stock checked 2026-10-26
+D1,60V 3A Schottky; 30A one-cycle IFSM,ROHM,RBR3MM60BTFTR,SOD-123FL,https://www.digikey.com/en/products/detail/rohm-semiconductor/RBR3MM60BTFTR/9748148,candidate; DigiKey stock checked 2026-10-26
+C_IN,4.7uF 10V X7R Cal-Chip,GMC10X7R475K10NT,0603,https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC10X7R475K10NT/24343641,candidate; DigiKey stock checked 2026-10-26
+C_OUT,1uF 100V X7R Taiyo Yuden,MAASH31LSB7105KTCA01,1206,https://www.digikey.com/en/products/detail/taiyo-yuden/MAASH31LSB7105KTCA01/25187300,candidate; DigiKey stock checked 2026-10-26
+RSET,2.80ohm 1% 0.125W,Vishay Dale,CRCW06032R80FKEA,0603,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06032R80FKEA/1961586,candidate; DigiKey stock checked 2026-10-26
+R_PD,100kohm 1%,Yageo,RC0603FR-07100KL,0603,,candidate

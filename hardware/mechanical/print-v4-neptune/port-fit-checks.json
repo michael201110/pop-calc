@@ -1,0 +1,81 @@
+{
+  "camera_throat_mm": [
+    11.58,
+    7.68
+  ],
+  "camera_entry_mm": [
+    12.09,
+    8.19
+  ],
+  "usb_overmold_check_mm": [
+    13,
+    7
+  ],
+  "usb_throat_mm": [
+    9.75,
+    4.1
+  ],
+  "usb_outer_pocket_mm": [
+    13.95,
+    7.95
+  ],
+  "usb_overmold_front_plane": 187.17,
+  "usb_pocket_floor_plane": 187.02,
+  "sampled_plug_misalignment_mm": 0.16,
+  "camera_poses": 17,
+  "continuous_camera_sweep_bounds": [
+    [
+      "Camera circuit",
+      [
+        115.25,
+        2.8292,
+        123.75,
+        2.9292
+      ]
+    ],
+    [
+      "Camera head",
+      [
+        115.25,
+        -1.5708,
+        123.75,
+        2.8292
+      ]
+    ],
+    [
+      "Camera head",
+      [
+        115.25,
+        2.9292,
+        123.75,
+        3.2292
+      ]
+    ],
+    [
+      "Cap",
+      [
+        114.1,
+        -2.6708,
+        124.9,
+        4.2292
+      ]
+    ],
+    [
+      "Cover Acrylic",
+      [
+        115.55,
+        -2.6708,
+        123.45,
+        -2.1708
+      ]
+    ]
+  ],
+  "camera_transverse_allowance_mm": 0.1,
+  "fixed_clearance_check": "passed",
+  "physical_print_tested": false,
+  "native_vs_print_cap_volume_difference_mm3": {
+    "top": 2.4101609596982598e-11,
+    "bottom": 1.3415046851150692e-11
+  },
+  "wake_button_and_mesh_checks": "finish-fit-checks.json"
+}

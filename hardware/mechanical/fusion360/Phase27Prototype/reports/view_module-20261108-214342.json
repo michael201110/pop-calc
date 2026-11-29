@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"view set\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

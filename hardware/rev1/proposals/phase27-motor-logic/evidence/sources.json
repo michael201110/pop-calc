@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-24",
+  "physical_tested": false,
+  "sources": [
+    {
+      "document": "SCES693I February2025",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-logic\\sn74avc4t774.pdf",
+      "sha256": "c6dc807dd839068599478edfe1541b0cc3de5c061c2685f9311f180eee5c3042",
+      "pages": [
+        4,
+        6,
+        7,
+        8,
+        15,
+        17,
+        40,
+        41
+      ],
+      "visual_check": "p15 truth table and p41 native example copper visually inspected; PW has16 lands and no thermal pad"
+    },
+    {
+      "document": "SCES351Y October2025",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-logic\\sn74lvc1g17.pdf",
+      "sha256": "c76fa723fac4502423967a1aa087dd669106b52b8de620c024b26e56f5d59309",
+      "pages": [
+        3,
+        5,
+        6,
+        10,
+        11,
+        23,
+        24
+      ],
+      "visual_check": "p3 DBV numbering and p24 example copper visually inspected"
+    }
+  ]
+}

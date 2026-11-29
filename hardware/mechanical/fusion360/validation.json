@@ -1,0 +1,379 @@
+{
+  "classification": "PARAMETRIC SOURCE / CAD CANDIDATE; native Fusion not executed",
+  "parameters_sha256": "bb2d24c0e5e687a74f52e49859f32eebccb2ebf3640f29a4477295c7aec6b2c1",
+  "board_contract_sha256": "812843206d5498fd78c54d3a9a52b02754a3bc5fc60176a6e9fc521cef5bbcfc",
+  "builder_sha256": "c8adc30eec82a947e154f3b66a00802cb24d9f5df7182f5ffbe54997a539e874",
+  "units": "mm",
+  "physical_validation": false,
+  "key_count": 49,
+  "approved_key_sha256": "42eaa91f23bbe32664abed643d3c5192421a3fbc8395a0ce0236a6d7f7371668",
+  "master_dimensions": {
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max": [
+      95.0,
+      180.0,
+      14.0
+    ],
+    "size": [
+      95.0,
+      180.0,
+      14.0
+    ]
+  },
+  "seated_collisions": [],
+  "insertion": [
+    {
+      "offset_y": 0,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 1,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 5,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 10,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 25,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 50,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 75,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 100,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 125,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 150,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 175,
+      "sleeve_collisions": []
+    },
+    {
+      "offset_y": 180,
+      "sleeve_collisions": []
+    }
+  ],
+  "seating": [
+    {
+      "recess": 0,
+      "collisions": []
+    },
+    {
+      "recess": 0.2,
+      "collisions": []
+    },
+    {
+      "recess": 0.4,
+      "collisions": []
+    },
+    {
+      "recess": 0.6,
+      "collisions": []
+    },
+    {
+      "recess": 0.8,
+      "collisions": []
+    },
+    {
+      "recess": 1,
+      "collisions": []
+    },
+    {
+      "recess": 1.2,
+      "collisions": []
+    }
+  ],
+  "camera": [
+    {
+      "travel": 0,
+      "collisions": []
+    },
+    {
+      "travel": 2,
+      "collisions": []
+    },
+    {
+      "travel": 4,
+      "collisions": []
+    },
+    {
+      "travel": 6,
+      "collisions": []
+    },
+    {
+      "travel": 8,
+      "collisions": []
+    },
+    {
+      "travel": 10,
+      "collisions": []
+    },
+    {
+      "travel": 12,
+      "collisions": []
+    }
+  ],
+  "STEP_reopened": [
+    {
+      "file": "battery_harness_ALLOCATION.step",
+      "valid": true,
+      "sha256": "af089e9676f483242f5b2fed81aa022c40d3f26e86c6153d271b07de1119a931"
+    },
+    {
+      "file": "battery_insulation.step",
+      "valid": true,
+      "sha256": "a15b25f6731b1ea8c21e0d2225f6cfc8b374a9666a66fc5d321e0534985497bf"
+    },
+    {
+      "file": "battery_MAX_PROCUREMENT.step",
+      "valid": true,
+      "sha256": "3601c282cbe0792fd8c07ab5a758997ec82ac2e15f94931d1e8054d2257f7b81"
+    },
+    {
+      "file": "camera_flex_ALLOCATION.step",
+      "valid": true,
+      "sha256": "4e8585ee8480e9351acbf45ae6c0faee17032b560d7cc3d73f322f5cdee96050"
+    },
+    {
+      "file": "camera_guides.step",
+      "valid": true,
+      "sha256": "8885cf64c219592d0390705c7804cbb0112c2d727615f11620e5bce7fabf0938"
+    },
+    {
+      "file": "camera_UNSELECTED.step",
+      "valid": true,
+      "sha256": "1381550e24b6744cfd99b2129a7010f5033fc17ca51b119363c8b98e2b0e1c93"
+    },
+    {
+      "file": "cartridge_pan.step",
+      "valid": true,
+      "sha256": "e110ca3a7a099da25895792c7820f71bb250a58a4cd013e2f5de12a93ab4285b"
+    },
+    {
+      "file": "diodes_front_ENVELOPE.step",
+      "valid": true,
+      "sha256": "830fa1b102d184a62860df22e592d5006fad5b38409cc830cbb553b5c5d614f5"
+    },
+    {
+      "file": "display_carrier.step",
+      "valid": true,
+      "sha256": "3ff53bb3e190b8e6320ded98a84e9521b5e438c51eabd5fe797d43da2d91a2c7"
+    },
+    {
+      "file": "display_connector_UNSELECTED.step",
+      "valid": true,
+      "sha256": "fa571a6782fd6fef5b8ced245b16baf552d982ceffde4722430ffe36dcad8f26"
+    },
+    {
+      "file": "exploded_REFERENCE.step",
+      "valid": true,
+      "sha256": "aceeae1eb4539384dcedd502c99aa9ca0740399e1711d569a06449c9caaf758e"
+    },
+    {
+      "file": "F1_HEIGHT_ALLOCATION.step",
+      "valid": true,
+      "sha256": "9a5185c8c95b0affbb7281e8cfdf16b162ea70306298ed787c8205c7609c1fe1"
+    },
+    {
+      "file": "guide_rails.step",
+      "valid": true,
+      "sha256": "47c560de1ccddb6755cd3c9bba85378a7da7640397ca8a3c0a0945780ad780a5"
+    },
+    {
+      "file": "key_board_connector_UNSELECTED.step",
+      "valid": true,
+      "sha256": "d3fae49b0225fa4bb22a37aca5e46ad99e86184bd1bc84a0cabd921a54ab7db1"
+    },
+    {
+      "file": "key_flex_ALLOCATION.step",
+      "valid": true,
+      "sha256": "1dc81afa9c049cf2d8651d98ca83b086abc460c696350387b902a6517947a7c5"
+    },
+    {
+      "file": "key_main_connector_UNSELECTED.step",
+      "valid": true,
+      "sha256": "5a34c6ba52eec92e084f55554c0a9165f1520f8ed7e8f773afd170fa7c9b5dd1"
+    },
+    {
+      "file": "keyboard_carrier.step",
+      "valid": true,
+      "sha256": "cf11ebc036e9791786198d42712777f882fa2ef221de6ac2ed4f527a49fdcf11"
+    },
+    {
+      "file": "keyboard_pcb_PLACEHOLDER.step",
+      "valid": true,
+      "sha256": "520f9ca3b8c720b992aee8501a0c397e8b1de74f90c849c9e918cfcd9a314f04"
+    },
+    {
+      "file": "keycaps_49.step",
+      "valid": true,
+      "sha256": "8a97b4db7eccbd54708ab62f9b4d8929670118fce4907b59f136c6a3ac581c51"
+    },
+    {
+      "file": "lcd_MAX.step",
+      "valid": true,
+      "sha256": "d18ff000f666d9e07670884c60524c5fc617d7de898022191d76a6ed36f4cbc2"
+    },
+    {
+      "file": "lower_end_cap.step",
+      "valid": true,
+      "sha256": "8e47b606214d2550ac45fff9ecfe5d84b934cb9f3406c4026a22e3e411350510"
+    },
+    {
+      "file": "main_pcb_PLACEHOLDER.step",
+      "valid": true,
+      "sha256": "775ef7ffd950ff32d58c8e2319922c3bbb133aef5b614fb93da95d84c1b723ab"
+    },
+    {
+      "file": "module_ALLOCATED.step",
+      "valid": true,
+      "sha256": "5b81c92e743649557d1a4199d426930248e3522f1412749bd874a720a5189c20"
+    },
+    {
+      "file": "popcalc_assembly.step",
+      "valid": true,
+      "sha256": "c4b7efddaa3bc067c1f320971e1cb386c0512f7bf65e1f736ff50dcd760fcd93"
+    },
+    {
+      "file": "power_ENVELOPE.step",
+      "valid": true,
+      "sha256": "1dd8117409d22a31fd96a4820ce4368e5a0fc55eff85a2fdb8314717ba8cd897"
+    },
+    {
+      "file": "protective_lens_ASSUMED.step",
+      "valid": true,
+      "sha256": "bd4bd644cdae2fcaa81f17f30ae4e1b810521f2a6d6df44b6b6fecacb17b6cc5"
+    },
+    {
+      "file": "R6_HEIGHT_ALLOCATION.step",
+      "valid": true,
+      "sha256": "700d2f6670cb505314d0f70321bd15f7b1876db002d09031a32d5250d5e49a71"
+    },
+    {
+      "file": "R7_HEIGHT_ALLOCATION.step",
+      "valid": true,
+      "sha256": "a206397c7ae2841e4e70ec880f5816f8f3ab23d38df26ffec60b0a906f0dbd7f"
+    },
+    {
+      "file": "seating_ramps.step",
+      "valid": true,
+      "sha256": "2fa1d748fc615b1e3920f5bcb3a2a46a7b329390c0dfadb6bcabece332db5669"
+    },
+    {
+      "file": "section_x_47.5.step",
+      "valid": true,
+      "sha256": "df563496276c119ae52e098287267b700d9d94422b1eed503b3afe607dfc31fa"
+    },
+    {
+      "file": "section_y_104.step",
+      "valid": true,
+      "sha256": "03e812a866056fb65c772da9cf7c0f6bb1f3fc6db8571924d3fe95ea973d03f5"
+    },
+    {
+      "file": "section_y_145.step",
+      "valid": true,
+      "sha256": "2ec848473740c553d9002777a6be6e9a50691e4640d02e939c61ef8db31e3427"
+    },
+    {
+      "file": "section_y_38.step",
+      "valid": true,
+      "sha256": "584cf74d637481ad7676bd7355c7dc53b9e3947095269fbfd7ea32912a140524"
+    },
+    {
+      "file": "service_board_PLACEHOLDER.step",
+      "valid": true,
+      "sha256": "d51f3d9bb36dc595b783140004817aa40f4c002a9f73493a60e290dd77434850"
+    },
+    {
+      "file": "service_controls_ALLOCATION.step",
+      "valid": true,
+      "sha256": "d3df43a173693f54dfe15d499b52b502c85ed98eae5319baf071bf223dd7610d"
+    },
+    {
+      "file": "sleeve.step",
+      "valid": true,
+      "sha256": "714fc8380aca6404c45e207a30742bba862919c647bc78d10a40b89b38f5f63b"
+    },
+    {
+      "file": "switches_max_ENVELOPE.step",
+      "valid": true,
+      "sha256": "1625b033fe88b57d705c468f72b5e180fc5367a79899124d087abc47949f9020"
+    },
+    {
+      "file": "U3_HEIGHT_ALLOCATION.step",
+      "valid": true,
+      "sha256": "b8a7ed0941cbcfd6edd36d2d276588e462ff636023865fa3e3b2c881ac106f9b"
+    },
+    {
+      "file": "usb_board_PLACEHOLDER.step",
+      "valid": true,
+      "sha256": "410e715a56655db4f53f77c1583476fb4a2b84644a64a73b4c6816e113bdc7d4"
+    },
+    {
+      "file": "usb_UNSELECTED.step",
+      "valid": true,
+      "sha256": "3af7a627146b144576e647b98485c3c43de59173db88f21b5d7ffe3f4ee31fc6"
+    }
+  ],
+  "swollen_pack_collisions": [],
+  "tolerance_candidates": [
+    {
+      "fit": "display carrier to main, recessed",
+      "nominal_mm": 0.4999999999999991,
+      "assumed_errors_mm": 0.3,
+      "residual_mm": 0.2
+    },
+    {
+      "fit": "key stem to switch+solder",
+      "nominal_mm": 0.2999999999999998,
+      "assumed_errors_mm": 0.15,
+      "residual_mm": 0.15
+    },
+    {
+      "fit": "camera guide to recessed display carrier",
+      "nominal_mm": 0.5999999999999996,
+      "assumed_errors_mm": 0.2,
+      "residual_mm": 0.4
+    },
+    {
+      "fit": "keycap radial alignment",
+      "nominal_mm": 0.3,
+      "assumed_errors_mm": 0.225,
+      "residual_mm": 0.075
+    }
+  ],
+  "key_retention": {
+    "nominal_radial_flange_overlap_mm": 0.10000000000000003,
+    "qualification": "0.6 mm hole allowance retains original 0.8 mm flange allowance; 0.1 mm nominal radial overlap. A 1.2 mm flange candidate collided at 12 mm pitch and was rejected. Retention strength/travel need coupons.",
+    "min_nominal_flange_gap_mm": 0.19999999999999996,
+    "min_nominal_hole_ligament_mm": 0.4
+  },
+  "parameter_test": {
+    "parameter": "external.depth",
+    "test_value_mm": 14.2,
+    "sleeve_depth_mm": 14.2,
+    "scope": "temporary source recompute only; production default remains 14 mm; internal fit not approved"
+  }
+}

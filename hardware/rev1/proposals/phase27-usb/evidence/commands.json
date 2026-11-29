@@ -1,0 +1,51 @@
+[
+  {
+    "name": "netlist",
+    "command": [
+      "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "netlist",
+      "-o",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\evidence\\review.net",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\usb-connector-review.kicad_sch"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "erc",
+    "command": [
+      "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "-o",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\evidence\\erc.json",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\usb-connector-review.kicad_sch"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "svg",
+    "command": [
+      "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "svg",
+      "-o",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\evidence\\svg",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-usb\\usb-connector-review.kicad_sch"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "native",
+    "command": [
+      "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\python.exe",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\tools\\phase27_usb_review.py",
+      "--native"
+    ],
+    "returncode": 0
+  }
+]

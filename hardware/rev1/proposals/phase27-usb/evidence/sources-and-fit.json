@@ -1,0 +1,70 @@
+{
+  "retrieved_UTC": "2026-10-24T12:35:29.466841+00:00",
+  "manufacturer": {
+    "part": "USB4105-GF-A",
+    "product": "https://gct.co/connector/usb4105",
+    "drawing": "https://gct.co/files/drawings/usb4105.pdf",
+    "drawing_revision": "B4 18/12/23",
+    "spec": "https://gct.co/files/specs/usb4105-spec.pdf",
+    "spec_revision": "A3 27/02/23",
+    "drawing_visually_reviewed": true
+  },
+  "sourcing": [
+    {
+      "seller": "DigiKey UK",
+      "URL": "https://www.digikey.co.uk/en/products/detail/gct/USB4105-GF-A/11198441",
+      "seller_part": "2073-USB4105-GF-ACT-ND",
+      "packaging": "cut tape",
+      "quantity": 1,
+      "GBP_ex_VAT": 0.6,
+      "GBP_inc_VAT": 0.72,
+      "stock_displayed": 90922
+    },
+    {
+      "seller": "Mouser UK",
+      "URL": "https://www.mouser.co.uk/en/ProductDetail/GCT/USB4105-GF-A?qs=KUoIvG%2F9IlY%2FMLlBMpStpA%3D%3D",
+      "seller_part": "640-USB4105-GF-A",
+      "packaging": "cut tape",
+      "quantity": 1,
+      "GBP_displayed": 0.601,
+      "VAT_basis": "confirm at checkout",
+      "stock_displayed": 400459
+    }
+  ],
+  "limits": "Displayed availability/prices are retrieval snapshots, exclude delivery; no order or supplier quote. Earlier cached search result GBP0.59/139984 superseded by fresh page refresh.",
+  "native_Fusion_parameter_source": "hardware/mechanical/fusion360/Phase27Prototype/reports/live-baseline.json",
+  "native_Fusion_parameters_mm": {
+    "usb_x": 47.5,
+    "usb_width": 10,
+    "usb_height": 4,
+    "usb_z": 8.7,
+    "pcb_front_z": 5,
+    "pcb_nominal_back_z": 6.6
+  },
+  "analysis_mm": {
+    "aperture_X": [
+      42.5,
+      52.5
+    ],
+    "aperture_Z": [
+      6.7,
+      10.7
+    ],
+    "candidate_body_width": 8.94,
+    "candidate_nominal_mating_axis_Z": 8.33,
+    "candidate_mouth_Z": [
+      7.05,
+      9.61
+    ],
+    "nominal_mouth_to_aperture_low": 0.35,
+    "nominal_mouth_to_aperture_high": 1.09,
+    "candidate_whole_profile_conservative_Z": [
+      6.6,
+      9.91
+    ],
+    "whole_profile_lower_overlap": 0.1
+  },
+  "analysis_limits": "Mouth only and conservative rectangular profile checks. Not a native solid interference result; component/PCB/assembly tolerances and plug overmould not cleared. No CAD edits.",
+  "usb4105-manufacturer-drawing.pdf_sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+  "usb4105-manufacturer-spec.pdf_sha256": "372fe1bc0e0b1b4ce7e18b61514e967c7c2f883f0c7fe1f4586b567785ee9cd2"
+}

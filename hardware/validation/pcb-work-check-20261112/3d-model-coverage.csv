@@ -1,0 +1,233 @@
+Reference,Value,Footprint,3D Model,Source,Kind
+C1,10uF 10V X5R,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C10,10uF 25V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C11,10uF 25V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C12,100nF 25V,C_0402_1005Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,KiCad library,Exact library model
+C13,22uF 16V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C14,22uF 16V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C15,22uF 16V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C16,22uF 16V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C17,10uF 25V near VOUT,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C18,1uF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C19,1uF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C2,100nF 10V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C20,1uF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C21,1uF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C3,4.7uF 10V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C4,10uF 10V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C401,100nF 16V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C402,1uF 16V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C48,100nF 16V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C49,100nF 16V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C5,10uF 10V,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C50,100nF 16V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C51,100nF 50V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C52,100nF 50V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C53,100nF 50V X7R,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C54,100nF 50V X7R RESET,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C55,1uF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C56,1uF 10V X7R TFT VDD IN,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C57,1uF 10V X7R TFT VDD OUT,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C58,4.7uF 10V X7R BL IN,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C59,1uF 100V X7R BL OUT,C_1206_3216Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step,KiCad library,Exact library model
+C6,100nF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C60,1uF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C61,1uF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C62,1uF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C63,100nF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C64,10uF,C_0805_2012Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,KiCad library,Exact library model
+C65,100nF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C66,100nF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C7,100nF 10V,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C8,1uF,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+C9,10uF 25V near VIN,C_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,KiCad library,Exact library model
+D1,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D10,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D11,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D12,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D13,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D14,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D15,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D16,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D17,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D18,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D19,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D2,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D20,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D21,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D22,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D23,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D24,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D25,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D26,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D27,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D28,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D29,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D3,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D30,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D31,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D32,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D33,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D34,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D35,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D36,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D37,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D38,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D39,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D4,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D40,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D41,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D42,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D43,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D44,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D45,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D46,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D47,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D48,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D49,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D5,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D50,APT1608SGC,LED_Kingbright_APT1608SGC,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,KiCad library,Generic envelope
+D51,60V 3A Schottky boost diode,D_SOD-123F,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step,KiCad library,Exact library model
+D52,BAS16WS,D_SOD-323,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,KiCad library,Exact library model
+D53,BAS16WS,D_SOD-323,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,KiCad library,Exact library model
+D6,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D7,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D8,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+D9,1N4148W,D_SOD-123,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step,KiCad library,Exact library model
+F1,2.5A fast 045102.5MRL,Fuse_Littelfuse-NANO2-451_453,${KIPRJMOD}/3dmodels/popcalc/generated/F1_Littelfuse_NANO2.step,Project generated STEP,Generated envelope
+J1,USB4105-GF-A,USB_C_Receptacle_GCT_USB4105_B4_Locator_Clearance,${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step,KiCad library,Exact library model
+J2,BM03B-ADHSS-GAN-ETB(HF),JST_ADH_BM03B_ADHSS_GAN_ETB,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal.step,KiCad library,Generic envelope
+J3,BM02B-ACHSS-GAN-ETF,JST_ACH_BM02B_2P_MechanicalPads,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal.step,KiCad library,Generic envelope
+J4,BM03B-ACHSS-GAN-ETF,JST_ACH_BM03B_3P_MechanicalPads,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal.step,KiCad library,Generic envelope
+J59,U.FL-R-SMT-1(80),U.FL_Hirose_U.FL-R-SMT-1_Vertical,${KICAD10_3DMODEL_DIR}/Connector_Coaxial.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step,KiCad library,Exact library model
+J60,Waveshare 20869 OV5647 15-pin FPC,Amphenol_SFW15R_1x15_P1.00mm_Horizontal,${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_1-84952-5_1x15-1MP_P1.0mm_Horizontal.step,KiCad library,Generic envelope
+J61,Newhaven TFT FPC 40P 0.5mm — MIPI DSI,Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal,${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal.step,KiCad library,Exact library model
+J62,Newhaven CTP FPC 6P 1.0mm — FT5426G,Molex_52271-0679_1x06-1MP_P1.00mm_Horizontal,${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/TE_84952-6_1x06-1MP_P1.0mm_Horizontal.step,KiCad library,Generic envelope
+J63,MOTOR,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.step,KiCad library,Exact library model
+JP3,1 REG / 2 SYS / 3 BENCH,Samtec_TSM-103-01-L-SH_1x03_P2.54mm_Horizontal,${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Horizontal.step,KiCad library,Generic envelope
+L1,1.5uH XFL4020-152ME,L_Coilcraft_XFL4020_4x4mm,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL4020-XXX.step,KiCad library,Generic envelope
+L2,10uH shielded boost inductor,L_Coilcraft_LPS4018,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL4020-XXX.step,KiCad library,Generic envelope
+Q1,DMP2035U-7,SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+Q2,2N7002 (Nexperia),SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+Q3,2N7002 (Nexperia),SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+R1,3.09k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R10,10k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R11,1k (indicator draft),R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R2,1.78k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R20,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R21,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R22,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R23,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R24,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R25,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R26,47k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R3,10k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R30,470k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R31,150k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R32,10k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R33,1M 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R34,300k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R35,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R36,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R37,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R38,68.1k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R39,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R4,10k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R40,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R401,10k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R402,10k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R403,10k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R404,33R 1% SI series,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R405,33R 1% SI series,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R406,33R 1% SI series,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R407,47k 1% strap HIGH,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R41,100k default OFF,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R42,100k default OFF,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R43,100R QOD,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R44,100R QOD,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R45,100R ADC discharge,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R5,10k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R6,5.1k 1% Rd,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R60,330R 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R7,5.1k 1% Rd,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R8,10k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R86,2.2k 1% PULL-UP,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R87,330R 1% SERIES,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R88,2.2k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R89,2.2k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R9,10k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R90,2.2k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R91,2.2k 1%,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R92,10k 1% CAMERA ENABLE PULL-UP,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R93,10k 1% RESET PULLUP,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R94,5.1R 1% BL RSET,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R95,100k 1% BL CTRL PD,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+R96,100k,R_0603_1608Metric,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step,KiCad library,Exact library model
+SW1,K_R0_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW10,K_R1_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW11,K_R1_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW12,K_R1_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW13,K_R1_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW14,K_R1_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW15,K_R2_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW16,K_R2_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW17,K_R2_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW18,K_R2_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW19,K_R2_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW2,K_R0_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW20,K_R2_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW21,K_R2_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW22,K_R3_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW23,K_R3_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW24,K_R3_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW25,K_R3_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW26,K_R3_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW27,K_R3_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW28,K_R3_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW29,K_R4_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW3,K_R0_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW30,K_R4_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW31,K_R4_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW32,K_R4_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW33,K_R4_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW34,K_R4_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW35,K_R4_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW36,K_R5_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW37,K_R5_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW38,K_R5_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW39,K_R5_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW4,K_R0_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW40,K_R5_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW41,K_R5_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW42,K_R5_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW43,K_R6_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW44,K_R6_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW45,K_R6_C2,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW46,K_R6_C3,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW47,K_R6_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW48,K_R6_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW49,K_R6_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW5,K_R0_C4,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW50,P4_RESET,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW51,P4_BOOT,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW52,C6_BOOT,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW53,JS102011SABN - REGULATOR OFF,SW_SPDT_CK_JS102011SAQN,${KIPRJMOD}/3dmodels/popcalc/generated/SW53_CK_JS102011SAQN.step,Project generated STEP,Generated envelope
+SW54,B3U-3000P / SIDE-ACTUATED NO,SW_Omron_B3U-3000P_0.8x1.7,${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_B3U-3000P.step,KiCad library,Exact library model
+SW6,K_R0_C5,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW7,K_R0_C6,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW8,K_R1_C0,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+SW9,K_R1_C1,SW_Panasonic_EVP0AFB65_3x2.6mm,${KIPRJMOD}/3dmodels/popcalc/generated/SW_Panasonic_EVP0AFB65.step,Project generated STEP,Generated envelope
+U1,Waveshare P4 Module V1.1,Waveshare_ESP32-P4_Module_88P_25x25,${KIPRJMOD}/3dmodels/popcalc/vendor/Waveshare_ESP32-P4_Module.step,Project vendor STEP,Vendor STEP
+U10,MCP1700T-3002E/TT 3.0V,SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+U11,DRV8837DSGR,Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm,${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step,KiCad library,Generic envelope
+U12,TMAG5231 RETRACTED,SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+U13,TMAG5231 DEPLOYED,SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+U2,BQ24074RGTR,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.step,KiCad library,Generic envelope
+U3,USBLC6-2SC6,SOT-23-6,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,KiCad library,Exact library model
+U4,TPS63070RNMR,Texas_RNM0015A_TPS63070_2.5x3mm,${KIPRJMOD}/3dmodels/popcalc/generated/U4_TPS63070_RNM0015A.step,Project generated STEP,Generated envelope
+U401,W25Q512JVEIM,WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm,${KIPRJMOD}/3dmodels/popcalc/generated/U401_W25Q512_WSON-8_8x6.step,Project generated STEP,Generated envelope
+U5,TPS22919DCKR,SOT-363_SC-70-6,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step,KiCad library,Exact library model
+U6,TPS22919DCKR,SOT-363_SC-70-6,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step,KiCad library,Exact library model
+U7,MCP1700T-3002E/TT 3.0V LDO,SOT-23,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,KiCad library,Exact library model
+U8,TCA9517ADGKR CAMERA I2C BUFFER,VSSOP-8_3x3mm_P0.65mm_TI_DGK0008A,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-8_3x3mm_P0.65mm.step,KiCad library,Exact library model
+U9,TPS61169DCKR 38V WLED boost,SOT-353_SC-70-5,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step,KiCad library,Exact library model

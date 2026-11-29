@@ -1,0 +1,61 @@
+{
+  "main": {
+    "file": "popcalc.kicad_pcb",
+    "sha256": "6e09e005ce3885f434624d0529096398b95d622d48a2ded53073d07bb88aec53",
+    "layers": [
+      [
+        "F.Mask",
+        "Top Solder Mask",
+        0.01
+      ],
+      [
+        "F.Cu",
+        "copper",
+        0.035
+      ],
+      [
+        "dielectric 1",
+        "prepreg",
+        0.0994
+      ],
+      [
+        "In1.Cu",
+        "copper",
+        0.0152
+      ],
+      [
+        "dielectric 2",
+        "core",
+        0.7
+      ],
+      [
+        "In2.Cu",
+        "copper",
+        0.0152
+      ],
+      [
+        "dielectric 3",
+        "prepreg",
+        0.0994
+      ],
+      [
+        "B.Cu",
+        "copper",
+        0.035
+      ],
+      [
+        "B.Mask",
+        "Bottom Solder Mask",
+        0.01
+      ]
+    ],
+    "copper_layer_count": 4,
+    "total_mm": 1.0192,
+    "nominal_copper_dielectric_mm": 0.9992,
+    "thickness_class_mm": 1.0,
+    "status": "Four copper layers APPROVED; JLCPCB 4-layer 1.0 mm JLC3313 stack encoded; fabrication/DFM and mechanical fit still to be confirmed",
+    "material_constants_status": "3313 prepreg Dk4.1 and core Dk4.6 from the JLCPCB impedance stackup page; Df0.02 is a provisional placeholder, not a manufacturer value",
+    "fabrication_candidate": "JLCPCB 4-layer 1.0 mm JLC3313 stack (1 oz outer / 0.5 oz inner); confirm current order code, finish and DFM at order",
+    "copper_geometry": "No tracks/vias/filled zones added; existing rule areas preserved"
+  }
+}

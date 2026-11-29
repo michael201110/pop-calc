@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Review") (type "KiCad") (uri "${KIPRJMOD}/review.kicad_sym") (options "") (descr "Source-pin-mapped isolated review symbols")))

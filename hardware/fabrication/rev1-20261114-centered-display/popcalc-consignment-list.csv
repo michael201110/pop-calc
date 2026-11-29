@@ -1,0 +1,6 @@
+Designators,Quantity,Manufacturer,Manufacturer Part Number,Description,Note
+"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21,SW22,SW23,SW24,SW25,SW26,SW27,SW28,SW29,SW30,SW31,SW32,SW33,SW34,SW35,SW36,SW37,SW38,SW39,SW40,SW41,SW42,SW43,SW44,SW45,SW46,SW47,SW48,SW49,SW50,SW51,SW52",52,Panasonic,EVP0AFB65,"Tactile switch 1.6 N, 0.65 mm, 3 x 2.6 mm, J-lead",Exact part; LCSC C79183 has 0 stock. Optional in-stock alternate C390639 requires footprint/height/force approval.
+D50,1,Kingbright,APT1608SGC,"Green LED 0603, 565 nm",Exact part; LCSC C5875754 has 0 stock. Do not substitute a brighter 3.3 V LED without recalculating the series resistor.
+U1,1,Waveshare,ESP32-P4-Module /SKU28101,"ESP32-P4 module V1.1, 88-pin, 25 x 25 mm",No LCSC/JLCPCB catalog match; project-specific footprint.
+J2,1,JST,BM03B-ADHSS-GAN-ETB(HF),JST ADH 3-position 1.2 mm right-angle header,No LCSC exact match; verify harness-side mating part before ordering.
+J62,1,Kyocera AVX,086224006001800+,Newhaven touch 6-position 1.0mm top-contact FPC socket,Exact six-position stock unverified. Source and consign the specified part.

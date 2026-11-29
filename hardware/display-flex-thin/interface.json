@@ -1,0 +1,258 @@
+{
+  "units": "mm",
+  "status": "Routed slim Focus prototype for supplier stackup review and sample qualification",
+  "outline_datum": "KiCad XY registration. Developed Y starts at the top end of the socket island and increases toward the unfolded J61 tongue.",
+  "outline": [
+    [
+      81.40814031791277,
+      42.42
+    ],
+    [
+      89.30814031791277,
+      42.42
+    ],
+    [
+      89.30814031791277,
+      54.5
+    ],
+    [
+      97.0,
+      54.5
+    ],
+    [
+      97.0,
+      58.0
+    ],
+    [
+      98.55,
+      63.2847445539023
+    ],
+    [
+      100.05,
+      67.08336188656428
+    ],
+    [
+      100.05,
+      88.93450757937129
+    ],
+    [
+      79.55,
+      88.93450757937129
+    ],
+    [
+      79.55,
+      67.08336188656428
+    ],
+    [
+      81.05,
+      63.2847445539023
+    ],
+    [
+      82.6,
+      58.0
+    ],
+    [
+      81.40814031791277,
+      58.0
+    ]
+  ],
+  "developed_tip_y": 88.934508,
+  "host_tongue_width_mm": 20.5,
+  "bend": {
+    "start_y": 80.40836188656428,
+    "end_y": 84.23450757937128,
+    "radius_mm": 1.2179,
+    "rotation_deg": 180,
+    "stiffeners_allowed_in_bend": false
+  },
+  "panel_socket_footprint_mm": {
+    "ref": "J2",
+    "mpn": "FH12-20S-0.5SH(55)",
+    "origin": [
+      85.50814031791278,
+      50.32
+    ],
+    "orientation_deg": -90.0,
+    "pin_1": [
+      87.35814031791277,
+      45.57
+    ],
+    "pin20": [
+      87.35814031791277,
+      55.07
+    ]
+  },
+  "host": "XF2M-4015-1A / J61 on thin main",
+  "host_same_x_pin_order_1_to_40": true,
+  "host_pin_1_x": 80.05,
+  "host_pin_40_x": 99.55,
+  "socket_stiffener_bounds_mm": [
+    81.40814031791277,
+    42.42,
+    89.30814031791277,
+    58.0
+  ],
+  "host_tongue_reinforcement_length_min_mm": 4.5,
+  "socket_stiffener_thickness_budget_mm": 0.18,
+  "differential_pair_target_ohms": 100,
+  "nets": [
+    {
+      "name": "IOVCC_1V8",
+      "host_j61": [
+        1
+      ],
+      "panel_j2": [
+        7
+      ]
+    },
+    {
+      "name": "PANEL_RESET_N",
+      "host_j61": [
+        5
+      ],
+      "panel_j2": [
+        9
+      ]
+    },
+    {
+      "name": "VCI_3V0",
+      "host_j61": [
+        8,
+        36
+      ],
+      "panel_j2": [
+        6
+      ]
+    },
+    {
+      "name": "LED_A",
+      "host_j61": [
+        39
+      ],
+      "panel_j2": [
+        4
+      ]
+    },
+    {
+      "name": "LED_K",
+      "host_j61": [
+        40
+      ],
+      "panel_j2": [
+        2
+      ]
+    },
+    {
+      "name": "DSI_CLK_P",
+      "host_j61": [
+        22
+      ],
+      "panel_j2": [
+        14
+      ]
+    },
+    {
+      "name": "DSI_CLK_N",
+      "host_j61": [
+        21
+      ],
+      "panel_j2": [
+        15
+      ]
+    },
+    {
+      "name": "DSI_D0_P",
+      "host_j61": [
+        28
+      ],
+      "panel_j2": [
+        17
+      ]
+    },
+    {
+      "name": "DSI_D0_N",
+      "host_j61": [
+        27
+      ],
+      "panel_j2": [
+        18
+      ]
+    },
+    {
+      "name": "DSI_D1_P",
+      "host_j61": [
+        25
+      ],
+      "panel_j2": [
+        11
+      ]
+    },
+    {
+      "name": "DSI_D1_N",
+      "host_j61": [
+        24
+      ],
+      "panel_j2": [
+        12
+      ]
+    },
+    {
+      "name": "GND",
+      "host_j61": [
+        6,
+        7,
+        9,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        23,
+        26,
+        29,
+        37
+      ],
+      "panel_j2": [
+        10,
+        13,
+        16,
+        19,
+        20
+      ]
+    }
+  ],
+  "host_open": [
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    13,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    38
+  ],
+  "panel_open": [
+    1,
+    3,
+    5,
+    8
+  ],
+  "assembly_step_overlay": "Import folded-fit-envelope.step and socket-island-extension.step at their original coordinates",
+  "routing_candidate": {
+    "project": "routing/popcalc-slim-focus.kicad_pro",
+    "min_copper_to_edge_mm": 0.3,
+    "bend_pair_width_mm": 0.11,
+    "bend_pair_gap_mm": 0.15,
+    "board_thickness_mm": 0.11,
+    "target_ohms": 100,
+    "no_vias_in_fold": true
+  }
+}

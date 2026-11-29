@@ -1,0 +1,40 @@
+{
+  "outer_mm": [
+    90.6,
+    167.7,
+    14.52
+  ],
+  "original_thickness_mm": 14.52,
+  "over_keys_mm": 15.50985,
+  "structural_wall_mm": 1.0,
+  "rim_thickness_at_bevel_mm": 0.78,
+  "cap_setback_mm": 0.6,
+  "fit_clearance_per_wall_mm": 0.22,
+  "cap_edge_break_mm": 0.15,
+  "sleeve_edge_break_mm": 0.22,
+  "top_fastener_centres_mm": [
+    -36.2,
+    41.55
+  ],
+  "top_fastener_z_mm": -2.25,
+  "bottom_fastener_centres_mm": [
+    -33.6,
+    36.2
+  ],
+  "bottom_fastener_z_mm": 5.58,
+  "cap_removal_extraction_positions": {
+    "top": 11,
+    "bottom": 11,
+    "blank": 11
+  },
+  "usb_plug_nominal_mm": [
+    13,
+    7
+  ],
+  "usb_plug_xy_offset_mm": 0.16,
+  "usb_plug_samples": 9,
+  "geometry_physical_tested": false,
+  "board_insertion_sample_count": 86,
+  "board_insertion_check_scope": "New sleeve material, populated registered board, flexes and pack disconnected",
+  "seated_fastener_shaft_interferences": []
+}

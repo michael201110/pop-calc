@@ -1,0 +1,37 @@
+(version 1)
+# Engineering minima for the four-layer routing candidate.
+# Through-via diameter matches the 0.50/0.30 mm routing and netclass settings.
+(rule "Preview clearance" (constraint clearance (min 0.2mm)))
+(rule "Preview track minimum" (constraint track_width (min 0.2mm)))
+(rule "Preview via diameter" (constraint via_diameter (min 0.5mm)))
+(rule "Preview drill" (constraint hole_size (min 0.3mm)))
+(rule "Preview edge clearance" (constraint edge_clearance (min 0.25mm)))
+
+# TI drawing 4222000/B land gaps for RNM0015A; JLCPCB publishes 0.15 mm pad-to-pad.
+# Apply only to the ground pad and the two adjacent switching pads on U4.
+(rule "U4 RNM0015A pad spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U4' && B.Reference == 'U4' && ((A.Pad_Number == '10' && (B.Pad_Number == '9' || B.Pad_Number == '11')) || (B.Pad_Number == '10' && (A.Pad_Number == '9' || A.Pad_Number == '11')))")
+  (constraint clearance (min 0.15mm)))
+
+# JLC04101H-3313, 1 oz outer, 0.5 oz inner, L1 referenced to L2.
+# Fabricator calculator gives 0.1191 mm width at 0.2032 mm gap for 100 ohms.
+(rule "CSI clock trace width"
+  (condition "A.Type == 'Track' && (A.NetName == '/CSI_CLKP' || A.NetName == '/CSI_CLKN')")
+  (constraint track_width (min 0.1191mm)))
+
+(rule "CSI data 1 trace width"
+  (condition "A.Type == 'Track' && (A.NetName == '/CSI_DATAP1' || A.NetName == '/CSI_DATAN1')")
+  (constraint track_width (min 0.1191mm)))
+
+(rule "CSI data 0 trace width"
+  (condition "A.Type == 'Track' && (A.NetName == '/CSI_DATAP0' || A.NetName == '/CSI_DATAN0')")
+  (constraint track_width (min 0.1191mm)))
+
+(rule "DSI data 1 trace width"
+  (condition "A.Type == 'Track' && (A.NetName == '/DSI_DATAP1' || A.NetName == '/DSI_DATAN1')")
+  (constraint track_width (min 0.1191mm)))
+
+# Low-current signals in the compact power draft, for the JLCPCB rigid multilayer process.
+(rule "Low-current signal track width"
+  (condition "A.Type == 'Track' && (A.NetName == '/CTRL_SDA' || A.NetName == '/KEY_COL0' || A.NetName == '/KEY_COL4' || A.NetName == '/KEY_COL5' || A.NetName == '/KEY_COL6' || A.NetName == '/KEY_ROW0' || A.NetName == '/KEY_ROW1' || A.NetName == '/KEY_ROW4' || A.NetName == '/Power/CHG_DISABLE' || A.NetName == '/Power/CHG_ILIM' || A.NetName == '/Power/REG_PFM' || A.NetName == '/Power/REG_PG' || A.NetName == '/USB_EN2' || A.NetName == 'Net-(D6-A)')")
+  (constraint track_width (min 0.15mm)))

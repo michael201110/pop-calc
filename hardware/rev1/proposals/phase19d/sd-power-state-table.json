@@ -1,0 +1,146 @@
+[
+  {
+    "host_V": 0,
+    "card_V": 0,
+    "request": false,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 0,
+    "request": false,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 0,
+    "request": true,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 0,
+    "request": true,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 3.3,
+    "request": false,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 3.3,
+    "request": false,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 3.3,
+    "request": true,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 0,
+    "card_V": 3.3,
+    "request": true,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 0,
+    "request": false,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 0,
+    "request": false,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 0,
+    "request": true,
+    "card_present": false,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 0,
+    "request": true,
+    "card_present": true,
+    "translator_active": false,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 3.3,
+    "request": false,
+    "card_present": false,
+    "translator_active": true,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 3.3,
+    "request": false,
+    "card_present": true,
+    "translator_active": true,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 3.3,
+    "request": true,
+    "card_present": false,
+    "translator_active": true,
+    "clocks_allowed": false,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  },
+  {
+    "host_V": 1.8,
+    "card_V": 3.3,
+    "request": true,
+    "card_present": true,
+    "translator_active": true,
+    "clocks_allowed": true,
+    "note": "REQ low does not instantly discharge a charged card rail"
+  }
+]

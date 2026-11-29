@@ -1,0 +1,16 @@
+{
+  "result": "ISOLATED PROPOSAL; MECHANICAL FIT AND APPROVAL PENDING",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "J1_terminal_net_comparisons": 17,
+  "pin_net_checks": true,
+  "native_land_checks": true,
+  "protected_production_files": 23,
+  "production_unchanged": true,
+  "electrical_reference": "hardware\\validation\\phase27-current",
+  "PCB_sha256_before": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "PCB_sha256_after": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "production_connector_assigned": false,
+  "charging_enabled": false,
+  "physical_testing": false
+}

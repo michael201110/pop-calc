@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-24",
+  "physical_tested": false,
+  "ADI": {
+    "document": "LTC6993 family RevF",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC6993-6993-1-6993-2-6993-3-6993-4.pdf",
+    "pages_read": [
+      1,
+      2,
+      4,
+      5,
+      10,
+      13,
+      14,
+      15,
+      26
+    ],
+    "access": "Official PDF text accessed with web tool. Direct local fetch reset; official CDN alternative unavailable. No local PDF hash or visual land check claimed.",
+    "critical_checks": [
+      "-1 rising-edge non-retriggerable; -2 retriggerable",
+      "S6 numbering:1TRIG2GND3SET4DIV5V+6OUT",
+      "DIVCODE7 positive, NDIV2097152, recommended top1M/bottom887k",
+      "full-temperature long-pulse accuracy3percent; tighter2.3percent is25C",
+      "RSET/time equation and input/supply/startup conditions",
+      "SET pin description: ISET below approximately500nA can leave an active output pulse indefinitely HIGH; open-RSET counterexample must be retained"
+    ]
+  },
+  "TI": [
+    {
+      "document": "sn74lvc1g74",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-permit\\sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a",
+      "pinmap_visual_check": true,
+      "land_verified": false
+    },
+    {
+      "document": "sn74lvc1g32",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-permit\\sn74lvc1g32.pdf",
+      "sha256": "b64786a568abe6a715c6f15dbc8ab1ffde3ad1017a1128a98931200e12c4c416",
+      "pinmap_visual_check": true,
+      "land_verified": false
+    },
+    {
+      "document": "sn74lvc2g04",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-permit\\sn74lvc2g04.pdf",
+      "sha256": "a70afa4e4d049ffaa382fe75d22c438fe2350de13923c54cdebe7e2b08df1b6e",
+      "pinmap_visual_check": true,
+      "land_verified": false
+    },
+    {
+      "document": "sn74lvc1g11",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+      "cache": "D:\\popcalc-offload\\phase27-motor-permit\\sn74lvc1g11.pdf",
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b",
+      "pinmap_visual_check": true,
+      "land_verified": false
+    }
+  ]
+}

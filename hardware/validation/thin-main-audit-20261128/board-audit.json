@@ -1,0 +1,52 @@
+{
+  "board_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
+  "size_mm": [
+    85.05,
+    163.75
+  ],
+  "outline_closed": true,
+  "outline_holes": 3,
+  "footprints": 251,
+  "smd": 237,
+  "tht": 0,
+  "front": 244,
+  "back": 7,
+  "smd_front": 230,
+  "smd_back": 7,
+  "back_refs": [
+    "U16",
+    "R100",
+    "U15",
+    "C100",
+    "J2",
+    "C101",
+    "C102"
+  ],
+  "keys_sw1_49": 49,
+  "models": 236,
+  "missing_models": [
+    "JP1",
+    "TP5",
+    "TP13",
+    "TP12",
+    "TP8",
+    "TP4",
+    "TP2",
+    "J60",
+    "TP3",
+    "TP6",
+    "TP10",
+    "TP9",
+    "TP1",
+    "TP11",
+    "TP7"
+  ],
+  "cpl_rows": 236,
+  "cpl_top": 229,
+  "cpl_bottom": 7,
+  "bom_lines": 63,
+  "bom_refs": 236,
+  "cpl_set_equals_bom": true,
+  "cpl_missing_board_smd": [],
+  "cpl_extra_vs_board_smd": []
+}

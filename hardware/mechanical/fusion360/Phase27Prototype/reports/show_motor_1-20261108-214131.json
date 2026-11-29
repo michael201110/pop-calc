@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"error\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 59, in <module>\\n  File \\\"<string>\\\", line 54, in run\\nAttributeError: 'Matrix3D' object has no attribute 'getRow'\\n\",\n    \"success\": false\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

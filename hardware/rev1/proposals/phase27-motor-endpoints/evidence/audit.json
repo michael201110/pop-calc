@@ -1,0 +1,50 @@
+{
+  "result": "ISOLATED ENDPOINT CONNECTIVITY/ERC/IDEAL LOGIC PASS; HARDWARE UNQUALIFIED",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "connected_IC_terminals": 18,
+  "physical_study_parts": 18,
+  "truth_table_cases": 32,
+  "production_unchanged": true,
+  "physical_tested": false,
+  "PCB_sha256": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "protected_sha256": {
+    "hardware/popcalc.kicad_dru": "e7c7306353ad2260c93e4336c2923aebf0d35b8ed8b3289bba3066bb6b4d5c72",
+    "hardware/popcalc.kicad_pcb": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+    "hardware/popcalc.kicad_prl": "cc748b2db89105ef18e86f116423b728fbdf15279413d1fd7cdf6f69905b1e7f",
+    "hardware/popcalc.kicad_pro": "36e86accb034d058e21f9469653b4a90cc4ca29455031c74576db3405ea6842d",
+    "hardware/popcalc.kicad_sch": "98641d794923769608bd6b572acbd165b632ede020ba4abf3626f08a60e77ba2",
+    "hardware/fp-lib-table": "a692cc198939292d692707a21d75325999f1b405533db95f87629c8d57471b35",
+    "hardware/sym-lib-table": "6e84e57e573d8ed24af765dbe85c5e2ed823fb43e9705fffa5b02055c559a5d0",
+    "hardware/schematics/camera.kicad_sch": "a01ae11c7660ddce686d2ad4ba22a5dd87e5a7b208da728ca5f7cec6edf80a1d",
+    "hardware/schematics/debug.kicad_sch": "228340c2f78d1fa0aec8f8c23c4c05afe2397bc7864adea883731a343df10a09",
+    "hardware/schematics/display.kicad_sch": "f8666bb5e09d41bde2c0e8c1801fe0216370e5c5c962d79f32333cbaadc350d6",
+    "hardware/schematics/exam.kicad_sch": "4e8c1bf32b296794a8ecd980482bcb60b8baf52b5e53a9eadb805aff9b6bcfb9",
+    "hardware/schematics/keypad.kicad_sch": "cebe6908e5d61e41846eb1ede104acbc9929b3a5c3bc0b910aae510061f22101",
+    "hardware/schematics/power.kicad_sch": "092b2dc4bc866c337a92e9e1a6912f86e26b9d67ae0f2c11fa88c4df1f7e154f",
+    "hardware/schematics/processor.kicad_sch": "6d6abda081edb69dac0988636b7677a25ab3e2a4d3d965fa77d9e5257827baf9",
+    "hardware/schematics/storage.kicad_sch": "0d0720d3a11209eef012680199a37311912325cd2693122e2d9aed9c9b070991",
+    "hardware/schematics/usb.kicad_sch": "11e77558e6164059b8b393bc333939121cfc9ac2d1b4f94f2cf773675d2b66cd",
+    "hardware/libraries/footprints/README.md": "b9bdb3a9a672f78af52e6e2b57bf3ff62f389694ac9f34b2c37291803b87bbd1",
+    "hardware/libraries/symbols/popcalc.kicad_sym": "1387a95bf9dfd0ede361d4ec132987002940f8a8fded57d55b93a72a08d61521",
+    "hardware/libraries/footprints/popcalc.pretty/L_Coilcraft_XFL4020_4x4mm.kicad_mod": "88afc81ab5cb1e5eb9a46a2259b81830be3fa84be428333037f6f696adcaebf3",
+    "hardware/libraries/footprints/popcalc.pretty/MicroSD_GCT_MEM2085-00-115-00-A.kicad_mod": "83a35bd319a5411d0edca85e0a00fcaaaee156a34a8276c013f673e1e007a460",
+    "hardware/libraries/footprints/popcalc.pretty/SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod": "405ae3e8705dfb99a225a0b6708ad5b5f2139926ec4f1385987fc47ec88e3257",
+    "hardware/libraries/footprints/popcalc.pretty/Texas_RNM0015A_TPS63070_2.5x3mm.kicad_mod": "23713c174e530f012272a80cef5e8a197767c6884787ba5afe26d86229dffd3c",
+    "hardware/libraries/footprints/popcalc.pretty/Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod": "1c84f380132a61b6078cf84d5019f382b6dbdae8d8dc6b1671dbaf9954b689f0",
+    "hardware/mechanical/fusion360/Phase26Prototype/native/popcalc_phase26_prototype.f3d": "b90d0d8e537c81169129eba8951011d4e0fa9dbd9bf929878d86f301d27f7e80",
+    "hardware/mechanical/fusion360/Phase27Prototype/native/popcalc_phase27_review.f3d": "4529fa2d77b8cb144fa91225264cea6d5202321f4143d33c2bb355de868d138e"
+  },
+  "source_sha256": {
+    "hardware\\tools\\phase27_endpoint_review.py": "e5b190714847af7d8029e4450df938a44e7337cf032ff1273a434b8661ddc831",
+    "hardware\\tools\\phase27_endpoint_test.py": "9343d9791ae653f48f311d96067348aa81e8746fbbf361448e5eebf435b1697c",
+    "hardware\\rev1\\proposals\\phase27-motor-endpoints\\endpoint-review.kicad_sch": "a6ca002b35f4c271a1b175d5c53e49a4fc5bf12dfd47e68d8b34040750500891",
+    "hardware\\rev1\\proposals\\phase27-motor-endpoints\\endpoint-review.kicad_sym": "d974a89e5df5aeb78e395ad6eab04686027e2cb018a354c6fb9010e4b17d4715"
+  },
+  "missing_subsystems": [
+    "actual NC endpoint parts/geometry",
+    "force/obstruction sensing",
+    "power-good/reset",
+    "edge/timing/rail and physical direction validation"
+  ]
+}

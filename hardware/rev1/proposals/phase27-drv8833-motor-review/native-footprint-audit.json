@@ -1,0 +1,276 @@
+{
+  "kicad": "10.0.5",
+  "components": 19,
+  "all_assigned_footprints_loaded": true,
+  "pad_coverage_checked": true,
+  "TPS61085_TI_land_geometry_mm": {
+    "pad_size": [
+      1.4,
+      0.45
+    ],
+    "pitch": 0.65,
+    "row_center_spacing": 4.4,
+    "pin_1_top_left_and_ccw_numbering": true
+  },
+  "entries": [
+    {
+      "reference": "C1",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C2",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C3",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C4",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C5",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C6",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C7",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C8",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "C9",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "D1",
+      "footprint": "Diode_SMD:D_SOD-323F",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J1",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "J3",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "L1",
+      "footprint": "Inductor_SMD:L_Coilcraft_XAL6060-XXX",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R1",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R2",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R3",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "R4",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "reference": "U1",
+      "footprint": "ReviewFootprints:TPS61085_DGK_TI_Land",
+      "native_loaded": true,
+      "footprint_pad_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_pin_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    }
+  ]
+}

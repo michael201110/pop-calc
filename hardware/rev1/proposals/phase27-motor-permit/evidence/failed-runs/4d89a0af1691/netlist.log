@@ -1,0 +1,2 @@
+20:47:34: Error: Failed to load shared library 'C:\Users\michael\AppData\Local\Programs\KiCad\10.0\bin\_eeschema.dll' (error 1455: The paging file is too small for this operation to complete.)
+20:47:34: Error: Failed to load kiface library 'C:\Users\michael\AppData\Local\Programs\KiCad\10.0\bin\_eeschema.dll'.

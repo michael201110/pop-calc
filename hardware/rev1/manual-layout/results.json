@@ -1,0 +1,63 @@
+{
+  "status": "ALL DRAWN PARTS ASSIGNED / PCB PARITY PASS; ELECTRICAL CLOSURE STILL PARTIAL",
+  "components": 199,
+  "missing_footprints": 0,
+  "pin_memberships": 540,
+  "nets": 171,
+  "ERC": {
+    "default": {
+      "errors": 0,
+      "warnings": 150,
+      "types": {
+        "isolated_pin_label": 150
+      }
+    },
+    "expanded": {
+      "errors": 0,
+      "warnings": 150,
+      "types": {
+        "isolated_pin_label": 150
+      }
+    }
+  },
+  "DRC": {
+    "manufacturing_violations": 6,
+    "types": {
+      "hole_clearance": 4,
+      "clearance": 2
+    },
+    "unconnected_items": 470,
+    "schematic_parity": 0
+  },
+  "source_hashes": {
+    "hardware/popcalc.kicad_dru": "e7c7306353ad2260c93e4336c2923aebf0d35b8ed8b3289bba3066bb6b4d5c72",
+    "hardware/popcalc.kicad_pcb": "ef1d6da0fee85824aff4cd2791104d94faa49d4c32f9577fe09e25dbfc90f26e",
+    "hardware/popcalc.kicad_prl": "cc748b2db89105ef18e86f116423b728fbdf15279413d1fd7cdf6f69905b1e7f",
+    "hardware/popcalc.kicad_pro": "36e86accb034d058e21f9469653b4a90cc4ca29455031c74576db3405ea6842d",
+    "hardware/popcalc.kicad_sch": "6fa64b736f918265ef23ff5a2270e3960f9cbb4433faad8db8760fbff5baa898",
+    "hardware/fp-lib-table": "a692cc198939292d692707a21d75325999f1b405533db95f87629c8d57471b35",
+    "hardware/sym-lib-table": "6e84e57e573d8ed24af765dbe85c5e2ed823fb43e9705fffa5b02055c559a5d0",
+    "hardware/schematics/camera.kicad_sch": "74dd21bfda0aec98ec1891bfa0a637db8eeb59c45349a6eef4e22a2266c8c042",
+    "hardware/schematics/debug.kicad_sch": "8d6bc4a30562ec274d1bec3e083a4d799509b10e71b9ccf5f6033bd0196d4777",
+    "hardware/schematics/display.kicad_sch": "bca470c0ae63cc80763bf2e4550d1d5680ebd8eea780ebeceea4a8a42efe4312",
+    "hardware/schematics/exam.kicad_sch": "0cb1377d306dce1b833ea4affe235a245587a63900f862f4a74f02d91094e5d1",
+    "hardware/schematics/keypad.kicad_sch": "0a315aaf47cac72f78c081eb4db6867f99931aa30df465cf922841acb581ff73",
+    "hardware/schematics/power.kicad_sch": "3a949db431252022120395222599fc43f6672fab74cfb2c1adae7aa1f179a7be",
+    "hardware/schematics/processor.kicad_sch": "6d6abda081edb69dac0988636b7677a25ab3e2a4d3d965fa77d9e5257827baf9",
+    "hardware/schematics/storage.kicad_sch": "29fc0eab1c30e55d777fb2480e4d575173fc16495a0a5e97c59005fcbf25a788",
+    "hardware/schematics/usb.kicad_sch": "60cb1dcbde2aa2331523326ef97e2cb186008a41cd43d15a2302487148de82ea",
+    "hardware/libraries/footprints/README.md": "b9bdb3a9a672f78af52e6e2b57bf3ff62f389694ac9f34b2c37291803b87bbd1",
+    "hardware/libraries/symbols/popcalc.kicad_sym": "b610dfa4dcfda09fa0857172718d33c975bbde87f4fab73663a9e352d7a859fa",
+    "hardware/libraries/footprints/popcalc.pretty/JST_ACH_BM02B_2P_MechanicalPads.kicad_mod": "bf73f56272b9832455bf5dccba1ab1273aeb1d101f59b1d002ff75120be42e6e",
+    "hardware/libraries/footprints/popcalc.pretty/JST_ACH_BM03B_3P_MechanicalPads.kicad_mod": "c32cd4924538559c6b5b6ba83b38e67fea38ad591f41a6181401fcc67dd90193",
+    "hardware/libraries/footprints/popcalc.pretty/JST_ADH_BM03B_ADHSS_GAN_ETB.kicad_mod": "35ff2dfe0a47a26b9aa49cc3c4eabd3a9100b247d16260b4991508e640c3ddf3",
+    "hardware/libraries/footprints/popcalc.pretty/LED_Kingbright_APT1608SGC.kicad_mod": "034bf53ceefafce840c7b5437775fa5da14d731c661ff3d9a423dcbd2232452f",
+    "hardware/libraries/footprints/popcalc.pretty/L_Coilcraft_XFL4020_4x4mm.kicad_mod": "88afc81ab5cb1e5eb9a46a2259b81830be3fa84be428333037f6f696adcaebf3",
+    "hardware/libraries/footprints/popcalc.pretty/MicroSD_GCT_MEM2085-00-115-00-A.kicad_mod": "83a35bd319a5411d0edca85e0a00fcaaaee156a34a8276c013f673e1e007a460",
+    "hardware/libraries/footprints/popcalc.pretty/SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod": "405ae3e8705dfb99a225a0b6708ad5b5f2139926ec4f1385987fc47ec88e3257",
+    "hardware/libraries/footprints/popcalc.pretty/Texas_RNM0015A_TPS63070_2.5x3mm.kicad_mod": "23713c174e530f012272a80cef5e8a197767c6884787ba5afe26d86229dffd3c",
+    "hardware/libraries/footprints/popcalc.pretty/Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod": "1c84f380132a61b6078cf84d5019f382b6dbdae8d8dc6b1671dbaf9954b689f0"
+  },
+  "source_unchanged_by_validation": true,
+  "physical_tested": false
+}

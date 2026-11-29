@@ -1,0 +1,189 @@
+reference,value,intended_board,present_board,footprint,class,qualification,nets
+C1,10uF 10V X5R,main,main,Capacitor_SMD:C_0805_2012Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;GND
+C2,100nF 10V X7R,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;GND
+U1,Waveshare P4 Module V1.1,main,main,popcalc:Waveshare_ESP32-P4_Module_88P_25x25,physical component,Placement only; exact part/height qualification remains separate,+3V3;/BAT_SENSE;/C6_BOOT_EN;/C6_BOOT_N;/C6_UART_RX;/C6_UART_TX;/CAM_POSITION_N;/CAM_PWDN;/CAM_PWR_EN;/CAM_RESET_N;/CSI_CLKN;/CSI_CLKP;/CSI_DATAN0;/CSI_DATAN1;/CSI_DATAP0;/CSI_DATAP1;/CTRL_SCL;/CTRL_SDA;/DSI_CLKN;/DSI_CLKP;/DSI_DATAN0;/DSI_DATAN1;/DSI_DATAP0;/DSI_DATAP1;/EXAM_LED_EN;/EXAM_SENSE_N;/KEY_COL0;/KEY_COL1;/KEY_COL2;/KEY_COL3;/KEY_COL4;/KEY_COL5;/KEY_COL6;/KEY_ROW0;/KEY_ROW1;/KEY_ROW2;/KEY_ROW3;/KEY_ROW4;/KEY_ROW5;/KEY_ROW6;/LCD_BL_PWM;/LCD_PWR_EN;/LCD_RESET_N;/P4_BOOT_N;/P4_EN;/RF_ANT_50R;/USB_EN1;/USB_EN2;/USB_FS_DM;/USB_FS_DP;GND;unconnected-(U1A-C6_IO13-Pad8);unconnected-(U1A-C6_IO14-Pad7);unconnected-(U1A-C6_IO15-Pad6);unconnected-(U1A-C6_IO4-Pad14);unconnected-(U1A-C6_IO5-Pad13);unconnected-(U1A-C6_IO6-Pad12);unconnected-(U1A-C6_IO7-Pad11);unconnected-(U1A-GPIO0-Pad88);unconnected-(U1A-GPIO1-Pad16);unconnected-(U1A-VFB_VO4-Pad66);unconnected-(U1B-GPIO12-Pad27);unconnected-(U1B-GPIO13-Pad28);unconnected-(U1B-GPIO34-Pad61);unconnected-(U1B-GPIO36-Pad63);unconnected-(U1B-GPIO37-Pad64);unconnected-(U1B-GPIO38-Pad65);unconnected-(U1B-GPIO6-Pad21);unconnected-(U1C-DM-Pad48);unconnected-(U1C-DP-Pad49);unconnected-(U1C-GPIO39-Pad67);unconnected-(U1C-GPIO40-Pad68);unconnected-(U1C-GPIO41-Pad69);unconnected-(U1C-GPIO42-Pad70);unconnected-(U1C-GPIO43-Pad71);unconnected-(U1C-GPIO44-Pad72);unconnected-(U1C-GPIO48-Pad76);unconnected-(U1C-GPIO53-Pad81);unconnected-(U1C-GPIO54-Pad82)
+C3,4.7uF 10V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/USB_VBUS;GND
+C4,10uF 10V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/SYS_RAW;GND
+C5,10uF 10V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/PACK_P;GND
+C6,100nF,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/BAT_SENSE;GND
+C9,10uF 25V near VIN,main,UNPLACED,Capacitor_SMD:C_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/SYS_RAW;GND
+C10,10uF 25V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/SYS_RAW;GND
+C11,10uF 25V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/SYS_RAW;GND
+C12,100nF 25V,main,UNPLACED,Capacitor_SMD:C_0402_1005Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_VAUX;GND
+C13,22uF 16V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;GND
+C14,22uF 16V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;GND
+C15,22uF 16V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;GND
+C16,22uF 16V,main,UNPLACED,Capacitor_SMD:C_0805_2012Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;GND
+C17,10uF 25V near VOUT,main,UNPLACED,Capacitor_SMD:C_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;GND
+F1,2.5A fast 045102.5MRL,main,main,Fuse:Fuse_Littelfuse-NANO2-451_453,physical component,Placement only; exact part/height qualification remains separate,/Power/PACK_CONN_P;/Power/PACK_P
+J2,Protected pack + / GND / NTC,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/Power/PACK_CONN_P;/Power/PACK_NTC;GND
+J3,BENCH 3.3V ONLY / GND,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/Power/BENCH_3V3;GND
+JP1,LAB charge enable,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_DISABLE;GND
+JP3,1 REG / 2 SYS / 3 BENCH,main,UNPLACED,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,physical component,Unplaced: package/part/subsystem review pending,+3V3;/Power/BENCH_3V3;/Power/REG_3V3
+L1,1.5uH XFL4020-152ME,main,UNPLACED,popcalc:L_Coilcraft_XFL4020_4x4mm,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_L1;/Power/REG_L2
+Q1,DMP2035U-7,main,main,Package_TO_SOT_SMD:SOT-23,physical component,Placement only; exact part/height qualification remains separate,/Power/BAT_MON_IN;/Power/MON_GATE;/Power/PACK_P
+Q2,2N7002 (Nexperia),main,main,Package_TO_SOT_SMD:SOT-23,physical component,Placement only; exact part/height qualification remains separate,+3V3;/Power/MON_GATE;GND
+Q3,2N7002 (Nexperia),main,main,Package_TO_SOT_SMD:SOT-23,physical component,Placement only; exact part/height qualification remains separate,/Power/MON_CLAMP;/Power/MON_GATE;GND
+R1,3.09k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_ILIM;GND
+R2,1.78k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_ISET;GND
+R3,10k,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_DISABLE;/Power/SYS_RAW
+R4,10k 1%,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/BAT_SENSE;/Power/BAT_MON_IN
+R5,10k 1%,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/BAT_SENSE;GND
+R30,470k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;/Power/REG_FB
+R31,150k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_FB;GND
+R32,10k,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_PFM;/Power/SYS_RAW
+R33,1M 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_EN;/Power/SYS_RAW
+R34,300k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_EN;GND
+R35,100k,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_3V3;/Power/REG_PG
+R36,100k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/USB_EN1;GND
+R37,100k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/USB_EN2;GND
+R38,68.1k 1%,main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_TMR;GND
+R39,100k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/Power/MON_GATE;/Power/PACK_P
+R40,100k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;GND
+R45,100R ADC discharge,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/BAT_SENSE;/Power/MON_CLAMP
+SW53,OFF when closed,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/Power/REG_EN;GND
+TP6,REG_PG,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Power/REG_PG
+TP9,SYS_RAW,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Power/SYS_RAW
+TP10,REG_3V3,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Power/REG_3V3
+TP11,PACK_P,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Power/PACK_P
+TP12,GND,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,GND
+TP13,+3V3,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,+3V3
+U2,BQ24074RGTR,main,UNPLACED,Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm,physical component,Unplaced: package/part/subsystem review pending,/Power/CHG_DISABLE;/Power/CHG_ILIM;/Power/CHG_ISET;/Power/CHG_TMR;/Power/PACK_NTC;/Power/PACK_P;/Power/SYS_RAW;/USB_EN1;/USB_EN2;/USB_VBUS;GND;unconnected-(U2-ITERM-Pad15);unconnected-(U2-~{CHG}-Pad9);unconnected-(U2-~{PGOOD}-Pad7)
+U4,TPS63070RNMR,main,UNPLACED,popcalc:Texas_RNM0015A_TPS63070_2.5x3mm,physical component,Selected TI RNM15 lands transcribed;0.15mm local spacing requires fabricator/rule review; unplaced by user instruction,/Power/REG_3V3;/Power/REG_EN;/Power/REG_FB;/Power/REG_L1;/Power/REG_L2;/Power/REG_PFM;/Power/REG_PG;/Power/REG_VAUX;/Power/SYS_RAW;GND;unconnected-(U4-FB2-Pad6)
+C7,100nF 10V,main,UNPLACED,Capacitor_SMD:C_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/USB_VBUS;GND
+J1,USB-C 16P (MPN TBD),main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/USB-C/USB_CC1;/USB-C/USB_CC2;/USB_FS_DM;/USB_FS_DP;/USB_VBUS;GND;unconnected-(J1-SBU1-PadA8);unconnected-(J1-SBU2-PadB8)
+R6,5.1k 1% Rd,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/USB-C/USB_CC1;GND
+R7,5.1k 1% Rd,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/USB-C/USB_CC2;GND
+U3,USBLC6-2SC6,main,main,Package_TO_SOT_SMD:SOT-23-6,physical component,Placement only; exact part/height qualification remains separate,/USB_FS_DM;/USB_FS_DP;/USB_VBUS;GND
+C20,1uF 10V,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;GND
+C21,1uF 10V,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/Display and touch/LCD_3V3;GND
+R42,100k default OFF,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/LCD_PWR_EN;GND
+R44,100R QOD,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/Display and touch/LCD_3V3;/Display and touch/LCD_3V3_QOD
+TP8,LCD_3V3,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Display and touch/LCD_3V3
+U6,TPS22919DCKR,main,main,Package_TO_SOT_SMD:SOT-363_SC-70-6,physical component,Placement only; exact part/height qualification remains separate,+3V3;/Display and touch/LCD_3V3;/Display and touch/LCD_3V3_QOD;/LCD_PWR_EN;GND;unconnected-(U6-NC-Pad4)
+D1,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D1-A)
+D2,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D2-A)
+D3,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D3-A)
+D4,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D4-A)
+D5,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D5-A)
+D6,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D6-A)
+D7,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW0;Net-(D7-A)
+D8,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D8-A)
+D9,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D9-A)
+D10,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D10-A)
+D11,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D11-A)
+D12,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D12-A)
+D13,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D13-A)
+D14,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW1;Net-(D14-A)
+D15,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D15-A)
+D16,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D16-A)
+D17,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D17-A)
+D18,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D18-A)
+D19,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D19-A)
+D20,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D20-A)
+D21,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW2;Net-(D21-A)
+D22,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D22-A)
+D23,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D23-A)
+D24,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D24-A)
+D25,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D25-A)
+D26,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D26-A)
+D27,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D27-A)
+D28,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW3;Net-(D28-A)
+D29,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D29-A)
+D30,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D30-A)
+D31,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D31-A)
+D32,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D32-A)
+D33,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D33-A)
+D34,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D34-A)
+D35,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW4;Net-(D35-A)
+D36,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D36-A)
+D37,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D37-A)
+D38,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D38-A)
+D39,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D39-A)
+D40,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D40-A)
+D41,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D41-A)
+D42,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW5;Net-(D42-A)
+D43,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D43-A)
+D44,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D44-A)
+D45,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D45-A)
+D46,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D46-A)
+D47,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D47-A)
+D48,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D48-A)
+D49,1N4148W,main,main,Diode_SMD:D_SOD-123,physical component,Placement only; exact part/height qualification remains separate,/KEY_ROW6;Net-(D49-A)
+R20,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL0
+R21,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL1
+R22,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL2
+R23,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL3
+R24,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL4
+R25,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL5
+R26,47k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/KEY_COL6
+SW1,K_R0_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D1-A)
+SW2,K_R0_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D2-A)
+SW3,K_R0_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D3-A)
+SW4,K_R0_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D4-A)
+SW5,K_R0_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D5-A)
+SW6,K_R0_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D6-A)
+SW7,K_R0_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D7-A)
+SW8,K_R1_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D8-A)
+SW9,K_R1_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D9-A)
+SW10,K_R1_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D10-A)
+SW11,K_R1_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D11-A)
+SW12,K_R1_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D12-A)
+SW13,K_R1_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D13-A)
+SW14,K_R1_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D14-A)
+SW15,K_R2_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D15-A)
+SW16,K_R2_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D16-A)
+SW17,K_R2_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D17-A)
+SW18,K_R2_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D18-A)
+SW19,K_R2_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D19-A)
+SW20,K_R2_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D20-A)
+SW21,K_R2_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D21-A)
+SW22,K_R3_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D22-A)
+SW23,K_R3_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D23-A)
+SW24,K_R3_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D24-A)
+SW25,K_R3_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D25-A)
+SW26,K_R3_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D26-A)
+SW27,K_R3_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D27-A)
+SW28,K_R3_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D28-A)
+SW29,K_R4_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D29-A)
+SW30,K_R4_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D30-A)
+SW31,K_R4_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D31-A)
+SW32,K_R4_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D32-A)
+SW33,K_R4_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D33-A)
+SW34,K_R4_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D34-A)
+SW35,K_R4_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D35-A)
+SW36,K_R5_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D36-A)
+SW37,K_R5_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D37-A)
+SW38,K_R5_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D38-A)
+SW39,K_R5_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D39-A)
+SW40,K_R5_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D40-A)
+SW41,K_R5_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D41-A)
+SW42,K_R5_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D42-A)
+SW43,K_R6_C0,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL0;Net-(D43-A)
+SW44,K_R6_C1,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL1;Net-(D44-A)
+SW45,K_R6_C2,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL2;Net-(D45-A)
+SW46,K_R6_C3,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL3;Net-(D46-A)
+SW47,K_R6_C4,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL4;Net-(D47-A)
+SW48,K_R6_C5,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL5;Net-(D48-A)
+SW49,K_R6_C6,main,main,popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm,physical component,Placement only; exact part/height qualification remains separate,/KEY_COL6;Net-(D49-A)
+C18,1uF 10V,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;GND
+C19,1uF 10V,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/Retractable camera/CAM_3V3;GND
+R41,100k default OFF,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/CAM_PWR_EN;GND
+R43,100R QOD,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/Retractable camera/CAM_3V3;/Retractable camera/CAM_3V3_QOD
+TP7,CAM_3V3,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/Retractable camera/CAM_3V3
+U5,TPS22919DCKR,main,main,Package_TO_SOT_SMD:SOT-363_SC-70-6,physical component,Placement only; exact part/height qualification remains separate,+3V3;/CAM_PWR_EN;/Retractable camera/CAM_3V3;/Retractable camera/CAM_3V3_QOD;GND;unconnected-(U5-NC-Pad4)
+C8,1uF,main,main,Capacitor_SMD:C_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,/P4_EN;GND
+J4,C6 RX / TX / GND,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/C6_UART_RX;/C6_UART_TX;GND
+R8,10k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/P4_EN
+R9,10k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/P4_BOOT_N
+R10,10k,main,main,Resistor_SMD:R_0603_1608Metric,physical component,Placement only; exact part/height qualification remains separate,+3V3;/C6_BOOT_EN
+SW50,P4_RESET,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/P4_EN;GND
+SW51,P4_BOOT,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/P4_BOOT_N;GND
+SW52,C6_BOOT,main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/C6_BOOT_N;GND
+TP1,P4_EN,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/P4_EN
+TP2,P4_BOOT_N,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/P4_BOOT_N
+TP3,C6_UART_TX,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/C6_UART_TX
+TP4,C6_UART_RX,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,/C6_UART_RX
+TP5,GND,main,main,TestPoint:TestPoint_Pad_D1.0mm,PCB test feature,Placement only; exact part/height qualification remains separate,GND
+D50,Exam request (colour TBD),main,UNPLACED,,physical component,Unplaced: package/part/subsystem review pending,/Exam mode/EXAM_LED_A;GND
+R11,1k (indicator draft),main,UNPLACED,Resistor_SMD:R_0603_1608Metric,physical component,Unplaced: package/part/subsystem review pending,/EXAM_LED_EN;/Exam mode/EXAM_LED_A

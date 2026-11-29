@@ -1,0 +1,26 @@
+reference,pin,net,status
+C401,1,/+3V3,REVIEW ONLY - not production
+C402,1,/+3V3,REVIEW ONLY - not production
+R401,1,/+3V3,REVIEW ONLY - not production
+R402,1,/+3V3,REVIEW ONLY - not production
+R403,1,/+3V3,REVIEW ONLY - not production
+U401,8,/+3V3,REVIEW ONLY - not production
+R404,2,/DATA_CLK,REVIEW ONLY - not production
+U401,6,/DATA_CLK,REVIEW ONLY - not production
+R401,2,/DATA_CS_N,REVIEW ONLY - not production
+U401,1,/DATA_CS_N,REVIEW ONLY - not production
+R405,2,/DATA_DI,REVIEW ONLY - not production
+U401,5,/DATA_DI,REVIEW ONLY - not production
+R406,1,/DATA_DO,REVIEW ONLY - not production
+U401,2,/DATA_DO,REVIEW ONLY - not production
+R403,2,/DATA_HOLD_N,REVIEW ONLY - not production
+U401,7,/DATA_HOLD_N,REVIEW ONLY - not production
+R402,2,/DATA_WP_N,REVIEW ONLY - not production
+U401,3,/DATA_WP_N,REVIEW ONLY - not production
+C401,2,/GND,REVIEW ONLY - not production
+C402,2,/GND,REVIEW ONLY - not production
+U401,4,/GND,REVIEW ONLY - not production
+U401,9,/GND,REVIEW ONLY - not production
+R404,1,/HOST_CLK,REVIEW ONLY - not production
+R406,2,/HOST_MISO,REVIEW ONLY - not production
+R405,1,/HOST_MOSI,REVIEW ONLY - not production

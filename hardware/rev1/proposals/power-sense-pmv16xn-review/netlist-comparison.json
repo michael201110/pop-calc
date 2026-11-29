@@ -1,0 +1,61 @@
+{
+  "kicad_version": "10.0.5",
+  "production_root_netlist": "baseline-production.xml",
+  "candidate_root_netlist": "candidate-review.xml",
+  "production_power_component_count": 48,
+  "candidate_power_component_count": 48,
+  "production_power_net_count": 31,
+  "candidate_power_net_count": 31,
+  "power_sheet_pin_partition_identical": true,
+  "power_sheet_net_membership_identical": true,
+  "changed_component_fields": [
+    {
+      "ref": "Q2",
+      "field": "value",
+      "production": "2N7002 (Nexperia)",
+      "candidate": "PMV16XN (Nexperia)"
+    },
+    {
+      "ref": "Q2",
+      "field": "datasheet",
+      "production": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf",
+      "candidate": "https://assets.nexperia.com/documents/data-sheet/PMV16XN.pdf"
+    },
+    {
+      "ref": "Q2",
+      "field": "MPN",
+      "production": "2N7002",
+      "candidate": "PMV16XNR"
+    },
+    {
+      "ref": "Q3",
+      "field": "value",
+      "production": "2N7002 (Nexperia)",
+      "candidate": "PMV16XN (Nexperia)"
+    },
+    {
+      "ref": "Q3",
+      "field": "datasheet",
+      "production": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf",
+      "candidate": "https://assets.nexperia.com/documents/data-sheet/PMV16XN.pdf"
+    },
+    {
+      "ref": "Q3",
+      "field": "MPN",
+      "production": "2N7002",
+      "candidate": "PMV16XNR"
+    }
+  ],
+  "q2_q3_exported_pin_nets": {
+    "Q2": {
+      "1": "+3V3",
+      "2": "GND",
+      "3": "/Power/MON_GATE"
+    },
+    "Q3": {
+      "1": "/Power/MON_GATE",
+      "2": "GND",
+      "3": "/Power/MON_CLAMP"
+    }
+  }
+}

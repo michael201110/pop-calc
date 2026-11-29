@@ -1,0 +1,52 @@
+menu "pop!calc engineering gates"
+config POPCALC_MATRIX_QUALIFIED
+    bool "Enable physical keyboard scan after electrical review"
+    default n
+    help
+        Requires correct fitted diode/switch/FFC topology and voltage margins.
+        Default firmware performs no matrix GPIO configuration.
+config POPCALC_RENDER_DIAGNOSTIC
+    bool "Attempt RAM-only 800x480 render (no LCD driver)"
+    default n
+    help
+        Requires adequate qualified memory. Allocation failure is logged.
+        This never sends data or commands to an unqualified panel.
+config POPCALC_DEVELOPMENT_USER_SESSION
+    bool "Allow persistent user sessions in development headless runtime"
+    default n
+    help
+        Explicit development policy only. Does not enable GPIO, a panel, charging,
+        radio, camera or exam approval. Default retains fail-closed policy.
+config POPCALC_SERIAL_DIAGNOSTICS
+    bool "Enable bounded diagnostics on the configured ESP-IDF console"
+    default n
+    help
+        Supports headless status, simulated key injection, calculator commands and
+        RAM-only patterns. Does not select new GPIO/USB pins or enable peripherals.
+config POPCALC_FIRST_UNIT_COMMISSIONING
+    bool "Allow first-time normal-mode commissioning on blank NVS"
+    depends on POPCALC_SERIAL_DIAGNOSTICS && ESP_CONSOLE_USB_SERIAL_JTAG && !POPCALC_FOCUS_DRIVER && !NVS_ENCRYPTION
+    default n
+    help
+        Bench-only USB command for a new, physically controlled unit.
+        Requires a pristine default NVS partition and independent readback.
+        Use the separate commissioning image, then install the normal image
+        while preserving NVS. Never use this image for examinations.
+config POPCALC_EXAM_INDICATOR
+    bool "Enable verified software-lock indicator on D50"
+    depends on !POPCALC_SERIAL_DIAGNOSTICS && ESP_CONSOLE_NONE && !ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG
+    default n
+    help
+        Enable only after checking GPIO50, D50 visibility and internal P4 GPIO54
+        to C6 CHIP_PU on the fitted Waveshare module. The heartbeat requires a
+        persisted lock and a low reset readback. Independent RF isolation, secure
+        boot and exam-board approval are separate.
+config POPCALC_SPEAKER_DIAGNOSTIC
+    bool "Enable the speaker test command"
+    depends on POPCALC_SERIAL_DIAGNOSTICS
+    default n
+    help
+        Enables the speaker test serial command on the speaker-equipped main PCB.
+        Sends a low-volume test tone on GPIO39 through GPIO42.
+endmenu
+rsource "Kconfig.focus"

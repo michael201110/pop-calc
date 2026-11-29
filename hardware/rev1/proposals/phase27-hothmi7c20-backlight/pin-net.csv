@@ -1,0 +1,20 @@
+reference,pin,net,function
+U701,1,BL_SW,TPS61169 SW
+U701,2,GND,TPS61169 GND
+U701,3,BL_LED_K,TPS61169 FB and LED current sense
+U701,4,LCD_BL_PWM,TPS61169 CTRL PWM
+U701,5,SYS_RAW,TPS61169 VIN
+L701,1,SYS_RAW,boost inductor input
+L701,2,BL_SW,boost switch node
+D701,1,BL_LED_A,Schottky cathode and boosted output
+D701,2,BL_SW,Schottky anode
+C701,1,SYS_RAW,input bypass
+C701,2,GND,input bypass return
+C702,1,BL_LED_A,boost output bypass
+C702,2,GND,boost output return
+R701,1,BL_LED_K,LED cathode sense
+R701,2,GND,current sense return
+R702,1,LCD_BL_PWM,CTRL pulldown
+R702,2,GND,CTRL pulldown return
+J701,19,BL_LED_K,HOTHMI 7C20 LED cathode
+J701,20,BL_LED_A,HOTHMI 7C20 LED anode

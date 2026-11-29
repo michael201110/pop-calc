@@ -1,0 +1,1 @@
+d2832cfb4c306384a889120e22690dd3cbc8105f03cf2507d1a07725d1ddfcfc  popcalc-focus-adapter.kicad_pcb

@@ -1,0 +1,44 @@
+{
+  "status": "ISOLATED LOGIC-ONLY REVIEW PASS; ELECTRICAL RELEASE BLOCKED",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "IC_pin_net_assertions": 5,
+  "capacitor_and_enable_contract_checked": true,
+  "unassigned_passive_footprints": [
+    "C801",
+    "C802"
+  ],
+  "proposed_LED_current_A": "0.07662835249042145593869731801",
+  "boost_output_including_sense_W": "0.9348659003831417624521072797",
+  "minimum_ideal_3V1_input_A": "0.3015696452848844395006797676",
+  "logic_LDO_rated_A": ".300",
+  "required_conversion_efficiency_to_stay_at_300mA": "1.005232150949614798335599225",
+  "candidate_no_load_full_temperature_output_V": [
+    "3.007",
+    "3.193"
+  ],
+  "conservative_low_budget_after_40mV_load_change_V": "2.967",
+  "budget_interpretation": "Datasheet-bound screening calculation, not a measured or predicted panel voltage. Actual panel current and dropout remain unknown.",
+  "backlight_from_logic_LDO": "REJECTED even at nominal study point and ideal efficiency; losses/logic loads worsen it",
+  "remaining_gates": [
+    "exact regulator and capacitor approval",
+    "panel maximum logic current and rail sequence",
+    "dropout/line/load/temperature budget",
+    "GPIO/reset isolation",
+    "native land DFM and actual physical validation"
+  ],
+  "protected_production_files": 23,
+  "production_unchanged": true,
+  "PCB_sha256": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "charging_enabled": false,
+  "physical_tested": false,
+  "review_source_sha256": {
+    "hardware/tools/phase27_display_logic_review.py": "bf6f4107686f5c3c8c0f9f99cee48786aec20e9f7d698f5e6401f13195dc439a",
+    "hardware/rev1/proposals/phase27-display-logic/display-logic-review.kicad_sch": "693ce7684beaf67689e8950b10de14a4cb9d756dba5bb81bcec44977aa142b76",
+    "hardware/rev1/proposals/phase27-display-logic/display-logic-review.kicad_sym": "02bfa202e1895c0b087110ced634138bfaa2e28d9e586f2dc418979202b5b19a",
+    "hardware/rev1/proposals/phase27-display-logic/sym-lib-table": "6aee19594ebca4697964eab2c8ce4052742f8c27f8c5c59c176867b0b8fa6d5f",
+    "hardware/rev1/proposals/phase27-display-logic/pin-net-review.csv": "a7bcb34b2f4f6e16ce72582c8576cef5192d50821c342d07a69d2bc37b12b9d3",
+    "hardware/rev1/proposals/phase27-display-logic/bom-review.csv": "50f0cd3d256101bec88c9ac8aa4651927c958dd3eca2d0d639b27c5e849d9292",
+    "hardware/rev1/proposals/phase27-display-logic/evidence/sources.json": "359611370bca7274d408600def44c19cc07522994d67687ac5a2749d9c34c25c"
+  }
+}

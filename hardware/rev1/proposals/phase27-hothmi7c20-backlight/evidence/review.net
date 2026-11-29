@@ -1,0 +1,1293 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-hothmi7c20-backlight\\hothmi-7c20-backlight-review.kicad_sch")
+		(date "2026-10-26T23:13:33")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "HOTHMI 7C20 V3-1 backlight review")
+				(company)
+				(rev "ISOLATED REVIEW ONLY")
+				(date "2026-10-26")
+				(source "hothmi-7c20-backlight-review.kicad_sch")
+				(comment
+					(number "1")
+					(value "not production; do not power until listed gates close")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C701")
+			(value "4.7uF 10V X7R / GMC10X7R475K10NT")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "GMC10X7R475K10NT")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "GMC10X7R475K10NT")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "26a8b28c-d0a3-585c-9067-738cdb0510d4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C702")
+			(value "1uF 100V X7R / MAASH31LSB7105KTCA01")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(fields
+				(field
+					(name "MPN") "MAASH31LSB7105KTCA01")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "MPN")
+				(value "MAASH31LSB7105KTCA01")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46b79cc5-6c86-5a27-82bc-403033c12c16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D701")
+			(value "60V 3A / ROHM RBR3MM60BTFTR")
+			(footprint "Diode_SMD:D_SOD-123F")
+			(fields
+				(field
+					(name "MPN") "RBR3MM60BTFTR")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "RBR3MM60BTFTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1ccff0c4-239e-51a2-a6ec-78c37641f23f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J701")
+			(value "7C20 V3-1 FPC / NONPHYSICAL BOUNDARY")
+			(fields
+				(field
+					(name "MPN") "TFT-H035B22WVIST7C20 V3-1")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "HOTHMI_7C20_Review")
+				(part "Conn_01x20_7C20")
+				(description "Nonphysical panel boundary; 20-pin names from HOTHMI series drawing Rev 0-1 p9-10")
+			)
+			(property
+				(name "MPN")
+				(value "TFT-H035B22WVIST7C20 V3-1")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d2937967-5959-575a-9ce4-026e0d19f69c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L701")
+			(value "10uH / LPS4018-103MRC")
+			(footprint "Inductor_SMD:L_Coilcraft_LPS4018")
+			(fields
+				(field
+					(name "MPN") "LPS4018-103MRC")
+				(field
+					(name "Footprint") "Inductor_SMD:L_Coilcraft_LPS4018")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "MPN")
+				(value "LPS4018-103MRC")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a8baf1c-f576-5f4d-be22-fb894832ad88")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R701")
+			(value "2.80R 1% / CRCW06032R80FKEA")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CRCW06032R80FKEA")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "CRCW06032R80FKEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1f6cb4f5-6484-5176-a746-0ecf6dce54fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R702")
+			(value "100k 1% / RC0603FR-07100KL")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "145e2622-ec2a-5f7b-9c2d-da36307bb266")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U701")
+			(value "TPS61169DCKR / 2.7-5.5V WLED boost")
+			(footprint "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps61169.pdf")
+			(fields
+				(field
+					(name "MPN") "TPS61169DCKR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps61169.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TPS61169_Review")
+				(part "TPS61169DCKR")
+				(description "TI TPS61169 38V WLED boost driver, pin mapping from TI SNVSA40B Rev B Table 4-1")
+			)
+			(property
+				(name "MPN")
+				(value "TPS61169DCKR")
+			)
+			(property
+				(name "Sheetname")
+				(value "hothmi-7c20-backlight-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "hothmi-7c20-backlight-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "82d1e8bf-b58d-57ae-a6f9-77033136495d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Schottky")
+			(description "Schottky diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "L")
+			(description "Inductor")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "HOTHMI_7C20_Review")
+			(part "Conn_01x20_7C20")
+			(description "Nonphysical panel boundary; 20-pin names from HOTHMI series drawing Rev 0-1 p9-10")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "HOTHMI TFT-H035B22WVIST7C20 V3-1")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Nonphysical panel boundary; 20-pin names from HOTHMI series drawing Rev 0-1 p9-10")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CTP_INT")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "CTP_SDA")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "CTP_SCL")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "CTP_RTN")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "CTP_VDD")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "VCI")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "IOVCC")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "D1P")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "D1N")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "DCKP")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "DCKN")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "D0P")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "D0N")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "RESX")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "LEDK")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "LEDA")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review_Boundary")
+			(part "Conn_01x02")
+			(description "Nonphysical off-sheet rail/signal boundary for isolated review only")
+			(fields
+				(field
+					(name "Reference") "X")
+				(field
+					(name "Value") "REVIEW INTERFACE BOUNDARY")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Nonphysical off-sheet rail/signal boundary for isolated review only")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "TPS61169_Review")
+			(part "TPS61169DCKR")
+			(description "TI TPS61169 38V WLED boost driver, pin mapping from TI SNVSA40B Rev B Table 4-1")
+			(docs "https://www.ti.com/lit/ds/symlink/tps61169.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS61169DCKR")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-353_SC-70-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps61169.pdf")
+				(field
+					(name "Description") "TI TPS61169 38V WLED boost driver, pin mapping from TI SNVSA40B Rev B Table 4-1")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SW")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "CTRL")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "VIN")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "HOTHMI_7C20_Review")
+			(uri "${KIPRJMOD}/HOTHMI_7C20_Review.kicad_sym")
+		)
+		(library
+			(logical "Review_Boundary")
+			(uri "${KIPRJMOD}/Review_Boundary.kicad_sym")
+		)
+		(library
+			(logical "TPS61169_Review")
+			(uri "${KIPRJMOD}/TPS61169_Review.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/BL_LED_A")
+			(class "Default")
+			(node
+				(ref "C702")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D701")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J701")
+				(pin "20")
+				(pinfunction "LEDA_20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/BL_LED_K")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "19")
+				(pinfunction "LEDK_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "R701")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U701")
+				(pin "3")
+				(pinfunction "FB_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "/BL_SW")
+			(class "Default")
+			(node
+				(ref "D701")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L701")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U701")
+				(pin "1")
+				(pinfunction "SW_1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C701")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C702")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R701")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R702")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U701")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "5")
+			(name "/LCD_BL_PWM")
+			(class "Default")
+			(node
+				(ref "R702")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U701")
+				(pin "4")
+				(pinfunction "CTRL_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/SYS_RAW")
+			(class "Default")
+			(node
+				(ref "C701")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L701")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U701")
+				(pin "5")
+				(pinfunction "VIN_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "7")
+			(name "unconnected-(J701-CTP_INT-Pad1)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "1")
+				(pinfunction "CTP_INT_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "8")
+			(name "unconnected-(J701-CTP_RTN-Pad4)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "4")
+				(pinfunction "CTP_RTN_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "9")
+			(name "unconnected-(J701-CTP_SCL-Pad3)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "3")
+				(pinfunction "CTP_SCL_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "10")
+			(name "unconnected-(J701-CTP_SDA-Pad2)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "2")
+				(pinfunction "CTP_SDA_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "11")
+			(name "unconnected-(J701-CTP_VDD-Pad5)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "5")
+				(pinfunction "CTP_VDD_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "12")
+			(name "unconnected-(J701-D0N-Pad16)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "16")
+				(pinfunction "D0N_16")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "13")
+			(name "unconnected-(J701-D0P-Pad15)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "15")
+				(pinfunction "D0P_15")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(J701-D1N-Pad10)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "10")
+				(pinfunction "D1N_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(J701-D1P-Pad9)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "9")
+				(pinfunction "D1P_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(J701-DCKN-Pad13)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "13")
+				(pinfunction "DCKN_13")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(J701-DCKP-Pad12)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "12")
+				(pinfunction "DCKP_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(J701-GND-Pad8)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "8")
+				(pinfunction "GND_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(J701-GND-Pad11)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(J701-GND-Pad14)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(J701-GND-Pad17)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "17")
+				(pinfunction "GND_17")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(J701-IOVCC-Pad7)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "7")
+				(pinfunction "IOVCC_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "23")
+			(name "unconnected-(J701-RESX-Pad18)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "18")
+				(pinfunction "RESX_18")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(J701-VCI-Pad6)")
+			(class "Default")
+			(node
+				(ref "J701")
+				(pin "6")
+				(pinfunction "VCI_6")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

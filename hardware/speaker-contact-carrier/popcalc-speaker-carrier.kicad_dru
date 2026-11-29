@@ -1,0 +1,4 @@
+(version 1)
+(rule "Carrier clearance" (constraint clearance (min 0.20mm)))
+(rule "Carrier copper to edge" (constraint edge_clearance (min 0.25mm)))
+(rule "Carrier trace width" (constraint track_width (min 0.25mm)))

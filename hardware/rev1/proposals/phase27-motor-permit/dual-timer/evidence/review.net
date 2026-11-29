@@ -1,0 +1,2390 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-motor-permit\\dual-timer\\dual-timer-review.kicad_sch")
+		(date "2026-10-25T01:47:42")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "UNAPPROVED motor dual-timer comparison")
+				(company)
+				(rev "REVIEW ONLY")
+				(date "2026-10-25")
+				(source "dual-timer-review.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1001")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c1e2595-a01a-5884-b538-aace5532d11e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1002")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7b73af07-f132-5d13-9e9c-a5c951f1a4f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1003")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3bd94d2e-e174-5faa-bc66-f91f52c2c71b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1004")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e8da2b64-229d-5524-a880-2898eb71c00d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1005")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "960fcb32-490c-5e4d-a067-f446341eb21e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1006")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f3efa21f-e002-57f1-ad15-77749d67a18c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1007")
+			(value "100nF LOCAL BYPASS / MPN UNSELECTED")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "002f3bb3-78fc-553f-927d-2ae270739a5e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1001")
+			(value "100k 1% RSET STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "312cebf2-c768-589b-96a2-2c82aa571ac0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1002")
+			(value "1M 1% DIV TOP STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "24cfeebf-2392-5f0b-96a3-f65b79b93f5e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1003")
+			(value "887k 1% DIV BOTTOM STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "429d87ba-fb1d-57ab-add7-80179f3a077c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1004")
+			(value "47k ARM DEFAULT-OFF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9523003f-2c91-5226-890e-cd954cedff54")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1005")
+			(value "4.7k OPEN INPUT = INHIBIT STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "87c266ee-b64a-59e2-9b43-a4a2648fdea2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1006")
+			(value "4.7k PERMIT DEFAULT-OFF STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "38380a96-f98c-535b-abbc-8f5a4e32be99")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1007")
+			(value "100k 1% INDEPENDENT B RSET STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9e77bdf5-0f9f-58fb-976a-5e7740f94c13")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1008")
+			(value "1M 1% INDEPENDENT B DIV TOP STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "86d15c29-a914-5cb9-b2ed-e229623247a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1009")
+			(value "887k 1% INDEPENDENT B DIV BOTTOM STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ef11dc6-7539-5170-95a8-d67203c307b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1001")
+			(value "LTC6993IS6-1#TRMPBF UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "LTC6993IS6-1#TRMPBF")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1001_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "LTC6993IS6-1#TRMPBF")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8d957006-5f1c-549c-a9dd-df65917f23b6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1002")
+			(value "SN74LVC1G74DCTR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G74DCTR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1002_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G74DCTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f97b333-a1a6-5dcf-b93e-1f42a27b542c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1003")
+			(value "SN74LVC1G32DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G32DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1003_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G32DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "648b959f-d6cb-5fc9-9e8d-8a0553365874")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1004")
+			(value "SN74LVC2G04DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC2G04DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1004_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC2G04DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2e5a936b-cbcc-5b17-8c7d-7e1f1b59cd9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1005")
+			(value "SN74LVC1G11DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G11DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1005_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G11DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83f88bfd-0414-5c3c-b5f1-8f1962143c51")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1006")
+			(value "LTC6993IS6-1#TRMPBF UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "LTC6993IS6-1#TRMPBF")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1006_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "LTC6993IS6-1#TRMPBF")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07a3de0d-f68e-5c5f-ad6a-3c7a9e0e4f4b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1007")
+			(value "SN74LVC1G08DBVR UNAPPROVED")
+			(fields
+				(field
+					(name "MPN") "SN74LVC1G08DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "DualTimerReview")
+				(part "U1007_REVIEW")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G08DBVR")
+			)
+			(property
+				(name "Sheetname")
+				(value "dual-timer-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "dual-timer-review.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "72534f2e-3f3a-54e9-ae78-a25dfb02afa5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1001_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LTC6993IS6-1#TRMPBF")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TRIG")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "SET")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "DIV")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "V+")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "OUT")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1002_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G74DCTR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CLK")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "D")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "~{Q}")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "Q")
+					(type "output")
+				)
+				(pin
+					(num "6")
+					(name "~{CLR}")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "~{PRE}")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1003_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G32DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1004_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC2G04DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "2A")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "2Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "1Y")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1005_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G11DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "C")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1006_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LTC6993IS6-1#TRMPBF")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TRIG")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "SET")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "DIV")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "V+")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "OUT")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "DualTimerReview")
+			(part "U1007_REVIEW")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SN74LVC1G08DBVR")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "DualTimerReview")
+			(uri "${KIPRJMOD}/dual-timer.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/ARM_3V3")
+			(class "Default")
+			(node
+				(ref "R1004")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1001")
+				(pin "1")
+				(pinfunction "TRIG_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1003")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1005")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1006")
+				(pin "1")
+				(pinfunction "TRIG_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "/FAULT_H")
+			(class "Default")
+			(node
+				(ref "U1003")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U1004")
+				(pin "4")
+				(pinfunction "2Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "3")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1001")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1002")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1003")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1004")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1005")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1006")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1007")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1001")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1003")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1004")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1005")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1006")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1007")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1009")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1001")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1002")
+				(pin "2")
+				(pinfunction "D_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U1002")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1003")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1004")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1005")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1006")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1007")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "4")
+			(name "/LATCH_PERMIT")
+			(class "Default")
+			(node
+				(ref "U1002")
+				(pin "5")
+				(pinfunction "Q_5")
+				(pintype "output")
+			)
+			(node
+				(ref "U1005")
+				(pin "3")
+				(pinfunction "B_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "/MOTOR_PERMIT_H")
+			(class "Default")
+			(node
+				(ref "R1006")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1005")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "6")
+			(name "/PERMIT_LOGIC_3V3_REVIEW")
+			(class "Default")
+			(node
+				(ref "C1001")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1002")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1003")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1004")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1005")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1006")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1007")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1002")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1008")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1001")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1002")
+				(pin "8")
+				(pinfunction "VCC_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1003")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1004")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1005")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1006")
+				(pin "5")
+				(pinfunction "V+_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1007")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "7")
+			(name "/PRESET_N")
+			(class "Default")
+			(node
+				(ref "U1002")
+				(pin "7")
+				(pinfunction "~{PRE}_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U1003")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "8")
+			(name "/SAFETY_OK_FAST")
+			(class "Default")
+			(node
+				(ref "R1005")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1002")
+				(pin "6")
+				(pinfunction "~{CLR}_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U1004")
+				(pin "3")
+				(pinfunction "2A_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "9")
+			(name "/TIMEOUT_RISE")
+			(class "Default")
+			(node
+				(ref "U1002")
+				(pin "1")
+				(pinfunction "CLK_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1004")
+				(pin "6")
+				(pinfunction "1Y_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "10")
+			(name "/TIMER_A_DIV")
+			(class "Default")
+			(node
+				(ref "R1002")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1003")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1001")
+				(pin "4")
+				(pinfunction "DIV_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/TIMER_A_SET")
+			(class "Default")
+			(node
+				(ref "R1001")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1001")
+				(pin "3")
+				(pinfunction "SET_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/TIMER_B_DIV")
+			(class "Default")
+			(node
+				(ref "R1008")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1009")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1006")
+				(pin "4")
+				(pinfunction "DIV_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "13")
+			(name "/TIMER_B_SET")
+			(class "Default")
+			(node
+				(ref "R1007")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1006")
+				(pin "3")
+				(pinfunction "SET_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/WINDOW_A_H")
+			(class "Default")
+			(node
+				(ref "U1001")
+				(pin "6")
+				(pinfunction "OUT_6")
+				(pintype "output")
+			)
+			(node
+				(ref "U1007")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "/WINDOW_B_H")
+			(class "Default")
+			(node
+				(ref "U1006")
+				(pin "6")
+				(pinfunction "OUT_6")
+				(pintype "output")
+			)
+			(node
+				(ref "U1007")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "/WINDOW_H")
+			(class "Default")
+			(node
+				(ref "U1004")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U1005")
+				(pin "6")
+				(pinfunction "C_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U1007")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(U1002-~{Q}-Pad3)")
+			(class "Default")
+			(node
+				(ref "U1002")
+				(pin "3")
+				(pinfunction "~{Q}_3")
+				(pintype "output+no_connect")
+			)
+		)
+	)
+)

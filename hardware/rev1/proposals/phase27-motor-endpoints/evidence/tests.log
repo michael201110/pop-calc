@@ -1,0 +1,16 @@
+test_all_32_direction_endpoint_fault_power_states (__main__.EndpointTests.test_all_32_direction_endpoint_fault_power_states) ... ok
+test_attempted_start_into_existing_endpoint_is_inhibited (__main__.EndpointTests.test_attempted_start_into_existing_endpoint_is_inhibited) ... ok
+test_both_open_or_lost_common_contact_feed_inhibits_both_directions (__main__.EndpointTests.test_both_open_or_lost_common_contact_feed_inhibits_both_directions) ... ok
+test_contact_bounce_cannot_restart_held_arm_after_trip (__main__.EndpointTests.test_contact_bounce_cannot_restart_held_arm_after_trip) ... ok
+test_each_endpoint_blocks_toward_and_allows_away (__main__.EndpointTests.test_each_endpoint_blocks_toward_and_allows_away) ... ok
+test_injected_swap_bypass_and_bad_bias_connections_rejected (__main__.EndpointTests.test_injected_swap_bypass_and_bad_bias_connections_rejected) ... ok
+test_missing_driver_or_power_force_permit_inhibits (__main__.EndpointTests.test_missing_driver_or_power_force_permit_inhibits) ... ok
+test_native_net_contract_and_NC_symbol (__main__.EndpointTests.test_native_net_contract_and_NC_symbol) ... ok
+test_open_return_behaves_as_affected_endpoint_not_a_diagnosed_wire_fault (__main__.EndpointTests.test_open_return_behaves_as_affected_endpoint_not_a_diagnosed_wire_fault) ... ok
+test_reversing_direction_cannot_bypass_existing_fault_latch (__main__.EndpointTests.test_reversing_direction_cannot_bypass_existing_fault_latch) ... ok
+test_short_to_rail_at_reached_endpoint_is_a_known_unsafe_counterexample (__main__.EndpointTests.test_short_to_rail_at_reached_endpoint_is_a_known_unsafe_counterexample) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.012s
+
+OK

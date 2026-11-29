@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "TPS63802") (type "KiCad") (uri "${KIPRJMOD}/TPS63802.kicad_sym") (options "") (descr "Isolated review symbol derived from generic 10-pin pin layout; function map from TI datasheet Rev D Table 7-1")))

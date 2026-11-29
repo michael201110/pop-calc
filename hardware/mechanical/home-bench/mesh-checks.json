@@ -1,0 +1,26 @@
+{
+  "mesh_checks": [
+    {
+      "file": "01-rev1-main-pcb-cradle.stl",
+      "sha256": "4f9ef27f0dac6e035ae7545ce71435a8b94d4a2953c4c52369b5947833f9843f",
+      "closed": true,
+      "xy_mm": [
+        96.0,
+        176.0
+      ],
+      "height_mm": 8.0,
+      "triangles": 1216
+    },
+    {
+      "file": "02-focus-panel-bench-rest.stl",
+      "sha256": "c13f36595d519cba77eedaf34fd9a619a8edcc17bd103065be67bd562182e08e",
+      "closed": true,
+      "xy_mm": [
+        71.5,
+        49.2
+      ],
+      "height_mm": 3.4,
+      "triangles": 3584
+    }
+  ]
+}

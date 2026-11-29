@@ -1,0 +1,168 @@
+{
+  "stem_count": 49,
+  "stem_motion_sample_count": 147,
+  "panel_mount_count": 4,
+  "camera_poses_checked_with_panel_mounts": 17,
+  "tested_stem_collision": [],
+  "meshes": [
+    {
+      "file": "01-sleeve-side-down-with-breakaway-ribs.stl",
+      "closed_mesh": true,
+      "triangles": 26928,
+      "print_size_mm": [
+        15.42,
+        164.26,
+        90.6
+      ]
+    },
+    {
+      "file": "02-top-cap-outside-down.stl",
+      "closed_mesh": true,
+      "triangles": 3720,
+      "print_size_mm": [
+        90.6,
+        15.42,
+        3.55
+      ]
+    },
+    {
+      "file": "03-bottom-cap-outside-down.stl",
+      "closed_mesh": true,
+      "triangles": 3924,
+      "print_size_mm": [
+        90.6,
+        15.42,
+        3.55
+      ]
+    },
+    {
+      "file": "04-function-key-head-29.stl",
+      "closed_mesh": true,
+      "triangles": 3861,
+      "print_size_mm": [
+        9.296,
+        9.298,
+        1.26
+      ]
+    },
+    {
+      "file": "05-number-key-head-20.stl",
+      "closed_mesh": true,
+      "triangles": 4083,
+      "print_size_mm": [
+        10.796,
+        10.798,
+        1.26
+      ]
+    },
+    {
+      "file": "06-function-key-retainer-TPU-29.stl",
+      "closed_mesh": true,
+      "triangles": 1896,
+      "print_size_mm": [
+        10.996,
+        10.998,
+        1.8
+      ]
+    },
+    {
+      "file": "07-number-key-retainer-TPU-18.stl",
+      "closed_mesh": true,
+      "triangles": 1896,
+      "print_size_mm": [
+        12.495,
+        12.498,
+        1.8
+      ]
+    },
+    {
+      "file": "08-corner-key-retainer-TPU-2.stl",
+      "closed_mesh": true,
+      "triangles": 1884,
+      "print_size_mm": [
+        12.495,
+        12.498,
+        1.8
+      ]
+    },
+    {
+      "file": "09-straight-key-stem-48.stl",
+      "closed_mesh": true,
+      "triangles": 2372,
+      "print_size_mm": [
+        7.06,
+        5.479,
+        5.478
+      ]
+    },
+    {
+      "file": "10-SW3-offset-key-stem.stl",
+      "closed_mesh": true,
+      "triangles": 2434,
+      "print_size_mm": [
+        7.28,
+        6.979,
+        5.478
+      ]
+    },
+    {
+      "file": "11-three-aperture-fit-coupon.stl",
+      "closed_mesh": true,
+      "triangles": 972,
+      "print_size_mm": [
+        40.0,
+        22.0,
+        1.0
+      ]
+    },
+    {
+      "file": "12-straight-stem-short-tip.stl",
+      "closed_mesh": true,
+      "triangles": 2372,
+      "print_size_mm": [
+        6.9,
+        5.479,
+        5.478
+      ]
+    },
+    {
+      "file": "13-straight-stem-long-tip.stl",
+      "closed_mesh": true,
+      "triangles": 2372,
+      "print_size_mm": [
+        7.22,
+        5.479,
+        5.478
+      ]
+    },
+    {
+      "file": "14-side-wake-button-TPU.stl",
+      "closed_mesh": true,
+      "triangles": 2356,
+      "print_size_mm": [
+        2.52,
+        4.0,
+        2.72
+      ]
+    }
+  ],
+  "scope": "Rigid CAD clearances and watertight print meshes. TPU insertion and switch actuation require a first article.",
+  "side_button_clearance_to_switch_envelope_mm": 0.1625,
+  "side_button_sleeve_overlap_mm3": 0,
+  "sha256": {
+    "01-sleeve-side-down-with-breakaway-ribs.stl": "446e54d1c42ea7a11068f45bdb420a04d68625f7dc5d765d20b263519a0ca9a2",
+    "02-top-cap-outside-down.stl": "30cde16e75e849ea9112e7844d01bcf3f96f8febecb8a8bd84ebb5c053b582ad",
+    "03-bottom-cap-outside-down.stl": "317c9e6944a47e885e275b87a3e69b384e0bf8d7faaca62a7dfc404e6402bdda",
+    "04-function-key-head-29.stl": "39df6c0ba23dbd72962b10b4724408f564a6e1ec6db9c8886ea17aae03e3b5dc",
+    "05-number-key-head-20.stl": "09e8f32da007e5df675a8c369251b8d0ab8ae277d14aadcba176375d0cbed523",
+    "06-function-key-retainer-TPU-29.stl": "bd31053ea8a4647ec708d1b41fbf986103d19abd4d0a56da6c9a202eff3682f9",
+    "07-number-key-retainer-TPU-18.stl": "d1ce13c6e57213b87e35062a30b0baef151be782aea37a6b1bddd49e7a403db3",
+    "08-corner-key-retainer-TPU-2.stl": "6c6c805d37e839931ff09129bd2cf98785a9c4d84009a49dc7d54142be8c0793",
+    "09-straight-key-stem-48.stl": "0f3a04dff65ead3b7d49bd50c3268e9d00142a33504b9e5e4ced90c16294dd09",
+    "10-SW3-offset-key-stem.stl": "d347cfc858ce5c06e97f4e65b114e7ad091aecc61b2bd2a5dc14bf36abee9cbe",
+    "11-three-aperture-fit-coupon.stl": "36507b981906f6e73de8c88496dd93b857ade9aff4c96d437f099ccf003f3dc3",
+    "12-straight-stem-short-tip.stl": "8cf3685c9d6bd47b9224f323f9badb95feefd0f385aac1e3c1223efe0a1f4d09",
+    "13-straight-stem-long-tip.stl": "33cc9a8d929d37f910b00b8010b3ad0870c3f2cf6c783fcfbb50d91c662d699f",
+    "14-side-wake-button-TPU.stl": "aecedd27394519d5c00c6f83cff1f9ce5b4a40b180c78960af35bc9e1d584ad4"
+  }
+}

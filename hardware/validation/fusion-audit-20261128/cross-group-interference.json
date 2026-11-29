@@ -1,0 +1,90 @@
+[
+  {
+    "a": "07 Main PCB - thin top-bar release",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 22,
+    "largest": []
+  },
+  {
+    "a": "07 Main PCB - thin top-bar release",
+    "b": "06 Battery bay - fit reference",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 109,
+    "largest": []
+  },
+  {
+    "a": "07 Main PCB - thin top-bar release",
+    "b": "03 Focus LCD and display interconnect",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 36,
+    "largest": []
+  },
+  {
+    "a": "07 Main PCB - thin top-bar release",
+    "b": "05 Speaker and seal",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 185,
+    "largest": []
+  },
+  {
+    "a": "03 Focus LCD and display interconnect",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 21,
+    "largest": []
+  },
+  {
+    "a": "03 Focus LCD and display interconnect",
+    "b": "02 Keypad - 49 keys",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 114,
+    "largest": []
+  },
+  {
+    "a": "02 Keypad - 49 keys",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 104,
+    "largest": []
+  },
+  {
+    "a": "04 Pop-up camera - retracted",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 166,
+    "largest": []
+  },
+  {
+    "a": "04 Pop-up camera - retracted",
+    "b": "03 Focus LCD and display interconnect",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 178,
+    "largest": []
+  },
+  {
+    "a": "06 Battery bay - fit reference",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 91,
+    "largest": []
+  },
+  {
+    "a": "05 Speaker and seal",
+    "b": "01 Enclosure and service hardware",
+    "cross_group_count": 0,
+    "cross_group_volume_mm3": 0,
+    "intra_group_results_ignored": 171,
+    "largest": []
+  }
+]

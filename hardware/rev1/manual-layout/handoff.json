@@ -1,0 +1,8 @@
+{
+  "board_sha256": "ef1d6da0fee85824aff4cd2791104d94faa49d4c32f9577fe09e25dbfc90f26e",
+  "evidence": "D:/popcalc-offload/schematic-footprint-closure-20261026/release-checks",
+  "new_goal": "complete the schematic and assign all footprints",
+  "footprints_complete_for_drawn_components": true,
+  "overall_schematic_complete": false,
+  "physical_tested": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"[\\n  {\\n    \\\"a\\\": \\\"07 Main PCB - thin top-bar release:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"07 Main PCB - thin top-bar release:1\\\",\\n    \\\"b\\\": \\\"06 Battery bay - fit reference:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"07 Main PCB - thin top-bar release:1\\\",\\n    \\\"b\\\": \\\"03 Focus LCD and display interconnect:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"07 Main PCB - thin top-bar release:1\\\",\\n    \\\"b\\\": \\\"05 Speaker and seal:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"03 Focus LCD and display interconnect:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"03 Focus LCD and display interconnect:1\\\",\\n    \\\"b\\\": \\\"02 Keypad - 49 keys:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"02 Keypad - 49 keys:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"04 Pop-up camera - retracted:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"04 Pop-up camera - retracted:1\\\",\\n    \\\"b\\\": \\\"03 Focus LCD and display interconnect:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"06 Battery bay - fit reference:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  },\\n  {\\n    \\\"a\\\": \\\"05 Speaker and seal:1\\\",\\n    \\\"b\\\": \\\"01 Enclosure and service hardware:1\\\",\\n    \\\"error\\\": \\\"group not found\\\"\\n  }\\n]\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

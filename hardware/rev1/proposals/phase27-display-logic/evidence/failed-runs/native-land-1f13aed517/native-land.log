@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\michael\Documents\GitHub\popcalc\hardware\tools\phase27_display_logic_review.py", line 15, in <module>
+    from kicad_native import Sheet,cache,sx,tag,one,children
+  File "C:\Users\michael\Documents\GitHub\popcalc\hardware\tools\kicad_native.py", line 4, in <module>
+    import sexpdata as sx
+ModuleNotFoundError: No module named 'sexpdata'

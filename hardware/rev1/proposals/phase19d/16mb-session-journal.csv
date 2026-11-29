@@ -1,0 +1,13 @@
+# REVIEW ONLY; custom asset/journal adapters and migration NOT implemented.
+# Secure init, flash encryption, keys and secure boot require a separate provision/recovery plan.
+# Name,Type,SubType,Offset,Size,Flags
+nvs,data,nvs,0x9000,0x10000,
+nvs_keys,data,nvs_keys,0x19000,0x1000,encrypted
+secure_nvs,data,nvs,0x1a000,0x6000,
+otadata,data,ota,0x20000,0x2000,
+phy_init,data,phy,0x22000,0x1000,
+ota_0,app,ota_0,0x30000,0x400000,
+ota_1,app,ota_1,0x430000,0x400000,
+assets,data,0x40,0x830000,0x600000,encrypted
+session_data,data,0x41,0xe30000,0x80000,encrypted
+userfiles,data,fat,0xeb0000,0x150000,encrypted

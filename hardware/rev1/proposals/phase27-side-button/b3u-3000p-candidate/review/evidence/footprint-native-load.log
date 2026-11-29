@@ -1,0 +1,6 @@
+KiCad 10.0.5 native footprint load
+Command: kicad-cli fp upgrade -o review/evidence/footprint-native-load libraries/Omron_B3U.pretty
+Exit code: 0
+Output: SW_SPST_B3U-3000P.kicad_mod reserialized successfully.
+Pad check: pad 2 at (-1.7, 0), size (0.8, 1.7); pad 1 at (1.7, 0), size (0.8, 1.7).
+Nominal geometry: 4.2 mm outside span, 2.6 mm inner gap => (4.2 - 2.6) / 2 = 0.8 mm width; 1.7 mm length.

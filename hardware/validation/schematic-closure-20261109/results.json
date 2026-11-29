@@ -1,0 +1,266 @@
+{
+  "components": 246,
+  "footprints_assigned": 246,
+  "native_pad_mapping_checked": 246,
+  "pin_memberships": 709,
+  "nets": 201,
+  "ERC": {
+    "default": [
+      {
+        "error": 0,
+        "warning": 0,
+        "exclusions": 0
+      },
+      {}
+    ],
+    "expanded": [
+      {
+        "error": 0,
+        "warning": 3,
+        "exclusions": 0
+      },
+      {
+        "footprint_filter": 3
+      }
+    ]
+  },
+  "BOM": [
+    {
+      "path": "hardware\\rev1\\bom.csv",
+      "rows": 252,
+      "physical_refs": 246,
+      "assembly_rows": [
+        "EXT_ANT",
+        "EXT_CAMERA",
+        "EXT_JP3_SHUNT",
+        "EXT_LCD",
+        "EXT_MOTOR",
+        "EXT_PACK"
+      ],
+      "MPN_metadata_differences": [
+        {
+          "reference": "U1",
+          "schematic": "ESP32-P4-Module (16MB flash)",
+          "bom": "ESP32-P4-Module /SKU28101 (silicon lot unconfirmed)"
+        },
+        {
+          "reference": "C10",
+          "schematic": "GRM21BC71E106ME11",
+          "bom": "GRM21BC71E106ME11L (reference)"
+        },
+        {
+          "reference": "C11",
+          "schematic": "GRM21BC71E106ME11",
+          "bom": "GRM21BC71E106ME11L (reference)"
+        },
+        {
+          "reference": "C13",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C14",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C15",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C16",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "L1",
+          "schematic": "XFL4020-152ME",
+          "bom": "XFL4020-152ME (final packaging suffix unconfirmed)"
+        },
+        {
+          "reference": "Q2",
+          "schematic": "2N7002",
+          "bom": "2N7002 (exact suffix unselected)"
+        },
+        {
+          "reference": "Q3",
+          "schematic": "2N7002",
+          "bom": "2N7002 (exact suffix unselected)"
+        },
+        {
+          "reference": "U401",
+          "schematic": "",
+          "bom": "W25Q512JVEIM"
+        }
+      ]
+    },
+    {
+      "path": "hardware\\docs\\prototype-bom.csv",
+      "rows": 252,
+      "physical_refs": 246,
+      "assembly_rows": [
+        "EXT_ANT",
+        "EXT_CAMERA",
+        "EXT_JP3_SHUNT",
+        "EXT_LCD",
+        "EXT_MOTOR",
+        "EXT_PACK"
+      ],
+      "MPN_metadata_differences": [
+        {
+          "reference": "U1",
+          "schematic": "ESP32-P4-Module (16MB flash)",
+          "bom": "ESP32-P4-Module /SKU28101 (silicon lot unconfirmed)"
+        },
+        {
+          "reference": "C10",
+          "schematic": "GRM21BC71E106ME11",
+          "bom": "GRM21BC71E106ME11L (reference)"
+        },
+        {
+          "reference": "C11",
+          "schematic": "GRM21BC71E106ME11",
+          "bom": "GRM21BC71E106ME11L (reference)"
+        },
+        {
+          "reference": "C13",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C14",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C15",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "C16",
+          "schematic": "GRM21BC81C226ME44",
+          "bom": "GRM21BC81C226ME44L (reference)"
+        },
+        {
+          "reference": "L1",
+          "schematic": "XFL4020-152ME",
+          "bom": "XFL4020-152ME (final packaging suffix unconfirmed)"
+        },
+        {
+          "reference": "Q2",
+          "schematic": "2N7002",
+          "bom": "2N7002 (exact suffix unselected)"
+        },
+        {
+          "reference": "Q3",
+          "schematic": "2N7002",
+          "bom": "2N7002 (exact suffix unselected)"
+        },
+        {
+          "reference": "U401",
+          "schematic": "",
+          "bom": "W25Q512JVEIM"
+        }
+      ]
+    }
+  ],
+  "DRC": {
+    "manufacturing_violations": 6,
+    "types": {
+      "hole_clearance": 4,
+      "clearance": 2
+    },
+    "unconnected_items": 470,
+    "schematic_parity_findings": 87
+  },
+  "production_source_hashes_unchanged": {
+    "hardware\\popcalc.kicad_sch": "94fdc513f392c9e8bf148228014276c8392d49bc846d7b1605f282b7bbf24796",
+    "hardware\\popcalc.kicad_pro": "36e86accb034d058e21f9469653b4a90cc4ca29455031c74576db3405ea6842d",
+    "hardware\\popcalc.kicad_pcb": "ef1d6da0fee85824aff4cd2791104d94faa49d4c32f9577fe09e25dbfc90f26e",
+    "hardware\\libraries\\symbols\\popcalc.kicad_sym": "b6af173e6ac8aeae22cd1b040f890407eb58400d44ba08b690f660ceed088458",
+    "hardware\\schematics\\camera.kicad_sch": "25e4d65353a96171debac4e30a25ea14ba192d8c4cd7e00c2b2cd7c4512c1efb",
+    "hardware\\schematics\\debug.kicad_sch": "3e1af2f41abf45b86f915e10ad9bd75d30fa685a93f4af421d5576821c144d86",
+    "hardware\\schematics\\display.kicad_sch": "5b29ec08d78be1cc0a9dd9ee29ef40a26dc64a3986c0a3e026a7d65ebd3a3442",
+    "hardware\\schematics\\exam.kicad_sch": "df33cf02fe170586c4c9c34a7dba18b23836a031790ff12411a9bde29bf4febc",
+    "hardware\\schematics\\keypad.kicad_sch": "0a315aaf47cac72f78c081eb4db6867f99931aa30df465cf922841acb581ff73",
+    "hardware\\schematics\\motor.kicad_sch": "e222b0c4b1cc4192594ec3c36dc30a50fbb1ac9fc4bba7788826d6b329bde0d4",
+    "hardware\\schematics\\power.kicad_sch": "3e9c03b26db71a4ed6ecfdcf87ae758beecf5e90e0f4e7d8370093ed95bb4d06",
+    "hardware\\schematics\\processor.kicad_sch": "5d5cf590687f6c5663e26a502d747ceacf9fc85536a05576c336ea024b53b69d",
+    "hardware\\schematics\\storage.kicad_sch": "5909df79cb19a37757145c44fdfe4bcbbf768a9c74eeef25340394011746a258",
+    "hardware\\schematics\\usb.kicad_sch": "4d26bd98d50fa67b2c000714122df8bb79c41fa517488c941835ca81e1a6b27d",
+    "hardware\\rev1\\bom.csv": "80fa90030a09631deb5fb20a64d7f96e91ba3753f28f60e52ab587f0d2762812",
+    "hardware\\docs\\prototype-bom.csv": "80fa90030a09631deb5fb20a64d7f96e91ba3753f28f60e52ab587f0d2762812"
+  },
+  "PCB_modified": false,
+  "charging_enabled": false,
+  "functional_schematic_complete": true,
+  "manufacturing_ready": false,
+  "commands": [
+    {
+      "label": "netlist",
+      "command": [
+        "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+        "sch",
+        "export",
+        "netlist",
+        "--format",
+        "kicadsexpr",
+        "-o",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\production.net",
+        "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\popcalc.kicad_sch"
+      ]
+    },
+    {
+      "label": "erc-default",
+      "command": [
+        "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "-o",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\erc-default.json",
+        "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\popcalc.kicad_sch"
+      ]
+    },
+    {
+      "label": "erc-expanded",
+      "command": [
+        "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "-o",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\erc-expanded.json",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\expanded\\popcalc.kicad_sch"
+      ]
+    },
+    {
+      "label": "native-footprints",
+      "command": [
+        "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\python.exe",
+        "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\tools\\validate_endpoint_review.py",
+        "--native",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\footprint-inventory.json",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\native-footprints.json"
+      ]
+    },
+    {
+      "label": "drc",
+      "command": [
+        "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+        "pcb",
+        "drc",
+        "--format",
+        "json",
+        "--schematic-parity",
+        "-o",
+        "C:\\Users\\michael\\AppData\\Local\\Temp\\opencode\\layout_inputs_exam_removed\\drc.json",
+        "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\popcalc.kicad_pcb"
+      ]
+    }
+  ]
+}

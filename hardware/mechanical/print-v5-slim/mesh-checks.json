@@ -1,0 +1,191 @@
+{
+  "mesh_checks": [
+    {
+      "file": "01-sleeve-side-down-with-breakaway-ribs.stl",
+      "sha256": "d77ba0fa5aae5a4cac65703b25f1d720e18d2df3068d2a14b311713e833f57ba",
+      "closed": true,
+      "xy_mm": [
+        14.52,
+        164.26
+      ],
+      "height_mm": 90.6,
+      "triangles": 43998
+    },
+    {
+      "file": "02-top-cap-fitted-camera-opening.stl",
+      "sha256": "1c8e857ef8992df1dfd1a898dffc5bbe13f68884e6364a0968168261da037d2b",
+      "closed": true,
+      "xy_mm": [
+        90.6,
+        14.52
+      ],
+      "height_mm": 3.55,
+      "triangles": 4296
+    },
+    {
+      "file": "03-bottom-cap-recessed-usb-c.stl",
+      "sha256": "03e7fb660d10ab7eab1da92c9079e68b9e16c4cc6fb01bee029174c487faab76",
+      "closed": true,
+      "xy_mm": [
+        90.6,
+        14.52
+      ],
+      "height_mm": 3.55,
+      "triangles": 4888
+    },
+    {
+      "file": "04-function-key-head-29.stl",
+      "sha256": "39df6c0ba23dbd72962b10b4724408f564a6e1ec6db9c8886ea17aae03e3b5dc",
+      "closed": true,
+      "xy_mm": [
+        9.296,
+        9.298
+      ],
+      "height_mm": 1.26,
+      "triangles": 3861
+    },
+    {
+      "file": "05-number-key-head-19.stl",
+      "sha256": "09e8f32da007e5df675a8c369251b8d0ab8ae277d14aadcba176375d0cbed523",
+      "closed": true,
+      "xy_mm": [
+        10.796,
+        10.798
+      ],
+      "height_mm": 1.26,
+      "triangles": 4083
+    },
+    {
+      "file": "06-function-key-retainer-TPU-29.stl",
+      "sha256": "d08fce48693eba76fa78164a729e5eb7977d53b2fe7998e2fb1696a4e3c2a176",
+      "closed": true,
+      "xy_mm": [
+        10.556,
+        10.558
+      ],
+      "height_mm": 1.37,
+      "triangles": 2212
+    },
+    {
+      "file": "07-number-key-retainer-TPU-18.stl",
+      "sha256": "261527bfdde24bc9c95546c0db0c168e2f48f87da639dbad4dc0fdd1520863c9",
+      "closed": true,
+      "xy_mm": [
+        12.055,
+        12.058
+      ],
+      "height_mm": 1.37,
+      "triangles": 2212
+    },
+    {
+      "file": "08-corner-key-retainer-TPU-2.stl",
+      "sha256": "e77cee01ea961e41da8fadafff01de53a9bcd9f2f17b0801e587e23d802e74fb",
+      "closed": true,
+      "xy_mm": [
+        12.055,
+        12.058
+      ],
+      "height_mm": 1.37,
+      "triangles": 2200
+    },
+    {
+      "file": "09-straight-key-stem-48.stl",
+      "sha256": "0f3a04dff65ead3b7d49bd50c3268e9d00142a33504b9e5e4ced90c16294dd09",
+      "closed": true,
+      "xy_mm": [
+        7.06,
+        5.479
+      ],
+      "height_mm": 5.478,
+      "triangles": 2372
+    },
+    {
+      "file": "10-SW3-offset-key-stem.stl",
+      "sha256": "d347cfc858ce5c06e97f4e65b114e7ad091aecc61b2bd2a5dc14bf36abee9cbe",
+      "closed": true,
+      "xy_mm": [
+        7.28,
+        6.979
+      ],
+      "height_mm": 5.478,
+      "triangles": 2434
+    },
+    {
+      "file": "11-two-key-families-vertical-fit-coupon.stl",
+      "sha256": "c5c0173728f2cd7376aab26c19e843c4ef1f506ab2f0b3b84fc8940f5bea1ad3",
+      "closed": true,
+      "xy_mm": [
+        6.0,
+        56.0
+      ],
+      "height_mm": 32.0,
+      "triangles": 3852
+    },
+    {
+      "file": "12-straight-stem-short-tip.stl",
+      "sha256": "8cf3685c9d6bd47b9224f323f9badb95feefd0f385aac1e3c1223efe0a1f4d09",
+      "closed": true,
+      "xy_mm": [
+        6.9,
+        5.479
+      ],
+      "height_mm": 5.478,
+      "triangles": 2372
+    },
+    {
+      "file": "13-straight-stem-long-tip.stl",
+      "sha256": "33cc9a8d929d37f910b00b8010b3ad0870c3f2cf6c783fcfbb50d91c662d699f",
+      "closed": true,
+      "xy_mm": [
+        7.22,
+        5.479
+      ],
+      "height_mm": 5.478,
+      "triangles": 2372
+    },
+    {
+      "file": "14-pocketed-pill-wake-button-TPU.stl",
+      "sha256": "f660437da57190a7f91626151dd9a1e542b2f615d8d1cddfa0e2472a9f6b6089",
+      "closed": true,
+      "xy_mm": [
+        2.8,
+        8.35
+      ],
+      "height_mm": 3.59,
+      "triangles": 5620
+    },
+    {
+      "file": "15-speaker-seal-TPU.stl",
+      "sha256": "302cb0328d1c3e25d865e98cbd69ccf22b46d5505ce09c970467fbe4a0294976",
+      "closed": true,
+      "xy_mm": [
+        12.72,
+        4.55
+      ],
+      "height_mm": 0.558,
+      "triangles": 32
+    },
+    {
+      "file": "16-pocketed-pill-wake-button-short-nose-TPU.stl",
+      "sha256": "c36d8d5b935cf5211df7b5ad53de64bc22f4314df2a4532aed2629c0ac07991d",
+      "closed": true,
+      "xy_mm": [
+        2.8,
+        8.35
+      ],
+      "height_mm": 3.49,
+      "triangles": 5620
+    },
+    {
+      "file": "17-tactile-five-key.stl",
+      "sha256": "df5989ee65fef3e6daa9fc1fb3661b10e360f19e85344ba3ba49f0b083ee9af7",
+      "closed": true,
+      "xy_mm": [
+        10.796,
+        10.798
+      ],
+      "height_mm": 1.31,
+      "triangles": 4879
+    }
+  ]
+}

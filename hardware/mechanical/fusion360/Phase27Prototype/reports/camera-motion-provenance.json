@@ -1,0 +1,145 @@
+{
+  "result": "NATIVE DELTA SEPARATION PROOF PASS; NOT A NEW FULL MOTION SWEEP",
+  "version": 12,
+  "parameters": 217,
+  "timeline": 1706,
+  "source_native_sha256": "ae1a68f9729b1dc0ffc4dc3134170098a933020223136c1b8423040169328279",
+  "reused_sweep_source_sha256": "e46824eab8bee1b49880becd739b1ce02a1bb0868104c8abf431608d3d4cf0d5",
+  "v11_front_STEP": "D:\\popcalc-offload\\phase27-guide-pin-relief\\v11-parts\\front-shell-FIT-STUDY.step",
+  "v11_audit": "D:\\popcalc-offload\\phase27-guide-pin-relief\\v11-final-native-audit.json",
+  "reused_actual_v11_poses": 49,
+  "fresh_v12_full_sweep_poses": 0,
+  "unchanged_exact_native_solids": 90,
+  "all_added_front_and_keeper_material_contained": true,
+  "containing_regions": [
+    {
+      "keeper": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "new_material_containing_box_mm": [
+        1.2,
+        72.7,
+        1.6,
+        7,
+        77.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        2.1,
+        73.8,
+        3.1200000000000006,
+        7.0,
+        76.2,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.0809613163151277
+    },
+    {
+      "keeper": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:1",
+      "new_material_containing_box_mm": [
+        88,
+        72.7,
+        1.6,
+        93.8,
+        77.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        87.99999999999999,
+        73.8,
+        3.1200000000000006,
+        92.89999999999999,
+        76.2,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.08096131631513
+    },
+    {
+      "keeper": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "new_material_containing_box_mm": [
+        1.2,
+        113.7,
+        1.6,
+        7,
+        118.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        2.1,
+        114.80000000000001,
+        3.1200000000000006,
+        7.0,
+        117.19999999999999,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.0809613163151353
+    },
+    {
+      "keeper": "P27_LEFT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "new_material_containing_box_mm": [
+        1.2,
+        161.7,
+        1.6,
+        7,
+        166.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        2.1,
+        162.8,
+        3.1200000000000006,
+        7.0,
+        165.2,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.080961316315143
+    },
+    {
+      "keeper": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:2",
+      "new_material_containing_box_mm": [
+        88,
+        113.7,
+        1.6,
+        93.8,
+        118.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        87.99999999999999,
+        114.80000000000001,
+        3.1200000000000006,
+        92.89999999999999,
+        117.19999999999999,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.0809613163151375
+    },
+    {
+      "keeper": "P27_RIGHT_REMOVABLE_GUIDE_KEEPER_PROCESS_UNQUALIFIED:3",
+      "new_material_containing_box_mm": [
+        88,
+        161.7,
+        1.6,
+        93.8,
+        166.3,
+        4.340000000000001
+      ],
+      "old_keeper_containing_box_mm": [
+        87.99999999999999,
+        162.8,
+        3.1200000000000006,
+        92.89999999999999,
+        165.2,
+        3.7200000000000006
+      ],
+      "maximum_extension_from_old_box_mm": 2.080961316315145
+    }
+  ],
+  "maximum_containing_box_extension_mm": 2.080961316315145,
+  "conservative_added_material_camera_clearance_lower_bound_mm": 21.9175053013669,
+  "source_modified": false,
+  "physical_tested": false,
+  "limitations": [
+    "Discrete sampled v11 poses plus spatially disjoint v12 material delta",
+    "Existing unchanged camera feature definitions and original208 parameter expressions retained",
+    "No continuous swept-solid, dynamic flex fatigue, strength or manufacturing qualification"
+  ]
+}

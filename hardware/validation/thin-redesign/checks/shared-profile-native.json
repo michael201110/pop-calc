@@ -1,0 +1,130 @@
+{
+  "timeline": 107,
+  "constraints": [
+    [
+      "Master enclosure profile",
+      true
+    ],
+    [
+      "Sleeve from shared section from master",
+      true
+    ],
+    [
+      "Front openings",
+      true
+    ],
+    [
+      "Side switch opening",
+      true
+    ],
+    [
+      "PCB rear ledges plan",
+      true
+    ],
+    [
+      "PCB upper keepers plan",
+      true
+    ],
+    [
+      "Battery guides plan",
+      true
+    ],
+    [
+      "Top screw anchors plan",
+      true
+    ],
+    [
+      "Top tap pilots centers",
+      true
+    ],
+    [
+      "Bottom screw anchors plan",
+      true
+    ],
+    [
+      "Bottom tap pilots centers",
+      true
+    ],
+    [
+      "Top cap from shared section from master",
+      true
+    ],
+    [
+      "Pop-up camera aperture profile",
+      true
+    ],
+    [
+      "Top cap locator centers",
+      true
+    ],
+    [
+      "Top collars centers",
+      true
+    ],
+    [
+      "M1.6 clearance holes centers",
+      true
+    ],
+    [
+      "Two 90-degree countersink rims",
+      true
+    ],
+    [
+      "Bottom cap from shared section from master",
+      true
+    ],
+    [
+      "USB-C plug access profile",
+      true
+    ],
+    [
+      "Bottom cap locator centers",
+      true
+    ],
+    [
+      "Bottom collars centers",
+      true
+    ],
+    [
+      "M1.6 clearance holes centers",
+      true
+    ],
+    [
+      "Two 90-degree countersink rims",
+      true
+    ],
+    [
+      "SW1 dome section",
+      true
+    ],
+    [
+      "SW30 dome section",
+      true
+    ],
+    [
+      "Two lower key flange reliefs",
+      true
+    ],
+    [
+      "Focus outer glass and stack profile",
+      true
+    ],
+    [
+      "Focus active area profile",
+      true
+    ],
+    [
+      "Clearance behind the top cap",
+      true
+    ]
+  ],
+  "keycaps": 49,
+  "master_link_test_mm": [
+    4.08,
+    4.0
+  ],
+  "source": "pop!calc enclosure V6 - round keys v2",
+  "condensed_timeline": 25,
+  "features_in_error": [],
+  "corrected_top_collar_interference": true
+}

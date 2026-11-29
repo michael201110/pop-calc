@@ -1,0 +1,12 @@
+# ESP-IDF Partition Table
+# Name, Type, SubType, Offset, Size, Flags
+nvs,data,nvs,0x9000,64K,
+nvs_keys,data,nvs_keys,0x19000,4K,encrypted
+secure_nvs,data,nvs,0x1a000,24K,
+otadata,data,ota,0x20000,8K,
+phy_init,data,phy,0x22000,4K,
+ota_0,app,ota_0,0x30000,4M,
+ota_1,app,ota_1,0x430000,4M,
+assets,data,64,0x830000,6M,encrypted
+session_data,data,65,0xe30000,512K,encrypted
+userfiles,data,fat,0xeb0000,1344K,encrypted

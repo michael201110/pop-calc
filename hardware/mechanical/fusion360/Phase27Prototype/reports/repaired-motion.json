@@ -1,0 +1,2482 @@
+{
+  "parameters": 208,
+  "timeline": 1640,
+  "positions": [
+    {
+      "lift_mm": 0.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        0.40000000000000013,
+        8.0,
+        80.0,
+        14.400000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          24.000000000000004,
+          7.95,
+          76.0,
+          50.05000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          24.000000000000004,
+          7.7,
+          76.25,
+          50.30000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          14.400000000000004,
+          11.950000000000001,
+          76.0,
+          24.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          14.400000000000004,
+          11.7,
+          76.25,
+          24.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 0.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        0.15000000000000013,
+        8.0,
+        80.0,
+        14.150000000000006,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          23.750000000000004,
+          7.95,
+          76.0,
+          49.925000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          23.750000000000004,
+          7.7,
+          76.25,
+          50.175,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          14.150000000000006,
+          11.950000000000001,
+          76.0,
+          23.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          14.150000000000006,
+          11.7,
+          76.25,
+          23.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 0.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -0.09999999999999988,
+        8.0,
+        80.0,
+        13.900000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          23.500000000000007,
+          7.95,
+          76.0,
+          49.800000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          23.500000000000007,
+          7.7,
+          76.25,
+          50.05000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          13.900000000000004,
+          11.950000000000001,
+          76.0,
+          23.500000000000007,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          13.900000000000004,
+          11.7,
+          76.25,
+          23.500000000000007,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 0.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -0.35,
+        8.0,
+        80.0,
+        13.650000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          23.25,
+          7.95,
+          76.0,
+          49.67500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          23.25,
+          7.7,
+          76.25,
+          49.92500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          13.650000000000004,
+          11.950000000000001,
+          76.0,
+          23.25,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          13.650000000000004,
+          11.7,
+          76.25,
+          23.25,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 1.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -0.5999999999999999,
+        8.0,
+        80.0,
+        13.4,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          23.000000000000004,
+          7.95,
+          76.0,
+          49.55000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          23.000000000000004,
+          7.7,
+          76.25,
+          49.800000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          13.400000000000002,
+          11.950000000000001,
+          76.0,
+          23.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          13.400000000000002,
+          11.7,
+          76.25,
+          23.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 1.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -0.8499999999999999,
+        8.0,
+        80.0,
+        13.150000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          22.750000000000004,
+          7.95,
+          76.0,
+          49.42500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          22.750000000000004,
+          7.7,
+          76.25,
+          49.67500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          13.150000000000004,
+          11.950000000000001,
+          76.0,
+          22.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          13.150000000000004,
+          11.7,
+          76.25,
+          22.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 1.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -1.1,
+        8.0,
+        80.0,
+        12.9,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          22.500000000000004,
+          7.95,
+          76.0,
+          49.300000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          22.500000000000004,
+          7.7,
+          76.25,
+          49.55,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          12.900000000000006,
+          11.950000000000001,
+          76.0,
+          22.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          12.900000000000006,
+          11.7,
+          76.25,
+          22.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 1.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -1.35,
+        8.0,
+        80.0,
+        12.650000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          22.250000000000007,
+          7.95,
+          76.0,
+          49.175000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          22.250000000000007,
+          7.7,
+          76.25,
+          49.42500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          12.650000000000004,
+          11.950000000000001,
+          76.0,
+          22.250000000000007,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          12.650000000000004,
+          11.7,
+          76.25,
+          22.250000000000007,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 2.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -1.6,
+        8.0,
+        80.0,
+        12.400000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          22.0,
+          7.95,
+          76.0,
+          49.05000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          22.0,
+          7.7,
+          76.25,
+          49.30000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          12.400000000000004,
+          11.950000000000001,
+          76.0,
+          22.0,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          12.400000000000004,
+          11.7,
+          76.25,
+          22.0,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 2.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -1.85,
+        8.0,
+        80.0,
+        12.15,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          21.750000000000004,
+          7.95,
+          76.0,
+          48.92500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          21.750000000000004,
+          7.7,
+          76.25,
+          49.175000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          12.150000000000002,
+          11.950000000000001,
+          76.0,
+          21.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          12.150000000000002,
+          11.7,
+          76.25,
+          21.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 2.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -2.1,
+        8.0,
+        80.0,
+        11.900000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          21.500000000000004,
+          7.95,
+          76.0,
+          48.80000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          21.500000000000004,
+          7.7,
+          76.25,
+          49.05000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          11.900000000000004,
+          11.950000000000001,
+          76.0,
+          21.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          11.900000000000004,
+          11.7,
+          76.25,
+          21.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 2.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -2.35,
+        8.0,
+        80.0,
+        11.65,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          21.250000000000004,
+          7.95,
+          76.0,
+          48.675000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          21.250000000000004,
+          7.7,
+          76.25,
+          48.925,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          11.650000000000006,
+          11.950000000000001,
+          76.0,
+          21.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          11.650000000000006,
+          11.7,
+          76.25,
+          21.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 3.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -2.6,
+        8.0,
+        80.0,
+        11.400000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          21.000000000000007,
+          7.95,
+          76.0,
+          48.550000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          21.000000000000007,
+          7.7,
+          76.25,
+          48.80000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          11.400000000000004,
+          11.950000000000001,
+          76.0,
+          21.000000000000007,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          11.400000000000004,
+          11.7,
+          76.25,
+          21.000000000000007,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 3.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -2.8499999999999996,
+        8.0,
+        80.0,
+        11.150000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          20.75,
+          7.95,
+          76.0,
+          48.42500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          20.75,
+          7.7,
+          76.25,
+          48.67500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          11.150000000000004,
+          11.950000000000001,
+          76.0,
+          20.75,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          11.150000000000004,
+          11.7,
+          76.25,
+          20.75,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 3.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -3.1,
+        8.0,
+        80.0,
+        10.9,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          20.500000000000004,
+          7.95,
+          76.0,
+          48.30000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          20.500000000000004,
+          7.7,
+          76.25,
+          48.550000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          10.900000000000002,
+          11.950000000000001,
+          76.0,
+          20.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          10.900000000000002,
+          11.7,
+          76.25,
+          20.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 3.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -3.3499999999999996,
+        8.0,
+        80.0,
+        10.650000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          20.250000000000004,
+          7.95,
+          76.0,
+          48.17500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          20.250000000000004,
+          7.7,
+          76.25,
+          48.42500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          10.650000000000004,
+          11.950000000000001,
+          76.0,
+          20.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          10.650000000000004,
+          11.7,
+          76.25,
+          20.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 4.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -3.5999999999999996,
+        8.0,
+        80.0,
+        10.4,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          20.000000000000004,
+          7.95,
+          76.0,
+          48.050000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          20.000000000000004,
+          7.7,
+          76.25,
+          48.3,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          10.400000000000006,
+          11.950000000000001,
+          76.0,
+          20.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          10.400000000000006,
+          11.7,
+          76.25,
+          20.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 4.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -3.85,
+        8.0,
+        80.0,
+        10.150000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          19.750000000000007,
+          7.95,
+          76.0,
+          47.925000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          19.750000000000007,
+          7.7,
+          76.25,
+          48.17500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          10.150000000000004,
+          11.950000000000001,
+          76.0,
+          19.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          10.150000000000004,
+          11.7,
+          76.25,
+          19.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 4.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -4.1,
+        8.0,
+        80.0,
+        9.900000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          19.5,
+          7.95,
+          76.0,
+          47.80000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          19.5,
+          7.7,
+          76.25,
+          48.05000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          9.900000000000004,
+          11.950000000000001,
+          76.0,
+          19.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          9.900000000000004,
+          11.7,
+          76.25,
+          19.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 4.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -4.35,
+        8.0,
+        80.0,
+        9.65,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          19.250000000000004,
+          7.95,
+          76.0,
+          47.67500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          19.250000000000004,
+          7.7,
+          76.25,
+          47.925000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          9.650000000000002,
+          11.950000000000001,
+          76.0,
+          19.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          9.650000000000002,
+          11.7,
+          76.25,
+          19.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 5.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -4.6,
+        8.0,
+        80.0,
+        9.400000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          19.000000000000004,
+          7.95,
+          76.0,
+          47.55000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          19.000000000000004,
+          7.7,
+          76.25,
+          47.80000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          9.400000000000004,
+          11.950000000000001,
+          76.0,
+          19.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          9.400000000000004,
+          11.7,
+          76.25,
+          19.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 5.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -4.85,
+        8.0,
+        80.0,
+        9.150000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          18.750000000000004,
+          7.95,
+          76.0,
+          47.425000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          18.750000000000004,
+          7.7,
+          76.25,
+          47.675,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          9.150000000000004,
+          11.950000000000001,
+          76.0,
+          18.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          9.150000000000004,
+          11.7,
+          76.25,
+          18.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 5.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -5.1,
+        8.0,
+        80.0,
+        8.900000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          18.500000000000007,
+          7.95,
+          76.0,
+          47.300000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          18.500000000000007,
+          7.7,
+          76.25,
+          47.55000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          8.900000000000004,
+          11.950000000000001,
+          76.0,
+          18.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          8.900000000000004,
+          11.7,
+          76.25,
+          18.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 5.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -5.3500000000000005,
+        8.0,
+        80.0,
+        8.65,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          18.25,
+          7.95,
+          76.0,
+          47.17500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          18.25,
+          7.7,
+          76.25,
+          47.42500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          8.650000000000004,
+          11.950000000000001,
+          76.0,
+          18.25,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          8.650000000000004,
+          11.7,
+          76.25,
+          18.25,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 6.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -5.6000000000000005,
+        8.0,
+        80.0,
+        8.4,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          18.000000000000004,
+          7.95,
+          76.0,
+          47.05000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          18.000000000000004,
+          7.7,
+          76.25,
+          47.300000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          8.400000000000002,
+          11.950000000000001,
+          76.0,
+          18.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          8.400000000000002,
+          11.7,
+          76.25,
+          18.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 6.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -5.85,
+        8.0,
+        80.0,
+        8.150000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          17.750000000000004,
+          7.95,
+          76.0,
+          46.92500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          17.750000000000004,
+          7.7,
+          76.25,
+          47.17500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          8.150000000000004,
+          11.950000000000001,
+          76.0,
+          17.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          8.150000000000004,
+          11.7,
+          76.25,
+          17.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 6.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -6.1,
+        8.0,
+        80.0,
+        7.900000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          17.500000000000004,
+          7.95,
+          76.0,
+          46.800000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          17.500000000000004,
+          7.7,
+          76.25,
+          47.05,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          7.900000000000004,
+          11.950000000000001,
+          76.0,
+          17.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          7.900000000000004,
+          11.7,
+          76.25,
+          17.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 6.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -6.35,
+        8.0,
+        80.0,
+        7.650000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          17.250000000000007,
+          7.95,
+          76.0,
+          46.675000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          17.250000000000007,
+          7.7,
+          76.25,
+          46.92500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          7.650000000000004,
+          11.950000000000001,
+          76.0,
+          17.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          7.650000000000004,
+          11.7,
+          76.25,
+          17.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 7.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -6.6000000000000005,
+        8.0,
+        80.0,
+        7.400000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          17.0,
+          7.95,
+          76.0,
+          46.55000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          17.0,
+          7.7,
+          76.25,
+          46.80000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          7.400000000000003,
+          11.950000000000001,
+          76.0,
+          17.0,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          7.400000000000003,
+          11.7,
+          76.25,
+          17.0,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 7.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -6.8500000000000005,
+        8.0,
+        80.0,
+        7.15,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          16.750000000000004,
+          7.95,
+          76.0,
+          46.42500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          16.750000000000004,
+          7.7,
+          76.25,
+          46.675000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          7.150000000000003,
+          11.950000000000001,
+          76.0,
+          16.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          7.150000000000003,
+          11.7,
+          76.25,
+          16.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 7.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -7.1,
+        8.0,
+        80.0,
+        6.900000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          16.500000000000004,
+          7.95,
+          76.0,
+          46.30000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          16.500000000000004,
+          7.7,
+          76.25,
+          46.55000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          6.900000000000004,
+          11.950000000000001,
+          76.0,
+          16.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          6.900000000000004,
+          11.7,
+          76.25,
+          16.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 7.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -7.35,
+        8.0,
+        80.0,
+        6.650000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          16.250000000000004,
+          7.95,
+          76.0,
+          46.175000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          16.250000000000004,
+          7.7,
+          76.25,
+          46.425,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          6.650000000000004,
+          11.950000000000001,
+          76.0,
+          16.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          6.650000000000004,
+          11.7,
+          76.25,
+          16.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 8.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -7.6,
+        8.0,
+        80.0,
+        6.400000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          16.000000000000007,
+          7.95,
+          76.0,
+          46.050000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          16.000000000000007,
+          7.7,
+          76.25,
+          46.30000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          6.400000000000004,
+          11.950000000000001,
+          76.0,
+          16.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          6.400000000000004,
+          11.7,
+          76.25,
+          16.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 8.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -7.8500000000000005,
+        8.0,
+        80.0,
+        6.150000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          15.750000000000002,
+          7.95,
+          76.0,
+          45.92500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          15.750000000000002,
+          7.7,
+          76.25,
+          46.17500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          6.150000000000003,
+          11.950000000000001,
+          76.0,
+          15.750000000000002,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          6.150000000000003,
+          11.7,
+          76.25,
+          15.750000000000002,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 8.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -8.100000000000001,
+        8.0,
+        80.0,
+        5.9,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          15.500000000000004,
+          7.95,
+          76.0,
+          45.80000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          15.500000000000004,
+          7.7,
+          76.25,
+          46.050000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          5.900000000000003,
+          11.950000000000001,
+          76.0,
+          15.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          5.900000000000003,
+          11.7,
+          76.25,
+          15.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 8.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -8.35,
+        8.0,
+        80.0,
+        5.650000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          15.250000000000004,
+          7.95,
+          76.0,
+          45.67500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          15.250000000000004,
+          7.7,
+          76.25,
+          45.92500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          5.650000000000004,
+          11.950000000000001,
+          76.0,
+          15.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          5.650000000000004,
+          11.7,
+          76.25,
+          15.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 9.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -8.6,
+        8.0,
+        80.0,
+        5.400000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          15.000000000000004,
+          7.95,
+          76.0,
+          45.550000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          15.000000000000004,
+          7.7,
+          76.25,
+          45.8,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          5.400000000000004,
+          11.950000000000001,
+          76.0,
+          15.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          5.400000000000004,
+          11.7,
+          76.25,
+          15.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 9.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -8.85,
+        8.0,
+        80.0,
+        5.150000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          14.750000000000005,
+          7.95,
+          76.0,
+          45.425000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          14.750000000000005,
+          7.7,
+          76.25,
+          45.67500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          5.150000000000004,
+          11.950000000000001,
+          76.0,
+          14.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          5.150000000000004,
+          11.7,
+          76.25,
+          14.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 9.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -9.1,
+        8.0,
+        80.0,
+        4.900000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          14.500000000000002,
+          7.95,
+          76.0,
+          45.30000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          14.500000000000002,
+          7.7,
+          76.25,
+          45.55000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          4.900000000000003,
+          11.950000000000001,
+          76.0,
+          14.500000000000002,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          4.900000000000003,
+          11.7,
+          76.25,
+          14.500000000000002,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 9.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -9.350000000000001,
+        8.0,
+        80.0,
+        4.65,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          14.250000000000004,
+          7.95,
+          76.0,
+          45.17500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          14.250000000000004,
+          7.7,
+          76.25,
+          45.425000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          4.650000000000003,
+          11.950000000000001,
+          76.0,
+          14.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          4.650000000000003,
+          11.7,
+          76.25,
+          14.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 10.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -9.6,
+        8.0,
+        80.0,
+        4.400000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          14.000000000000004,
+          7.95,
+          76.0,
+          45.05000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          14.000000000000004,
+          7.7,
+          76.25,
+          45.30000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          4.400000000000004,
+          11.950000000000001,
+          76.0,
+          14.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          4.400000000000004,
+          11.7,
+          76.25,
+          14.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 10.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -9.850000000000001,
+        8.0,
+        80.0,
+        4.15,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          13.75,
+          7.95,
+          76.0,
+          44.925000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          13.75,
+          7.7,
+          76.25,
+          45.175,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          4.150000000000002,
+          11.950000000000001,
+          76.0,
+          13.750000000000002,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          4.150000000000002,
+          11.7,
+          76.25,
+          13.750000000000002,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 10.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -10.1,
+        8.0,
+        80.0,
+        3.9000000000000012,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          13.500000000000005,
+          7.95,
+          76.0,
+          44.800000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          13.500000000000005,
+          7.7,
+          76.25,
+          45.05000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          3.9000000000000035,
+          11.950000000000001,
+          76.0,
+          13.500000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          3.9000000000000035,
+          11.7,
+          76.25,
+          13.500000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 10.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -10.35,
+        8.0,
+        80.0,
+        3.650000000000002,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          13.250000000000002,
+          7.95,
+          76.0,
+          44.67500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          13.250000000000002,
+          7.7,
+          76.25,
+          44.92500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          3.6500000000000044,
+          11.950000000000001,
+          76.0,
+          13.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          3.6500000000000044,
+          11.7,
+          76.25,
+          13.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 11.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -10.600000000000001,
+        8.0,
+        80.0,
+        3.400000000000001,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          13.000000000000004,
+          7.95,
+          76.0,
+          44.55000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          13.000000000000004,
+          7.7,
+          76.25,
+          44.800000000000004,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          3.400000000000003,
+          11.950000000000001,
+          76.0,
+          13.000000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          3.400000000000003,
+          11.7,
+          76.25,
+          13.000000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 11.25,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -10.85,
+        8.0,
+        80.0,
+        3.1500000000000017,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          12.750000000000004,
+          7.95,
+          76.0,
+          44.42500000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          12.750000000000004,
+          7.7,
+          76.25,
+          44.67500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          3.150000000000004,
+          11.950000000000001,
+          76.0,
+          12.750000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          3.150000000000004,
+          11.7,
+          76.25,
+          12.750000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 11.5,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -11.100000000000001,
+        8.0,
+        80.0,
+        2.9000000000000004,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          12.5,
+          7.95,
+          76.0,
+          44.300000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          12.5,
+          7.7,
+          76.25,
+          44.55,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          2.9000000000000026,
+          11.950000000000001,
+          76.0,
+          12.500000000000002,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          2.9000000000000026,
+          11.7,
+          76.25,
+          12.500000000000002,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 11.75,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -11.35,
+        8.0,
+        80.0,
+        2.6500000000000012,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          12.250000000000005,
+          7.95,
+          76.0,
+          44.175000000000004,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          12.250000000000005,
+          7.7,
+          76.25,
+          44.42500000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          2.6500000000000035,
+          11.950000000000001,
+          76.0,
+          12.250000000000004,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          2.6500000000000035,
+          11.7,
+          76.25,
+          12.250000000000004,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    },
+    {
+      "lift_mm": 12.0,
+      "head_bbox_mm": [
+        65.99999986268267,
+        -11.600000000000001,
+        8.0,
+        80.0,
+        2.4,
+        13.0
+      ],
+      "positive_volume_interferences": [],
+      "keeper_to_camera_containing_box_clearance_lower_bound_mm": 23.998466617682045,
+      "dynamic_flex_bounds_mm": {
+        "15_dynamic_flex_PLACEHOLDER": [
+          70.0,
+          12.000000000000002,
+          7.95,
+          76.0,
+          44.05000000000001,
+          12.05
+        ],
+        "16_dynamic_flex_CLEARANCE_ENVELOPE": [
+          69.75,
+          12.000000000000002,
+          7.7,
+          76.25,
+          44.30000000000001,
+          12.3
+        ],
+        "17_camera_tail_exit_PLACEHOLDER": [
+          70.0,
+          2.400000000000002,
+          11.950000000000001,
+          76.0,
+          12.000000000000002,
+          12.05
+        ],
+        "18_camera_tail_exit_CLEARANCE": [
+          69.75,
+          2.400000000000002,
+          11.7,
+          76.25,
+          12.000000000000002,
+          12.3
+        ]
+      },
+      "fuse_to_frame_mm": 0.3000000000000025,
+      "fixed_clamp_to_rear_mm": 4.9,
+      "moving_clamp_to_rear_mm": 0.9000000000000008
+    }
+  ],
+  "camera_stroke_mm": 12,
+  "step_mm": 0.25,
+  "keys": 49,
+  "minimum_fuse_frame_mm": 0.3000000000000025,
+  "minimum_fixed_clamp_rear_mm": 4.9,
+  "minimum_moving_clamp_rear_mm": 0.9000000000000008,
+  "bounds_retracted_mm": [
+    0.0,
+    0.0,
+    -2.236442220951674e-16,
+    95.0,
+    180.0,
+    14.000000000000002
+  ],
+  "errors": [],
+  "cable_bend_centre_radius_mm": 2.0,
+  "document_version": 11,
+  "source_native_sha256": "e46824eab8bee1b49880becd739b1ce02a1bb0868104c8abf431608d3d4cf0d5",
+  "physical_occurrences_checked": 97,
+  "guide_keepers_included": 6,
+  "minimum_keeper_camera_box_clearance_lower_bound_mm": 23.998466617682045,
+  "maximum_restored_geometry_delta": 0,
+  "protected_production_files_unchanged": true,
+  "physical_tested": false,
+  "limitations": "Discrete exact-solid poses; dynamic flex and strength unqualified, candidate overlaps excluded and battery conflict retained.",
+  "saved_source_reopened_clean": true
+}

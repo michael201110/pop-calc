@@ -1,0 +1,115 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-09T18:16:55",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb",
+            "violations": [
+                {
+                    "description": "Assigned footprint (hirose_fh12-40s-0.5sh_1x40-1mp_p0.50mm_horizontal) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J61 [Conn_01x40]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 1.397
+                            },
+                            "uuid": "fd14383a-942a-5f5e-97ff-ee707f612f4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (molex_52271-0679_1x06-1mp_p1.00mm_horizontal) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J62 [Conn_01x06]",
+                            "pos": {
+                                "x": 3.429,
+                                "y": 1.905
+                            },
+                            "uuid": "d60878b4-b4ba-574b-9383-00fb38ea2ddb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (jst_sh_sm02b-srss-tb_1x02-1mp_p1.00mm_horizontal) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J63 [Conn_01x02]",
+                            "pos": {
+                                "x": 1.9939,
+                                "y": 0.8636
+                            },
+                            "uuid": "c0fc677d-d024-4279-9db5-bcac6b10e26b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        },
+        {
+            "path": "/Processor/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/0cfd365c-09cb-505b-a6b8-1d53aa1b5eb0",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/321643b4-10e4-57ea-a8a9-435b0251ce51",
+            "violations": []
+        },
+        {
+            "path": "/USB-C/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/015cb544-80a5-5c44-856b-fe67fad5dfb4",
+            "violations": []
+        },
+        {
+            "path": "/Display and touch/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4",
+            "violations": []
+        },
+        {
+            "path": "/Keypad/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/af88d7a5-24bd-52cc-9de6-d72aaf844d65",
+            "violations": []
+        },
+        {
+            "path": "/Retractable camera/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/c542814a-74ff-5cc4-8ce7-f0b7d57c9d97",
+            "violations": []
+        },
+        {
+            "path": "/Storage and expansion/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/cba43332-600d-5ec6-ab3b-884ece75f274",
+            "violations": []
+        },
+        {
+            "path": "/Debug/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/78c86d77-0181-5de1-93a9-2961ae789bf9",
+            "violations": []
+        },
+        {
+            "path": "/Exam mode/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/dbc8cf76-cdf6-5cc1-8023-3c2905401339",
+            "violations": []
+        },
+        {
+            "path": "/Motor drive/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/f66d141b-a690-4085-83f6-2222d2211094",
+            "violations": []
+        }
+    ],
+    "source": "popcalc.kicad_sch"
+}

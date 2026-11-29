@@ -1,0 +1,1478 @@
+[
+  {
+    "reference": "C1",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C10",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C11",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C12",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C13",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C14",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C15",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C16",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C17",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C18",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C19",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C2",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C20",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C21",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C3",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C4",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C401",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C402",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C48",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C49",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C5",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C50",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C51",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C52",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C53",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C54",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C55",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C56",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C57",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C58",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C59",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C6",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C60",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C61",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C62",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C63",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C64",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C65",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C66",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C7",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C8",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "C9",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D1",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D10",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D11",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D12",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D13",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D14",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D15",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D16",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D17",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D18",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D19",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D2",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D20",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D21",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D22",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D23",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D24",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D25",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D26",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D27",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D28",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D29",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D3",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D30",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D31",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D32",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D33",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D34",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D35",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D36",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D37",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D38",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D39",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D4",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D40",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D41",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D42",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D43",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D44",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D45",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D46",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D47",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D48",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D49",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D5",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D50",
+    "footprint": "popcalc:LED_Kingbright_APT1608SGC",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D51",
+    "footprint": "Diode_SMD:D_SOD-123F",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D52",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D53",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D6",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D7",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D8",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "D9",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "F1",
+    "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J1",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J2",
+    "footprint": "popcalc:JST_ADH_BM03B_ADHSS_GAN_ETB",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J3",
+    "footprint": "popcalc:JST_ACH_BM02B_2P_MechanicalPads",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J4",
+    "footprint": "popcalc:JST_ACH_BM03B_3P_MechanicalPads",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J59",
+    "footprint": "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J60",
+    "footprint": "Connector_popcalc:Amphenol_SFW15R_1x15_P1.00mm_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J61",
+    "footprint": "Connector_FFC-FPC:Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J62",
+    "footprint": "popcalc:Molex_52271-0679_1x06-1MP_P1.00mm_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "J63",
+    "footprint": "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "JP1",
+    "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "JP3",
+    "footprint": "popcalc:Samtec_TSM-103-01-L-SH_1x03_P2.54mm_Horizontal",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "L1",
+    "footprint": "popcalc:L_Coilcraft_XFL4020_4x4mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "L2",
+    "footprint": "Inductor_SMD:L_Coilcraft_LPS4018",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "Q1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "Q2",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "Q3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R1",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R10",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R11",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R2",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R20",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R21",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R22",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R23",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R24",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R25",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R26",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R3",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R30",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R31",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R32",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R33",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R34",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R35",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R36",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R37",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R38",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R39",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R4",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R40",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R401",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R402",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R403",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R404",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R405",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R406",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R407",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R41",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R42",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R43",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R44",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R45",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R5",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R6",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R60",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R7",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R8",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R86",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R87",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R88",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R89",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R9",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R90",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R91",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R92",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R93",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R94",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R95",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "R96",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW10",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW11",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW12",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW13",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW14",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW15",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW16",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW17",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW18",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW19",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW20",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW21",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW22",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW23",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW24",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW25",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW26",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW27",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW28",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW29",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW30",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW31",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW32",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW33",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW34",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW35",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW36",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW37",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW38",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW39",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW40",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW41",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW42",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW43",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW44",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW45",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW46",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW47",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW48",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW49",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW50",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW51",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW52",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW53",
+    "footprint": "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW54",
+    "footprint": "popcalc:SW_Omron_B3U-3000P_0.8x1.7",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW7",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW8",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "SW9",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP1",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP10",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP11",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP12",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP13",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP2",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP4",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP5",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP6",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP7",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP8",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "TP9",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U1",
+    "footprint": "popcalc:Waveshare_ESP32-P4_Module_88P_25x25",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U10",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U11",
+    "footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U12",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U13",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U2",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U3",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U4",
+    "footprint": "popcalc:Texas_RNM0015A_TPS63070_2.5x3mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U401",
+    "footprint": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U5",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U6",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U7",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U8",
+    "footprint": "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+    "loaded": true,
+    "missing_pads": []
+  },
+  {
+    "reference": "U9",
+    "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+    "loaded": true,
+    "missing_pads": []
+  }
+]

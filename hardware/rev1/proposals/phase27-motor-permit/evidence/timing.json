@@ -1,0 +1,33 @@
+{
+  "nominal_window_s": 4.194304,
+  "screened_min_s": 4.0277901312,
+  "screened_max_s": 4.363334451199999,
+  "timer_full_temperature_accuracy_used_percent": 3,
+  "RSET_initial_tolerance_percent": 1,
+  "DIVCODE": 7,
+  "N_DIV": 2097152,
+  "POL": 0,
+  "divider_initial_tolerance_corners": [
+    {
+      "top_ohm": 990000.0,
+      "bottom_ohm": 878130.0,
+      "ratio": 0.47005829358770534
+    },
+    {
+      "top_ohm": 990000.0,
+      "bottom_ohm": 895870.0,
+      "ratio": 0.4750433486931761
+    },
+    {
+      "top_ohm": 1010000.0,
+      "bottom_ohm": 878130.0,
+      "ratio": 0.46507920535132646
+    },
+    {
+      "top_ohm": 1010000.0,
+      "bottom_ohm": 895870.0,
+      "ratio": 0.47005829358770534
+    }
+  ],
+  "limits": "Initial resistor tolerance and timer full-temperature bound only. Resistor TCR/aging, start/propagation delays, rail faults and actual load qualification are not included."
+}

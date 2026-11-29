@@ -1,0 +1,50 @@
+{
+  "method": "KiCad 10.0.5 fresh kicadxml schematic export and loaded PCB footprint",
+  "hardware_tested": false,
+  "profiles": [
+    {
+      "profile": "rev1",
+      "pcb": "hardware/popcalc.kicad_pcb",
+      "pcb_sha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
+      "exported_netlist_sha256": "74a5aa1f3382a9d6a222b3ad554ec4a1602a8095018c05ac385fb800a7c22152",
+      "led": {
+        "ref": "D50",
+        "value": "APT1608SGC",
+        "anode": 2,
+        "cathode": 1,
+        "series_value": "1k (indicator draft)",
+        "module_pad": 78,
+        "gpio": 50,
+        "active_high": true,
+        "layer": "F.Cu",
+        "location_mm": [
+          121.243344,
+          120.559269
+        ],
+        "rotation_degrees": 180
+      }
+    },
+    {
+      "profile": "thin",
+      "pcb": "hardware/validation/thin-redesign/pcb/popcalc.kicad_pcb",
+      "pcb_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
+      "exported_netlist_sha256": "f3cef4031721404f46fb51ae817a6ea650fa514aedf7192ff85c3e4228afa35a",
+      "led": {
+        "ref": "D50",
+        "value": "APT1608SGC",
+        "anode": 2,
+        "cathode": 1,
+        "series_value": "1k (indicator draft)",
+        "module_pad": 78,
+        "gpio": 50,
+        "active_high": true,
+        "layer": "F.Cu",
+        "location_mm": [
+          96.6,
+          26.5
+        ],
+        "rotation_degrees": 90
+      }
+    }
+  ]
+}

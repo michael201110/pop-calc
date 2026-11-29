@@ -1,0 +1,9 @@
+reference,part,function,x_mm,y_mm,rotation_deg,locked,notes
+J59,U.FL-R-SMT-1(80),RF antenna coax,60.0,26.5,0,True,Top-left; 0.25 mm edge clearance verified by DRC
+J60,SFW15R-1STE1LF,Camera FFC 15-pin,123.3,50.0,0,True,Centred under camera cutout; opening toward fixed-flex clamp
+J61,FH12-40S-0.5SH(55),Display FFC 40-pin,96.7,72.5,0,True,Centred on Newhaven 33.7 mm tail; above top key row
+J62,52271-0679,Touch FFC 6-pin,63.5,72.5,0,True,Left end of display-tail region
+J63,SM02B-SRSS-TB,Motor 2-pin,135.0,65.0,0,True,Below motor envelope; inside right edge
+J2,BM03B-ADHSS-GAN-ETB(HF),Battery 3-pin,61.0,83.0,90,True,Left edge above battery; clear of SW4 keepout
+J3,BM02B-ACHSS-GAN-ETF,3.3 V bench input 2-pin,59.0,110.0,90,True,Left edge between key rows
+J4,BM03B-ACHSS-GAN-ETF,UART 3-pin,59.0,120.0,90,True,Left edge between key rows

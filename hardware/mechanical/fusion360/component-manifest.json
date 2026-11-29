@@ -1,0 +1,682 @@
+{
+  "sleeve": {
+    "step": "exports/sleeve.step",
+    "box": {
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        95.0,
+        178.0,
+        14.0
+      ],
+      "size": [
+        95.0,
+        178.0,
+        14.0
+      ]
+    }
+  },
+  "cartridge_pan": {
+    "step": "exports/cartridge_pan.step",
+    "box": {
+      "min": [
+        1.5,
+        1.5,
+        12.4
+      ],
+      "max": [
+        93.5,
+        176.5,
+        13.0
+      ],
+      "size": [
+        92.0,
+        175.0,
+        0.5999999999999996
+      ]
+    }
+  },
+  "guide_rails": {
+    "step": "exports/guide_rails.step",
+    "box": {
+      "min": [
+        1.5,
+        2.0,
+        10.3
+      ],
+      "max": [
+        93.5,
+        175.0,
+        12.4
+      ],
+      "size": [
+        92.0,
+        173.0,
+        2.0999999999999996
+      ]
+    }
+  },
+  "main_pcb_PLACEHOLDER": {
+    "step": "exports/main_pcb_PLACEHOLDER.step",
+    "box": {
+      "min": [
+        5.0,
+        14.0,
+        6.6
+      ],
+      "max": [
+        90.0,
+        63.0,
+        8.2
+      ],
+      "size": [
+        85.0,
+        49.0,
+        1.5999999999999996
+      ]
+    }
+  },
+  "keyboard_pcb_PLACEHOLDER": {
+    "step": "exports/keyboard_pcb_PLACEHOLDER.step",
+    "box": {
+      "min": [
+        5.0,
+        64.0,
+        3.0
+      ],
+      "max": [
+        90.0,
+        170.0,
+        4.6
+      ],
+      "size": [
+        85.0,
+        106.0,
+        1.5999999999999996
+      ]
+    }
+  },
+  "keyboard_carrier": {
+    "step": "exports/keyboard_carrier.step",
+    "box": {
+      "min": [
+        3.5,
+        63.5,
+        3.0
+      ],
+      "max": [
+        91.5,
+        170.5,
+        5.0
+      ],
+      "size": [
+        88.0,
+        107.0,
+        2.0
+      ]
+    }
+  },
+  "keycaps_49": {
+    "step": "exports/keycaps_49.step",
+    "box": {
+      "min": [
+        7.6,
+        66.11999999999999,
+        0.1
+      ],
+      "max": [
+        87.4,
+        167.92000000000002,
+        1.85
+      ],
+      "size": [
+        79.80000000000001,
+        101.80000000000003,
+        1.75
+      ]
+    }
+  },
+  "switches_max_ENVELOPE": {
+    "step": "exports/switches_max_ENVELOPE.step",
+    "box": {
+      "min": [
+        10.75,
+        69.52,
+        2.15
+      ],
+      "max": [
+        84.25,
+        163.52,
+        3.0
+      ],
+      "size": [
+        73.5,
+        94.00000000000001,
+        0.8500000000000001
+      ]
+    }
+  },
+  "diodes_front_ENVELOPE": {
+    "step": "exports/diodes_front_ENVELOPE.step",
+    "box": {
+      "min": [
+        18.6,
+        69.24499999999999,
+        1.6
+      ],
+      "max": [
+        89.6,
+        163.79500000000002,
+        3.0
+      ],
+      "size": [
+        71.0,
+        94.55000000000003,
+        1.4
+      ]
+    }
+  },
+  "display_carrier": {
+    "step": "exports/display_carrier.step",
+    "box": {
+      "min": [
+        2.8,
+        8.7,
+        1.0
+      ],
+      "max": [
+        92.2,
+        62.7,
+        4.9
+      ],
+      "size": [
+        89.4,
+        54.0,
+        3.9000000000000004
+      ]
+    }
+  },
+  "lcd_MAX": {
+    "step": "exports/lcd_MAX.step",
+    "box": {
+      "min": [
+        4.095,
+        10.0,
+        1.15
+      ],
+      "max": [
+        90.905,
+        61.52,
+        4.949999999999999
+      ],
+      "size": [
+        86.81,
+        51.52,
+        3.7999999999999994
+      ]
+    }
+  },
+  "protective_lens_ASSUMED": {
+    "step": "exports/protective_lens_ASSUMED.step",
+    "box": {
+      "min": [
+        3.3,
+        9.2,
+        0.1
+      ],
+      "max": [
+        91.7,
+        62.2,
+        0.9
+      ],
+      "size": [
+        88.4,
+        53.0,
+        0.8
+      ]
+    }
+  },
+  "module_ALLOCATED": {
+    "step": "exports/module_ALLOCATED.step",
+    "box": {
+      "min": [
+        8.0,
+        31.0,
+        8.3
+      ],
+      "max": [
+        33.0,
+        56.0,
+        11.8
+      ],
+      "size": [
+        25.0,
+        25.0,
+        3.5
+      ]
+    }
+  },
+  "battery_MAX_PROCUREMENT": {
+    "step": "exports/battery_MAX_PROCUREMENT.step",
+    "box": {
+      "min": [
+        17.0,
+        88.0,
+        6.5
+      ],
+      "max": [
+        69.0,
+        160.0,
+        11.8
+      ],
+      "size": [
+        52.0,
+        72.0,
+        5.300000000000001
+      ]
+    }
+  },
+  "battery_insulation": {
+    "step": "exports/battery_insulation.step",
+    "box": {
+      "min": [
+        17.0,
+        88.0,
+        6.3
+      ],
+      "max": [
+        69.0,
+        160.0,
+        12.7
+      ],
+      "size": [
+        52.0,
+        72.0,
+        6.3999999999999995
+      ]
+    }
+  },
+  "camera_UNSELECTED": {
+    "step": "exports/camera_UNSELECTED.step",
+    "box": {
+      "min": [
+        59.0,
+        0.0,
+        6.6
+      ],
+      "max": [
+        85.0,
+        24.0,
+        12.6
+      ],
+      "size": [
+        26.0,
+        24.0,
+        6.0
+      ]
+    }
+  },
+  "camera_guides": {
+    "step": "exports/camera_guides.step",
+    "box": {
+      "min": [
+        56.6,
+        1.5,
+        6.7
+      ],
+      "max": [
+        87.4,
+        27.0,
+        13.1
+      ],
+      "size": [
+        30.800000000000004,
+        25.5,
+        6.3999999999999995
+      ]
+    }
+  },
+  "camera_flex_ALLOCATION": {
+    "step": "exports/camera_flex_ALLOCATION.step",
+    "box": {
+      "min": [
+        50.0,
+        3.0,
+        6.5
+      ],
+      "max": [
+        55.5,
+        30.0,
+        12.7
+      ],
+      "size": [
+        5.5,
+        27.0,
+        6.199999999999999
+      ]
+    }
+  },
+  "display_connector_UNSELECTED": {
+    "step": "exports/display_connector_UNSELECTED.step",
+    "box": {
+      "min": [
+        71.4,
+        28.5,
+        8.2
+      ],
+      "max": [
+        77.0,
+        42.6,
+        10.2
+      ],
+      "size": [
+        5.599999999999994,
+        14.100000000000001,
+        2.0
+      ]
+    }
+  },
+  "key_flex_ALLOCATION": {
+    "step": "exports/key_flex_ALLOCATION.step",
+    "box": {
+      "min": [
+        78.0,
+        57.0,
+        6.4
+      ],
+      "max": [
+        90.0,
+        68.5,
+        10.0
+      ],
+      "size": [
+        12.0,
+        11.5,
+        3.5999999999999996
+      ]
+    }
+  },
+  "key_main_connector_UNSELECTED": {
+    "step": "exports/key_main_connector_UNSELECTED.step",
+    "box": {
+      "min": [
+        77.7,
+        50.0,
+        8.2
+      ],
+      "max": [
+        89.8,
+        55.6,
+        10.2
+      ],
+      "size": [
+        12.099999999999994,
+        5.600000000000001,
+        2.0
+      ]
+    }
+  },
+  "key_board_connector_UNSELECTED": {
+    "step": "exports/key_board_connector_UNSELECTED.step",
+    "box": {
+      "min": [
+        77.7,
+        68.5,
+        4.6
+      ],
+      "max": [
+        89.8,
+        74.1,
+        6.6
+      ],
+      "size": [
+        12.099999999999994,
+        5.599999999999994,
+        2.0
+      ]
+    }
+  },
+  "battery_harness_ALLOCATION": {
+    "step": "exports/battery_harness_ALLOCATION.step",
+    "box": {
+      "min": [
+        75.0,
+        92.0,
+        6.5
+      ],
+      "max": [
+        86.0,
+        114.0,
+        11.0
+      ],
+      "size": [
+        11.0,
+        22.0,
+        4.5
+      ]
+    }
+  },
+  "power_ENVELOPE": {
+    "step": "exports/power_ENVELOPE.step",
+    "box": {
+      "min": [
+        36.0,
+        37.0,
+        8.2
+      ],
+      "max": [
+        53.0,
+        58.0,
+        10.5
+      ],
+      "size": [
+        17.0,
+        21.0,
+        2.3000000000000007
+      ]
+    }
+  },
+  "usb_UNSELECTED": {
+    "step": "exports/usb_UNSELECTED.step",
+    "box": {
+      "min": [
+        42.5,
+        169.5,
+        6.5
+      ],
+      "max": [
+        52.5,
+        178.0,
+        10.0
+      ],
+      "size": [
+        10.0,
+        8.5,
+        3.5
+      ]
+    }
+  },
+  "usb_board_PLACEHOLDER": {
+    "step": "exports/usb_board_PLACEHOLDER.step",
+    "box": {
+      "min": [
+        30.0,
+        163.0,
+        10.0
+      ],
+      "max": [
+        66.0,
+        177.5,
+        11.6
+      ],
+      "size": [
+        36.0,
+        14.5,
+        1.5999999999999996
+      ]
+    }
+  },
+  "service_board_PLACEHOLDER": {
+    "step": "exports/service_board_PLACEHOLDER.step",
+    "box": {
+      "min": [
+        68.0,
+        166.0,
+        10.8
+      ],
+      "max": [
+        81.0,
+        176.0,
+        12.4
+      ],
+      "size": [
+        13.0,
+        10.0,
+        1.5999999999999996
+      ]
+    }
+  },
+  "service_controls_ALLOCATION": {
+    "step": "exports/service_controls_ALLOCATION.step",
+    "box": {
+      "min": [
+        68.0,
+        166.0,
+        6.8
+      ],
+      "max": [
+        81.0,
+        176.0,
+        10.8
+      ],
+      "size": [
+        13.0,
+        10.0,
+        4.000000000000001
+      ]
+    }
+  },
+  "seating_ramps": {
+    "step": "exports/seating_ramps.step",
+    "box": {
+      "min": [
+        5.0,
+        164.0,
+        8.8
+      ],
+      "max": [
+        90.0,
+        172.0,
+        10.0
+      ],
+      "size": [
+        85.0,
+        8.0,
+        1.1999999999999993
+      ]
+    }
+  },
+  "F1_HEIGHT_ALLOCATION": {
+    "step": "exports/F1_HEIGHT_ALLOCATION.step",
+    "box": {
+      "min": [
+        56.285,
+        46.145,
+        8.2
+      ],
+      "max": [
+        63.714999999999996,
+        49.855000000000004,
+        11.299999999999999
+      ],
+      "size": [
+        7.43,
+        3.710000000000001,
+        3.0999999999999996
+      ]
+    }
+  },
+  "U3_HEIGHT_ALLOCATION": {
+    "step": "exports/U3_HEIGHT_ALLOCATION.step",
+    "box": {
+      "min": [
+        54.925,
+        166.6,
+        8.0
+      ],
+      "max": [
+        59.074999999999996,
+        170.225,
+        10.0
+      ],
+      "size": [
+        4.149999999999999,
+        3.625,
+        2.0
+      ]
+    }
+  },
+  "R7_HEIGHT_ALLOCATION": {
+    "step": "exports/R7_HEIGHT_ALLOCATION.step",
+    "box": {
+      "min": [
+        35.495,
+        169.245,
+        9.0
+      ],
+      "max": [
+        38.504999999999995,
+        170.755,
+        10.0
+      ],
+      "size": [
+        3.009999999999998,
+        1.509999999999991,
+        1.0
+      ]
+    }
+  },
+  "R6_HEIGHT_ALLOCATION": {
+    "step": "exports/R6_HEIGHT_ALLOCATION.step",
+    "box": {
+      "min": [
+        35.495,
+        165.745,
+        9.0
+      ],
+      "max": [
+        38.504999999999995,
+        167.255,
+        10.0
+      ],
+      "size": [
+        3.009999999999998,
+        1.509999999999991,
+        1.0
+      ]
+    }
+  },
+  "lower_end_cap": {
+    "step": "exports/lower_end_cap.step",
+    "box": {
+      "min": [
+        0.0,
+        178.0,
+        0.0
+      ],
+      "max": [
+        95.0,
+        180.0,
+        14.0
+      ],
+      "size": [
+        95.0,
+        2.0,
+        14.0
+      ]
+    }
+  }
+}

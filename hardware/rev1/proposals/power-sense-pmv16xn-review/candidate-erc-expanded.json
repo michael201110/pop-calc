@@ -1,0 +1,2078 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T17:25:27",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.7239
+                            },
+                            "uuid": "9d1e0245-8017-5491-98a3-17fe42cd7bc5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.762
+                            },
+                            "uuid": "7ccbaaee-dd1c-528d-bcbc-ec248d3e26c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.8001
+                            },
+                            "uuid": "9ef3dfbd-c04f-51d4-9e83-b7678be33acf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.8382
+                            },
+                            "uuid": "067d4cb8-c9e7-5723-bffb-d5138ef7eb14"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.8763
+                            },
+                            "uuid": "702eef9a-d1be-5ca2-9ecb-a28c9430a74a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.9144
+                            },
+                            "uuid": "92b95a7f-3b7a-5686-a7aa-79ae2edab32e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.9525
+                            },
+                            "uuid": "5f771075-0137-5aed-88f0-f6508e990e5c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.9906
+                            },
+                            "uuid": "27734b60-2378-5e30-8f4f-fcc30ace0104"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 1.0287
+                            },
+                            "uuid": "a24a7f75-b15f-5f70-8e95-a62f4d5eaad5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 1.3716
+                            },
+                            "uuid": "0231407c-a3c1-5f80-ab59-14e550fd02b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 2.032
+                            },
+                            "uuid": "67d06299-ce9c-57e1-a13e-a736f2168773"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 2.0701
+                            },
+                            "uuid": "bc33bfdf-b770-55af-beca-1083405323c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 2.1082
+                            },
+                            "uuid": "44fbde7f-94a2-5e16-9499-aba7a8bf22cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 2.2225
+                            },
+                            "uuid": "304c7706-0bb0-5758-b5b9-15a0241c3277"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.6858
+                            },
+                            "uuid": "cdea0502-cb4a-58e9-829d-6b4377b017ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.762
+                            },
+                            "uuid": "da63b12c-0e50-5bbe-aa29-1462b3dce6fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.8001
+                            },
+                            "uuid": "47819214-508f-52dd-a9ee-da7cbc2b2c97"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.8382
+                            },
+                            "uuid": "9711946f-f61e-5325-9a06-07da4a1fa052"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.8763
+                            },
+                            "uuid": "9b9388cb-451b-56d1-99c5-9ba059c987d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.9144
+                            },
+                            "uuid": "8f10cf96-cd2e-53af-bf8b-1acf787a903c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.9525
+                            },
+                            "uuid": "e630a417-f274-5f35-a538-2e41b66f507a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.9906
+                            },
+                            "uuid": "d936bc8e-e64c-529c-a59c-272a09776701"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.3716
+                            },
+                            "uuid": "af295bdb-35d5-5591-8294-b48e37a090ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 2.032
+                            },
+                            "uuid": "78500675-559e-5ccb-b014-3e85c602e95b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 2.0701
+                            },
+                            "uuid": "606639fb-03ed-55ea-90ad-fbfbebe3eaf3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 2.1082
+                            },
+                            "uuid": "66bd184d-7f8a-5b89-b370-0a4394363067"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 2.2225
+                            },
+                            "uuid": "bdf6efe6-ddcc-5a4d-ac88-78166fa8c5c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 2.032
+                            },
+                            "uuid": "6eec2f50-0f1f-5aea-85de-06a40e91c072"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 2.0701
+                            },
+                            "uuid": "73ba2f7e-11bb-5c71-9342-cfead5253413"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 2.1082
+                            },
+                            "uuid": "8f412cf4-b062-5e9c-8304-316cce32d6a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 2.1463
+                            },
+                            "uuid": "08322fcf-aac6-5e52-b29d-35845157a82e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 2.1844
+                            },
+                            "uuid": "460e3bda-d957-5f2a-a881-a0a3d4e25bd4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.032
+                            },
+                            "uuid": "1ff5a49c-87ec-5588-9c9c-7d2e3baa9e1c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.0701
+                            },
+                            "uuid": "a85b461b-2f9f-5449-9acd-ab46498a0e5a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.1082
+                            },
+                            "uuid": "0854996e-d3d5-54c3-b66f-94677e38e96c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.1463
+                            },
+                            "uuid": "30eca12e-3876-5ab8-a8ab-c53e5a8ad45a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.1844
+                            },
+                            "uuid": "466478c4-4ea8-5ff2-91dc-453833dc6a06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 2.2225
+                            },
+                            "uuid": "1a748361-de62-5e23-843e-32cd53564956"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.0574
+                            },
+                            "uuid": "5f79da23-a1db-5a20-9f9d-de5a6115a8d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.1082
+                            },
+                            "uuid": "c5d92555-95ab-55f9-b519-a32c498f6fee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.2098
+                            },
+                            "uuid": "b8420ba0-1d91-5181-b5ef-2c636b768413"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.2606
+                            },
+                            "uuid": "af2a7918-471c-582a-9605-ce3de69467c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.3114
+                            },
+                            "uuid": "41c632c5-a5ff-5176-92c2-f9bcf824401f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.3622
+                            },
+                            "uuid": "e920d294-bbbd-53cf-b10a-f6f49ee9b2b4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.413
+                            },
+                            "uuid": "57917892-a502-5908-82aa-8195973f213b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.4638
+                            },
+                            "uuid": "7f0f3818-d2de-5e44-b447-aa974bfd6adc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.5146
+                            },
+                            "uuid": "0f76abc9-e9a0-5bd6-ad36-b9dde9914e17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.0574
+                            },
+                            "uuid": "671b30a7-35ec-541f-a010-52b2bfb596c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.1082
+                            },
+                            "uuid": "95f8b178-c76c-5aae-b748-9d8429dfcff9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.2098
+                            },
+                            "uuid": "47ca83f6-412d-5726-8302-834c10d92953"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.2606
+                            },
+                            "uuid": "aba89fdb-c2c3-5af7-a8b4-5fee058a82cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.3114
+                            },
+                            "uuid": "15e24647-7b08-5928-9762-37cff8a614fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.3622
+                            },
+                            "uuid": "b5dcd6f7-dcdb-5b8d-8ec0-aed51c703e55"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.413
+                            },
+                            "uuid": "e392a537-00e2-554d-9931-26b6e18499d3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.4638
+                            },
+                            "uuid": "86eb2d90-03d2-5574-9cf1-39a8211b2cc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.5146
+                            },
+                            "uuid": "e535ddff-c069-5f4d-82e3-d1e13aea67e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 1.8034
+                            },
+                            "uuid": "6304b7d1-4577-5808-b676-38844b182ac0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 1.8542
+                            },
+                            "uuid": "794ab9fe-8344-580d-99fa-3b08853b97e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 1.905
+                            },
+                            "uuid": "3a7398a8-982f-5e1d-95f2-ba930950813e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 1.9558
+                            },
+                            "uuid": "a1cf3d28-6936-5cd3-b03c-375e90ebed48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 2.0066
+                            },
+                            "uuid": "7c6a9ebf-b77b-5904-b33b-b6e0568f7499"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 2.0574
+                            },
+                            "uuid": "08e404ed-d4ec-534e-b705-662b50afb5af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 2.1082
+                            },
+                            "uuid": "8cd1f145-6d74-5226-aa2b-5f6d9a2a3f98"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 1.1684,
+                                "y": 2.159
+                            },
+                            "uuid": "e985b43a-3a00-581b-8321-dff4b8ea6bc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 1.8034
+                            },
+                            "uuid": "03f4c118-b8a0-5f47-bc6c-9c032e5ebee6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 1.8542
+                            },
+                            "uuid": "cd005752-a233-5bec-9918-4bc2d96ac9b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 1.905
+                            },
+                            "uuid": "b61c27f0-f6f5-5e2a-9eee-ebdedca1eddc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 1.9558
+                            },
+                            "uuid": "428d62bd-0f6e-5b28-8e85-c1642a3681bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.0066
+                            },
+                            "uuid": "749bbab8-1724-5b56-ba37-f4c24f932081"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.0574
+                            },
+                            "uuid": "0d5011c7-5aac-5239-9946-2c7d0f6f2405"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.1082
+                            },
+                            "uuid": "64886be6-e296-57c5-8d5b-f87585bc895e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.159
+                            },
+                            "uuid": "7d340eb2-504b-5181-b9fe-ed525fbc6f65"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.6731
+                            },
+                            "uuid": "2bfcc1a2-2cee-51a4-b696-1a1eee7121cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.6985
+                            },
+                            "uuid": "be6a63bd-53e9-5f20-bc9b-a283343cea11"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.3114
+                            },
+                            "uuid": "e117b731-6ff2-5147-aebb-03ee225ada91"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.3622
+                            },
+                            "uuid": "ae13074c-8ef5-5d16-9628-2ea96adb62f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 2.3114
+                            },
+                            "uuid": "9d8fcefe-bb81-544a-88bb-b2b463a51f8b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 2.3622
+                            },
+                            "uuid": "f39b829c-32f3-51ab-978d-91321686c537"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 0.5207
+                            },
+                            "uuid": "fa080f4f-d516-5e32-8f39-f825724f9bf6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 0.5461
+                            },
+                            "uuid": "20fde4d8-e236-52fc-a35a-3615cac399a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 0.6731
+                            },
+                            "uuid": "167b0cae-e4ac-56e2-9f5a-f7cf58c61717"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 0.6985
+                            },
+                            "uuid": "32aa1b74-40aa-5dbe-9d6d-edf932da32fe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.4826
+                            },
+                            "uuid": "c51d440f-2bc1-51a1-8a16-826b6b98f97d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.508
+                            },
+                            "uuid": "d2059678-c67d-5d04-bb7d-a32238ab5a77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.5334
+                            },
+                            "uuid": "2f6869fa-d7c3-567f-81ea-f9ab3ce83f24"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.5588
+                            },
+                            "uuid": "0e15e42f-ba3e-5c3c-ab57-2ea7fbcea42f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.5842
+                            },
+                            "uuid": "02792bee-df4b-526e-89f0-0b0b0442a3e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.6096
+                            },
+                            "uuid": "7e1a070e-9848-51db-8a17-08dd0b315576"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.635
+                            },
+                            "uuid": "e594483d-fe56-5f1f-b318-4e32b7932bbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.6604
+                            },
+                            "uuid": "15a1eff1-ee72-5247-8bdd-362112004cdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.6858
+                            },
+                            "uuid": "c0c8a6ac-c0d8-57ef-b8ac-52cb69702078"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.7112
+                            },
+                            "uuid": "e4d0a75d-d393-5dac-9094-bc7f5de84909"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.7366
+                            },
+                            "uuid": "742efb96-30ca-52f9-a1ca-51a77f92e1f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 0.762
+                            },
+                            "uuid": "298eac96-ddf5-5bfa-8e0c-2c1e54e6b06f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 3.7338,
+                                "y": 0.762
+                            },
+                            "uuid": "80f50af8-d0b9-57b1-8fed-eddeea0016e4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.0668
+                            },
+                            "uuid": "d7b1f496-f008-5da8-8d45-ee9e0f5c32e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.143
+                            },
+                            "uuid": "3e7a1231-2f02-5149-9430-6d4fa786102a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2192
+                            },
+                            "uuid": "f700fc2f-f52e-5adf-b166-b0f2ae633992"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2954
+                            },
+                            "uuid": "4fda74b2-850f-5f62-b9a6-3bdf09aef57f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.3716
+                            },
+                            "uuid": "e669ad11-d3be-5d5d-95cd-8a5c8ab75454"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.4478
+                            },
+                            "uuid": "12e3f343-8882-512d-a340-38f175032f36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.8288
+                            },
+                            "uuid": "822b12a4-712d-57da-a7cf-a4b576134808"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.905
+                            },
+                            "uuid": "0e5e9e00-b3ba-5f8c-93f4-ce7cbf31f2c4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAP1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.0668
+                            },
+                            "uuid": "5abbcc3e-310a-5822-84a3-be21208e2b26"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAN1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.143
+                            },
+                            "uuid": "b3c58d42-e08e-58bb-9f42-0f768742d10f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_CLKN'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.2192
+                            },
+                            "uuid": "1c19e7bc-d3e2-5c12-8e06-ebf35d38051e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_CLKP'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.2954
+                            },
+                            "uuid": "371dd5ea-754a-50de-9e75-d25df9b94e98"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAP0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.3716
+                            },
+                            "uuid": "3093625f-8dd6-58b4-bdfe-3fe59bcb0245"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'DSI_DATAN0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.4478
+                            },
+                            "uuid": "867ad6de-000b-5b27-bbdc-aacf27071788"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'LCD_RESET_N'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.8288
+                            },
+                            "uuid": "2a07e480-d907-5cf2-9325-bd72248ac96b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'LCD_BL_PWM'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.905
+                            },
+                            "uuid": "c6e4c0be-9266-5220-8197-72f34a962835"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.0668
+                            },
+                            "uuid": "e2966ae7-0033-5c68-b229-61f007a74661"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.143
+                            },
+                            "uuid": "854c83d4-ba40-5bc5-acbc-6f339736ad1c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2192
+                            },
+                            "uuid": "4e23f152-8c6a-51df-9111-0f2267c5168e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2954
+                            },
+                            "uuid": "5ba20d0a-8202-51fe-be5e-3d05dffcb6f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.3716
+                            },
+                            "uuid": "8f4be8e1-15bd-5fd6-871f-87817c0ecbbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.4478
+                            },
+                            "uuid": "412f2222-2c21-5bda-820d-ee8c8e220268"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.524
+                            },
+                            "uuid": "cf7eaf59-3b38-5701-9a8a-8e65d202801a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.6002
+                            },
+                            "uuid": "b380ca36-e387-55b4-877f-8544275a5859"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.6764
+                            },
+                            "uuid": "dca2642e-1f5e-5873-96d9-54c18b522d7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.7526
+                            },
+                            "uuid": "741799aa-5bb0-5936-a1f6-990319eadf49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.905
+                            },
+                            "uuid": "d682b616-8961-5545-b8f3-2a7b075ff55e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAN0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.0668
+                            },
+                            "uuid": "8bc53b9a-76c8-5805-af21-c376218b0fa4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAP0'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.143
+                            },
+                            "uuid": "a667c577-2cdd-57ba-a9ed-2fe0925ae12a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_CLKP'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.2192
+                            },
+                            "uuid": "3e0328ef-81ef-57f0-b1d2-f56c811c6668"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_CLKN'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.2954
+                            },
+                            "uuid": "19c7509d-530d-51d0-9085-ec0bbcfa92e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAN1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.3716
+                            },
+                            "uuid": "6db8b73f-3bed-586f-a953-d531770f40cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CSI_DATAP1'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.4478
+                            },
+                            "uuid": "f9cd2d24-5703-5354-b084-5cb57a617120"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CTRL_SDA'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.524
+                            },
+                            "uuid": "f7ec489f-2bcc-5df0-a847-b6bc3be28f44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CTRL_SCL'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.6002
+                            },
+                            "uuid": "c74ade30-aa6f-5efc-ba26-117b8d7c88f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_PWDN'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.6764
+                            },
+                            "uuid": "c4fce841-0411-5d06-9447-e9f84f35b8ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_RESET_N'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.7526
+                            },
+                            "uuid": "9eb84063-361d-57ff-aa36-542d7096bae9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'CAM_POSITION_N'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.905
+                            },
+                            "uuid": "8f381ef1-b7af-5326-b120-70ce4c94cef1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Processor/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/0cfd365c-09cb-505b-a6b8-1d53aa1b5eb0",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/321643b4-10e4-57ea-a8a9-435b0251ce51",
+            "violations": []
+        },
+        {
+            "path": "/USB-C/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/015cb544-80a5-5c44-856b-fe67fad5dfb4",
+            "violations": []
+        },
+        {
+            "path": "/Display and touch/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4",
+            "violations": []
+        },
+        {
+            "path": "/Keypad/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/af88d7a5-24bd-52cc-9de6-d72aaf844d65",
+            "violations": []
+        },
+        {
+            "path": "/Retractable camera/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/c542814a-74ff-5cc4-8ce7-f0b7d57c9d97",
+            "violations": []
+        },
+        {
+            "path": "/Storage and expansion/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/cba43332-600d-5ec6-ab3b-884ece75f274",
+            "violations": []
+        },
+        {
+            "path": "/Debug/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/78c86d77-0181-5de1-93a9-2961ae789bf9",
+            "violations": []
+        },
+        {
+            "path": "/Exam mode/",
+            "uuid_path": "/bbab4028-6164-514e-b3df-68ecb5e535bb/dbc8cf76-cdf6-5cc1-8023-3c2905401339",
+            "violations": []
+        }
+    ],
+    "source": "power-sense-pmv16xn-review.kicad_sch"
+}

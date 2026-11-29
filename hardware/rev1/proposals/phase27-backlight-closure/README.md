@@ -1,0 +1,19 @@
+# TPS61165 backlight closure review
+
+**Review-only, blocked for component approval.** This closes the calculable current-setting corners for the existing TPS61165DBVR proposal and checks its study network against TI's guaranteed operating limits. It does not qualify the panel, assign parts, or alter the production circuit.
+
+The selected development panel remains HOTHMI TFT-H035B22WVIST8N20 V3-0. Its archived family datasheet identifies the 8N20 drawing and an LED reference of 12 V / 80 mA typical. It gives no maximum LED current. Using TI TPS61165 Rev E's 196–204 mV feedback range and a 2.61 ohm ±1% setting resistor gives 74.35–78.95 mA (76.63 mA nominal). The high corner being below 80 mA typical does not establish margin to a panel maximum. Worst-case resistor dissipation is 16.1 mW, so a 0.1 W resistor class passes that dissipation screen only; it is not an exact part selection.
+
+TI specifies 3–18 V recommended input, 0.96–1.44 A switch-current limit (1.2 A typical), and 37–39 V open-LED protection (38 V typical). Its start-up current limit is 0.7 A typical. The system planning screen spans 2.85–4.4 V, leaving a 0.15 V gap below the driver's recommended input minimum. At the panel's typical 12 V / 80 mA point, output power is 0.96 W; ideal lossless input current at 2.85 V would already be 0.337 A. Actual current at that point is not bounded because panel maximum current, guaranteed rail minimum, and a guaranteed efficiency bound are missing.
+
+The Phase23D schematic's 22 uH, 4.7 uF input, 1 uF output and 220 nF compensation values are study values. The inductor value is within TI's 10–22 uH range, and nominal capacitor values meet the TI ranges. The candidate 40 V diode class has only 1 V nominal clearance above the 39 V maximum OVP threshold; no transient margin is established. The TPS61165 SW pin absolute maximum is also 40 V. The output capacitor's 50 V study rating has 11 V above that threshold, but the exact part and effective capacitance are unknown. Exact MPNs, inductor temperature-corner saturation/RMS/DCR ratings, diode surge/thermal ratings and capacitor DC-bias data remain unverified. The old Bourns SRN5040TA land review says its Isat/Irms figures are typical, so it cannot close a guaranteed inductor-current corner.
+
+CTRL low disables switching after as much as 2.5 ms. It does not isolate the boost output from VIN through the inductor and rectifier. Partial-power behavior and panel open/short/connector transients remain unqualified.
+
+## Approval gate
+
+Before approval, obtain the exact panel revision's LED maximum current and string-voltage limits; guarantee at least 3.0 V at TPS61165 VIN through startup and load corners; select exact passive MPNs and verify temperature/corner ratings against the 39 V OVP plus transient stress; verify compensation and thermal performance; and explicitly accept or resolve the non-isolated partial-power path. Do not connect/energize the panel before those items close. Charging remains disabled.
+
+## Reproduction
+
+Run `python hardware/tools/phase27_backlight_closure_review.py`. It first asks KiCad to freshly export the isolated Phase23D schematic netlist, parses the component values from that export, and records hashes of both the schematic and fresh netlist. TI range booleans are computed from the parsed L/C values. The report and native export are written to `D:/popcalc-offload/phase27-backlight-closure-20261026/`. The analytical assertions validate the arithmetic and reject a false current-margin claim; 22 critical terminal/net connections were checked against the earlier native-exported Phase23D netplan. Source PDFs and page renders are reused from archived evidence; the HOTHMI source hash is included in the report. No production files were changed and no physical testing was performed.

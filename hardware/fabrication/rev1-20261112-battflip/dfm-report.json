@@ -1,0 +1,202 @@
+{
+  "board_sha256": "83d9ef3a2d24d9e2ef69e20ef001db112407a5af07db9ad660efe9b6ab77bee1",
+  "board_size_mm": [
+    85.05,
+    163.75
+  ],
+  "thickness_mm": 1.0192,
+  "copper_layers": 4,
+  "copper_finish": "ENIG",
+  "fiducials": 3,
+  "footprints": 246,
+  "front_footprints": 245,
+  "back_footprints": 1,
+  "smd_footprints": 232,
+  "front_smd_footprints": 231,
+  "back_smd_footprints": 1,
+  "tht_footprints": 0,
+  "back_smd": [
+    "J2"
+  ],
+  "track_widths_mm": {
+    "0.1191": 207,
+    "0.15": 289,
+    "0.1537": 64,
+    "0.2": 652,
+    "0.2002": 3525,
+    "0.2028": 11,
+    "0.2102": 306,
+    "0.22": 5,
+    "0.24": 2,
+    "0.25": 17,
+    "0.3": 3,
+    "0.34": 6,
+    "0.35": 4,
+    "0.36": 2,
+    "0.5": 2,
+    "0.52": 5,
+    "0.55": 143
+  },
+  "min_track_width_mm": 0.1191,
+  "via_count": 565,
+  "min_via_diameter_mm": 0.5,
+  "min_via_drill_mm": 0.3,
+  "min_via_annular_ring_mm": 0.1,
+  "via_sizes": {
+    "0.5005/0.3003": 404,
+    "0.5/0.3": 161
+  },
+  "zones": 4,
+  "unfilled_zones": 0,
+  "outline_closed": true,
+  "outline_holes": 3,
+  "camera_holes": [
+    {
+      "x_mm": 99.8,
+      "y_mm": 41.25,
+      "radius_mm": 1.1,
+      "layer": "Edge.Cuts"
+    },
+    {
+      "x_mm": 137.8,
+      "y_mm": 30.6,
+      "radius_mm": 1.1,
+      "layer": "Edge.Cuts"
+    },
+    {
+      "x_mm": 137.8,
+      "y_mm": 40.25,
+      "radius_mm": 1.1,
+      "layer": "Edge.Cuts"
+    }
+  ],
+  "fiducial_positions": [
+    {
+      "x_mm": 60.0,
+      "y_mm": 30.0,
+      "copper_radius_mm": 0.5
+    },
+    {
+      "x_mm": 60.0,
+      "y_mm": 183.0,
+      "copper_radius_mm": 0.5
+    },
+    {
+      "x_mm": 138.0,
+      "y_mm": 184.0,
+      "copper_radius_mm": 0.5
+    }
+  ],
+  "drc_violations": 0,
+  "drc_unconnected": 0,
+  "drc_parity": 0,
+  "drc_ignored_checks": [
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch"
+  ],
+  "erc_violations": 0,
+  "cpl_rows": 232,
+  "cpl_top_rows": 231,
+  "cpl_bottom_rows": 1,
+  "bom_rows": 245,
+  "jlc_bom_lines": 59,
+  "jlc_bom_refs": 232,
+  "jlc_bom_mapped_refs": 177,
+  "jlc_bom_consign_refs": 55,
+  "jlc_bom_consign_lines": 4,
+  "models_total": 232,
+  "model_kinds": {
+    "Exact library model": 164,
+    "Generated envelope": 56,
+    "Generic envelope": 11,
+    "Vendor STEP": 1
+  },
+  "gerber_files": [
+    "popcalc-B_Cu.gbl",
+    "popcalc-B_Mask.gbs",
+    "popcalc-B_Paste.gbp",
+    "popcalc-B_Silkscreen.gbo",
+    "popcalc-Edge_Cuts.gm1",
+    "popcalc-F_Cu.gtl",
+    "popcalc-F_Mask.gts",
+    "popcalc-F_Paste.gtp",
+    "popcalc-F_Silkscreen.gto",
+    "popcalc-In1_Cu.g1",
+    "popcalc-In2_Cu.g2",
+    "popcalc-job.gbrjob"
+  ],
+  "drill_files": [
+    "popcalc-NPTH-drl_map.gbr",
+    "popcalc-NPTH.drl",
+    "popcalc-PTH-drl_map.gbr",
+    "popcalc-PTH.drl",
+    "popcalc-drill.rpt"
+  ],
+  "power": {
+    "U4_L1_centre_mm": 4.5,
+    "REG_L1_len_mm": 4.009,
+    "REG_L2_len_mm": 4.009,
+    "REG_FB_len_mm": 3.405,
+    "U9_L2_centre_mm": 4.918,
+    "U9_D51_centre_mm": 3.757,
+    "BL_SW_len_mm": 7.581,
+    "U4_EN_pad_net": "/Power/REG_EN"
+  },
+  "pair_mismatch_mm": {
+    "/CSI_CLKP": 0.0,
+    "/CSI_DATAP0": 0.235,
+    "/CSI_DATAP1": 0.0,
+    "/DSI_CLKP": 0.132,
+    "/DSI_DATAP0": 0.156,
+    "/DSI_DATAP1": 0.0,
+    "/USB_FS_DP": 6.826
+  },
+  "pair_lengths_mm": {
+    "CSI_CLKP": 38.792,
+    "CSI_CLKN": 38.792,
+    "CSI_DATAP0": 38.009,
+    "CSI_DATAN0": 38.244,
+    "CSI_DATAP1": 38.37,
+    "CSI_DATAN1": 38.37,
+    "DSI_CLKP": 16.171,
+    "DSI_CLKN": 16.039,
+    "DSI_DATAP0": 12.732,
+    "DSI_DATAN0": 12.576,
+    "DSI_DATAP1": 14.158,
+    "DSI_DATAN1": 14.158,
+    "USB_FS_DP": 152.06,
+    "USB_FS_DM": 145.234
+  },
+  "usb_u1_to_esd_mm": 0.155,
+  "usb_total_net_mismatch_mm": 6.826,
+  "ground_reference_nets": 19,
+  "ground_reference_unsupported_mm": 0.0,
+  "rf_widths_mm": [
+    0.15
+  ],
+  "dsi_clock_layers": [
+    "B.Cu",
+    "F.Cu"
+  ],
+  "dsi_data0_layers": [
+    "B.Cu",
+    "F.Cu"
+  ],
+  "sw53_mm": [
+    92.3,
+    30.839
+  ],
+  "hall_mm": {
+    "U13": [
+      99.6,
+      26.05
+    ],
+    "U12": [
+      99.6,
+      34.05
+    ]
+  }
+}

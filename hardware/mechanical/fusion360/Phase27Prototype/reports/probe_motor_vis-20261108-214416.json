@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"{\\n  \\\"occurrences\\\": [\\n    {\\n      \\\"name\\\": \\\"Waveshare RPi FPC Camera (B) for Raspberry Pi, OV5647, 5MP, Mini Size v2:2\\\",\\n      \\\"light\\\": true,\\n      \\\"bodies\\\": [\\n        {\\n          \\\"name\\\": \\\"PCB\\\",\\n          \\\"visible\\\": true\\n        },\\n        {\\n          \\\"name\\\": \\\"Camera\\\",\\n          \\\"visible\\\": true\\n        },\\n        {\\n          \\\"name\\\": \\\"Components\\\",\\n          \\\"visible\\\": true\\n        },\\n        {\\n          \\\"name\\\": \\\"Body4\\\",\\n          \\\"visible\\\": true\\n        }\\n      ]\\n    },\\n    {\\n      \\\"name\\\": \\\"IND-GM-609-26.45-01 v2:2\\\",\\n      \\\"light\\\": true,\\n      \\\"bodies\\\": [\\n        {\\n          \\\"name\\\": \\\"Body1\\\",\\n          \\\"visible\\\": true\\n        },\\n        {\\n          \\\"name\\\": \\\"Body2\\\",\\n          \\\"visible\\\": true\\n        },\\n        {\\n          \\\"name\\\": \\\"Body3\\\",\\n          \\\"visible\\\": true\\n        }\\n      ]\\n    }\\n  ]\\n}\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

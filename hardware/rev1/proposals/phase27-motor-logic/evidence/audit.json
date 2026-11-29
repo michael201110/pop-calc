@@ -1,0 +1,37 @@
+{
+  "status": "ISOLATED REVIEW PASS; PRODUCTION INTEGRATION BLOCKED",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "translator_pin_net_checks": 16,
+  "static_netlist_truth_cases": 128,
+  "raw_fault_RC_tau_us": 180.0,
+  "fault_injection": {
+    "unittest_methods": 2,
+    "rejected_wiring_mutations": 12
+  },
+  "raw_fault_RC_30_70_rise_us": 152.51361486969668,
+  "raw_fault_RC_30_70_average_ns_per_V": 115540.61732552778,
+  "AVC_recommended_max_input_ns_per_V": 5,
+  "raw_RC_direct_connection": "REJECTED; nominal analytical screening",
+  "Schmitt_conditioners": "UNAPPROVED CANDIDATES; not measured edge compliance or an independent safety latch",
+  "GPIO_assignments_changed": false,
+  "protected_files": 23,
+  "production_unchanged": true,
+  "PCB_sha256": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "charging_enabled": false,
+  "physical_tested": false,
+  "review_source_sha256": {
+    "hardware/tools/phase27_motor_logic_review.py": "48ead1dd10a7c998b08a38af9d417d9db0b0c8541f985b282c8d53f07f0165ca",
+    "hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sch": "fdefb680520a344342f3d73ecdfb34f4c00cfbb0691cd892ee35ee2c2574be71",
+    "hardware/rev1/proposals/phase27-motor-logic/motor-logic-review.kicad_sym": "61a4f07f057de454ececef947d2f371fb8571f6f60cf7bdc637bcaf79a9217ea",
+    "hardware/rev1/proposals/phase27-motor-logic/sym-lib-table": "71d655d96b9e8cb40b8909597d68af64276e66f6fbf51af5c95d6a58ed742995",
+    "hardware/rev1/proposals/phase27-motor-logic/fp-lib-table": "da56df3d0e775e6f68afdb959dc30d0b71cc1772b1f71987d80fb6c0acf4f74b",
+    "hardware/rev1/proposals/phase27-motor-logic/pin-net-review.csv": "0174e375fddb4cc839a790f5448b7ef7ef350c02f3849a662d598044cd4248b0",
+    "hardware/rev1/proposals/phase27-motor-logic/bom-review.csv": "2d188ef5371051bc838578e5d3254b2ce5d0a4e5de773a03bc36c1f7681cb17d",
+    "hardware/rev1/proposals/phase27-motor-logic/README.md": "417ab45eab070531d69f827cda1ed6406aac271fa2d3971313bd1b82f1eae820",
+    "hardware/rev1/proposals/phase27-motor-logic/evidence/sources.json": "58b07becaad0c8fcacfb8efecb72cdd52f93fab9bd92d327dec0cfbc14ef461e",
+    "hardware/tools/phase27_motor_logic_review_test.py": "e56952052f5e2e94bdbcd825fff6bebfdf0de0ed9f915956bf444ef1135e5a5a",
+    "hardware/rev1/proposals/phase27-motor-logic/MotorLogicReview.pretty/TI_DBV0005A_REVIEW.kicad_mod": "de47f1246032199072235818d3bfe3b5048cd3ce68dafeabd4f0d5fd3a7a63a2",
+    "hardware/rev1/proposals/phase27-motor-logic/MotorLogicReview.pretty/TI_PW0016A_REVIEW.kicad_mod": "e32d8a2944659e99a313c76b92d56480b4854d930828fd45a29463d8228e884c"
+  }
+}

@@ -1,0 +1,5 @@
+signal,gpio,module_pad,soc_package_pin,voltage_domain,proposal_A,proposal_B,production_status,qualification
+CLK,12,27,13,VDD_LP; module ESP_3V3,CLK,CLK,NC unchanged,LP IO; GP-SPI GPIO matrix; not strap
+MOSI,13,28,14,VDD_LP; module ESP_3V3,MOSI,MOSI,NC unchanged,LP IO; GP-SPI GPIO matrix; not strap
+MISO,34,61,65,VDD_IO_4; module ESP_3V3,CS,MISO,NC unchanged,STRAP: HIGH via external47k; CS high makes flash DO Hi-Z
+CS_N,53,81,97,VDD_IO_6; module ESP_3V3,MISO,CS,NC unchanged,Non-strapping; external10k pull-up; SDdetect removed

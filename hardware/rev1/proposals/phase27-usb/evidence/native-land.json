@@ -1,0 +1,20 @@
+{
+  "result": "PASS: native load and manufacturer-derived contact/land checks",
+  "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+  "footprint_sha256": "012da5bac71f8e9d4f59d0f7041c3cd8e1e5af3a3d297354b974f61ab24e8691",
+  "symbol_terminals": 17,
+  "numbered_pad_instances": 20,
+  "physical_signal_solder_lands": 12,
+  "through_hole_shell_stakes": 4,
+  "nonplated_locator_holes": 2,
+  "drawing_revision": "B4 18/12/23, obtained from GCT official URL",
+  "body_width_mm": 8.94,
+  "body_length_mm": 7.35,
+  "profile_above_pcb_mm": 3.31,
+  "nominal_mating_axis_above_pcb_mm": 1.73,
+  "stake_length_mm": 0.95,
+  "stake_tolerance_mm": 0.15,
+  "fabrication_stencil_release": false,
+  "exact_Fusion_fit_verified": false,
+  "warning": "Footprint is an isolated assignment proposal. No PCB created or modified."
+}

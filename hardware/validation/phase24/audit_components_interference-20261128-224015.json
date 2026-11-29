@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"{\\n  \\\"unique_components\\\": 509,\\n  \\\"duplicate_component_names\\\": 0,\\n  \\\"components_with_timeline_issues\\\": 0,\\n  \\\"keys\\\": 49,\\n  \\\"keys_missing_parts\\\": 0,\\n  \\\"interference\\\": [\\n    {\\n      \\\"a\\\": \\\"07 Main PCB\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 22,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"07 Main PCB\\\",\\n      \\\"b\\\": \\\"06 Battery bay\\\",\\n      \\\"count\\\": 109,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"07 Main PCB\\\",\\n      \\\"b\\\": \\\"03 Focus LCD\\\",\\n      \\\"count\\\": 36,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"07 Main PCB\\\",\\n      \\\"b\\\": \\\"05 Speaker\\\",\\n      \\\"count\\\": 185,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"03 Focus LCD\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 21,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"03 Focus LCD\\\",\\n      \\\"b\\\": \\\"02 Keypad\\\",\\n      \\\"count\\\": 114,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"02 Keypad\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 104,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"04 Pop-up camera\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 166,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"04 Pop-up camera\\\",\\n      \\\"b\\\": \\\"03 Focus LCD\\\",\\n      \\\"count\\\": 178,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"06 Battery bay\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 91,\\n      \\\"total_volume_mm3\\\": 0\\n    },\\n    {\\n      \\\"a\\\": \\\"05 Speaker\\\",\\n      \\\"b\\\": \\\"01 Enclosure\\\",\\n      \\\"count\\\": 171,\\n      \\\"total_volume_mm3\\\": 0\\n    }\\n  ]\\n}\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

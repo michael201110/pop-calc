@@ -1,0 +1,20 @@
+{
+  "kicad": "10.0.5",
+  "footprints": 199,
+  "assigned_and_loadable": 199,
+  "missing_footprints": [],
+  "all_numbered_pads_mapped": true,
+  "all_F_Cu": true,
+  "fixed_keys": 49,
+  "staged_unlocked": 150,
+  "outline_preserved": true,
+  "layers": 4,
+  "thickness_mm": 1.6,
+  "tracks": 0,
+  "vias": 0,
+  "copper_zones": 0,
+  "charge_enable_gap_mm": 0.3,
+  "charge_enable_no_paste": true,
+  "charging_hardware_disabled_as_drawn": true,
+  "physical_verified": false
+}

@@ -1,0 +1,33 @@
+{
+  "depth_mm": 14.52,
+  "maximum_key_depth_mm": 15.50985,
+  "wall_mm": 1.0,
+  "collar_subflush_mm": 0.1,
+  "display_drop_mm": 0.2,
+  "display_glass_recess_mm": 0.2058,
+  "display_to_camera_flex_vertical_mm": 0.2,
+  "battery_space_mm": [
+    63.5,
+    81,
+    2.8
+  ],
+  "battery_depth_allowance_mm": 1.0,
+  "min_rear_gap_beyond_allowed_battery_mm": 0.1,
+  "camera_positions": 17,
+  "all_rigid_key_positions": 147,
+  "physical_tested": false,
+  "clashes": {
+    "pack": [],
+    "harness": [],
+    "screen": [],
+    "collars": [],
+    "seal": [],
+    "screws": [],
+    "braces": [],
+    "flex_routing": [],
+    "offset_key": [],
+    "camera_flex_0": [],
+    "camera_flex_8": [],
+    "camera_poses": []
+  }
+}

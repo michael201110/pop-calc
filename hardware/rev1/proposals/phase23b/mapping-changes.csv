@@ -1,0 +1,5 @@
+gpio,old_proposed_role,new_proposed_role,production_changed
+12,CLK,CLK,NO; awaiting approval
+13,MOSI,MOSI,NO; awaiting approval
+34,CS_N,MISO,NO; awaiting approval
+53,MISO,CS_N,NO; awaiting approval

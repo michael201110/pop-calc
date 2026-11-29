@@ -1,0 +1,2 @@
+# Needed only for the optional generator and exported-netlist audit.
+sexpdata>=1.0.2,<2

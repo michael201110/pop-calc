@@ -1,0 +1,2679 @@
+[
+  {
+    "reference": "C1",
+    "value": "10uF 10V X5R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C10",
+    "value": "10uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C11",
+    "value": "10uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C12",
+    "value": "100nF 25V",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0402_1005Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C13",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C14",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C15",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C16",
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C17",
+    "value": "10uF 25V near VOUT",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C18",
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C19",
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C2",
+    "value": "100nF 10V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C20",
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C21",
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C3",
+    "value": "4.7uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C4",
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C401",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C402",
+    "value": "1uF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C48",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C49",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C5",
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C50",
+    "value": "100nF 16V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C51",
+    "value": "100nF 50V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C52",
+    "value": "100nF 50V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C53",
+    "value": "100nF 50V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C54",
+    "value": "100nF 50V X7R RESET",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C55",
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C56",
+    "value": "1uF 10V X7R TFT VDD IN",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C57",
+    "value": "1uF 10V X7R TFT VDD OUT",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C58",
+    "value": "4.7uF 10V X7R BL IN",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C59",
+    "value": "1uF 100V X7R BL OUT",
+    "footprint": "Capacitor_SMD:C_1206_3216Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_1206_3216Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C6",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C60",
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C61",
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C62",
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C63",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C64",
+    "value": "10uF",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0805_2012Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C65",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C66",
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C7",
+    "value": "100nF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C8",
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "C9",
+    "value": "10uF 25V near VIN",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Capacitor_SMD.pretty\\C_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D1",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D10",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D11",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D12",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D13",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D14",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D15",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D16",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D17",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D18",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D19",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D2",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D20",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D21",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D22",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D23",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D24",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D25",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D26",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D27",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D28",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D29",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D3",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D30",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D31",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D32",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D33",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D34",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D35",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D36",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D37",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D38",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D39",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D4",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D40",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D41",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D42",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D43",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D44",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D45",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D46",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D47",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D48",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D49",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D5",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D50",
+    "value": "APT1608SGC",
+    "footprint": "popcalc:LED_Kingbright_APT1608SGC",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\LED_Kingbright_APT1608SGC.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D51",
+    "value": "60V 3A Schottky boost diode",
+    "footprint": "Diode_SMD:D_SOD-123F",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123F.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D52",
+    "value": "BAS16WS",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-323.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D53",
+    "value": "BAS16WS",
+    "footprint": "Diode_SMD:D_SOD-323",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-323.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D6",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D7",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D8",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "D9",
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Diode_SMD.pretty\\D_SOD-123.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "F1",
+    "value": "2.5A fast 045102.5MRL",
+    "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Fuse.pretty\\Fuse_Littelfuse-NANO2-451_453.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "J1",
+    "value": "USB4105-GF-A",
+    "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_USB.pretty\\USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod",
+    "pins": [
+      "A1",
+      "A12",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B12",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "SH"
+    ]
+  },
+  {
+    "reference": "J2",
+    "value": "BM03B-ADHSS-GAN-ETB(HF)",
+    "footprint": "popcalc:JST_ADH_BM03B_ADHSS_GAN_ETB",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\JST_ADH_BM03B_ADHSS_GAN_ETB.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "J3",
+    "value": "BM02B-ACHSS-GAN-ETF",
+    "footprint": "popcalc:JST_ACH_BM02B_2P_MechanicalPads",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\JST_ACH_BM02B_2P_MechanicalPads.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "J4",
+    "value": "BM03B-ACHSS-GAN-ETF",
+    "footprint": "popcalc:JST_ACH_BM03B_3P_MechanicalPads",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\JST_ACH_BM03B_3P_MechanicalPads.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "J59",
+    "value": "U.FL-R-SMT-1(80)",
+    "footprint": "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_Coaxial.pretty\\U.FL_Hirose_U.FL-R-SMT-1_Vertical.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "J60",
+    "value": "Waveshare 20869 OV5647 15-pin FPC",
+    "footprint": "Connector_popcalc:Amphenol_SFW15R_1x15_P1.00mm_Horizontal",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\Amphenol_SFW15R_1x15_P1.00mm_Horizontal.kicad_mod",
+    "pins": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "J61",
+    "value": "Newhaven TFT FPC 40P 0.5mm \u2014 MIPI DSI",
+    "footprint": "Connector_FFC-FPC:Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_FFC-FPC.pretty\\Hirose_FH12-40S-0.5SH_1x40-1MP_P0.50mm_Horizontal.kicad_mod",
+    "pins": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "J62",
+    "value": "Newhaven CTP FPC 6P 1.0mm \u2014 FT5426G",
+    "footprint": "popcalc:Molex_52271-0679_1x06-1MP_P1.00mm_Horizontal",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\Molex_52271-0679_1x06-1MP_P1.00mm_Horizontal.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "reference": "J63",
+    "value": "MOTOR",
+    "footprint": "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Connector_JST.pretty\\JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "JP1",
+    "value": "CHARGE ENABLE - OPEN / DO NOT BRIDGE",
+    "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Jumper.pretty\\SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "JP3",
+    "value": "1 REG / 2 SYS / 3 BENCH",
+    "footprint": "popcalc:Samtec_TSM-103-01-L-SH_1x03_P2.54mm_Horizontal",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\Samtec_TSM-103-01-L-SH_1x03_P2.54mm_Horizontal.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "L1",
+    "value": "1.5uH XFL4020-152ME",
+    "footprint": "popcalc:L_Coilcraft_XFL4020_4x4mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\L_Coilcraft_XFL4020_4x4mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "L2",
+    "value": "10uH shielded boost inductor",
+    "footprint": "Inductor_SMD:L_Coilcraft_LPS4018",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Inductor_SMD.pretty\\L_Coilcraft_LPS4018.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "Q1",
+    "value": "DMP2035U-7",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "Q2",
+    "value": "2N7002 (Nexperia)",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "Q3",
+    "value": "2N7002 (Nexperia)",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "R1",
+    "value": "3.09k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R10",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R11",
+    "value": "1k (indicator draft)",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R2",
+    "value": "1.78k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R20",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R21",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R22",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R23",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R24",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R25",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R26",
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R3",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R30",
+    "value": "470k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R31",
+    "value": "150k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R32",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R33",
+    "value": "1M 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R34",
+    "value": "300k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R35",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R36",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R37",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R38",
+    "value": "68.1k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R39",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R4",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R40",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R401",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R402",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R403",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R404",
+    "value": "33R 1% SI series",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R405",
+    "value": "33R 1% SI series",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R406",
+    "value": "33R 1% SI series",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R407",
+    "value": "47k 1% strap HIGH",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R41",
+    "value": "100k default OFF",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R42",
+    "value": "100k default OFF",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R43",
+    "value": "100R QOD",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R44",
+    "value": "100R QOD",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R45",
+    "value": "100R ADC discharge",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R5",
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R6",
+    "value": "5.1k 1% Rd",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R60",
+    "value": "330R 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R7",
+    "value": "5.1k 1% Rd",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R8",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R86",
+    "value": "2.2k 1% PULL-UP",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R87",
+    "value": "330R 1% SERIES",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R88",
+    "value": "2.2k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R89",
+    "value": "2.2k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R9",
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R90",
+    "value": "2.2k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R91",
+    "value": "2.2k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R92",
+    "value": "10k 1% CAMERA ENABLE PULL-UP",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R93",
+    "value": "10k 1% RESET PULLUP",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R94",
+    "value": "5.1R 1% BL RSET",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R95",
+    "value": "100k 1% BL CTRL PD",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "R96",
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Resistor_SMD.pretty\\R_0603_1608Metric.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW1",
+    "value": "K_R0_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW10",
+    "value": "K_R1_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW11",
+    "value": "K_R1_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW12",
+    "value": "K_R1_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW13",
+    "value": "K_R1_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW14",
+    "value": "K_R1_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW15",
+    "value": "K_R2_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW16",
+    "value": "K_R2_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW17",
+    "value": "K_R2_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW18",
+    "value": "K_R2_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW19",
+    "value": "K_R2_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW2",
+    "value": "K_R0_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW20",
+    "value": "K_R2_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW21",
+    "value": "K_R2_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW22",
+    "value": "K_R3_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW23",
+    "value": "K_R3_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW24",
+    "value": "K_R3_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW25",
+    "value": "K_R3_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW26",
+    "value": "K_R3_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW27",
+    "value": "K_R3_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW28",
+    "value": "K_R3_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW29",
+    "value": "K_R4_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW3",
+    "value": "K_R0_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW30",
+    "value": "K_R4_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW31",
+    "value": "K_R4_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW32",
+    "value": "K_R4_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW33",
+    "value": "K_R4_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW34",
+    "value": "K_R4_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW35",
+    "value": "K_R4_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW36",
+    "value": "K_R5_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW37",
+    "value": "K_R5_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW38",
+    "value": "K_R5_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW39",
+    "value": "K_R5_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW4",
+    "value": "K_R0_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW40",
+    "value": "K_R5_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW41",
+    "value": "K_R5_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW42",
+    "value": "K_R5_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW43",
+    "value": "K_R6_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW44",
+    "value": "K_R6_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW45",
+    "value": "K_R6_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW46",
+    "value": "K_R6_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW47",
+    "value": "K_R6_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW48",
+    "value": "K_R6_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW49",
+    "value": "K_R6_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW5",
+    "value": "K_R0_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW50",
+    "value": "P4_RESET",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW51",
+    "value": "P4_BOOT",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW52",
+    "value": "C6_BOOT",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW53",
+    "value": "JS102011SABN - REGULATOR OFF",
+    "footprint": "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Button_Switch_SMD.pretty\\SW_SPDT_CK_JS102011SAQN.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "SW54",
+    "value": "B3U-3000P / SIDE-ACTUATED NO",
+    "footprint": "popcalc:SW_Omron_B3U-3000P_0.8x1.7",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Omron_B3U-3000P_0.8x1.7.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW6",
+    "value": "K_R0_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW7",
+    "value": "K_R0_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW8",
+    "value": "K_R1_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "SW9",
+    "value": "K_R1_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\SW_Panasonic_EVP0AFB65_3x2.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "reference": "TP1",
+    "value": "P4_EN",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP10",
+    "value": "REG_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP11",
+    "value": "PACK_P",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP12",
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP13",
+    "value": "+3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP2",
+    "value": "P4_BOOT_N",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP3",
+    "value": "C6_UART_TX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP4",
+    "value": "C6_UART_RX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP5",
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP6",
+    "value": "REG_PG",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP7",
+    "value": "CAM_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP8",
+    "value": "LCD_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "TP9",
+    "value": "SYS_RAW",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\TestPoint.pretty\\TestPoint_Pad_D1.0mm.kicad_mod",
+    "pins": [
+      "1"
+    ]
+  },
+  {
+    "reference": "U1",
+    "value": "Waveshare P4 Module V1.1",
+    "footprint": "popcalc:Waveshare_ESP32-P4_Module_88P_25x25",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod",
+    "pins": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "7",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "8",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "9"
+    ]
+  },
+  {
+    "reference": "U10",
+    "value": "MCP1700T-3002E/TT 3.0V",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "U11",
+    "value": "DRV8837DSGR",
+    "footprint": "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_SON.pretty\\Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "U12",
+    "value": "TMAG5231 RETRACTED",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "U13",
+    "value": "TMAG5231 DEPLOYED",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "U2",
+    "value": "BQ24074RGTR",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_DFN_QFN.pretty\\VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm.kicad_mod",
+    "pins": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "U3",
+    "value": "USBLC6-2SC6",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23-6.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "reference": "U4",
+    "value": "TPS63070RNMR",
+    "footprint": "popcalc:Texas_RNM0015A_TPS63070_2.5x3mm",
+    "path": "C:\\Users\\michael\\Documents\\GitHub\\pop-calc\\hardware\\libraries\\footprints\\popcalc.pretty\\Texas_RNM0015A_TPS63070_2.5x3mm.kicad_mod",
+    "pins": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "U401",
+    "value": "W25Q512JVEIM",
+    "footprint": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_SON.pretty\\WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "reference": "U5",
+    "value": "TPS22919DCKR",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-363_SC-70-6.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "reference": "U6",
+    "value": "TPS22919DCKR",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-363_SC-70-6.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "reference": "U7",
+    "value": "MCP1700T-3002E/TT 3.0V LDO",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-23.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "reference": "U8",
+    "value": "TCA9517ADGKR CAMERA I2C BUFFER",
+    "footprint": "Package_SO:VSSOP-8_3x3mm_P0.65mm",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_SO.pretty\\VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "reference": "U9",
+    "value": "TPS61169DCKR 38V WLED boost",
+    "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+    "path": "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\share\\kicad\\footprints\\Package_TO_SOT_SMD.pretty\\SOT-353_SC-70-5.kicad_mod",
+    "pins": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  }
+]

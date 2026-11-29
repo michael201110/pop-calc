@@ -1,0 +1,1 @@
+d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d  popcalc.kicad_pcb

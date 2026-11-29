@@ -1,0 +1,186 @@
+{
+  "board_sha256": "0ffdc09763348108d9c1152441431a0548f363ce2629e9b9fbb9db13757d0dde",
+  "board_size_mm": [
+    85.05,
+    163.75
+  ],
+  "thickness_mm": 1.0192,
+  "layers": 4,
+  "finish": "ENIG",
+  "revision": "1.0",
+  "footprints": 246,
+  "front": 246,
+  "back": 0,
+  "smd": 232,
+  "tht": 0,
+  "unspecified": 14,
+  "dnp": 0,
+  "fiducials": 3,
+  "test_points": 13,
+  "track_widths_mm": {
+    "0.1191": 143,
+    "0.2": 116,
+    "0.2002": 4033,
+    "0.2028": 11,
+    "0.2102": 347
+  },
+  "min_track_mm": 0.1191,
+  "vias": 478,
+  "min_via_mm": 0.5,
+  "min_drill_mm": 0.3,
+  "min_annular_mm": 0.1,
+  "drc": [
+    0,
+    0,
+    0
+  ],
+  "erc_default": {
+    "error": 0,
+    "warning": 0,
+    "exclusions": 0
+  },
+  "erc_expanded": {
+    "error": 0,
+    "warning": 3,
+    "exclusions": 0
+  },
+  "cpl_rows": 232,
+  "bom_groups": 59,
+  "bom_refs": 232,
+  "mapped_refs": 177,
+  "consign_refs": 55,
+  "consign_lines": 4,
+  "pair_mismatch_mm": {
+    "/CSI_CLKP": 0.0,
+    "/CSI_DATAP0": 0.235,
+    "/CSI_DATAP1": 0.0,
+    "/DSI_CLKP": 2.739,
+    "/DSI_DATAP0": 1.851,
+    "/DSI_DATAP1": 0.0,
+    "/USB_FS_DP": 6.443
+  },
+  "rf_widths_mm": [
+    0.2002
+  ],
+  "power": {
+    "U4_L1_centre_mm": 28.09,
+    "REG_L1_len_mm": 30.31,
+    "REG_L2_len_mm": 41.14,
+    "REG_FB_len_mm": 74.78,
+    "U9_L2_centre_mm": 80.0,
+    "U9_D51_centre_mm": 37.2,
+    "BL_SW_len_mm": 86.18
+  },
+  "sw53_mm": [
+    92.3,
+    30.839
+  ],
+  "hall_mm": {
+    "U13": [
+      99.6,
+      26.05
+    ],
+    "U12": [
+      99.6,
+      34.05
+    ]
+  },
+  "findings": [
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "0 footprints on B.Cu; single-sided SMT",
+      "action": "None"
+    },
+    {
+      "severity": "PASS",
+      "area": "Assembly",
+      "finding": "3 fiducials",
+      "action": "None"
+    },
+    {
+      "severity": "WARN",
+      "area": "Assembly",
+      "finding": "177/232 refs mapped to LCSC; 55 refs on four consignment lines",
+      "action": "Ship exact SW1–SW52, D50, U1, J2 or approve documented alternates"
+    },
+    {
+      "severity": "WARN",
+      "area": "Fab",
+      "finding": "Min track 0.1191 mm is impedance-controlled; confirm with fabricator",
+      "action": "Order impedance coupon"
+    },
+    {
+      "severity": "FAIL",
+      "area": "High speed",
+      "finding": "/DSI_CLKP mismatch 2.739 mm",
+      "action": "Length-match or document waiver"
+    },
+    {
+      "severity": "FAIL",
+      "area": "High speed",
+      "finding": "/DSI_DATAP0 mismatch 1.851 mm",
+      "action": "Length-match or document waiver"
+    },
+    {
+      "severity": "WARN",
+      "area": "High speed",
+      "finding": "USB FS mismatch 6.443 mm; FS tolerance is loose",
+      "action": "First-article USB test"
+    },
+    {
+      "severity": "WARN",
+      "area": "High speed",
+      "finding": "RF trace widths [0.2002] mm; 0.2 mm is ~40 ohm on this stack",
+      "action": "Verify RF match or adjust width"
+    },
+    {
+      "severity": "FAIL",
+      "area": "High speed",
+      "finding": "/DSI_CLKP//DSI_CLKN use different layers",
+      "action": "Route on one reference layer"
+    },
+    {
+      "severity": "FAIL",
+      "area": "Power",
+      "finding": "U4-L1 centres 28.09 mm",
+      "action": "Compact the buck-boost stage"
+    },
+    {
+      "severity": "FAIL",
+      "area": "Power",
+      "finding": "Switch nets REG_L1/REG_L2 30.31/41.14 mm",
+      "action": "Shorten switching loops"
+    },
+    {
+      "severity": "WARN",
+      "area": "Power",
+      "finding": "Feedback net 74.78 mm",
+      "action": "Keep feedback short/away from switch node"
+    },
+    {
+      "severity": "FAIL",
+      "area": "Power",
+      "finding": "U9-L2 centres 80.0 mm",
+      "action": "Compact the backlight stage"
+    },
+    {
+      "severity": "FAIL",
+      "area": "Power",
+      "finding": "BL_SW net 86.18 mm",
+      "action": "Shorten the boost switch loop"
+    },
+    {
+      "severity": "PASS",
+      "area": "Mechanical",
+      "finding": "Hall centres on the Fusion magnet track",
+      "action": "None"
+    },
+    {
+      "severity": "WARN",
+      "area": "Mechanical",
+      "finding": "SW53 at 92.30,30.84; moved 2.63 mm left",
+      "action": "Re-check enclosure/service opening"
+    }
+  ]
+}

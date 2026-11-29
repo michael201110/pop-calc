@@ -1,0 +1,20 @@
+{
+  "status": "PASS: native loading, pin coverage and package-compatible pad identity",
+  "library": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm",
+  "package_body_mm": [
+    3,
+    3
+  ],
+  "package_height_max_mm": 1.0,
+  "pitch_mm": 0.5,
+  "numbered_pads": 17,
+  "exposed_ground_land_mm": [
+    1.8,
+    1.8
+  ],
+  "library_file_sha256": "6b65ce4df9a2e414db79ffe64a8d71b0ff01c6786942067e8fd097a2284169eb",
+  "stencil_and_manufacturing_approval": false,
+  "actual_mounted_height_measured": false,
+  "recommended_land_visual_independent_review_complete": false,
+  "note": "Native library explicitly cites the ST datasheet. Manufacturer drawing is not a stencil release; no PCB is generated."
+}

@@ -1,0 +1,20 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-26T23:13:56",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2871842b-76f9-5356-b60c-bbbbe30fb540",
+            "violations": []
+        }
+    ],
+    "source": "hothmi-7c20-backlight-review.kicad_sch"
+}

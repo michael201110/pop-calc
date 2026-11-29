@@ -1,0 +1,7 @@
+board_pad,board_net,x_mm,y_mm,intended_panel_pin,intended_panel_signal,panel_pin_if_aligned_in_x,panel_signal_if_aligned_in_x,simple_return_mating
+1,+3V3,61.000,69.450,1,VDD,1,VDD,Contacts face up in return. No bottom-contact mate.
+2,GND,62.000,69.450,2,VSS,2,VSS,Contacts face up in return. No bottom-contact mate.
+3,/CTRL_SCL,63.000,69.450,3,SCL,3,SCL,Contacts face up in return. No bottom-contact mate.
+4,/CTRL_SDA,64.000,69.450,4,SDA,4,SDA,Contacts face up in return. No bottom-contact mate.
+5,unconnected-(J62-Pin_5-Pad5),65.000,69.450,5,/INT,5,/INT,Contacts face up in return. No bottom-contact mate.
+6,/LCD_RESET_N,66.000,69.450,6,/RESET,6,/RESET,Contacts face up in return. No bottom-contact mate.

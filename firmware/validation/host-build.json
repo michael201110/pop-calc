@@ -1,0 +1,12 @@
+{
+  "build": "PASS",
+  "tests": "PASS",
+  "compiler": "0.15.2",
+  "seconds": 11.912,
+  "scope": "native Windows C++ host; no hardware results",
+  "targets": [
+    "popcalc_tests",
+    "popcalc_host",
+    "popcalc_photo_tool"
+  ]
+}

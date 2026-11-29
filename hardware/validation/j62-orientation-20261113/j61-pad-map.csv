@@ -1,0 +1,41 @@
+board_pad,board_net,x_mm,y_mm,intended_panel_pin,intended_panel_signal,panel_pin_if_aligned_in_x,panel_signal_if_aligned_in_x,simple_return_mating
+1,/Display and touch/LCD_LED_K,86.950,70.650,1,LED_K,40,NC(YU),Contacts face up in return. No bottom-contact mate.
+2,/Display and touch/LCD_LED_A,87.450,70.650,2,LED_A,39,NC(XL),Contacts face up in return. No bottom-contact mate.
+3,unconnected-(J61-Pin_3-Pad3),87.950,70.650,3,NC,38,NC(YD),Contacts face up in return. No bottom-contact mate.
+4,GND,88.450,70.650,4,VSS,37,NC(XR),Contacts face up in return. No bottom-contact mate.
+5,/Display and touch/LCD_TFT_VDD,88.950,70.650,5,VDD,36,NC,Contacts face up in return. No bottom-contact mate.
+6,unconnected-(J61-Pin_6-Pad6),89.450,70.650,6,NC,35,LANSEL,Contacts face up in return. No bottom-contact mate.
+7,unconnected-(J61-Pin_7-Pad7),89.950,70.650,7,CSX,34,IM0,Contacts face up in return. No bottom-contact mate.
+8,unconnected-(J61-Pin_8-Pad8),90.450,70.650,8,DCX,33,IM1,Contacts face up in return. No bottom-contact mate.
+9,unconnected-(J61-Pin_9-Pad9),90.950,70.650,9,SCL,32,T_IM,Contacts face up in return. No bottom-contact mate.
+10,unconnected-(J61-Pin_10-Pad10),91.450,70.650,10,SDA,31,HOUT,Contacts face up in return. No bottom-contact mate.
+11,unconnected-(J61-Pin_11-Pad11),91.950,70.650,11,NC,30,VOUT,Contacts face up in return. No bottom-contact mate.
+12,GND,92.450,70.650,12,VSS,29,RESX,Contacts face up in return. No bottom-contact mate.
+13,/DSI_DATAP0,92.950,70.650,13,DSI_D0P,28,NC,Contacts face up in return. No bottom-contact mate.
+14,/DSI_DATAN0,93.450,70.650,14,DSI_D0N,27,VSS,Contacts face up in return. No bottom-contact mate.
+15,GND,93.950,70.650,15,VSS,26,DSI_D3N,Contacts face up in return. No bottom-contact mate.
+16,/DSI_DATAP1,94.450,70.650,16,DSI_D1P,25,DSI_D3P,Contacts face up in return. No bottom-contact mate.
+17,/DSI_DATAN1,94.950,70.650,17,DSI_D1N,24,VSS,Contacts face up in return. No bottom-contact mate.
+18,GND,95.450,70.650,18,VSS,23,DSI_D2N,Contacts face up in return. No bottom-contact mate.
+19,/DSI_CLKP,95.950,70.650,19,DSI_CP,22,DSI_D2P,Contacts face up in return. No bottom-contact mate.
+20,/DSI_CLKN,96.450,70.650,20,DSI_CN,21,VSS,Contacts face up in return. No bottom-contact mate.
+21,GND,96.950,70.650,21,VSS,20,DSI_CN,Contacts face up in return. No bottom-contact mate.
+22,GND,97.450,70.650,22,DSI_D2P,19,DSI_CP,Contacts face up in return. No bottom-contact mate.
+23,GND,97.950,70.650,23,DSI_D2N,18,VSS,Contacts face up in return. No bottom-contact mate.
+24,GND,98.450,70.650,24,VSS,17,DSI_D1N,Contacts face up in return. No bottom-contact mate.
+25,GND,98.950,70.650,25,DSI_D3P,16,DSI_D1P,Contacts face up in return. No bottom-contact mate.
+26,GND,99.450,70.650,26,DSI_D3N,15,VSS,Contacts face up in return. No bottom-contact mate.
+27,GND,99.950,70.650,27,VSS,14,DSI_D0N,Contacts face up in return. No bottom-contact mate.
+28,unconnected-(J61-Pin_28-Pad28),100.450,70.650,28,NC,13,DSI_D0P,Contacts face up in return. No bottom-contact mate.
+29,/LCD_RESET_N,100.950,70.650,29,RESX,12,VSS,Contacts face up in return. No bottom-contact mate.
+30,unconnected-(J61-Pin_30-Pad30),101.450,70.650,30,VOUT,11,NC,Contacts face up in return. No bottom-contact mate.
+31,unconnected-(J61-Pin_31-Pad31),101.950,70.650,31,HOUT,10,SDA,Contacts face up in return. No bottom-contact mate.
+32,GND,102.450,70.650,32,T_IM,9,SCL,Contacts face up in return. No bottom-contact mate.
+33,/Display and touch/LCD_TFT_VDD,102.950,70.650,33,IM1,8,DCX,Contacts face up in return. No bottom-contact mate.
+34,GND,103.450,70.650,34,IM0,7,CSX,Contacts face up in return. No bottom-contact mate.
+35,GND,103.950,70.650,35,LANSEL,6,NC,Contacts face up in return. No bottom-contact mate.
+36,unconnected-(J61-Pin_36-Pad36),104.450,70.650,36,NC,5,VDD,Contacts face up in return. No bottom-contact mate.
+37,unconnected-(J61-Pin_37-Pad37),104.950,70.650,37,NC(XR),4,VSS,Contacts face up in return. No bottom-contact mate.
+38,unconnected-(J61-Pin_38-Pad38),105.450,70.650,38,NC(YD),3,NC,Contacts face up in return. No bottom-contact mate.
+39,unconnected-(J61-Pin_39-Pad39),105.950,70.650,39,NC(XL),2,LED_A,Contacts face up in return. No bottom-contact mate.
+40,unconnected-(J61-Pin_40-Pad40),106.450,70.650,40,NC(YU),1,LED_K,Contacts face up in return. No bottom-contact mate.

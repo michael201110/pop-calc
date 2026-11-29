@@ -1,0 +1,5 @@
+module_pad,gpio,signal,status,risk
+27,12,HOST_CLK,PROPOSED ONLY; production remains NC,3.3V bank; validate reset/sequence
+28,13,HOST_MOSI,PROPOSED ONLY; production remains NC,3.3V bank; validate reset/sequence
+81,53,HOST_MISO,PROPOSED ONLY; production remains NC,Freed SD detect;3.3V bank
+61,34,DATA_CS_N,PROPOSED ONLY; production remains NC,Strap HIGH due10kCS pull-up; verify eFuse/JTAG policy

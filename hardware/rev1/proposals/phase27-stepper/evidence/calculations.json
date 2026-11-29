@@ -1,0 +1,13 @@
+{
+  "example_motor": "DM06202R013028 UNAPPROVED",
+  "nominal_phase_A": 0.13,
+  "direct_3V3_resistive_current_A": 0.2426470588235294,
+  "winding_two_phase_W": 0.45968000000000003,
+  "sense_two_phase_W": 0.05070000000000001,
+  "required_reference_at_130mA_V": 0.195,
+  "study_reference_V": 0.15714285714285714,
+  "study_peak_A": 0.10476190476190476,
+  "magnetic_energy_J": 3.38e-05,
+  "ideal_22uF_full_return_voltage_V": 3.7366732895353953,
+  "warning": "Sensitivity calculations, not measured currents, current tolerance, transient voltage, safe force or torque qualification."
+}

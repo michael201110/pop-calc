@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "Review") (type "KiCad") (uri "${KIPRJMOD}/drv8833-review.kicad_sym") (options "") (descr "Isolated TI DRV8833PWP review symbol with pin 17 exposed")))

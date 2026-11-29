@@ -1,0 +1,7 @@
+reference,value,footprint,MPN_or_status
+U5201/U5202,TMAG5231C1GQDBZR,Package_TO_SOT_SMD:SOT-23,ACTIVE; exact order code; physical qualification pending
+C5201,100nF BYPASS; MPN TBD,Capacitor_SMD:C_0603_1608Metric,MPN pending
+C5202,100nF BYPASS; MPN TBD,Capacitor_SMD:C_0603_1608Metric,MPN pending
+R5201,100k EXISTING HOST PULL-UP REPRESENTATION,Resistor_SMD:R_0603_1608Metric,existing network representation; not selected
+R5202,100k EXISTING HOST PULL-UP REPRESENTATION,Resistor_SMD:R_0603_1608Metric,existing network representation; not selected
+X5201,NONPHYSICAL 4-wire boundary,,not a connector selection; J52 3-pin insufficient for off-board Hall

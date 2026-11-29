@@ -1,0 +1,3 @@
+CameraMotion host object=80 bytes; fixed storage, no motor hardware execution
+LittleFS simulated NOR: 10 torn erase/program positions; store=1216 bytes. No physical flash execution
+PASS 1574 assertions; native host only; no hardware results

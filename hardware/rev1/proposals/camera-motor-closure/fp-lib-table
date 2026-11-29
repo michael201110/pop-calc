@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "MotorLogicReview") (type "KiCad") (uri "${KIPRJMOD}/../phase27-motor-logic/MotorLogicReview.pretty") (options "") (descr "Unapproved existing TI example lands")))

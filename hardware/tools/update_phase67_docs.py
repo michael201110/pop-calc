@@ -1,0 +1,36 @@
+"""Update current-entry documentation without rewriting historical reports."""
+from pathlib import Path
+HW=Path(__file__).resolve().parents[1]
+def prefix(path,text):
+    old=path.read_text(encoding='utf8')
+    if not old.startswith(text):path.write_text(text+'\n\n'+old,encoding='utf8')
+prefix(HW.parent/'README.md', '> Current review: [Phase 6 electrical assessment](hardware/docs/phase6-summary.md) and [Phase 7 PCB engineering preview](hardware/docs/phase7-summary.md). Four CAD-derived native board candidates,55 placed refs,133 unplaced; zero tracks/zones. ERC0 errors/221 warnings; DRC53 unconnected connection items plus182 main missing-footprint findings. **Not ready for populated PCB manufacture.** Earlier phase entries below are historical. [Placement overview](hardware/validation/phase7/placement-overview.svg).')
+prefix(HW/'docs/power-budget.md','> Phase 6 qualification supersedes earlier certainty: see [power qualification](power-qualification.md), [battery selection](battery-selection.md) and reproducible [sensitivity calculations](../validation/phase6/power-sensitivity.json). The0.547A active/1.753A peak estimates and assumed80–90% efficiency are planning inputs. Charging remains disabled. Exact8N20 LED reference is12±1V/80mA, not the touch-variant55mA point. GPIO39–48 default1.8V domain must be configured/verified independently.')
+prefix(HW/'docs/pin-allocation.md','> Phase 6 current status: all88 external pads retain their exported-netlist allocation. [Domain-aware allocation CSV](gpio-allocation-phase6.csv) and [module qualification](module-qualification.md) supersede blanket3.3V assumptions. GPIO39–48 are ESP_LDO_VO4 controlled, default1.8V. Actual silicon lot is unresolved because archived/current V1.1 schematics differ. No GPIO reassignment was made.')
+prefix(HW/'docs/hardware-architecture.md','> Current architecture assessment: [Phase 6 summary](phase6-summary.md), [module revision/domain qualification](module-qualification.md) and [four-board PCB candidates](pcb-architecture.md). The historical NRW32 description below is not proof of a delivered module revision. A manufacturer-derived88-pad footprint is now assigned; complete circuitry and manufacture remain gated.')
+prefix(HW/'docs/component-selection.md','> Current selection and per-reference status: [prototype BOM](prototype-bom.csv), [footprint verification](footprint-verification.md), [Phase 6 summary](phase6-summary.md). Exact order codes, prices and procurement remain provisional where marked. No purchase approval or fabrication release is implied.')
+p=HW/'docs/component-selection.md';t=p.read_text(encoding='utf8')
+t=t.replace('Confirm actual module/silicon revision; no assigned footprint','Confirm actual module/silicon revision; manufacturer-derived88-pad footprint now assigned, mounting/lot conditional')
+start='| Touch display about2.8 inch |';lines=t.splitlines()
+lines=['| HOTHMI TFT-H035B22WVIST8N20 | Conditional 3.5-inch landscape fallback | Exact drawing/reference timing reviewed; mate, rails/backlight implementation, flex and actual operation unqualified. See display-qualification.md |' if x.startswith(start) else x for x in lines]
+p.write_text('\n'.join(lines)+'\n',encoding='utf8')
+(HW/'README.md').write_text('''# Hardware workspace
+
+Open `popcalc.kicad_pro` in KiCad10. Current status: [Phase6 electrical assessment](docs/phase6-summary.md), [Phase7 PCB engineering preview](docs/phase7-summary.md). No manufacturing release.
+
+The10-sheet schematic has188 references and164 nets. Fresh ERC reports0 errors/221 retained isolated-pin-label warnings. All183 original component values and net memberships are preserved; TP9–13 add passive measurement access. All88 module pads and49 key paths are audited.
+
+`popcalc.kicad_pcb` is the6-layer main candidate. Separate4-layer keyboard/USB/service candidates and project/rule files are in `pcb/`. There are55 placed refs,133 globally unplaced, no tracks/vias/zones. Native DRC reports53 unconnected connection items and182 missing-footprint main parity findings, with no ignored checks. Zero geometric violations on this subset does not qualify a complete board. [Readable placement overview](validation/phase7/placement-overview.svg).
+
+Project-local symbol and footprint tables register `libraries/`. The new88-pad Waveshare footprint uses official DXF lands and independently checked numbering; actual module silicon/mounting/RF remains conditional. Standard installed KiCad10 libraries are also required. All missing packages and exact MPNs remain visible in the [BOM](docs/prototype-bom.csv) and [per-reference pad audit](validation/phase6/footprint-pad-audit.csv).
+
+Editable original CAD and Phase7 native-board integration are in `mechanical/cad/`; updated STEP models are in `mechanical/cad/phase7-exports/`. The180×95×14mm zero-radius body and49 round CW-position keys are preserved. Real flexes, cams, switch samples, pack/camera, tolerance, thermal and RF tests remain required.
+
+Read [architecture](docs/pcb-architecture.md), [stack-up](docs/pcb-stackup.md), [routing gates](docs/pcb-routing-plan.md), [mechanical integration](docs/phase7-mechanical-integration.md), [bring-up](docs/prototype-bringup.md) and [cost assumptions](docs/prototype-cost.md). Charging stays disabled until pack/protection/NTC qualification. Gerber/drill/pick-place outputs are withheld; see `manufacturing/README.md`.
+
+Historical generation scripts overwrite earlier native content; do not run them over this project. New preview scripts also replace their named candidate outputs and are not an editing requirement. Edit native files in KiCad and preserve validation history. No remote/push/purchase/order has been performed.
+''',encoding='utf8')
+prefix(HW/'libraries/footprints/README.md','> Phase 6 update: official DXF/STEP retrieved and reviewed. `popcalc.pretty/Waveshare_ESP32-P4_Module_88P_25x25.kicad_mod` now contains88 source-derived lands; all three U1 units are assigned. [Qualification](../../docs/module-qualification.md), [per-reference audit](../../validation/phase6/footprint-pad-audit.csv). This is geometry qualification, not a production release. The earlier retrieval limitation below is historical. Phase7 has conditional placed subsets.')
+prefix(HW/'mechanical/cad/README.md','> Phase 7 integration: run `phase7_integration.py` in the same CadQuery environment to replace placeholder board shapes with reopened native KiCad outlines/placements. Outputs are separate in `phase7-exports/`; [integration report](../../docs/phase7-mechanical-integration.md), [machine checks](../../validation/phase7/cad-integration.json). Original Phase5 exports/source are preserved. Six new STEP exports reopen; no rigid collisions in checked paths; real cables/mechanisms remain unqualified.')
+prefix(HW/'docs/display-qualification.md','> Phase 6 review: exact8N20 remains conditional. Two-lane reference timing/init is reviewed; connector thickness/contact-side/bend, rail currents, LED topology and actual sample/IDF operation remain gates. No speculative connector pinout or final display power circuit was added. Manufacturer shop still displays$18 for no-touch during this review; [procurement page](https://www.hothmi.com/product/3-5-inch-sunlight-readable-tft-mipi-st7701s/).')
+print('Current entry points updated; historical phase reports preserved')

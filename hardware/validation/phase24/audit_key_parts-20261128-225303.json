@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"{\\\"success\\\": false, \\\"error\\\": \\\"Traceback (most recent call last):\\\\n  File \\\\\\\"<string>\\\\\\\", line 107, in run\\\\n  File \\\\\\\"<string>\\\\\\\", line 92, in main\\\\n  File \\\\\\\"<string>\\\\\\\", line 83, in walk\\\\n  File \\\\\\\"<string>\\\\\\\", line 83, in walk\\\\n  File \\\\\\\"<string>\\\\\\\", line 79, in walk\\\\n  File \\\\\\\"<string>\\\\\\\", line 62, in bbox_mm\\\\nNameError: name 'b' is not defined. Did you mean: 'bb'?\\\\n\\\"}\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

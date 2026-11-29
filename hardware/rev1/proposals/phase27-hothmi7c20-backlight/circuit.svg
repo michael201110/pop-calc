@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">HOTHMI TFT-H035B22WVIST7C20 V3-1 backlight driver proposal</title>
+  <desc id="desc">TPS61169 boost LED driver, 10 microhenry inductor, 60 volt Schottky diode, output capacitor, 2.80 ohm LED sense resistor, PWM pulldown, and HOTHMI LED string on connector pins 19 and 20.</desc>
+  <style>
+    .bg{fill:#fff}.wire{stroke:#263238;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.sym{stroke:#263238;stroke-width:4;fill:#fff}.txt{font:20px Arial,sans-serif;fill:#17212b}.small{font:16px Arial,sans-serif;fill:#45525e}.head{font:700 28px Arial,sans-serif;fill:#17212b}.part{font:700 18px Arial,sans-serif;fill:#17212b}.net{font:700 17px Arial,sans-serif;fill:#146c8e}.dot{fill:#263238}.note{fill:#eef6fb;stroke:#a9d5e7;stroke-width:2}
+  </style>
+  <rect class="bg" x="0" y="0" width="1100" height="620"/>
+  <text class="head" x="48" y="46">HOTHMI 7C20 V3-1 • LED boost driver review</text>
+  <text class="small" x="48" y="75">Isolated proposal • TPS61169DCKR • RSET 2.80 Ω • panel LED operating point 12 V ±1 V / 80 mA</text>
+
+  <!-- Input rail and bypass -->
+  <path class="wire" d="M90 155 H270 M270 155 H410"/>
+  <circle class="dot" cx="270" cy="155" r="6"/>
+  <text class="net" x="82" y="135">SYS_RAW 2.85–4.4 V planned</text>
+  <path class="wire" d="M270 155 V220 M248 220 H292 M248 235 H292 M270 235 V300"/>
+  <text class="part" x="300" y="232">C_IN 4.7 µF / 10 V</text>
+  <path class="wire" d="M245 300 H295 M253 310 H287 M261 320 H279"/>
+  <text class="net" x="238" y="350">GND</text>
+
+  <!-- Boost inductor to switch node -->
+  <path class="wire" d="M410 155 H452"/>
+  <path class="wire" d="M452 155 C452 133 480 133 480 155 C480 177 508 177 508 155 C508 133 536 133 536 155 C536 177 564 177 564 155 C564 133 592 133 592 155 H655"/>
+  <text class="part" x="463" y="115">L1 10 µH</text>
+  <text class="small" x="455" y="205">LPS4018-103MRC</text>
+  <circle class="dot" cx="655" cy="155" r="6"/>
+  <text class="net" x="620" y="135">BL_SW</text>
+
+  <!-- IC -->
+  <rect class="sym" x="380" y="285" width="300" height="220" rx="10"/>
+  <text class="part" x="430" y="322">U1 • TPS61169DCKR</text>
+  <text class="small" x="430" y="348">2.7–5.5 V in • 38 V LED boost</text>
+  <path class="wire" d="M410 155 V250 H420 V285"/>
+  <text class="small" x="430" y="382">pin 5 VIN</text>
+  <path class="wire" d="M655 155 V250 H640 V285"/>
+  <text class="small" x="585" y="382">pin 1 SW</text>
+  <path class="wire" d="M530 505 V545"/>
+  <path class="wire" d="M500 545 H560 M510 556 H550 M520 567 H540"/>
+  <text class="small" x="568" y="552">pin 2 GND</text>
+
+  <!-- diode to LED output -->
+  <path class="wire" d="M655 155 V180 H765"/>
+  <path class="wire" d="M765 180 L810 150 V210 Z"/>
+  <path class="wire" d="M819 148 V212 M819 180 H925"/>
+  <text class="part" x="765" y="125">D1</text>
+  <text class="small" x="765" y="235">ROHM RBR3MM60BTFTR</text>
+  <text class="net" x="875" y="160">BL_LED_A</text>
+  <circle class="dot" cx="925" cy="180" r="6"/>
+
+  <!-- output capacitor -->
+  <path class="wire" d="M925 180 V275 M903 275 H947 M903 290 H947 M925 290 V545"/>
+  <text class="part" x="950" y="282">C_OUT</text>
+  <text class="small" x="950" y="306">1 µF / 100 V</text>
+  <path class="wire" d="M895 545 H955 M905 556 H945 M915 567 H935"/>
+
+  <!-- panel LED string -->
+  <path class="wire" d="M925 180 V80 H1020 V130"/>
+  <rect class="sym" x="962" y="130" width="116" height="110" rx="6"/>
+  <text class="part" x="979" y="164">HOTHMI</text>
+  <text class="part" x="979" y="188">LED string</text>
+  <text class="small" x="980" y="214">12 V ±1 V</text>
+  <path class="wire" d="M1020 240 V270 H925"/>
+  <text class="small" x="1000" y="118">J61.20 LEDA</text>
+  <text class="small" x="936" y="300">J61.19 LEDK</text>
+  <circle class="dot" cx="925" cy="270" r="6"/>
+
+  <!-- sense resistor -->
+  <path class="wire" d="M925 270 V360 H870"/>
+  <rect class="sym" x="810" y="340" width="60" height="40"/>
+  <path class="wire" d="M810 360 H720 V425 H680"/>
+  <text class="part" x="795" y="325">RSET 2.80 Ω 1%</text>
+  <path class="wire" d="M840 380 V545"/>
+  <path class="wire" d="M810 545 H870 M820 556 H860 M830 567 H850"/>
+  <path class="wire" d="M720 425 H680"/>
+  <text class="small" x="700" y="414">pin 3 FB</text>
+  <text class="small" x="835" y="522">current return</text>
+
+  <!-- PWM control, default low -->
+  <path class="wire" d="M380 440 H275 V470 H180"/>
+  <text class="net" x="90" y="460">LCD_BL_PWM</text>
+  <text class="small" x="410" y="468">pin 4 CTRL</text>
+  <path class="wire" d="M275 470 V520 M258 520 H292 M258 535 H292 M275 535 V545"/>
+  <text class="small" x="300" y="533">R_PD 100 kΩ</text>
+  <path class="wire" d="M245 545 H305 M255 556 H295 M265 567 H285"/>
+
+  <rect class="note" x="48" y="580" width="1004" height="26" rx="8"/>
+  <text class="small" x="64" y="599">VREF 188–220 mV is specified only at TA ≥25°C. 80 mA is not a published panel maximum. Verify startup, SW overshoot and thermal behavior on hardware.</text>
+</svg>

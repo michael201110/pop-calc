@@ -1,0 +1,69 @@
+{
+  "board_sha256": "0ffdc09763348108d9c1152441431a0548f363ce2629e9b9fbb9db13757d0dde",
+  "board_size_mm": [
+    85.05,
+    163.75
+  ],
+  "thickness_mm": 1.0192,
+  "copper_layers": 4,
+  "copper_finish": "ENIG",
+  "fiducials": 3,
+  "footprints": 246,
+  "front_footprints": 246,
+  "back_footprints": 0,
+  "smd_footprints": 232,
+  "tht_footprints": 0,
+  "back_smd": [],
+  "track_widths_mm": {
+    "0.1191": 143,
+    "0.2": 116,
+    "0.2002": 4033,
+    "0.2028": 11,
+    "0.2102": 347
+  },
+  "min_track_width_mm": 0.1191,
+  "via_count": 478,
+  "min_via_diameter_mm": 0.5,
+  "min_via_drill_mm": 0.3,
+  "min_via_annular_ring_mm": 0.1,
+  "zones": 2,
+  "unfilled_zones": 0,
+  "drc_violations": 0,
+  "drc_unconnected": 0,
+  "drc_parity": 0,
+  "drc_ignored_checks": [
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch"
+  ],
+  "cpl_rows": 232,
+  "bom_rows": 245,
+  "jlc_bom_lines": 59,
+  "jlc_bom_refs": 232,
+  "jlc_bom_mapped_refs": 177,
+  "jlc_bom_consign_refs": 55,
+  "jlc_bom_consign_lines": 4,
+  "gerber_files": [
+    "popcalc-B_Cu.gbl",
+    "popcalc-B_Mask.gbs",
+    "popcalc-B_Paste.gbp",
+    "popcalc-B_Silkscreen.gbo",
+    "popcalc-Edge_Cuts.gm1",
+    "popcalc-F_Cu.gtl",
+    "popcalc-F_Mask.gts",
+    "popcalc-F_Paste.gtp",
+    "popcalc-F_Silkscreen.gto",
+    "popcalc-In1_Cu.g1",
+    "popcalc-In2_Cu.g2",
+    "popcalc-job.gbrjob"
+  ],
+  "drill_files": [
+    "popcalc-NPTH-drl_map.gbr",
+    "popcalc-NPTH.drl",
+    "popcalc-PTH-drl_map.gbr",
+    "popcalc-PTH.drl",
+    "popcalc-drill.rpt"
+  ]
+}

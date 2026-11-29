@@ -1,0 +1,6 @@
+review_ref,production_ref,MPN,value,footprint,quantity,unit_GBP_ex_VAT,status
+J701,J1,USB4105-GF-A,USB2 top mount 0.95mm stakes,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,0.60,CANDIDATE ONLY; J1 still unassigned in production
+U701,U3,USBLC6-2SC6,Existing protection,Package_TO_SOT_SMD:SOT-23-6,1,UNKNOWN,CANDIDATE ONLY; J1 still unassigned in production
+R701,R6,UNSELECTED,5.1k 1% Rd,Resistor_SMD:R_0603_1608Metric,1,UNKNOWN,CANDIDATE ONLY; J1 still unassigned in production
+R702,R7,UNSELECTED,5.1k 1% Rd,Resistor_SMD:R_0603_1608Metric,1,UNKNOWN,CANDIDATE ONLY; J1 still unassigned in production
+C701,C7,UNSELECTED,100nF 10V,Capacitor_SMD:C_0603_1608Metric,1,UNKNOWN,CANDIDATE ONLY; J1 still unassigned in production

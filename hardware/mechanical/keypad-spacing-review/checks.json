@@ -1,0 +1,26 @@
+{
+  "status": "REVIEW_LAYOUT_ONLY; canonical key CSV, PCB and Fusion unchanged",
+  "keys": 49,
+  "upper_pitch_before_mm": 10.5,
+  "upper_pitch_after_mm": 11.5,
+  "numeric_pitch_before_mm": 12,
+  "numeric_pitch_after_mm": 13,
+  "bottom_row_shift_down_mm": 7,
+  "bottom_key_edge_mm": 174.52,
+  "bottom_body_margin_mm": 5.47999999999999,
+  "front_USB_outline_gap_mm": 1.9799999999999898,
+  "no_2D_key_overlaps": true,
+  "unchanged": [
+    "X",
+    "diameters",
+    "matrix",
+    "identity",
+    "labels",
+    "top row",
+    "95x180x14 envelope"
+  ],
+  "source_sha256": {
+    "hardware\\mechanical\\key-coordinates-hothmi.csv": "42eaa91f23bbe32664abed643d3c5192421a3fbc8395a0ce0236a6d7f7371668",
+    "hardware\\mechanical\\front-hothmi-1to1.svg": "cfa378c4ff04791fd17e3a38120dad72d9dde8647587dc53b37bdc99b499c60d"
+  }
+}

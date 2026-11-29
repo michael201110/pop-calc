@@ -1,0 +1,15 @@
+[
+  {
+    "name": "netlist",
+    "command": [
+      "C:\\Users\\michael\\AppData\\Local\\Programs\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "netlist",
+      "-o",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-motor-permit\\evidence\\review.net",
+      "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-motor-permit\\motor-permit-review.kicad_sch"
+    ],
+    "returncode": 4294967295
+  }
+]

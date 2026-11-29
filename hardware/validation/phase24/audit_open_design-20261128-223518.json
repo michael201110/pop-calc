@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\n    \"message\": \"{\\n  \\\"document\\\": \\\"pop!calc V7 - Complete Parametric Calculator v3\\\",\\n  \\\"saved\\\": true,\\n  \\\"modified\\\": false,\\n  \\\"units\\\": \\\"mm\\\",\\n  \\\"timeline\\\": 21,\\n  \\\"parameters\\\": 481,\\n  \\\"occurrences\\\": 1064,\\n  \\\"bodies\\\": 1432,\\n  \\\"sketches\\\": 94,\\n  \\\"under_constrained_sketches\\\": 0,\\n  \\\"timeline_health_issues\\\": 0,\\n  \\\"hidden_occurrences\\\": 0,\\n  \\\"bounds_mm\\\": {\\n    \\\"min\\\": [\\n      -45.3,\\n      -83.85,\\n      -5.65\\n    ],\\n    \\\"max\\\": [\\n      46.48,\\n      83.85,\\n      9.8598\\n    ],\\n    \\\"size\\\": [\\n      91.78,\\n      167.7,\\n      15.5098\\n    ]\\n  }\\n}\\n\",\n    \"success\": true\n}",
+        "type": "text"
+      }
+    ]
+  }
+}

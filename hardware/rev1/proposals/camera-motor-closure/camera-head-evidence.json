@@ -1,0 +1,65 @@
+{
+  "record_date": "2026-10-26",
+  "scope": "One bounded primary-manufacturer evidence pass for Seeed SKU 114992267. No supplier contact or hardware change.",
+  "decision": "UNRESOLVED_KEEP_SELECTED_HEAD_PENDING_SUPPLIER_CONTRACT",
+  "selected_head": {
+    "manufacturer": "Seeed Studio",
+    "sku": "114992267",
+    "name": "IMX219-77 Camera 77 FOV Applicable for Raspberry Pi V2 Camera",
+    "raw_head_interface_contract": null,
+    "missing": [
+      "exact head revision and complete dimensioned head/flex drawing",
+      "sensor-side connector manufacturer, part number, contact count/pitch, orientation and mating part",
+      "numbered pin assignment with pin-1/contact-view convention, including grounds and all power/control/CSI contacts",
+      "rail voltage tolerances, current limits, power-up/down sequence and signal injection/off-state limits",
+      "reference-clock requirements, amplitude and timing",
+      "flex stack-up, impedance, bend radius, strain relief and dynamic-cycle rating"
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://www.seeedstudio.com/IMX219-77-Camera-77-FOV-Applicable-for-Raspberry-Pi-V2-Camera-p-4605.html",
+      "kind": "official product listing",
+      "supports": "SKU 114992267 identity and marketed replacement-camera purpose",
+      "does_not_support": "numbered raw-head connector/pinout, support circuit, rail/clock contract, or dynamic-flex specification"
+    },
+    {
+      "url": "https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114992262-EUDOC.pdf",
+      "kind": "official Seeed declaration",
+      "supports": "explicitly names SKU 114992267 as IMX219-77 applicable for Raspberry Pi V2 Camera",
+      "does_not_support": "electrical or mechanical interface details"
+    },
+    {
+      "url": "https://wiki.seeedstudio.com/reterminal-dm/",
+      "kind": "official Seeed integration documentation",
+      "supports": "a separate reTerminal DM integration uses a Raspberry Pi Camera V2.0 driver board plus a Seeed customized IMX219-77; it documents only the reTerminal host CSI connectors",
+      "does_not_support": "identity/revision equivalence to SKU 114992267 or its numbered raw-head pinout"
+    },
+    {
+      "url": "https://datasheets.raspberrypi.com/camera/camera-v2-schematics.pdf",
+      "kind": "official Raspberry Pi schematic",
+      "supports": "complete Camera Module V2.1 reference implementation, including a DF37NC-30DS-0.4V sensor connector, sensor support rails and 24 MHz reference clock",
+      "does_not_support": "any mapping or electrical compatibility claim for Seeed SKU 114992267"
+    },
+    {
+      "url": "https://www.seeedstudio.com/IMX219-77-Camera-77-FOV-Applicable-for-Raspberry-Pi-V2-Camera-p-4605.html",
+      "kind": "negative result from official listing review",
+      "supports": "the public product page is insufficient to close the requested interface contract",
+      "does_not_support": "absence of unpublished supplier documentation"
+    }
+  ],
+  "supplier_questions": [
+    "For SKU 114992267, what exact hardware revision is shipped, and can you provide its complete dimensioned head and flex drawing?",
+    "What is the exact sensor-side connector manufacturer/MPN and mating part? Please provide a numbered pinout with pin-1 and viewing/orientation convention.",
+    "What are required rail voltages/tolerances, maximum and startup currents, sequencing, shutdown behavior, and limits for I/O/CSI signals while rails are off?",
+    "Does this head require an external reference clock? If so, specify frequency, amplitude, accuracy and startup timing.",
+    "What flex stack-up, controlled impedance, minimum bend radius, strain relief and repeated-flex cycle rating are approved?",
+    "Is a specific support/carrier circuit or cable required or approved, and does your answer apply to this exact SKU/revision?"
+  ],
+  "owner_review_alternative": {
+    "product": "Raspberry Pi Camera Module V2.1 as a complete module/reference carrier path",
+    "evidence_url": "https://datasheets.raspberrypi.com/camera/camera-v2-schematics.pdf",
+    "status": "DOCUMENTED_REFERENCE_ONLY_NOT_SELECTED",
+    "qualification": "Would replace the selected Seeed raw-head packaging decision and requires owner approval, exact sourcing/availability and mechanical fit review, host connector/driver review, and flex qualification. Raspberry Pi sensor-connector assignments must not be transferred to the selected Seeed head."
+  }
+}

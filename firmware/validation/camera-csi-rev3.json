@@ -1,0 +1,20 @@
+{
+  "profile": "camera-csi",
+  "toolchain": "ESP-IDF 6.1",
+  "target": "esp32p4",
+  "sha256": {
+    "bootloader.bin": "9a012b45ea27bc5ccdfa7e79de95732c5a5d3a9abea911c066665b8194b40e23",
+    "partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "popcalc_camera_csi.bin": "e0b0b0a9823481d56721e77025d3f104dd85a1c0bf5484e9fc8d4e9f579888e1"
+  },
+  "returncode": 0,
+  "hardware_tested": false,
+  "source_sha256": {
+    "firmware/diagnostics/camera-csi/CMakeLists.txt": "9a8dd2d79b8466036534e6b47d750c550c77de8c6ef76def730924b1f8b3dd1a",
+    "firmware/diagnostics/camera-csi/dependencies.lock": "1b7938bc266015d95e5b2f69422ace3994bb667c1dd8d8cc526062d59c101938",
+    "firmware/diagnostics/camera-csi/sdkconfig.defaults": "ec7696f52169a274506f0dd833b53548e3843d3992a54d8a356ce81be83ad686",
+    "firmware/diagnostics/camera-csi/main/camera_csi.c": "7f0bf1b0dfde4fc9d3429bbde61e9c6654d56080742c0e9b067e6b6b11e9f3af",
+    "firmware/diagnostics/camera-csi/main/CMakeLists.txt": "d9d3103aa91a6a2ff03dcc6c19ce5fce6fff761597960e596d2c14a70ea03e9b",
+    "firmware/diagnostics/camera-csi/main/idf_component.yml": "92002c9844e737d200a28e92658f642c7175ccf028a4610bf931e88eec6ca557"
+  }
+}

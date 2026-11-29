@@ -1,0 +1,31 @@
+{
+  "main_board_sha256": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
+  "released_step_sha256": "2c576bc9169592cd6c5caf97edbfc3d8d83fd1046689e429ab850345fb9c2c33",
+  "checked_board_solids_and_compounds": 515,
+  "fixture_bounds_mm": [
+    0.0,
+    0.0,
+    0.0,
+    96.0,
+    176.0,
+    8.0
+  ],
+  "shelf_bearing_area_mm2": [
+    28.8,
+    28.8,
+    28.8,
+    28.8,
+    28.8,
+    28.8,
+    28.8,
+    26.628
+  ],
+  "board_underside_height_mm": 6.3,
+  "lateral_clearance_mm_per_side": 0.35,
+  "test_usb_shoulder_mm": [
+    16,
+    9
+  ],
+  "positive_volume_interferences_mm3": [],
+  "physical_tested": false
+}

@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "mode": "single-board",
+  "canonical_pcb": "hardware/popcalc.kicad_pcb",
+  "canonical_project": "hardware/popcalc.kicad_pro",
+  "root_schematic": "hardware/popcalc.kicad_sch",
+  "schematic_structure": "Existing ten hierarchical sheets, one connected schematic project/netlist, one PCB",
+  "copper_layers": 4,
+  "maximum_layers": 4,
+  "routing": "USER MANUAL: leave unrouted, no fills",
+  "split_boards_removed_from_active_project": true,
+  "checkpoint": "rev1\\phase17\\single-board\\split-placement-checkpoint",
+  "device_z_mm": null,
+  "mechanical_fit": "UNQUALIFIED: previous split boards occupied different Z planes. Set shared PCB height and resolve display/battery/key/USB stacks in Fusion.",
+  "placement_policy": "Constrain mechanically fixed items only, including49 approved key centres and qualified mechanical interfaces. All other existing positions provisional; user will arrange while routing.",
+  "outline_policy": "Plain85x163.5mm rectangle; provisional camera/display cutouts removed at user request until retractable camera module is designed.",
+  "layer_decision": "FINAL FOR REV1: explicit designer approval2026-10-21; revisit only on explicit user instruction",
+  "thickness_target_mm": 1.6,
+  "stackup_status": "PROVISIONAL: fabricator/material/impedance approval pending",
+  "layer_roles": {
+    "F.Cu": "components / high-speed signals",
+    "In1.Cu": "continuous GND reference INTENT; no zone created",
+    "In2.Cu": "power / appropriate low-speed routing INTENT; no copper created",
+    "B.Cu": "keypad / signals / supplementary routing"
+  }
+}

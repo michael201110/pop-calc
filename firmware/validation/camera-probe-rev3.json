@@ -1,0 +1,10 @@
+{
+  "profiles": "ESP32-P4 rev3-class, stationary OV5647 probe only",
+  "returncode": 0,
+  "sha256": {
+    "bootloader.bin": "f80fe5c06211c9170e9829a468d52e2f747e9cd6a2e276a614254abca5a027e9",
+    "partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "popcalc_camera_probe.bin": "045f4b3e878e19869cf4ca9ad57723ecc15a56479a54f76ef570d40f35345f86"
+  },
+  "hardware_tested": false
+}

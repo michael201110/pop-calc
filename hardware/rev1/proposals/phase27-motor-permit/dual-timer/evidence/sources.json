@@ -1,0 +1,23 @@
+{
+  "checked": "2026-10-25",
+  "primary_sources": [
+    {
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC6993-6993-1-6993-2-6993-3-6993-4.pdf",
+      "revision": "F",
+      "used_for": "-1 non-retriggerable variant, S6 pin mapping, SET-open indefinite pulse failure; timing screen inherited from parent",
+      "local_pdf_cache": false
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
+      "revision": "AA",
+      "used_for": "DBV1=A2=B3=GND4=Y5=VCC; operating3.0-3.6V VIH2.0/VIL0.8",
+      "local_pdf_cache": false
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3431.pdf",
+      "revision": "A",
+      "used_for": "narrow rejected drop-in investigation: fixed1.6s option; no circuit implementation"
+    }
+  ],
+  "physical_verified": false
+}

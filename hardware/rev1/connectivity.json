@@ -1,0 +1,2332 @@
+{
+  "C1": {
+    "value": "10uF 10V X5R",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "C2": {
+    "value": "100nF 10V X7R",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "U1": {
+    "value": "Waveshare P4 Module V1.1",
+    "footprint": "popcalc:Waveshare_ESP32-P4_Module_88P_25x25",
+    "fields": {
+      "MPN": "ESP32-P4-Module (16MB flash)",
+      "Footprint": "popcalc:Waveshare_ESP32-P4_Module_88P_25x25",
+      "Datasheet": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-datasheet.pdf"
+    },
+    "pins": {
+      "84": "+3V3",
+      "85": "+3V3",
+      "86": "+3V3",
+      "77": "/BAT_SENSE",
+      "10": "/C6_BOOT_EN",
+      "9": "/C6_BOOT_N",
+      "4": "/C6_UART_RX",
+      "5": "/C6_UART_TX",
+      "79": "/CAM_POSITION_N",
+      "53": "/CAM_PWDN",
+      "58": "/CAM_PWR_EN",
+      "54": "/CAM_RESET_N",
+      "44": "/CSI_CLKN",
+      "43": "/CSI_CLKP",
+      "41": "/CSI_DATAN0",
+      "45": "/CSI_DATAN1",
+      "42": "/CSI_DATAP0",
+      "46": "/CSI_DATAP1",
+      "26": "/CTRL_SCL",
+      "25": "/CTRL_SDA",
+      "36": "/DSI_CLKN",
+      "37": "/DSI_CLKP",
+      "39": "/DSI_DATAN0",
+      "35": "/DSI_DATAN1",
+      "38": "/DSI_DATAP0",
+      "34": "/DSI_DATAP1",
+      "78": "/EXAM_LED_EN",
+      "80": "/EXAM_SENSE_N",
+      "17": "/KEY_COL0",
+      "18": "/KEY_COL1",
+      "19": "/KEY_COL2",
+      "20": "/KEY_COL3",
+      "22": "/KEY_COL4",
+      "23": "/KEY_COL5",
+      "24": "/KEY_COL6",
+      "29": "/KEY_ROW0",
+      "30": "/KEY_ROW1",
+      "31": "/KEY_ROW2",
+      "32": "/KEY_ROW3",
+      "55": "/KEY_ROW4",
+      "56": "/KEY_ROW5",
+      "57": "/KEY_ROW6",
+      "60": "/LCD_BL_PWM",
+      "75": "/LCD_PWR_EN",
+      "59": "/LCD_RESET_N",
+      "62": "/P4_BOOT_N",
+      "87": "/P4_EN",
+      "2": "/RF_ANT_50R",
+      "73": "/USB_EN1",
+      "74": "/USB_EN2",
+      "50": "/USB_FS_DM",
+      "51": "/USB_FS_DP",
+      "1": "GND",
+      "15": "GND",
+      "3": "GND",
+      "33": "GND",
+      "40": "GND",
+      "47": "GND",
+      "52": "GND",
+      "83": "GND",
+      "14": "unconnected-(U1A-C6_IO4-Pad14)",
+      "13": "unconnected-(U1A-C6_IO5-Pad13)",
+      "12": "unconnected-(U1A-C6_IO6-Pad12)",
+      "11": "unconnected-(U1A-C6_IO7-Pad11)",
+      "8": "unconnected-(U1A-C6_IO13-Pad8)",
+      "7": "unconnected-(U1A-C6_IO14-Pad7)",
+      "6": "unconnected-(U1A-C6_IO15-Pad6)",
+      "88": "unconnected-(U1A-GPIO0-Pad88)",
+      "16": "unconnected-(U1A-GPIO1-Pad16)",
+      "66": "unconnected-(U1A-VFB_VO4-Pad66)",
+      "21": "unconnected-(U1B-GPIO6-Pad21)",
+      "27": "unconnected-(U1B-GPIO12-Pad27)",
+      "28": "unconnected-(U1B-GPIO13-Pad28)",
+      "61": "unconnected-(U1B-GPIO34-Pad61)",
+      "63": "unconnected-(U1B-GPIO36-Pad63)",
+      "64": "unconnected-(U1B-GPIO37-Pad64)",
+      "65": "unconnected-(U1B-GPIO38-Pad65)",
+      "48": "unconnected-(U1C-DM-Pad48)",
+      "49": "unconnected-(U1C-DP-Pad49)",
+      "67": "unconnected-(U1C-GPIO39-Pad67)",
+      "68": "unconnected-(U1C-GPIO40-Pad68)",
+      "69": "unconnected-(U1C-GPIO41-Pad69)",
+      "70": "unconnected-(U1C-GPIO42-Pad70)",
+      "71": "unconnected-(U1C-GPIO43-Pad71)",
+      "72": "unconnected-(U1C-GPIO44-Pad72)",
+      "76": "unconnected-(U1C-GPIO48-Pad76)",
+      "81": "unconnected-(U1C-GPIO53-Pad81)",
+      "82": "unconnected-(U1C-GPIO54-Pad82)"
+    }
+  },
+  "C3": {
+    "value": "4.7uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/USB_VBUS",
+      "2": "GND"
+    }
+  },
+  "C4": {
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/SYS_RAW",
+      "2": "GND"
+    }
+  },
+  "C5": {
+    "value": "10uF 10V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/PACK_P",
+      "2": "GND"
+    }
+  },
+  "C6": {
+    "value": "100nF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/BAT_SENSE",
+      "2": "GND"
+    }
+  },
+  "C9": {
+    "value": "10uF 25V near VIN",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "MPN": "TMK107BBJ106MA-T",
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/SYS_RAW",
+      "2": "GND"
+    }
+  },
+  "C10": {
+    "value": "10uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC71E106ME11",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/SYS_RAW",
+      "2": "GND"
+    }
+  },
+  "C11": {
+    "value": "10uF 25V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC71E106ME11",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/SYS_RAW",
+      "2": "GND"
+    }
+  },
+  "C12": {
+    "value": "100nF 25V",
+    "footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "fields": {
+      "MPN": "TMK105B7104MV-FR",
+      "Footprint": "Capacitor_SMD:C_0402_1005Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_VAUX",
+      "2": "GND"
+    }
+  },
+  "C13": {
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC81C226ME44",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "GND"
+    }
+  },
+  "C14": {
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC81C226ME44",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "GND"
+    }
+  },
+  "C15": {
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC81C226ME44",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "GND"
+    }
+  },
+  "C16": {
+    "value": "22uF 16V",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "MPN": "GRM21BC81C226ME44",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "GND"
+    }
+  },
+  "C17": {
+    "value": "10uF 25V near VOUT",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "MPN": "TMK107BBJ106MA-T",
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "GND"
+    }
+  },
+  "F1": {
+    "value": "2.5A fast 045102.5MRL",
+    "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+    "fields": {
+      "MPN": "045102.5MRL",
+      "Footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453"
+    },
+    "pins": {
+      "1": "/Power/PACK_CONN_P",
+      "2": "/Power/PACK_P"
+    }
+  },
+  "J2": {
+    "value": "Protected pack + / GND / NTC",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/Power/PACK_CONN_P",
+      "3": "/Power/PACK_NTC",
+      "2": "GND"
+    }
+  },
+  "J3": {
+    "value": "BENCH 3.3V ONLY / GND",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/Power/BENCH_3V3",
+      "2": "GND"
+    }
+  },
+  "JP1": {
+    "value": "LAB charge enable",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/Power/CHG_DISABLE",
+      "2": "GND"
+    }
+  },
+  "JP3": {
+    "value": "1 REG / 2 SYS / 3 BENCH",
+    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "fields": {
+      "Footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+    },
+    "pins": {
+      "2": "+3V3",
+      "3": "/Power/BENCH_3V3",
+      "1": "/Power/REG_3V3"
+    }
+  },
+  "L1": {
+    "value": "1.5uH XFL4020-152ME",
+    "footprint": "popcalc:L_Coilcraft_XFL4020_4x4mm",
+    "fields": {
+      "MPN": "XFL4020-152ME",
+      "Footprint": "popcalc:L_Coilcraft_XFL4020_4x4mm"
+    },
+    "pins": {
+      "1": "/Power/REG_L1",
+      "2": "/Power/REG_L2"
+    }
+  },
+  "Q1": {
+    "value": "DMP2035U-7",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "fields": {
+      "MPN": "DMP2035U-7",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Datasheet": "https://www.diodes.com/datasheet/download/DMP2035U.pdf"
+    },
+    "pins": {
+      "3": "/Power/BAT_MON_IN",
+      "1": "/Power/MON_GATE",
+      "2": "/Power/PACK_P"
+    }
+  },
+  "Q2": {
+    "value": "2N7002 (Nexperia)",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "fields": {
+      "MPN": "2N7002",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Datasheet": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
+    },
+    "pins": {
+      "1": "+3V3",
+      "3": "/Power/MON_GATE",
+      "2": "GND"
+    }
+  },
+  "Q3": {
+    "value": "2N7002 (Nexperia)",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "fields": {
+      "MPN": "2N7002",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23",
+      "Datasheet": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf"
+    },
+    "pins": {
+      "3": "/Power/MON_CLAMP",
+      "1": "/Power/MON_GATE",
+      "2": "GND"
+    }
+  },
+  "R1": {
+    "value": "3.09k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/CHG_ILIM",
+      "2": "GND"
+    }
+  },
+  "R2": {
+    "value": "1.78k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/CHG_ISET",
+      "2": "GND"
+    }
+  },
+  "R3": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "2": "/Power/CHG_DISABLE",
+      "1": "/Power/SYS_RAW"
+    }
+  },
+  "R4": {
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "2": "/BAT_SENSE",
+      "1": "/Power/BAT_MON_IN"
+    }
+  },
+  "R5": {
+    "value": "10k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/BAT_SENSE",
+      "2": "GND"
+    }
+  },
+  "R30": {
+    "value": "470k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "/Power/REG_FB"
+    }
+  },
+  "R31": {
+    "value": "150k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_FB",
+      "2": "GND"
+    }
+  },
+  "R32": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "2": "/Power/REG_PFM",
+      "1": "/Power/SYS_RAW"
+    }
+  },
+  "R33": {
+    "value": "1M 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "2": "/Power/REG_EN",
+      "1": "/Power/SYS_RAW"
+    }
+  },
+  "R34": {
+    "value": "300k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_EN",
+      "2": "GND"
+    }
+  },
+  "R35": {
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3",
+      "2": "/Power/REG_PG"
+    }
+  },
+  "R36": {
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/USB_EN1",
+      "2": "GND"
+    }
+  },
+  "R37": {
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/USB_EN2",
+      "2": "GND"
+    }
+  },
+  "R38": {
+    "value": "68.1k 1%",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Power/CHG_TMR",
+      "2": "GND"
+    }
+  },
+  "R39": {
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "2": "/Power/MON_GATE",
+      "1": "/Power/PACK_P"
+    }
+  },
+  "R40": {
+    "value": "100k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "R45": {
+    "value": "100R ADC discharge",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/BAT_SENSE",
+      "2": "/Power/MON_CLAMP"
+    }
+  },
+  "SW53": {
+    "value": "OFF when closed",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/Power/REG_EN",
+      "2": "GND"
+    }
+  },
+  "TP6": {
+    "value": "REG_PG",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Power/REG_PG"
+    }
+  },
+  "TP9": {
+    "value": "SYS_RAW",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Power/SYS_RAW"
+    }
+  },
+  "TP10": {
+    "value": "REG_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Power/REG_3V3"
+    }
+  },
+  "TP11": {
+    "value": "PACK_P",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Power/PACK_P"
+    }
+  },
+  "TP12": {
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "GND"
+    }
+  },
+  "TP13": {
+    "value": "+3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "+3V3"
+    }
+  },
+  "U2": {
+    "value": "BQ24074RGTR",
+    "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+    "fields": {
+      "MPN": "BQ24074RGTR",
+      "Footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+      "Datasheet": "http://www.ti.com/lit/ds/symlink/bq24074.pdf"
+    },
+    "pins": {
+      "4": "/Power/CHG_DISABLE",
+      "12": "/Power/CHG_ILIM",
+      "16": "/Power/CHG_ISET",
+      "14": "/Power/CHG_TMR",
+      "1": "/Power/PACK_NTC",
+      "2": "/Power/PACK_P",
+      "3": "/Power/PACK_P",
+      "10": "/Power/SYS_RAW",
+      "11": "/Power/SYS_RAW",
+      "6": "/USB_EN1",
+      "5": "/USB_EN2",
+      "13": "/USB_VBUS",
+      "17": "GND",
+      "8": "GND",
+      "15": "unconnected-(U2-ITERM-Pad15)",
+      "9": "unconnected-(U2-~{CHG}-Pad9)",
+      "7": "unconnected-(U2-~{PGOOD}-Pad7)"
+    }
+  },
+  "U4": {
+    "value": "TPS63070RNMR",
+    "footprint": "popcalc:Texas_RNM0015A_TPS63070_2.5x3mm",
+    "fields": {
+      "MPN": "TPS63070RNMR",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/tps63070.pdf",
+      "Footprint": "popcalc:Texas_RNM0015A_TPS63070_2.5x3mm"
+    },
+    "pins": {
+      "7": "/Power/REG_3V3",
+      "8": "/Power/REG_3V3",
+      "14": "/Power/REG_EN",
+      "5": "/Power/REG_FB",
+      "11": "/Power/REG_L1",
+      "9": "/Power/REG_L2",
+      "1": "/Power/REG_PFM",
+      "2": "/Power/REG_PG",
+      "3": "/Power/REG_VAUX",
+      "12": "/Power/SYS_RAW",
+      "13": "/Power/SYS_RAW",
+      "10": "GND",
+      "15": "GND",
+      "4": "GND",
+      "6": "unconnected-(U4-FB2-Pad6)"
+    }
+  },
+  "C7": {
+    "value": "100nF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/USB_VBUS",
+      "2": "GND"
+    }
+  },
+  "J1": {
+    "value": "USB-C 16P (MPN TBD)",
+    "footprint": "",
+    "fields": {
+      "Datasheet": "https://www.usb.org/sites/default/files/documents/usb_type-c.zip",
+      "Footprint": ""
+    },
+    "pins": {
+      "A5": "/USB-C/USB_CC1",
+      "B5": "/USB-C/USB_CC2",
+      "A7": "/USB_FS_DM",
+      "B7": "/USB_FS_DM",
+      "A6": "/USB_FS_DP",
+      "B6": "/USB_FS_DP",
+      "A4": "/USB_VBUS",
+      "A9": "/USB_VBUS",
+      "B4": "/USB_VBUS",
+      "B9": "/USB_VBUS",
+      "A1": "GND",
+      "A12": "GND",
+      "B1": "GND",
+      "B12": "GND",
+      "SH": "GND",
+      "A8": "unconnected-(J1-SBU1-PadA8)",
+      "B8": "unconnected-(J1-SBU2-PadB8)"
+    }
+  },
+  "R6": {
+    "value": "5.1k 1% Rd",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/USB-C/USB_CC1",
+      "2": "GND"
+    }
+  },
+  "R7": {
+    "value": "5.1k 1% Rd",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/USB-C/USB_CC2",
+      "2": "GND"
+    }
+  },
+  "U3": {
+    "value": "USBLC6-2SC6",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "fields": {
+      "MPN": "USBLC6-2SC6",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "Datasheet": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+    },
+    "pins": {
+      "3": "/USB_FS_DM",
+      "4": "/USB_FS_DM",
+      "1": "/USB_FS_DP",
+      "6": "/USB_FS_DP",
+      "5": "/USB_VBUS",
+      "2": "GND"
+    }
+  },
+  "C20": {
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "C21": {
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Display and touch/LCD_3V3",
+      "2": "GND"
+    }
+  },
+  "R42": {
+    "value": "100k default OFF",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/LCD_PWR_EN",
+      "2": "GND"
+    }
+  },
+  "R44": {
+    "value": "100R QOD",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Display and touch/LCD_3V3",
+      "2": "/Display and touch/LCD_3V3_QOD"
+    }
+  },
+  "TP8": {
+    "value": "LCD_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Display and touch/LCD_3V3"
+    }
+  },
+  "U6": {
+    "value": "TPS22919DCKR",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "fields": {
+      "MPN": "TPS22919DCKR",
+      "Footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/tps22919.pdf"
+    },
+    "pins": {
+      "1": "+3V3",
+      "6": "/Display and touch/LCD_3V3",
+      "5": "/Display and touch/LCD_3V3_QOD",
+      "3": "/LCD_PWR_EN",
+      "2": "GND",
+      "4": "unconnected-(U6-NC-Pad4)"
+    }
+  },
+  "D1": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D1-A)"
+    }
+  },
+  "D2": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D2-A)"
+    }
+  },
+  "D3": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D3-A)"
+    }
+  },
+  "D4": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D4-A)"
+    }
+  },
+  "D5": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D5-A)"
+    }
+  },
+  "D6": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D6-A)"
+    }
+  },
+  "D7": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW0",
+      "2": "Net-(D7-A)"
+    }
+  },
+  "D8": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D8-A)"
+    }
+  },
+  "D9": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D9-A)"
+    }
+  },
+  "D10": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D10-A)"
+    }
+  },
+  "D11": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D11-A)"
+    }
+  },
+  "D12": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D12-A)"
+    }
+  },
+  "D13": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D13-A)"
+    }
+  },
+  "D14": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW1",
+      "2": "Net-(D14-A)"
+    }
+  },
+  "D15": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D15-A)"
+    }
+  },
+  "D16": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D16-A)"
+    }
+  },
+  "D17": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D17-A)"
+    }
+  },
+  "D18": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D18-A)"
+    }
+  },
+  "D19": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D19-A)"
+    }
+  },
+  "D20": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D20-A)"
+    }
+  },
+  "D21": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW2",
+      "2": "Net-(D21-A)"
+    }
+  },
+  "D22": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D22-A)"
+    }
+  },
+  "D23": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D23-A)"
+    }
+  },
+  "D24": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D24-A)"
+    }
+  },
+  "D25": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D25-A)"
+    }
+  },
+  "D26": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D26-A)"
+    }
+  },
+  "D27": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D27-A)"
+    }
+  },
+  "D28": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW3",
+      "2": "Net-(D28-A)"
+    }
+  },
+  "D29": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D29-A)"
+    }
+  },
+  "D30": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D30-A)"
+    }
+  },
+  "D31": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D31-A)"
+    }
+  },
+  "D32": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D32-A)"
+    }
+  },
+  "D33": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D33-A)"
+    }
+  },
+  "D34": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D34-A)"
+    }
+  },
+  "D35": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW4",
+      "2": "Net-(D35-A)"
+    }
+  },
+  "D36": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D36-A)"
+    }
+  },
+  "D37": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D37-A)"
+    }
+  },
+  "D38": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D38-A)"
+    }
+  },
+  "D39": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D39-A)"
+    }
+  },
+  "D40": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D40-A)"
+    }
+  },
+  "D41": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D41-A)"
+    }
+  },
+  "D42": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW5",
+      "2": "Net-(D42-A)"
+    }
+  },
+  "D43": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D43-A)"
+    }
+  },
+  "D44": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D44-A)"
+    }
+  },
+  "D45": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D45-A)"
+    }
+  },
+  "D46": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D46-A)"
+    }
+  },
+  "D47": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D47-A)"
+    }
+  },
+  "D48": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D48-A)"
+    }
+  },
+  "D49": {
+    "value": "1N4148W",
+    "footprint": "Diode_SMD:D_SOD-123",
+    "fields": {
+      "MPN": "1N4148W",
+      "Footprint": "Diode_SMD:D_SOD-123"
+    },
+    "pins": {
+      "1": "/KEY_ROW6",
+      "2": "Net-(D49-A)"
+    }
+  },
+  "R20": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL0"
+    }
+  },
+  "R21": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL1"
+    }
+  },
+  "R22": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL2"
+    }
+  },
+  "R23": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL3"
+    }
+  },
+  "R24": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL4"
+    }
+  },
+  "R25": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL5"
+    }
+  },
+  "R26": {
+    "value": "47k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/KEY_COL6"
+    }
+  },
+  "SW1": {
+    "value": "K_R0_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D1-A)"
+    }
+  },
+  "SW2": {
+    "value": "K_R0_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D2-A)"
+    }
+  },
+  "SW3": {
+    "value": "K_R0_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D3-A)"
+    }
+  },
+  "SW4": {
+    "value": "K_R0_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D4-A)"
+    }
+  },
+  "SW5": {
+    "value": "K_R0_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D5-A)"
+    }
+  },
+  "SW6": {
+    "value": "K_R0_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D6-A)"
+    }
+  },
+  "SW7": {
+    "value": "K_R0_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D7-A)"
+    }
+  },
+  "SW8": {
+    "value": "K_R1_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D8-A)"
+    }
+  },
+  "SW9": {
+    "value": "K_R1_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D9-A)"
+    }
+  },
+  "SW10": {
+    "value": "K_R1_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D10-A)"
+    }
+  },
+  "SW11": {
+    "value": "K_R1_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D11-A)"
+    }
+  },
+  "SW12": {
+    "value": "K_R1_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D12-A)"
+    }
+  },
+  "SW13": {
+    "value": "K_R1_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D13-A)"
+    }
+  },
+  "SW14": {
+    "value": "K_R1_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D14-A)"
+    }
+  },
+  "SW15": {
+    "value": "K_R2_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D15-A)"
+    }
+  },
+  "SW16": {
+    "value": "K_R2_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D16-A)"
+    }
+  },
+  "SW17": {
+    "value": "K_R2_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D17-A)"
+    }
+  },
+  "SW18": {
+    "value": "K_R2_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D18-A)"
+    }
+  },
+  "SW19": {
+    "value": "K_R2_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D19-A)"
+    }
+  },
+  "SW20": {
+    "value": "K_R2_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D20-A)"
+    }
+  },
+  "SW21": {
+    "value": "K_R2_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D21-A)"
+    }
+  },
+  "SW22": {
+    "value": "K_R3_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D22-A)"
+    }
+  },
+  "SW23": {
+    "value": "K_R3_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D23-A)"
+    }
+  },
+  "SW24": {
+    "value": "K_R3_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D24-A)"
+    }
+  },
+  "SW25": {
+    "value": "K_R3_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D25-A)"
+    }
+  },
+  "SW26": {
+    "value": "K_R3_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D26-A)"
+    }
+  },
+  "SW27": {
+    "value": "K_R3_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D27-A)"
+    }
+  },
+  "SW28": {
+    "value": "K_R3_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D28-A)"
+    }
+  },
+  "SW29": {
+    "value": "K_R4_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D29-A)"
+    }
+  },
+  "SW30": {
+    "value": "K_R4_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D30-A)"
+    }
+  },
+  "SW31": {
+    "value": "K_R4_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D31-A)"
+    }
+  },
+  "SW32": {
+    "value": "K_R4_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D32-A)"
+    }
+  },
+  "SW33": {
+    "value": "K_R4_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D33-A)"
+    }
+  },
+  "SW34": {
+    "value": "K_R4_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D34-A)"
+    }
+  },
+  "SW35": {
+    "value": "K_R4_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D35-A)"
+    }
+  },
+  "SW36": {
+    "value": "K_R5_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D36-A)"
+    }
+  },
+  "SW37": {
+    "value": "K_R5_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D37-A)"
+    }
+  },
+  "SW38": {
+    "value": "K_R5_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D38-A)"
+    }
+  },
+  "SW39": {
+    "value": "K_R5_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D39-A)"
+    }
+  },
+  "SW40": {
+    "value": "K_R5_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D40-A)"
+    }
+  },
+  "SW41": {
+    "value": "K_R5_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D41-A)"
+    }
+  },
+  "SW42": {
+    "value": "K_R5_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D42-A)"
+    }
+  },
+  "SW43": {
+    "value": "K_R6_C0",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL0",
+      "1": "Net-(D43-A)"
+    }
+  },
+  "SW44": {
+    "value": "K_R6_C1",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL1",
+      "1": "Net-(D44-A)"
+    }
+  },
+  "SW45": {
+    "value": "K_R6_C2",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL2",
+      "1": "Net-(D45-A)"
+    }
+  },
+  "SW46": {
+    "value": "K_R6_C3",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL3",
+      "1": "Net-(D46-A)"
+    }
+  },
+  "SW47": {
+    "value": "K_R6_C4",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL4",
+      "1": "Net-(D47-A)"
+    }
+  },
+  "SW48": {
+    "value": "K_R6_C5",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL5",
+      "1": "Net-(D48-A)"
+    }
+  },
+  "SW49": {
+    "value": "K_R6_C6",
+    "footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm",
+    "fields": {
+      "MPN": "EVP0AFB65",
+      "Footprint": "popcalc:SW_Panasonic_EVP0AFB65_3x2.6mm"
+    },
+    "pins": {
+      "2": "/KEY_COL6",
+      "1": "Net-(D49-A)"
+    }
+  },
+  "C18": {
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    }
+  },
+  "C19": {
+    "value": "1uF 10V",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Retractable camera/CAM_3V3",
+      "2": "GND"
+    }
+  },
+  "R41": {
+    "value": "100k default OFF",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/CAM_PWR_EN",
+      "2": "GND"
+    }
+  },
+  "R43": {
+    "value": "100R QOD",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/Retractable camera/CAM_3V3",
+      "2": "/Retractable camera/CAM_3V3_QOD"
+    }
+  },
+  "TP7": {
+    "value": "CAM_3V3",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/Retractable camera/CAM_3V3"
+    }
+  },
+  "U5": {
+    "value": "TPS22919DCKR",
+    "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+    "fields": {
+      "MPN": "TPS22919DCKR",
+      "Footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "Datasheet": "https://www.ti.com/lit/ds/symlink/tps22919.pdf"
+    },
+    "pins": {
+      "1": "+3V3",
+      "3": "/CAM_PWR_EN",
+      "6": "/Retractable camera/CAM_3V3",
+      "5": "/Retractable camera/CAM_3V3_QOD",
+      "2": "GND",
+      "4": "unconnected-(U5-NC-Pad4)"
+    }
+  },
+  "C8": {
+    "value": "1uF",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Footprint": "Capacitor_SMD:C_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/P4_EN",
+      "2": "GND"
+    }
+  },
+  "J4": {
+    "value": "C6 RX / TX / GND",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/C6_UART_RX",
+      "2": "/C6_UART_TX",
+      "3": "GND"
+    }
+  },
+  "R8": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/P4_EN"
+    }
+  },
+  "R9": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/P4_BOOT_N"
+    }
+  },
+  "R10": {
+    "value": "10k",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "+3V3",
+      "2": "/C6_BOOT_EN"
+    }
+  },
+  "SW50": {
+    "value": "P4_RESET",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/P4_EN",
+      "2": "GND"
+    }
+  },
+  "SW51": {
+    "value": "P4_BOOT",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/P4_BOOT_N",
+      "2": "GND"
+    }
+  },
+  "SW52": {
+    "value": "C6_BOOT",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "1": "/C6_BOOT_N",
+      "2": "GND"
+    }
+  },
+  "TP1": {
+    "value": "P4_EN",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/P4_EN"
+    }
+  },
+  "TP2": {
+    "value": "P4_BOOT_N",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/P4_BOOT_N"
+    }
+  },
+  "TP3": {
+    "value": "C6_UART_TX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/C6_UART_TX"
+    }
+  },
+  "TP4": {
+    "value": "C6_UART_RX",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "/C6_UART_RX"
+    }
+  },
+  "TP5": {
+    "value": "GND",
+    "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+    "fields": {
+      "Footprint": "TestPoint:TestPoint_Pad_D1.0mm"
+    },
+    "pins": {
+      "1": "GND"
+    }
+  },
+  "D50": {
+    "value": "Exam request (colour TBD)",
+    "footprint": "",
+    "fields": {
+      "Footprint": ""
+    },
+    "pins": {
+      "2": "/Exam mode/EXAM_LED_A",
+      "1": "GND"
+    }
+  },
+  "R11": {
+    "value": "1k (indicator draft)",
+    "footprint": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Footprint": "Resistor_SMD:R_0603_1608Metric"
+    },
+    "pins": {
+      "1": "/EXAM_LED_EN",
+      "2": "/Exam mode/EXAM_LED_A"
+    }
+  }
+}

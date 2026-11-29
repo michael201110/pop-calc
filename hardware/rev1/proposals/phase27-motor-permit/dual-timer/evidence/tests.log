@@ -1,0 +1,18 @@
+test_actual_exported_pin_contract_and_exact_timer_variants (__main__.DualTimerTests.test_actual_exported_pin_contract_and_exact_timer_variants) ... ok
+test_both_open_rsets_remain_an_unsafe_counterexample (__main__.DualTimerTests.test_both_open_rsets_remain_an_unsafe_counterexample) ... ok
+test_cancel_does_not_clear_active_timer_or_give_fresh_early_budget (__main__.DualTimerTests.test_cancel_does_not_clear_active_timer_or_give_fresh_early_budget) ... ok
+test_each_rset_open_before_trigger_is_still_bounded (__main__.DualTimerTests.test_each_rset_open_before_trigger_is_still_bounded) ... ok
+test_each_single_open_rset_during_pulse_is_bounded_by_other (__main__.DualTimerTests.test_each_single_open_rset_during_pulse_is_bounded_by_other) ... ok
+test_either_window_stuck_low_inhibits (__main__.DualTimerTests.test_either_window_stuck_low_inhibits) ... ok
+test_full_new_budget_only_after_both_expired_and_explicit_rearm (__main__.DualTimerTests.test_full_new_budget_only_after_both_expired_and_explicit_rearm) ... ok
+test_full_temperature_initial_tolerance_screen_one_failed_timer (__main__.DualTimerTests.test_full_temperature_initial_tolerance_screen_one_failed_timer) ... ok
+test_healthy_first_expiry_latches_until_disarm (__main__.DualTimerTests.test_healthy_first_expiry_latches_until_disarm) ... ok
+test_rapid_retriggers_do_not_extend_existing_overlap (__main__.DualTimerTests.test_rapid_retriggers_do_not_extend_existing_overlap) ... ok
+test_safety_fault_clear_cannot_restart_held_arm (__main__.DualTimerTests.test_safety_fault_clear_cannot_restart_held_arm) ... ok
+test_shared_combining_gate_stuck_high_remains_unsafe (__main__.DualTimerTests.test_shared_combining_gate_stuck_high_remains_unsafe) ... ok
+test_shared_timing_and_gate_bypass_wiring_mutations_rejected (__main__.DualTimerTests.test_shared_timing_and_gate_bypass_wiring_mutations_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.024s
+
+OK

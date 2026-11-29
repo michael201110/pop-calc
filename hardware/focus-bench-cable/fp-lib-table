@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "popcalc_fpc") (type "KiCad") (uri "${KIPRJMOD}/popcalc_fpc.pretty") (options "") (descr "Focus flex cable contacts")))

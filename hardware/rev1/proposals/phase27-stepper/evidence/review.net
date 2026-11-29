@@ -1,0 +1,1668 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\michael\\Documents\\GitHub\\popcalc\\hardware\\rev1\\proposals\\phase27-stepper\\stepper-review.kicad_sch")
+		(date "2026-10-24T08:16:29")
+		(tool "Eeschema 10.0.5")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Phase27 isolated bipolar stepper proposal")
+				(company)
+				(rev "approval-study")
+				(date "2026-10-24")
+				(source "stepper-review.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C601")
+			(value "22nF TOFF RC STUDY")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0f9b484c-92a6-51fa-90a7-6c137444eb1f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C602")
+			(value "10nF EN/FAULT STUDY")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5eef90de-fbf3-5ffb-834d-74a56449a519")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C603")
+			(value "1nF STBY STUDY")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a7d9c8a3-0b69-5872-b7af-0332fcb929aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C604")
+			(value "2.2uF >=16V LOCAL STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "67bd2921-7a0c-537e-ba51-784298197e00")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C605")
+			(value "22uF >=16V BULK STUDY")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4c53327d-4bf9-5414-89e0-f0e5cdfd1eea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C606")
+			(value "100nF REF FILTER STUDY")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "40d61762-7b0a-54fa-9ee9-4bee344c3e7e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R601")
+			(value "1.50R 1% >=0.1W STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "765e28d3-579e-5b9f-b2d2-e3167032c871")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R602")
+			(value "1.50R 1% >=0.1W STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ddfb4b22-f4df-5d97-92b7-4da83840d179")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R603")
+			(value "200k 1% CURRENT STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5bb79748-b80f-569d-8907-e63d57852c8e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R604")
+			(value "10k 1% CURRENT STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "df4c4028-f907-5feb-a460-2c8a7ff6ab56")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R605")
+			(value "47k TOFF STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c33ac9e-4591-5049-b786-89b4e92a3cb9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R606")
+			(value "1k TOFF RC STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fc253ac2-3ecf-5164-99a6-03cb31cecb18")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R607")
+			(value "18k EN/FAULT PULLUP STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f6770b24-e8f7-514e-ab8d-a7e2b0cfdb00")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R608")
+			(value "100k STBY DEFAULT-OFF STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e108ef33-3ece-5b7a-b5d0-1218a17811f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R609")
+			(value "100k STEP IDLE STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cc2bc1fe-9b64-5e3c-b87e-4227d40d4a7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R610")
+			(value "100k DIR IDLE STUDY")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "641e7f1d-e9d6-50b4-a3d0-5f6b5c600936")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U601")
+			(value "STSPIN220 CANDIDATE")
+			(footprint "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm")
+			(datasheet "www.st.com/resource/en/datasheet/stspin220.pdf")
+			(fields
+				(field
+					(name "MPN") "STSPIN220")
+				(field
+					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm")
+				(field
+					(name "Datasheet") "www.st.com/resource/en/datasheet/stspin220.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Driver_Motor")
+				(part "STSPIN220")
+				(description "Low voltage stepper motor driver, 1.8V to 10V input, 1.3Arms output, 0.4Ω Rdson per phase (typical), QFN-16 package")
+			)
+			(property
+				(name "MPN")
+				(value "STSPIN220")
+			)
+			(property
+				(name "Sheetname")
+				(value "stepper-review")
+			)
+			(property
+				(name "Sheetfile")
+				(value "stepper-review.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "motor driver stepper")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "VQFN*1EP*3x3mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "72610afb-7c8f-5b46-bb49-643dce479473")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x07")
+			(description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x07")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Driver_Motor")
+			(part "STSPIN220")
+			(description "Low voltage stepper motor driver, 1.8V to 10V input, 1.3Arms output, 0.4Ω Rdson per phase (typical), QFN-16 package")
+			(docs "www.st.com/resource/en/datasheet/stspin220.pdf")
+			(footprints
+				(fp "VQFN*1EP*3x3mm*P0.5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "STSPIN220")
+				(field
+					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm")
+				(field
+					(name "Datasheet") "www.st.com/resource/en/datasheet/stspin220.pdf")
+				(field
+					(name "Description") "Low voltage stepper motor driver, 1.8V to 10V input, 1.3Arms output, 0.4Ω Rdson per phase (typical), QFN-16 package")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "DIR")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "STCK")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "OUTA1")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "SENSEA")
+					(type "power_out")
+				)
+				(pin
+					(num "5")
+					(name "OUTA2")
+					(type "power_out")
+				)
+				(pin
+					(num "6")
+					(name "VS")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "OUTB2")
+					(type "power_out")
+				)
+				(pin
+					(num "9")
+					(name "SENSEB")
+					(type "power_out")
+				)
+				(pin
+					(num "10")
+					(name "OUTB1")
+					(type "power_out")
+				)
+				(pin
+					(num "11")
+					(name "REF")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "TOFF")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "EN/FLT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "STBY/RESET")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "MODE2")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "MODE1")
+					(type "input")
+				)
+				(pin
+					(num "17")
+					(name "EPAD")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Driver_Motor")
+			(uri "${KICAD10_SYMBOL_DIR}/Driver_Motor.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/COIL_A1")
+			(class "Default")
+			(node
+				(ref "U601")
+				(pin "3")
+				(pinfunction "OUTA1_3")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "2")
+			(name "/COIL_A2")
+			(class "Default")
+			(node
+				(ref "U601")
+				(pin "5")
+				(pinfunction "OUTA2_5")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "3")
+			(name "/COIL_B1")
+			(class "Default")
+			(node
+				(ref "U601")
+				(pin "10")
+				(pinfunction "OUTB1_10")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "4")
+			(name "/COIL_B2")
+			(class "Default")
+			(node
+				(ref "U601")
+				(pin "8")
+				(pinfunction "OUTB2_8")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "5")
+			(name "/DRIVER_DIR_3V3_BOUNDARY")
+			(class "Default")
+			(node
+				(ref "R610")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "1")
+				(pinfunction "DIR_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "6")
+			(name "/DRIVER_LOGIC_3V3_REVIEW")
+			(class "Default")
+			(node
+				(ref "R603")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R607")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/DRIVER_STEP_3V3_BOUNDARY")
+			(class "Default")
+			(node
+				(ref "R609")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "2")
+				(pinfunction "STCK_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "8")
+			(name "/EN_FAULT_OD_INTERLOCK_BOUNDARY")
+			(class "Default")
+			(node
+				(ref "C602")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R607")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "13")
+				(pinfunction "EN/FLT_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C601")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C602")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C603")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C604")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C605")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C606")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R601")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R602")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R604")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R605")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R608")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R609")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R610")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "15")
+				(pinfunction "MODE2_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U601")
+				(pin "16")
+				(pinfunction "MODE1_16")
+				(pintype "input")
+			)
+			(node
+				(ref "U601")
+				(pin "17")
+				(pinfunction "EPAD_17")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U601")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "10")
+			(name "/MOTOR_VS_REVIEW")
+			(class "Default")
+			(node
+				(ref "C604")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C605")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "6")
+				(pinfunction "VS_6")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "11")
+			(name "/REF_CURRENT_STUDY")
+			(class "Default")
+			(node
+				(ref "C606")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R603")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R604")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "11")
+				(pinfunction "REF_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/SENSE_A")
+			(class "Default")
+			(node
+				(ref "R601")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "4")
+				(pinfunction "SENSEA_4")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "13")
+			(name "/SENSE_B")
+			(class "Default")
+			(node
+				(ref "R602")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "9")
+				(pinfunction "SENSEB_9")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "14")
+			(name "/STBY_3V3_PERMIT_BOUNDARY")
+			(class "Default")
+			(node
+				(ref "C603")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R608")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "14")
+				(pinfunction "STBY/RESET_14")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "15")
+			(name "/TOFF_RC")
+			(class "Default")
+			(node
+				(ref "C601")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R606")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/TOFF_STUDY")
+			(class "Default")
+			(node
+				(ref "R605")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R606")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U601")
+				(pin "12")
+				(pinfunction "TOFF_12")
+				(pintype "input")
+			)
+		)
+	)
+)

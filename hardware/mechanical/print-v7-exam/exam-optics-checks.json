@@ -1,0 +1,50 @@
+{
+  "D50_kicad_center_mm": [
+    96.6,
+    26.5
+  ],
+  "window_center_on_case_mm": [
+    -1.2,
+    78.5,
+    8.87
+  ],
+  "rod_diameter_mm": 1.75,
+  "reamed_channel_nominal_mm": 2.14,
+  "axis_angle_from_z_deg": 0,
+  "nominal_length_on_axis_mm": 6.52,
+  "air_gap_to_D50_max_step_envelope_mm": 0.2358,
+  "collar_outer_diameter_mm": 3.16,
+  "clear_pipe_removal_positions": 9,
+  "camera_pose_count": 17,
+  "cap_removal_positions_each": 11,
+  "board_insertion_positions": 86,
+  "physical_visibility_tested": false,
+  "R11_clearance_check": {
+    "KiCad_center_mm": [
+      96.35,
+      24.15
+    ],
+    "checked_envelope_xy_mm": [
+      1.8,
+      1.0
+    ],
+    "checked_maximum_z_mm": 1.64,
+    "sleeve_and_top_cap_poses": 23,
+    "interference_count": 0
+  },
+  "exact_populated_pcb_verification": {
+    "source_pcb_sha256": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
+    "populated_step_sha256": "8a6c57a85875c02c9460cc48f25f8e952a0a8204875764faecad80c452bda432",
+    "LED_bbox_case_mm": [
+      -1.6,
+      77.7,
+      1.0142,
+      -0.8,
+      79.3,
+      2.1142
+    ],
+    "air_gap_mm": 0.2358,
+    "nearby_populated_step_clashes": 0,
+    "physical_tested": false
+  }
+}

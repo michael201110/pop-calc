@@ -1,0 +1,19 @@
+gpio,module_pad,current,assessment
+1,16,NC at carrier,on-module32k crystal
+6,21,NC at carrier,on-module C6 handshake
+12,27,NC at carrier,Available documentary3.3V P4 GPIO; physical revision confirmation required
+13,28,NC at carrier,Available documentary3.3V P4 GPIO; physical revision confirmation required
+34,61,NC at carrier,STRAP: usable only with defined latch policy
+36,63,NC at carrier,STRAP / module boot-enable pull-up
+37,64,NC at carrier,STRAP / UART0-download role
+38,65,NC at carrier,STRAP / UART0-download role
+39,67,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+40,68,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+41,69,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+42,70,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+43,71,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+44,72,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+48,76,NC at carrier,VO4 off/1.8V bank; not direct3.3V
+53,81,NC at carrier,Available documentary3.3V P4 GPIO; physical revision confirmation required
+54,82,NC at carrier,on-module C6 reset
+0,88,NC at carrier,on-module32k crystal

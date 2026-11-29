@@ -1,0 +1,22 @@
+{
+  "checked": "2026-10-25",
+  "primary_sources": [
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf",
+      "revision": "N",
+      "used_for": "DBV pin map, dual noninverting Schmitt function; raw-return conditioning; no land release"
+    },
+    {
+      "url": "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf",
+      "revision": "12",
+      "used_for": "GW package, I1/I0/S pin map and truth table; transition-rate restriction retained"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+      "revision": "I",
+      "used_for": "DBV three-input AND gate pin map"
+    }
+  ],
+  "local_pdf_cache": false,
+  "physical_verified": false
+}

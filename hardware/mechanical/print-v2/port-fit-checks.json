@@ -1,0 +1,173 @@
+{
+  "camera_throat_mm": [
+    11.58,
+    7.68
+  ],
+  "camera_entry_mm": [
+    12.09,
+    8.19
+  ],
+  "usb_overmold_check_mm": [
+    13,
+    7
+  ],
+  "usb_throat_mm": [
+    9.75,
+    4.1
+  ],
+  "usb_outer_pocket_mm": [
+    13.95,
+    7.95
+  ],
+  "usb_overmold_front_plane": 187.17,
+  "usb_pocket_floor_plane": 187.02,
+  "sampled_plug_misalignment_mm": 0.16,
+  "button_face_size_mm": [
+    8.35,
+    2.8
+  ],
+  "button_projection_mm": 1.18,
+  "button_previous_projection_mm": 0.34,
+  "button_tip_gap_from_Sw54_model_mm": 0.1625,
+  "camera_poses": 17,
+  "continuous_camera_sweep_bounds": [
+    [
+      "Camera circuit",
+      [
+        115.25,
+        2.8292,
+        123.75,
+        2.9292
+      ]
+    ],
+    [
+      "Camera head",
+      [
+        115.25,
+        -1.5708,
+        123.75,
+        2.8292
+      ]
+    ],
+    [
+      "Camera head",
+      [
+        115.25,
+        2.9292,
+        123.75,
+        3.2292
+      ]
+    ],
+    [
+      "Cap",
+      [
+        114.1,
+        -2.6708,
+        124.9,
+        4.2292
+      ]
+    ],
+    [
+      "Cover Acrylic",
+      [
+        115.55,
+        -2.6708,
+        123.45,
+        -2.1708
+      ]
+    ]
+  ],
+  "camera_transverse_allowance_mm": 0.1,
+  "fixed_clearance_check": "passed",
+  "physical_print_tested": false,
+  "native_vs_print_cap_volume_difference_mm3": {
+    "top": 2.4101609596982598e-11,
+    "bottom": 1.3415046851150692e-11
+  },
+  "meshes": [
+    {
+      "name": "01-sleeve-side-down-with-breakaway-ribs.stl",
+      "closed": true,
+      "sha256": "446e54d1c42ea7a11068f45bdb420a04d68625f7dc5d765d20b263519a0ca9a2",
+      "triangles": 26928
+    },
+    {
+      "name": "02-top-cap-fitted-camera-opening.stl",
+      "closed": true,
+      "sha256": "1468c327ce7ae13a7b5b4be0db680d40006030bdb4d7d6cbdb1e425da79c8cbb",
+      "triangles": 4384
+    },
+    {
+      "name": "03-bottom-cap-recessed-usb-c.stl",
+      "closed": true,
+      "sha256": "1427953734d5532620d726482ec851d22f6ba1f7a6e4814dc8e9e7c20c0aca86",
+      "triangles": 4930
+    },
+    {
+      "name": "04-function-key-head-29.stl",
+      "closed": true,
+      "sha256": "39df6c0ba23dbd72962b10b4724408f564a6e1ec6db9c8886ea17aae03e3b5dc",
+      "triangles": 3861
+    },
+    {
+      "name": "05-number-key-head-20.stl",
+      "closed": true,
+      "sha256": "09e8f32da007e5df675a8c369251b8d0ab8ae277d14aadcba176375d0cbed523",
+      "triangles": 4083
+    },
+    {
+      "name": "06-function-key-retainer-TPU-29.stl",
+      "closed": true,
+      "sha256": "bd31053ea8a4647ec708d1b41fbf986103d19abd4d0a56da6c9a202eff3682f9",
+      "triangles": 1896
+    },
+    {
+      "name": "07-number-key-retainer-TPU-18.stl",
+      "closed": true,
+      "sha256": "d1ce13c6e57213b87e35062a30b0baef151be782aea37a6b1bddd49e7a403db3",
+      "triangles": 1896
+    },
+    {
+      "name": "08-corner-key-retainer-TPU-2.stl",
+      "closed": true,
+      "sha256": "6c6c805d37e839931ff09129bd2cf98785a9c4d84009a49dc7d54142be8c0793",
+      "triangles": 1884
+    },
+    {
+      "name": "09-straight-key-stem-48.stl",
+      "closed": true,
+      "sha256": "0f3a04dff65ead3b7d49bd50c3268e9d00142a33504b9e5e4ced90c16294dd09",
+      "triangles": 2372
+    },
+    {
+      "name": "10-SW3-offset-key-stem.stl",
+      "closed": true,
+      "sha256": "d347cfc858ce5c06e97f4e65b114e7ad091aecc61b2bd2a5dc14bf36abee9cbe",
+      "triangles": 2434
+    },
+    {
+      "name": "11-three-aperture-fit-coupon.stl",
+      "closed": true,
+      "sha256": "36507b981906f6e73de8c88496dd93b857ade9aff4c96d437f099ccf003f3dc3",
+      "triangles": 972
+    },
+    {
+      "name": "12-straight-stem-short-tip.stl",
+      "closed": true,
+      "sha256": "8cf3685c9d6bd47b9224f323f9badb95feefd0f385aac1e3c1223efe0a1f4d09",
+      "triangles": 2372
+    },
+    {
+      "name": "13-straight-stem-long-tip.stl",
+      "closed": true,
+      "sha256": "33cc9a8d929d37f910b00b8010b3ad0870c3f2cf6c783fcfbb50d91c662d699f",
+      "triangles": 2372
+    },
+    {
+      "name": "14-raised-side-button-TPU.stl",
+      "closed": true,
+      "sha256": "ef6ef92ffb852c0f354b071c967fbb5a15f551847c807d50021289862564e686",
+      "triangles": 3932
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-28",
+  "baseline": "restored two-sided design before the rejected single-sided conversion",
+  "verdict": "Electrical, firmware and release data strong; repository management and handoff weak; Fusion geometry healthy but not archived and weakly parameterized.",
+  "findings": {
+    "high": [
+      "REPO-01 no version control",
+      "REPO-02 stale SHA256SUMS",
+      "REPO-03 stale AI handoff",
+      "REPO-04 stale hardware index"
+    ],
+    "medium": [
+      "REPO-05 164 broken links",
+      "REPO-06 hardcoded old repo paths",
+      "REPO-07 live V7 Fusion not archived",
+      "REPO-08 0 user parameters",
+      "REPO-09 workspace bloat and duplicates"
+    ],
+    "low": [
+      "REPO-10 undocumented side-button protrusion",
+      "FUS-01 intra-group model overlaps",
+      "DOC-01 stale copy manifest",
+      "DOC-02 .history not ignored"
+    ]
+  },
+  "repository": {
+    "workspace_files_excluding_tools": 3911,
+    "workspace_size_mb_excluding_tools": 936.3,
+    "firmware_build_files": 1603,
+    "firmware_build_size_mb": 271.8,
+    "sha256sums_entries": 1185,
+    "sha256sums_match": 1120,
+    "sha256sums_mismatch": 60,
+    "sha256sums_missing": 5,
+    "sha256sums_unlisted_current_files": 2895,
+    "local_markdown_links": 755,
+    "broken_markdown_links": 164,
+    "files_with_old_popcalc_path": 51,
+    "legacy_fusion_scripts_with_old_path": 47
+  },
+  "boards": {
+    "rev1_main": {
+      "footprints": 245,
+      "F_Cu": 244,
+      "B_Cu": 1,
+      "drc": "0/0/0",
+      "erc": 0,
+      "cpl_rows": 231,
+      "cpl_top": 230,
+      "cpl_bottom": 1,
+      "bom_lines": 60
+    },
+    "thin_main": {
+      "footprints": 251,
+      "F_Cu": 244,
+      "B_Cu": 7,
+      "drc": "0/0/0",
+      "erc": 0,
+      "cpl_rows": 236,
+      "cpl_top": 229,
+      "cpl_bottom": 7
+    },
+    "display_adapter": {
+      "footprints": 8,
+      "F_Cu": 8,
+      "drc": "0/0/0",
+      "erc": 0,
+      "cpl_rows": 8,
+      "all_top": true
+    },
+    "speaker_carrier": {
+      "footprints": 2,
+      "F_Cu": 2,
+      "drc": "0/0/0",
+      "erc": 0
+    },
+    "display_flex": {
+      "footprints": 2,
+      "F_Cu": 2,
+      "drc": "0/0"
+    },
+    "bench_cable": {
+      "footprints": 2,
+      "F_Cu": 2,
+      "drc": "0/0"
+    }
+  },
+  "firmware": {
+    "host_assertions": 1574,
+    "host_status": "PASS",
+    "target_images": "6/6 PASS"
+  },
+  "fusion": {
+    "document": "pop!calc V7 - Complete Parametric Calculator v3",
+    "version": 3,
+    "saved": true,
+    "modified": false,
+    "unique_components": 509,
+    "occurrences": 1064,
+    "bodies": 1432,
+    "parameters": 481,
+    "user_parameters": 0,
+    "sketches": 94,
+    "under_constrained_sketches": 0,
+    "root_timeline_features": 21,
+    "timeline_issues": 0,
+    "keys_expected": 49,
+    "keys_complete": 49,
+    "cross_group_interference_mm3": 0,
+    "sleeve_bbox_mm": [
+      90.6,
+      167.7,
+      14.52
+    ],
+    "overall_bbox_mm": [
+      91.78,
+      167.7,
+      15.5098
+    ],
+    "d50_bbox_mm": [
+      -1.6,
+      77.7,
+      1.0142,
+      -0.8,
+      79.3,
+      2.1142
+    ],
+    "side_pill_bbox_mm": [
+      42.89,
+      14.025,
+      0.25,
+      46.48,
+      22.375,
+      3.05
+    ],
+    "side_pill_protrusion_mm": 1.18
+  },
+  "release_hashes": {
+    "rev1_main_pcb": "d035c505af268feb7b5404f723c0d86586105b283daa20d662d39fb1b507bf6d",
+    "thin_main_pcb": "2032f65029f726a40865272fcf1f311cde4e0c88902b75e61f07bd82f3e634f2",
+    "adapter_pcb": "d2832cfb4c306384a889120e22690dd3cbc8105f03cf2507d1a07725d1ddfcfc",
+    "speaker_carrier_pcb": "4bfd9744a6175eb42ff4b6cc2b15bf2e37d335290ba2e57bcd1b52d710a01528",
+    "rev1_package_zip": "b1e8fc04d765d9b7dbf6c409ee80b2984778a20d179e0df79cbb31eb90767166"
+  },
+  "physical_tests_run": false
+}

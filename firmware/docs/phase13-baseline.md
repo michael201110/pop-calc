@@ -1,0 +1,11 @@
+# Phase 13 baseline and decisions
+
+20 October 2026. Work performed directly in the existing laptop directory; no clone, checkout, relocation, Git initialization, remote, push or hardware change. The Git repository has no commits and the project is untracked; no reset or cleanup was performed. Initial sandbox-related Git inspection failures were resolved when unrestricted access became available.
+
+Read the Phases 11-12 handover, capabilities, UI/storage/build/performance sources and hardware blocker report. Portable math lives in calculator; Application in ui owns editor/history/pages; host/main.cpp transports the shared native framebuffer; main/main.cpp previously ran a diagnostic loop. Nine existing components were retained.
+
+Fresh native and UBSan builds each passed all 581 assertions before application changes. The original preview executable was locked, so `build_host.py --phase13` creates a separate build-output directory in this same project. It does not create another checkout. Baseline logs: `validation/phase13/baseline/`. The old executable served an isolated preview on port 8766: 68+24+66 UI/API checks and 65 independent references passed; results are in `baseline-live/`. The existing CTest binary also passed 1/1 before its later rebuild. The original host resolution/persistence suite passed 15 checks against the original executable. The initially attached preview's exact mode exposed state-dependent test setup; the original UI test now explicitly selects its expected angle/format/precision/approximate mode.
+
+Decisions: preserve the mathematical algorithms and physical assignments; add contextual keyboard forms, a shared Runtime around Application, a bounded snapshot worker, versioned session journal and conservative renderer invalidation. Use a headless embedded backend until a real panel is qualified. Keep the restricted-mode gate, scanner gate and charging prohibition. Do not enable PSRAM timing or invent panel/GPIO initialization. Existing primary/SHIFT/ALPHA assignments remain authoritative in keymap.json; the previously unassigned SHIFT+ALPHA combination opens contextual tools.
+
+Baseline gaps retained for honest handover: general CAS, arbitrary precision, advanced graph types, programming/files, production panel/input qualification and physical testing are outside this milestone.

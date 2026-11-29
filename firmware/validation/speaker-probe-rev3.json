@@ -1,0 +1,20 @@
+{
+  "profile": "speaker-probe",
+  "toolchain": "ESP-IDF 6.1",
+  "target": "esp32p4",
+  "sha256": {
+    "bootloader.bin": "ac4790b0e30f0d5f6074e3beae0cb4e0c2b8dbccad697df66063bfd4833d7f7f",
+    "partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "popcalc_speaker_probe.bin": "dd2ccf9cf9172085cf2f95c43ba620416c4adc033a75e58a78c248492be416a5"
+  },
+  "returncode": 0,
+  "hardware_tested": false,
+  "source_sha256": {
+    "firmware/diagnostics/speaker-probe/CMakeLists.txt": "94a99d78163c69766357c7e5d031c12f31a959b775d6c3eff3d9b8046a6bd1b5",
+    "firmware/diagnostics/speaker-probe/sdkconfig.defaults": "d72d8d14a5a01396126a478521aa05ca600b2a59d91745567daf0e66e86a6560",
+    "firmware/diagnostics/speaker-probe/main/CMakeLists.txt": "adb0f2761bcd026c378d61f5ef7997c620b033a8d5d9bea0ba2067c38b043010",
+    "firmware/diagnostics/speaker-probe/main/speaker_probe.cpp": "2c86220d462754b56b2c7fcaf51e8a53272a012578c1afe0dc65c2254f40ce07",
+    "firmware/main/speaker_test.cpp": "158d6d8be1866ec045d2dc1c6ecac9f3878f86098f7703625df2c00b19f131bd",
+    "firmware/main/speaker_test.hpp": "770d186f71b1f62eff410b3494324c344a178b14b04f988256ad6051adb42dcf"
+  }
+}

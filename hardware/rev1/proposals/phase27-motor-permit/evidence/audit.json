@@ -1,0 +1,27 @@
+{
+  "status": "ISOLATED LOGIC STUDY PASS; HARDWARE SAFETY QUALIFICATION OPEN",
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "IC_pin_net_checks": 30,
+  "model_tests": 13,
+  "wiring_mutations_rejected": 8,
+  "known_counterexample": "Open RSET/ISET below about500nA can leave timer pulse HIGH indefinitely. Not acceptable as a sole fault-tolerant maximum-on protection.",
+  "model_scope": "Ideal discrete-event logic, not analog simulation, gate-delay proof or hardware testing",
+  "production_unchanged": true,
+  "protected_files": 23,
+  "PCB_sha256": "e1db459dea67aab0e38242570beba51c0e358c71c99a5ba4fe945b04258e51b3",
+  "charging_enabled": false,
+  "physical_tested": false,
+  "GPIO_assignments_changed": false,
+  "review_source_sha256": {
+    "hardware/tools/phase27_motor_permit_review.py": "6802085930ac0a97ffc55e6752e9567c918fbb1c54deefd3e8b5befc2062c1b6",
+    "hardware/tools/phase27_motor_permit_test.py": "16662301720f090009345f7eecc90bdd14a3c554dc2ec4c6ee6c2c7b7265b099",
+    "hardware/rev1/proposals/phase27-motor-permit/motor-permit-review.kicad_sch": "2edcd341180eafa7848a910ada0ae440f9247b7f4603a69224928c470f5e3251",
+    "hardware/rev1/proposals/phase27-motor-permit/motor-permit-review.kicad_sym": "a4997f0757c522631649bf76c64907960310e4c643bac7e956e5c8bb67d6125e",
+    "hardware/rev1/proposals/phase27-motor-permit/sym-lib-table": "b5c8fee8224d3f9a2220dc5500f40f167239d6acf011dbaca46786dba0d16806",
+    "hardware/rev1/proposals/phase27-motor-permit/README.md": "fd81ce9a29222e7def6ff917df6589e3e8b49ef8dcaed22cac6433e2ec1708ed",
+    "hardware/rev1/proposals/phase27-motor-permit/pin-net-review.csv": "26a42ad5a3825a7eb960a3efe31e970af690fc8886ccfc4000102ef6ff90d31e",
+    "hardware/rev1/proposals/phase27-motor-permit/bom-review.csv": "68094008fce831a16165399beb3f292aac26fb210d5a22fd312372fe7f4d2a9c",
+    "hardware/rev1/proposals/phase27-motor-permit/evidence/sources.json": "a988d7cf8e8e60c6f345b25972b6d618a6a712a1284c8c6c0b5742b9e0e4e6b4"
+  }
+}
