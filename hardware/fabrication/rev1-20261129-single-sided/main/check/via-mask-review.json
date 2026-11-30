@@ -1,17 +1,12 @@
 {
-  "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
-  "previous_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+  "pcb_sha256": "864504cd54e359342ecb88149b8023a09955ef88e77844f19437270a5b50255e",
+  "previous_pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
   "previous_vias_breaking_into_mask_openings": 13,
   "previous_vias_under_0p10_mm_to_mask": 14,
   "mask_and_drill_screen": {
-    "via_drills": 646,
+    "via_drills": 648,
     "minimum_unfilled_drill_to_mask_mm": 0.11,
-    "filled_and_capped_vias_gerber_xy_mm": [
-      [
-        119.04,
-        -74.76
-      ]
-    ]
+    "filled_and_capped_vias_gerber_xy_mm": []
   },
   "moved_vias": [
     {
@@ -243,18 +238,383 @@
       ]
     }
   ],
-  "special_process": [
-    {
-      "part": "U2",
-      "net": "/SYS_RAW",
-      "x_mm": 119.04,
-      "y_mm": 74.76,
-      "drill_mm": 0.3,
-      "finish": "Epoxy filled, planarized and copper capped both faces"
-    }
-  ],
+  "special_process": [],
   "high_speed_adjacent_reference_plane_samples_match": true,
   "high_speed_via_nearest_ground_changes": [],
   "supplier_approved": false,
-  "physical_tests_run": false
+  "physical_tests_run": false,
+  "charger_escape": {
+    "sys_raw_old_via_mm": [
+      119.04,
+      74.76
+    ],
+    "sys_raw_via_mm": [
+      118.76,
+      75.3
+    ],
+    "sys_raw_front_mm": [
+      [
+        118.90933,
+        74.904356
+      ],
+      [
+        118.76,
+        75.3
+      ]
+    ],
+    "sys_raw_back_mm": [
+      [
+        118.32,
+        75.6
+      ],
+      [
+        118.76,
+        75.3
+      ]
+    ],
+    "ilim_vias_mm": [
+      [
+        119.839583,
+        75.219356
+      ],
+      [
+        118.16,
+        77.68
+      ]
+    ],
+    "ilim_paths": [
+      {
+        "layer": "F.Cu",
+        "mm": [
+          [
+            119.909583,
+            74.904356
+          ],
+          [
+            119.839583,
+            75.219356
+          ]
+        ]
+      },
+      {
+        "layer": "In1.Cu",
+        "mm": [
+          [
+            119.839583,
+            75.219356
+          ],
+          [
+            119.439583,
+            76.459356
+          ],
+          [
+            118.359583,
+            77.419356
+          ],
+          [
+            118.16,
+            77.68
+          ]
+        ]
+      },
+      {
+        "layer": "F.Cu",
+        "mm": [
+          [
+            118.16,
+            77.68
+          ],
+          [
+            118.44,
+            77.28
+          ]
+        ]
+      }
+    ],
+    "tmr_back_mm": [
+      [
+        121.510739,
+        73.332413
+      ],
+      [
+        119.569941,
+        77.35
+      ]
+    ],
+    "monitor_back_mm": [
+      [
+        122.015129,
+        73.770987
+      ],
+      [
+        122.1,
+        73.6
+      ]
+    ],
+    "reg_3v3_old_mm": [
+      [
+        [
+          121.1,
+          77.05
+        ],
+        [
+          120.95,
+          76.9
+        ],
+        2.6
+      ],
+      [
+        [
+          120.95,
+          76.9
+        ],
+        [
+          120.95,
+          76.75
+        ],
+        2.2
+      ],
+      [
+        [
+          120.95,
+          76.75
+        ],
+        [
+          120.8,
+          76.6
+        ],
+        2.2
+      ],
+      [
+        [
+          120.8,
+          76.6
+        ],
+        [
+          120.8,
+          76.45
+        ],
+        2.2
+      ],
+      [
+        [
+          120.8,
+          76.45
+        ],
+        [
+          120.8,
+          76.3
+        ],
+        1.8
+      ],
+      [
+        [
+          120.8,
+          76.3
+        ],
+        [
+          120.65,
+          76.15
+        ],
+        1.8
+      ],
+      [
+        [
+          120.65,
+          76.15
+        ],
+        [
+          120.65,
+          76.0
+        ],
+        1.8
+      ],
+      [
+        [
+          120.65,
+          76.0
+        ],
+        [
+          120.65,
+          75.85
+        ],
+        1.55
+      ],
+      [
+        [
+          120.65,
+          75.85
+        ],
+        [
+          120.5,
+          75.7
+        ],
+        1.55
+      ],
+      [
+        [
+          120.5,
+          75.7
+        ],
+        [
+          120.5,
+          75.55
+        ],
+        1.8
+      ],
+      [
+        [
+          120.5,
+          75.55
+        ],
+        [
+          120.5,
+          74.35
+        ],
+        1.55
+      ],
+      [
+        [
+          120.5,
+          74.35
+        ],
+        [
+          120.35,
+          74.2
+        ],
+        1.3
+      ],
+      [
+        [
+          120.35,
+          74.2
+        ],
+        [
+          120.35,
+          74.05
+        ],
+        1.3
+      ]
+    ],
+    "reg_3v3_new_mm": [
+      [
+        [
+          120.35,
+          74.05
+        ],
+        [
+          120.586364,
+          74.45
+        ],
+        1.14
+      ],
+      [
+        [
+          120.586364,
+          74.45
+        ],
+        [
+          120.87,
+          74.93
+        ],
+        1.14
+      ],
+      [
+        [
+          120.87,
+          74.93
+        ],
+        [
+          120.937264,
+          75.55
+        ],
+        1.14
+      ],
+      [
+        [
+          120.937264,
+          75.55
+        ],
+        [
+          120.975236,
+          75.9
+        ],
+        1.14
+      ],
+      [
+        [
+          120.975236,
+          75.9
+        ],
+        [
+          121.013208,
+          76.25
+        ],
+        1.3
+      ],
+      [
+        [
+          121.013208,
+          76.25
+        ],
+        [
+          121.051179,
+          76.6
+        ],
+        1.8
+      ],
+      [
+        [
+          121.051179,
+          76.6
+        ],
+        [
+          121.1,
+          77.05
+        ],
+        2.2
+      ]
+    ]
+  },
+  "dc_power_screen": {
+    "before": {
+      "U4 to JP3": {
+        "mohms_at_20C": 35.466,
+        "modeled_nodes": 368,
+        "max_via_current_fraction": 1.0,
+        "at_1p753A_20C_drop_V": 0.06217,
+        "at_1p753A_70C_85pct_copper_drop_V": 0.08752
+      },
+      "J3 to JP3": {
+        "mohms_at_20C": 25.324,
+        "modeled_nodes": 63,
+        "max_via_current_fraction": 0.707,
+        "at_1p753A_20C_drop_V": 0.04439,
+        "at_1p753A_70C_85pct_copper_drop_V": 0.06249
+      }
+    },
+    "after": {
+      "U4 to JP3": {
+        "mohms_at_20C": 35.796,
+        "modeled_nodes": 362,
+        "max_via_current_fraction": 1.0,
+        "at_1p753A_20C_drop_V": 0.06275,
+        "at_1p753A_70C_85pct_copper_drop_V": 0.08833
+      },
+      "J3 to JP3": {
+        "mohms_at_20C": 25.324,
+        "modeled_nodes": 63,
+        "max_via_current_fraction": 0.707,
+        "at_1p753A_20C_drop_V": 0.04439,
+        "at_1p753A_70C_85pct_copper_drop_V": 0.06249
+      }
+    },
+    "sys_raw_local_mohms_20C_excluding_same_via_barrel": {
+      "pad10_before": 2.8814555677251956,
+      "pad11_before": 2.268305015420333,
+      "pad10_after": 2.3875521066917975,
+      "pad11_after": 3.617750479747313
+    },
+    "drop_delta_mV_at_1p753A": 0.58
+  }
 }

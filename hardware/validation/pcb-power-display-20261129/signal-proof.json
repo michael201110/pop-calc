@@ -3,7 +3,7 @@
   "boards": {
     "rev1": {
       "before_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
-      "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
+      "pcb_sha256": "864504cd54e359342ecb88149b8023a09955ef88e77844f19437270a5b50255e",
       "dsi_routing": {
         "/DSI_DATAP1": {
           "length_mm": 16.84332,
@@ -264,7 +264,8 @@
       ],
       "adjacent_ground_coverage_same_at_all_sample_profiles": true,
       "measured_on_hardware": false,
-      "pre_via_review_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0"
+      "pre_via_review_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
+      "pre_standard_via_pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb"
     },
     "thin": {
       "before_sha256": "3fb9cc89a28aa3e3afd10c35cd4dc7e47e5b38bf226e25df734743429b7e1beb",

@@ -1,12 +1,12 @@
 {
-  "pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb",
+  "pcb_sha256": "864504cd54e359342ecb88149b8023a09955ef88e77844f19437270a5b50255e",
   "fit_source_pcb_sha256": "3f70165afb7022f914910746104b2afb751a11a6c0447ff67bc3cc7c4533fec2",
-  "fit_fingerprint_sha256": "48adceb22b6f012b6c8e2bc891ffaf11811c9756de6a4aa8ddda65d45e487fcb",
+  "fit_fingerprint_sha256": "1fcacb7c9f2900102933ca3aa7ce5f78164968c86c9dd54d1155233e5237d096",
   "strain_screen_scope": "All signal, power and ground trace widths scaled on scratch copies. Copper fills, plated vias, pads and outline held nominal.",
   "width_screen": [
     {
       "trace_width_percent": 75,
-      "tracks": 6191,
+      "tracks": 6178,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
@@ -16,7 +16,7 @@
     },
     {
       "trace_width_percent": 120,
-      "tracks": 6191,
+      "tracks": 6178,
       "unconnected": 0,
       "shorts": 0,
       "remaining_rule_findings_by_type": {
@@ -51,7 +51,7 @@
   "pre_power_width_pcb_sha256": "4cf5f3943fd053915e5d7989e5332d26b259cb01ad362e743d0f49c60dec4099",
   "dc_feed_path_milliohms": {
     "J3_to_JP3": 25.324,
-    "U4_to_JP3": 35.466
+    "U4_to_JP3": 35.796
   },
   "pre_power_display_pcb_sha256": "67a627c204cea65fb4dcff92131f28d7399b0bc037d125ae46f15c378738b508",
   "additional_tented_vias": 17,
@@ -61,7 +61,8 @@
     "C16",
     "C17"
   ],
-  "tested_d356_records": 1490,
+  "tested_d356_records": 1492,
   "pre_via_review_pcb_sha256": "c83addcddf1c7b22b964fad22565179bd2979512507e61293fc18edec19e9df0",
-  "via_mask_review": "via-mask-review.json"
+  "via_mask_review": "via-mask-review.json",
+  "pre_standard_via_pcb_sha256": "c8f53af48561ead4ef864242d32d3a31d735b2225a90f735b9d114e6485410cb"
 }

@@ -1,11 +1,15 @@
 """Check that the shipped pop!calc first-article files agree with each other."""
 
 import argparse
+from collections import Counter
 import csv
 import hashlib
 import json
+import os
 from pathlib import Path, PurePosixPath
 import re
+import subprocess
+from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
@@ -61,7 +65,8 @@ def archive_contents(path, folder=None):
         members = {item.filename for item in archive.infolist() if not item.is_dir()}
         if folder:
             sources = {f"{folder.name}/{item.relative_to(folder).as_posix()}": item
-                       for item in folder.rglob("*") if item.is_file()}
+                       for item in folder.rglob("*")
+                       if item.is_file() and item.suffix not in (".kicad_prl", ".lck")}
             require(members == sources.keys(), f"File list differs for {path.name}")
             for name, item in sources.items():
                 require(archive.read(name) == item.read_bytes(), f"Stale packaged file {name}")
@@ -76,6 +81,65 @@ def check_ipc356(path):
         for row in records
     ), f"Invalid IPC-D-356 test records in {path}")
     return len(records)
+
+
+def check_rev1_exports(cli, board, fabrication):
+    """Compare a fresh CAM export with the Rev1 release, ignoring export dates."""
+    def run(*args):
+        result = subprocess.run(
+            [cli, *map(str, args)], capture_output=True, text=True,
+            encoding="utf-8", errors="replace", timeout=120,
+        )
+        require(result.returncode == 0,
+                f"KiCad {' '.join(map(str, args[:3]))} failed: {(result.stderr or result.stdout).strip()}")
+        return result.stdout.strip()
+
+    def comparable(path, date_headers):
+        if path.suffix == ".gbrjob":
+            job = load_json(path)
+            del job["Header"]["CreationDate"]
+            return job
+        return [line for line in path.read_text(encoding="utf-8-sig").splitlines()
+                if not line.startswith(date_headers)]
+
+    require(run("version") == "10.0.5", "Rev1 plot comparison requires KiCad CLI 10.0.5")
+    layers = "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,Edge.Cuts"
+    with TemporaryDirectory(prefix="popcalc-rev1-") as directory:
+        output = Path(directory)
+        run("pcb", "export", "gerbers", "--layers", layers, "--subtract-soldermask",
+            "--check-zones", "-o", str(output / "gerbers") + os.sep, board)
+        run("pcb", "export", "drill", "--excellon-separate-th",
+            "-o", str(output / "drill") + os.sep, board)
+        for folder, dates in (
+            ("gerbers", ("%TF.CreationDate,", "G04 Created by KiCad ")),
+            ("drill", ("; DRILL file KiCad ", "; #@! TF.CreationDate,")),
+        ):
+            planned = {path.name: path for path in (fabrication / folder).iterdir()}
+            plotted = {path.name: path for path in (output / folder).iterdir()}
+            require(plotted.keys() == planned.keys(), f"Fresh {folder} output has a different file list")
+            for name, path in planned.items():
+                require(comparable(plotted[name], dates) == comparable(path, dates),
+                        f"Fresh output differs from released {name}")
+
+        placement_file = output / "placement.csv"
+        run("pcb", "export", "pos", "--side", "front", "--format", "csv", "--units", "mm",
+            "--smd-only", "--exclude-dnp", "-o", placement_file, board)
+        require(load_csv(placement_file) == load_csv(fabrication / "assembly/kicad-placement.csv"),
+                "Fresh front placements differ from the release")
+
+        ipc_file = output / "popcalc.ipc356"
+        run("pcb", "export", "ipcd356", "-o", ipc_file, board)
+        released_ipc = fabrication / "check/popcalc.ipc356"
+        # The release uses fixed-width mask annotations. Compare the test
+        # records through rotation, including all four unplated (367) features.
+        prefixes = ("317", "327", "367")
+        fresh_ipc = comparable(ipc_file, ("C ",))
+        expected_ipc = comparable(released_ipc, ("C ",))
+        require([row for row in fresh_ipc if not row.startswith(prefixes)] ==
+                [row for row in expected_ipc if not row.startswith(prefixes)] and
+                Counter(row[:71] for row in fresh_ipc if row.startswith(prefixes)) ==
+                Counter(row[:71] for row in expected_ipc if row.startswith(prefixes)),
+                "Fresh IPC-D-356 records differ from the release")
 
 
 def check_rev1_schematic(hardware, check):
@@ -382,6 +446,8 @@ def check_power_display_evidence(hardware, thin_hash, rev1_hash, thin_package, r
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="print the verification summary as JSON")
+    parser.add_argument("--kicad-cli", metavar="PATH",
+                        help="use KiCad CLI 10.0.5 to reproduce the released Rev1 exports")
     options = parser.parse_args()
     hardware = ROOT / "hardware"
     try:
@@ -393,12 +459,15 @@ def main():
             (121.243344, 120.559269, 180),
         )
         check_rev1_schematic(hardware, bench / "main/check")
+        if options.kicad_cli:
+            check_rev1_exports(options.kicad_cli, hardware / "popcalc.kicad_pcb", bench / "main")
         via_review = check_via_mask(hardware / "popcalc.kicad_pcb", bench / "main")
         via_records = load_json(bench / "main/check/via-mask-review.json")
         require(via_records["pcb_sha256"] == pcb_hash and
                 via_records["mask_and_drill_screen"] == via_review,
                 "The current drill and solder-mask review is out of date")
-        fill_callouts = load_csv(bench / "main/check/via-fill.csv")
+        fill_file = bench / "main/check/via-fill.csv"
+        fill_callouts = load_csv(fill_file) if fill_file.is_file() else []
         fill_positions = sorted([float(row["Gerber X mm"]), float(row["Gerber Y mm"])]
                                 for row in fill_callouts)
         require(fill_positions == via_review["filled_and_capped_vias_gerber_xy_mm"],
@@ -414,7 +483,8 @@ def main():
         image_count = check_images(ROOT / "firmware")
         archive_contents(hardware / "camera-flex-thin-quote.zip")
         check_display_flex(hardware)
-    except (OSError, ValueError, KeyError, StopIteration, BadZipFile, ET.ParseError) as error:
+    except (OSError, ValueError, KeyError, StopIteration, BadZipFile,
+            ET.ParseError, subprocess.TimeoutExpired) as error:
         parser.exit(1, f"First-article check failed: {error}\n")
     summary = {"placements": placements, "quote_or_consignment": consigned,
                "print_meshes": meshes, "orca_projects": plates, "firmware_images": image_count,
@@ -425,11 +495,15 @@ def main():
                "unfilled_via_to_mask_mm": via_review["minimum_unfilled_drill_to_mask_mm"],
                "filled_and_capped_vias": len(fill_positions),
                "physical_tests_run": False}
+    if options.kicad_cli:
+        summary["rev1_exports_reproduced"] = True
     if options.json:
         print(json.dumps(summary, indent=2))
     else:
         print(f"PASS — {placements} Rev1 front placements, archived thin fit reference, "
               f"{meshes} meshes, {plates} Orca projects and {image_count} images.")
+        if options.kicad_cli:
+            print("PASS — Rev1 Gerbers, drills, IPC-D-356 geometry and front placements reproduced.")
 
 
 if __name__ == "__main__":

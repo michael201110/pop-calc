@@ -11,7 +11,7 @@ Build the first calculator on an open bench with the front-side Rev1 PCB, rigid 
 | Portable power | [Slim pack requirements and charge release gates](../hardware/docs/slim-portable-power.md) |
 | Camera and speaker | [Waveshare stock-tail fit](../hardware/validation/stock-camera/README.md) · [Camera extension supplier request](../hardware/camera-flex-thin/README.md) · [Camera ID and Hall probe](../firmware/diagnostics/camera-probe/README.md) · [Stationary CSI capture](../firmware/diagnostics/camera-csi/README.md) · [Speaker test](../firmware/diagnostics/speaker-probe/README.md) |
 
-Before ordering, get the fabricator’s stack, CAM, U2 via fill-and-cap and coupon-plan confirmation and approve exact parts and feeder orientation for one front-side first article. Record the delivered lot’s coupon and electrical-test results with the physical bring-up results. [Rev1 order gates](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md) · [Stackup for CAM](../hardware/docs/pcb-stackup.md)
+Before ordering, get the fabricator’s stack, CAM and coupon-plan confirmation and approve exact parts, feeder orientation and the J1 shield solder process for one front-side first article. Record the delivered lot’s coupon and electrical-test results with the physical bring-up results. [Rev1 order gates](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md) · [Stackup for CAM](../hardware/docs/pcb-stackup.md)
 
 ## Verified on the workstation
 
