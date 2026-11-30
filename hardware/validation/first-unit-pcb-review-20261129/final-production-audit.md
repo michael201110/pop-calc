@@ -9,7 +9,7 @@ Release export and assembly notes reconciled on 30 November 2026.
 | Item | SHA-256 |
 |---|---|
 | Native Rev1 main PCB | `864504cd54e359342ecb88149b8023a09955ef88e77844f19437270a5b50255e` |
-| Complete main fabrication ZIP | `c2dc3ea7470516e191bfcc58cd77d3fe79b2f22a97378459ec6e4e5162f99cb7` |
+| Complete main fabrication ZIP | `73fe02f7c6088b307d1aa443d92c56f2d328731cd16712e62af6d58aa71c65ee` |
 | Main Gerber upload ZIP | `54eb504617b2983b2cf1125844968f67e03a04ee7f0e2e1bc2ce155188a37737` |
 | Rigid Focus adapter Gerber ZIP | `aa29c59d2c1ab8d7611f7608ff5019bb377f78d57fb5fcf4b23cf0aeb479e124` |
 
@@ -23,8 +23,8 @@ Release export and assembly notes reconciled on 30 November 2026.
 | Previously suppressed checks | Changing ignored rules to warnings on a scratch copy exposed the two known footprint-name-filter mismatches for J61 and J63 in both ERC and parity. Their assigned parts and pad mappings were verified. |
 | Active display adapter and bench ribbon | Adapter DRC, connectivity, parity and ERC all 0. Bench cable DRC and connectivity both 0. |
 | Release artwork | All ten main Gerbers, the Gerber job and both Excellon files reproduced from the checked-in PCB with the release flags, ignoring date headers. The adapter Gerbers and plated drill export also reproduce. Its current NPTH export is empty. |
-| Schematic and bare-board netlists | Fresh schematic export reproduced 245 components, 205 nets and 719 pin entries. All 1,492 IPC-D-356 identifiers and geometry fields match the fresh export. This includes 652 plated records, 836 surface features and four unplated records. The released fixed-width IPC file carries separate mask annotations. |
-| Front-only assembly | 231 top, zero bottom. All 231 positions and rotations match the native export. BOM, CPL and sourcing have identical references. JP1 and TP1–TP13 are present as PCB lands and omitted from machine placement. |
+| Schematic and bare-board netlists | Fresh schematic export reproduced 245 components, 205 nets and 719 pin entries. All 719 pad-to-net assignments also match the native PCB. All 1,492 IPC-D-356 identifiers and geometry fields match the fresh export. This includes 652 plated records, 836 surface features and four unplated records. The released fixed-width IPC file carries separate mask annotations. |
+| Front-only assembly | 231 top, zero bottom. All 231 positions and rotations match the native export. The 61 BOM lines match the CPL and sourcing references. Part codes, MPNs and footprints agree across the BOM and sourcing table. JP1 and TP1–TP13 are present as PCB lands and omitted from machine placement. |
 | Solder mask and drilled features | 648 vias, four plated slots and four unplated locator holes. Ordinary via drills clear the plotted mask openings by at least 0.110 mm. The tightest front mask webs measured on the plotted contours are approximately 0.130 mm at U4 between pads 15/1 and 4/5. |
 | Workspace evidence | First-article archive checker and workspace checker passed. |
 
@@ -38,6 +38,12 @@ U2’s SYS_RAW via moved outside the solder land to KiCad X 118.760 mm, Y 75.300
 
 - **Gerber reproduction.** The release recipe specifies the layers explicitly and uses `--subtract-soldermask --check-zones`. On the preceding board, the stored `--board-plot-params` mode added 654 drill-symbol flashes per copper layer and some mask/paste flashes. Disabling `drillshape` on a scratch copy removed those extra flashes. The published silkscreen clears mask openings as intended and the released copper retains X2 net attributes. The first-article checker now supports `--kicad-cli kicad-cli` for a repeatable comparison. [Release recipe](../../fabrication/rev1-20261129-single-sided/RELEASE.md#fabrication-quote)
 - **Thermal relief and fill.** In KiCad, `(connect_pads (clearance 0.2))` selects thermal relief and `(connect_pads yes …)` selects solid pad connections. KiCad reports the two main GND and +3V3 zones as thermal, with 0.0254 mm gap, 0.2 mm spokes and 0.0254 mm minimum fill width. The two In2.Cu return zones use solid pad connections. The measured gap near C1.2, U1.1 and R95.2 is about 0.026 mm between GND copper features on the same net. The zone clearance setting is 0.2 mm. Have CAM review the fine relief openings and copper necks for the selected process. [KiCad zone format](https://dev-docs.kicad.org/en/file-formats/sexpr-intro/#_zone)
+
+## Regulator capacitors and first boot
+
+- C10 and C11 use the Murata 10 µF, 25 V X7S input capacitors in the E11 series that TI lists for the TPS63070. The order files select the ±10% GRM21BC71E106KE11L (C109040). The previous Samsung alternate was also rated 25 V and used X5R. Record the actual fitted parts and measure input droop and regulator stability at minimum SYS_RAW and maximum intended load. [TI capacitor table](https://www.ti.com/lit/ds/symlink/tps63070.pdf#page=19) · [Murata catalog part](https://www.lcsc.com/product-detail/C109040.html) · [Samsung reference sheet](https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do)
+- The firmware pin assignments match 31 host-board GPIO connections, including all 14 keypad lines. All 49 switch centres match the firmware's keyboard map after applying the KiCad origin offset. A fresh Windows build passed 1,574 native assertions after the keypad generator was corrected to use UTF-8. [Keyboard map](../../../firmware/docs/popcalc-keymap.md)
+- All six packaged images passed archive, binary and partition integrity checks. A fresh ESP-IDF 6.1 commissioning build reproduced the flash settings and byte-for-byte partition table. Each targets ESP32-P4 v3.1–v3.99 with 16 MB flash. Their flash write ranges leave the shared NVS partition intact at offset 0x9000 with length 0x6000. Use the headless commissioning profile first on a new board with pristine NVS. [First boot](../../../docs/home-build.md#3-inspect-and-bring-up-the-first-board) · [Commissioning procedure](../../../firmware/docs/connectivity-exam.md#first-boot-on-a-new-board)
 
 ## Approvals to get before placing the order
 

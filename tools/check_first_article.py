@@ -242,6 +242,22 @@ def check_board(source, fabrication, prefix, gerber_zip, exam_pose):
             "BOM and CPL disagree")
     require(missing == consigned and len(missing) == counts["without_catalog_code"],
             "BOM and consignment list disagree")
+    require(all(row["Quantity"] == str(len(row["Designator"].split(","))) for row in bom),
+            "BOM line quantity differs from its placement count")
+    part_fields = ("Footprint", "LCSC Part #", "Manufacturer Part Number")
+    bom_parts = {
+        ref.strip(): tuple(row[field] for field in part_fields)
+        for row in bom for ref in row["Designator"].split(",")
+    }
+    sourcing = load_csv(assembly / f"{prefix}-sourcing.csv")
+    sourced_parts = {
+        row["Designator"]: tuple(row[field] for field in part_fields)
+        for row in sourcing
+    }
+    require(len(sourcing) == len(sourced_parts) and bom_parts == sourced_parts,
+            "BOM and sourcing disagree on footprint or part")
+    require(all(bom_parts[ref][1:] == ("C109040", "GRM21BC71E106KE11L") for ref in ("C10", "C11")),
+            "Rev1 regulator input capacitor selection differs from the released E11 X7S part")
     require(all(item["Layer"] == "Top" for item in placements), "CPL contains a rear placement")
 
     native_rows = load_csv(assembly / "kicad-placement.csv")

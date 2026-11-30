@@ -42,18 +42,20 @@ Review the released adapter Gerbers for the complete width, reference and gap pr
 
 ## Assembly quote
 
-The main board uses **one front stencil and 231 front placements**. The 60-line BOM has 174 catalog-mapped placements and 57 quote or consignment placements. Match the six lines below to the exact manufacturer parts. Confirm catalog stock, lot or revision as applicable, reel or tray orientation and required overage with the assembler.
+The main board uses **one front stencil and 231 front placements**. The 61-line BOM has 174 catalog-mapped placements and 57 quote or consignment placements. Match the six lines below to the exact manufacturer parts. Confirm catalog stock, lot or revision as applicable, reel or tray orientation and required overage with the assembler.
 
 | Designators | Qty per board | Exact part to approve |
 |---|---:|---|
 | SW1–SW52 | 52 | Panasonic EVP-0AFB65, 0.65 mm, 1.6 N |
 | D50 | 1 | Kingbright APT1608SGC |
-| U1 | 1 | Waveshare ESP32-P4-Module SKU28101, V1.1 board with 88 pads. Confirm the supplied silicon revision for the diagnostic image. |
+| U1 | 1 | Waveshare ESP32-P4-Module SKU28101, V1.1 board with 88 pads. The supplied flash images require ESP32-P4 v3.1–v3.99 and 16 MB flash. |
 | J2 | 1 | JST BM03B-ADHSS-GAN-ETB(HF) |
 | SW53 | 1 | C&K JS102011SABN, gold-contact variant |
 | U401 | 1 | Winbond W25Q512JVEIM. Confirm programmable-QE variant and packing. |
 
 Compare the assembler’s preview with the front drawing and pin-1 markings, especially U1, U4, U14, U401, J2, J61, J64 and both adapter sockets. Check D50 polarity, SW53 actuator orientation and the USB-C connector opening. The CPL contains native KiCad rotations. Approve the assembler's actual feeder mapping and keep U1 to one reflow cycle. [Module qualification](../../docs/module-qualification.md) · [Waveshare module assembly guidance](https://docs.waveshare.net/ESP32-P4-Module/)
+
+C10 and C11 use Murata GRM21BC71E106KE11L (C109040), 10 µF, 25 V, X7S, 0805. This is the ±10% grade of the E11 family listed by TI for the TPS63070 input. Confirm assembly stock and keep the actual fitted part numbers with the first-article load-step results. [TI capacitor guidance](https://www.ti.com/lit/ds/symlink/tps63070.pdf#page=19) · [Murata catalogue part](https://www.lcsc.com/product-detail/C109040.html)
 
 ### J1 USB-C shield stakes
 

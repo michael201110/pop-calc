@@ -9,8 +9,8 @@ C6,100nF,Capacitor_SMD:C_0603_1608Metric,CC0603KRX7R7BB104,YAGEO,CC0603KRX7R9BB1
 C7,100nF 10V,Capacitor_SMD:C_0603_1608Metric,CC0603KRX7R7BB104,YAGEO,CC0603KRX7R9BB104,C14663,Carried catalog substitution (CC0603KRX7R7BB104),https://www.lcsc.com/product-detail/C14663.html
 C8,1uF,Capacitor_SMD:C_0603_1608Metric,CC0603KRX7R7BB105,YAGEO,CC0603KRX7R7BB105,C106248,Carried catalog mapping,https://www.lcsc.com/product-detail/C106248.html
 C9,10uF 25V near VIN,Capacitor_SMD:C_0603_1608Metric,MSAST168BB5106MTNA01,Taiyo Yuden,MSAST168BB5106MTNA01,C7307463,Carried catalog mapping,https://www.lcsc.com/product-detail/C7307463.html
-C10,10uF 25V,Capacitor_SMD:C_0805_2012Metric,GRM21BC71E106ME11,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,Carried catalog substitution (GRM21BC71E106ME11L (reference)),https://www.lcsc.com/product-detail/C15850.html
-C11,10uF 25V,Capacitor_SMD:C_0805_2012Metric,GRM21BC71E106ME11,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,Carried catalog substitution (GRM21BC71E106ME11L (reference)),https://www.lcsc.com/product-detail/C15850.html
+C10,10uF 25V,Capacitor_SMD:C_0805_2012Metric,GRM21BC71E106ME11,Murata,GRM21BC71E106KE11L,C109040,Murata E11 X7S family with 10% tolerance,https://www.lcsc.com/product-detail/C109040.html
+C11,10uF 25V,Capacitor_SMD:C_0805_2012Metric,GRM21BC71E106ME11,Murata,GRM21BC71E106KE11L,C109040,Murata E11 X7S family with 10% tolerance,https://www.lcsc.com/product-detail/C109040.html
 C12,100nF 25V,Capacitor_SMD:C_0402_1005Metric,MSAST105SB7104MFNB25,Samsung Electro-Mechanics,CL05B104KB54PNC,C307331,Carried catalog substitution (MSAST105SB7104MFNB25),https://www.lcsc.com/product-detail/C307331.html
 C13,22uF 16V,Capacitor_SMD:C_0805_2012Metric,GRM21BC81C226ME44,Murata,GRM21BC81C226ME44L,C258782,Carried catalog mapping,https://www.lcsc.com/product-detail/C258782.html
 C14,22uF 16V,Capacitor_SMD:C_0805_2012Metric,GRM21BC81C226ME44,Murata,GRM21BC81C226ME44L,C258782,Carried catalog mapping,https://www.lcsc.com/product-detail/C258782.html

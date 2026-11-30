@@ -2,13 +2,13 @@
 from pathlib import Path
 import json,sys
 F=Path(__file__).resolve().parents[1]
-keys=json.loads((F/'keymap.json').read_text())
+keys=json.loads((F/'keymap.json').read_text(encoding='utf-8'))
 assert len(keys)==49 and [k['switch'] for k in keys]==[f'SW{i}' for i in range(1,50)]
 inc='// Generated from firmware/keymap.json by tools/keymap.py. Preserve approved assignments.\n'
 inc+=''.join('PC_KEY('+','.join(json.dumps(k[field]) for field in ('action','shifted','alpha'))+')\n' for k in keys)
 doc='''# pop!calc keyboard map
 
-The JSON map is authoritative; `pc/keymap.inc` is generated and compiled by the input component. Physical centres follow the current Fusion geometry: 11.5 mm scientific/navigation rows and 13 mm numeric rows. The existing PCB still needs the separately reviewed 44-switch placement correction. All logical assignments and electrical matrix addresses are preserved. Regenerate with `python firmware/tools/keymap.py`; verify with `--check`.
+The JSON map defines the key assignments and generates `pc/keymap.inc` for the input component. The row pitch is 11.5 mm in the scientific and navigation sections and 13 mm in the numeric section. All 49 centres match Rev1 with a +50.30 mm X and +9.33 mm Y translation to the KiCad coordinate system. Run `python firmware/tools/keymap.py` to regenerate the include and this page. Add `--check` to verify them.
 
 SHIFT and ALPHA are one-shot/latching modifiers; held combinations use scanner events. SHIFT then ALPHA opens tools for the current application. This previously unassigned combination does not replace a primary/SHIFT/ALPHA assignment. Tools provide field-by-field mathematical entry, functions/symbols, variables, undo/redo and save. ALPHA selects A–Z; Functions accepts ALPHA prefix search. Long HOME exits keyboard diagnostics. AC cancels queued/running background work. Navigation/delete repeat; command keys do not repeat. The Phase 27 geometry update preserves the electrical matrix and all actions.
 
@@ -24,6 +24,6 @@ Limitations: ordinary function calls still require closing parentheses and expli
 '''
 for path,text in [(F/'components/input/include/pc/keymap.inc',inc),(F/'docs/popcalc-keymap.md',doc)]:
     if '--check' in sys.argv:
-        if not path.exists() or path.read_text()!=text:raise SystemExit(f'Out of date: {path}')
-    else:path.write_text(text)
+        if not path.exists() or path.read_text(encoding='utf-8')!=text:raise SystemExit(f'Out of date: {path}')
+    else:path.write_text(text,encoding='utf-8')
 print('PASS 49 compiled/documented keys; physical positions preserved')
