@@ -2,6 +2,10 @@
 from pathlib import Path
 import hashlib,json,sys,time,urllib.request,zipfile
 ROOT=Path(__file__).resolve().parents[2];DEST=ROOT/'.tools';DEST.mkdir(exist_ok=True)
+if sys.version_info < (3, 11):
+    raise SystemExit('The tool bootstrap requires Python 3.11 or newer.')
+if len(sys.argv) != 2:
+    raise SystemExit('usage: bootstrap_tools.py zig|idf')
 kind=sys.argv[1]
 if kind=='zig':
     name='zig-x86_64-windows-0.15.2.zip';url='https://ziglang.org/download/0.15.2/'+name;expected='3a0ed1e8799a2f8ce2a6e6290a9ff22e6906f8227865911fb7ddedc3cc14cb0c';folder=DEST/'zig'
@@ -29,15 +33,18 @@ if not archive.exists():
             f.write(chunk);total+=len(chunk)
             if time.monotonic()-last>15:print(f'{kind}: {total//1048576} MiB downloaded',flush=True);last=time.monotonic()
     partial.rename(archive)
-h=hashlib.file_digest(archive.open('rb'),'sha256').hexdigest()
-if expected:assert h==expected,'Pinned archive checksum mismatch'
+with archive.open('rb') as source:
+    h=hashlib.file_digest(source,'sha256').hexdigest()
+if h != expected:
+    raise SystemExit(f'Pinned archive checksum mismatch for {archive.name}. Remove it and retry.')
 folder.mkdir(exist_ok=True)
 with zipfile.ZipFile(archive) as z:
     for info in z.infolist():
         parts=Path(info.filename).parts
         if '.git' in parts or not parts:continue
         relative=Path(*parts[1:]);target=(folder/relative).resolve()
-        assert target.is_relative_to(folder.resolve()),info.filename
+        if not target.is_relative_to(folder.resolve()):
+            raise SystemExit(f'Unexpected path in archive: {info.filename}')
         if info.is_dir():target.mkdir(parents=True,exist_ok=True)
         else:
             target.parent.mkdir(parents=True,exist_ok=True)
