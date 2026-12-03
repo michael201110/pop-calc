@@ -21,7 +21,11 @@ class Session:
         self.settings_file=folder/'settings.json'
         # Frame delivery may use a small local scratch directory while the
         # authoritative native journal/photo repository remains on the SD card.
-        self.process=subprocess.Popen([str(Path(os.environ.get('POPCALC_HOST_BINARY',F/'build-host/popcalc_host.exe'))),str(self.frame),str(width),str(height),str(folder/'frame.ppm.session')],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
+        host_name = 'popcalc_host.exe' if os.name == 'nt' else 'popcalc_host'
+        host = Path(os.environ.get('POPCALC_HOST_BINARY', F/'build-host'/host_name)).resolve()
+        if not host.is_file():
+            raise SystemExit(f'Host executable not found: {host}. Build it first or set POPCALC_HOST_BINARY.')
+        self.process=subprocess.Popen([str(host),str(self.frame),str(width),str(height),str(folder/'frame.ppm.session')],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,bufsize=1)
         self.state=json.loads(self.process.stdout.readline())
         restored=any(folder.glob('frame.ppm.session.[01]'))
         try:

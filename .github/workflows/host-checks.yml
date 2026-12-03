@@ -1,0 +1,47 @@
+name: Host checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  native-and-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Verify repository, release package and keymap
+        run: |
+          python3 tools/check_workspace.py
+          python3 tools/check_first_article.py --json
+          python3 firmware/tools/keymap.py --check
+      - name: Build and test the native calculator
+        run: |
+          cmake -S firmware -B firmware/build-host -DPOPCALC_HOST_BUILD=ON
+          cmake --build firmware/build-host --parallel 2
+          ctest --test-dir firmware/build-host --output-on-failure
+      - name: Test the desktop preview
+        run: |
+          export POPCALC_SESSION_DIR="$RUNNER_TEMP/popcalc-session"
+          export POPCALC_VALIDATION_DIR="$RUNNER_TEMP/popcalc-validation"
+          preview_log="$RUNNER_TEMP/popcalc-preview.log"
+          url=http://127.0.0.1:8765
+          python3 firmware/tools/preview.py --resolution 854x480 >"$preview_log" 2>&1 &
+          preview_pid=$!
+          trap 'kill "$preview_pid" 2>/dev/null || true; cat "$preview_log"' EXIT
+          for attempt in {1..30}; do
+            if curl -fsS "$url/api/state" >/dev/null 2>&1; then
+              python3 firmware/tests/preview_test.py "$url"
+              exit
+            fi
+            kill -0 "$preview_pid" 2>/dev/null || break
+            sleep 0.2
+          done
+          echo "Preview did not start" >&2
+          exit 1

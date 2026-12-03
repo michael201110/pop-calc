@@ -20,6 +20,14 @@ void run_phase11_tests() {
     near("atanh(0)", 0);
     near("deg(pi)", 180);
     near("rad(180)", 3.14159265358979323846);
+    pc::Environment degrees;
+    degrees.degrees = true;
+    for (const char *pole : {"tan(90)", "tan(270)", "tan(-90)"})
+        check(c.evaluate(pole, degrees).error == pc::MathError::Domain, pole);
+    const auto near_pole = c.evaluate("tan(89.9999)", degrees);
+    check(near_pole && near_pole.value > 1e5, "tangent near pole is finite");
+    const auto large_angle = c.evaluate("sin(1e308)", degrees);
+    check(large_angle && std::abs(large_angle.value) <= 1, "large finite degree angle");
     check(!c.evaluate("(-1)!"), "factorial domain");
     check(!c.evaluate("171!"), "factorial overflow");
     check(!c.evaluate("root(-1,2)"), "root domain");
@@ -74,8 +82,16 @@ void run_phase11_tests() {
         check(std::abs(pc::rational_add(a, b).approximate() - (i / 6. + 1 / 3.)) < 1e-14,
               "rational reference range");
     }
-    check(pc::format_number(12345, 4, pc::NumberFormat::Engineering) == "12.35e+3",
-          "engineering format");
+    const auto eng = pc::NumberFormat::Engineering;
+    check(pc::format_number(12345, 4, eng) == "12.35e+3", "engineering format");
+    check(pc::format_number(123000, 2, eng) == "120e+3", "engineering low precision");
+    check(pc::format_number(-99900, 1, eng) == "-100e+3", "engineering signed carry");
+    check(pc::format_number(999600, 3, eng) == "1e+6", "engineering exponent carry");
+    check(pc::format_number(0.00012, 2, eng) == "120e-6", "engineering negative exponent");
+    check(pc::format_number(0.9996, 3, eng) == "1e+0", "engineering carry through exponent zero");
+    check(pc::format_number(-0., 12, eng) == "0e+0", "engineering negative zero");
+    check(pc::format_number(std::numeric_limits<double>::denorm_min(), 1, eng) == "5e-324",
+          "engineering subnormal");
     check(pc::format_number(1e-9, 4, pc::NumberFormat::Scientific) == "1.000e-09",
           "scientific format");
     check(pc::format_number(-0., 12) == "0", "negative zero display");

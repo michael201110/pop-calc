@@ -44,25 +44,41 @@ std::string format_number(double v, int digits, NumberFormat mode) {
         std::snprintf(b, sizeof(b), "%.*e", digits - 1, v == 0 ? 0 : v);
         return b;
     }
-    int e = v == 0 ? 0 : 3 * static_cast<int>(std::floor(std::log10(std::abs(v)) / 3));
-    double mantissa = v;
-    // Repeated bounded scaling avoids 10^-324 underflow.
-    int remain = e;
-    while (remain > 0) {
+
+    const int base_exponent =
+        v == 0 ? 0 : 3 * static_cast<int>(std::floor(std::log10(std::abs(v)) / 3));
+    double mantissa = v == 0 ? 0 : v;
+    // Bounded scaling keeps subnormals representable and preserves the
+    // calculator's existing rounding for the engineering mantissa.
+    for (int e = base_exponent; e > 0; e -= 3)
         mantissa /= 1000;
-        remain -= 3;
-    }
-    while (remain < 0) {
+    for (int e = base_exponent; e < 0; e += 3)
         mantissa *= 1000;
-        remain += 3;
+
+    // Use the rounded digits and exponent separately so the mantissa never
+    // contributes a second exponent, including when rounding reaches 1000.
+    std::snprintf(b, sizeof(b), "%.*e", digits - 1, mantissa);
+    const std::string rounded(b);
+    const auto marker = rounded.find_first_of("eE");
+    const int scientific_exponent = std::atoi(b + marker + 1);
+    const int shift = (scientific_exponent % 3 + 3) % 3;
+    const int exponent = base_exponent + scientific_exponent - shift;
+    const auto integral_digits = static_cast<std::size_t>(shift + 1);
+
+    std::string significand;
+    for (std::size_t i = 0; i < marker; ++i) {
+        if (rounded[i] >= '0' && rounded[i] <= '9')
+            significand.push_back(rounded[i]);
     }
-    auto text = format_number(mantissa, digits);
-    if (std::abs(std::strtod(text.c_str(), nullptr)) >= 1000) {
-        mantissa /= 1000;
-        e += 3;
-        text = format_number(mantissa, digits);
-    }
-    return text + "e" + (e >= 0 ? "+" : "") + std::to_string(e);
+    if (significand.size() < integral_digits)
+        significand.resize(integral_digits, '0');
+    while (significand.size() > integral_digits && significand.back() == '0')
+        significand.pop_back();
+    if (significand.size() > integral_digits)
+        significand.insert(integral_digits, 1, '.');
+    if (rounded.front() == '-')
+        significand.insert(0, 1, '-');
+    return significand + "e" + (exponent >= 0 ? "+" : "") + std::to_string(exponent);
 }
 namespace {
 constexpr double pi = 3.14159265358979323846;
@@ -258,13 +274,21 @@ struct Parser {
                     fail(MathError::UnknownName);
                     return 0;
                 }
-                double radians = env.degrees ? a * pi / 180 : a;
-                if (name == "sin")
-                    return checked(std::sin(radians));
-                if (name == "cos")
-                    return checked(std::cos(radians));
-                if (name == "tan")
+                if (name == "sin" || name == "cos" || name == "tan") {
+                    // Reduce degrees before conversion to avoid overflowing
+                    // on large finite angles and to recognize exact tan poles.
+                    const double angle = env.degrees ? std::remainder(a, 360.0) : a;
+                    const double radians = env.degrees ? angle * (pi / 180) : angle;
+                    if (name == "sin")
+                        return checked(std::sin(radians));
+                    if (name == "cos")
+                        return checked(std::cos(radians));
+                    if (env.degrees && std::abs(angle) == 90) {
+                        fail(MathError::Domain);
+                        return 0;
+                    }
                     return checked(std::tan(radians));
+                }
                 if (name == "asin" || name == "acos" || name == "atan") {
                     double b = name == "asin"   ? std::asin(a)
                                : name == "acos" ? std::acos(a)
