@@ -83,7 +83,11 @@ bool directory_flush(const fs::path &path) {
     (void)path;return true;
 #else
     int fd=::open(path.c_str(),O_RDONLY|O_DIRECTORY|O_NOFOLLOW);
-    if(fd<0)return false;bool ok=fsync(fd)==0;::close(fd);return ok;
+    if (fd < 0)
+        return false;
+    const bool ok = fsync(fd) == 0;
+    ::close(fd);
+    return ok;
 #endif
 }
 Status file_size(const fs::path &path,std::size_t &bytes) {
@@ -145,7 +149,11 @@ Status FilePhotoStore::read_chunk(unsigned slot,std::size_t offset,char *buffer,
     actual=requested;return Status::Ok;
 }
 Status FilePhotoStore::write(PhotoRecord kind,unsigned slot,std::string_view bytes) {
-    if(status_!=Status::Ok)return status_;auto name=path(kind,slot);if(name.empty())return Status::Invalid;
+    if (status_ != Status::Ok)
+        return status_;
+    const auto name = path(kind, slot);
+    if (name.empty())
+        return Status::Invalid;
     const auto maximum=kind==PhotoRecord::Catalog?PhotoStore::catalog_bytes:2u*1024*1024;
     if(bytes.size()>maximum)return Status::Invalid;
     auto temporary=fs::path(name+".pending"),target=fs::path(name);
@@ -157,7 +165,11 @@ Status FilePhotoStore::write(PhotoRecord kind,unsigned slot,std::string_view byt
     return directory_flush(root_)?Status::Ok:Status::IoError;
 }
 Status FilePhotoStore::remove(unsigned slot) {
-    if(status_!=Status::Ok)return status_;auto name=path(PhotoRecord::Object,slot);if(name.empty())return Status::Invalid;
+    if (status_ != Status::Ok)
+        return status_;
+    const auto name = path(PhotoRecord::Object, slot);
+    if (name.empty())
+        return Status::Invalid;
     if(unsafe(name))return Status::Invalid;
     std::error_code error;auto state=fs::symlink_status(name,error);
     if(error==std::errc::no_such_file_or_directory || state.type()==fs::file_type::not_found)return Status::Unavailable;
