@@ -1,0 +1,26 @@
+{
+  "F.Cu": [
+    0.0,
+    0.0
+  ],
+  "In1.Cu": [
+    0.962442,
+    0.0
+  ],
+  "edge_clearance_mm": 0.307347,
+  "gap_before_mm": 3.074513,
+  "gap_after_mm": 0.0,
+  "In2.Cu": [
+    0.0,
+    0.0
+  ],
+  "B.Cu": [
+    0.0,
+    0.0
+  ],
+  "board_sha256": "832fc58d7482aa053cf3965472887625b6fc9eb415400266dac19c807f57ea44",
+  "warnings": 28,
+  "errors_opens_parity_erc": 0,
+  "longest_DSI_CLKP_gap_after_mm": 1.5552,
+  "signal_geometry_unchanged": true
+}

@@ -143,6 +143,9 @@ def check_rev1_exports(cli, board, fabrication):
 
 
 def check_rev1_schematic(hardware, check):
+    # Verify the archived files against their original release paths.
+    def release_path(path):
+        return (Path("hardware") / path.relative_to(hardware)).as_posix()
     root_schematic = hardware / "popcalc.kicad_sch"
     sheets = [root_schematic, *sorted((hardware / "schematics").glob("*.kicad_sch"))]
     board = hardware / "popcalc.kicad_pcb"
@@ -151,10 +154,10 @@ def check_rev1_schematic(hardware, check):
         root_schematic.with_suffix(".kicad_dru"), hardware / "fp-lib-table",
         hardware / "sym-lib-table", hardware / "libraries/symbols/popcalc.kicad_sym",
     ]
-    relative_source = root_schematic.relative_to(ROOT).as_posix()
+    relative_source = release_path(root_schematic)
     proof = load_json(check / "release-source.json")
     require(proof["source"] == relative_source and proof["inputs_sha256"] == {
-        path.relative_to(ROOT).as_posix(): sha256(path.read_bytes()) for path in inputs
+        release_path(path): sha256(path.read_bytes()) for path in inputs
     }, "Rev1 release provenance differs from the project source")
 
     raw_netlist = (check / "schematic-netlist.xml").read_bytes()
@@ -470,14 +473,15 @@ def main():
         fabrication = hardware / "fabrication"
         thin = fabrication / "thin-main-first-article"
         bench = fabrication / "rev1-20261129-single-sided"
+        rev1 = hardware / "archive/rev1-bench"
         placements, consigned, pcb_hash, _, _ = check_board(
-            hardware / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
+            rev1 / "popcalc.kicad_pcb", bench / "main", "popcalc", bench / "popcalc-main-gerbers.zip",
             (121.243344, 120.559269, 180),
         )
-        check_rev1_schematic(hardware, bench / "main/check")
+        check_rev1_schematic(rev1, bench / "main/check")
         if options.kicad_cli:
-            check_rev1_exports(options.kicad_cli, hardware / "popcalc.kicad_pcb", bench / "main")
-        via_review = check_via_mask(hardware / "popcalc.kicad_pcb", bench / "main")
+            check_rev1_exports(options.kicad_cli, rev1 / "popcalc.kicad_pcb", bench / "main")
+        via_review = check_via_mask(rev1 / "popcalc.kicad_pcb", bench / "main")
         via_records = load_json(bench / "main/check/via-mask-review.json")
         require(via_records["pcb_sha256"] == pcb_hash and
                 via_records["mask_and_drill_screen"] == via_review,

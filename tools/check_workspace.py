@@ -10,6 +10,14 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "SHA256SUMS.txt"
+# This released Markdown is byte-for-byte covered by its shipping ZIP.
+# Keep its original link and check the archived destination instead.
+ARCHIVED_RELEASE_LINKS = {
+    (
+        "hardware/fabrication/rev1-20261129-single-sided/RELEASE.md",
+        "hardware/popcalc.kicad_pro",
+    ): "hardware/archive/rev1-bench/popcalc.kicad_pro",
+}
 FENCES = re.compile(r"(?ms)^ *(`{3,}|~{3,}).*?^ *\1 *$")
 INLINE_LINK = re.compile(r"!?(?:\[[^\]\n]*\])\((<[^>\n]+>|[^)\n]+)\)")
 LINK_DEFINITION = re.compile(r"(?m)^ *\[[^\]\n]+\]:[ \t]+(<[^>\n]+>|\S+)")
@@ -57,6 +65,10 @@ def broken_links(paths):
             continue
         for line, target in markdown_links(path):
             resolved = (path.parent / target).resolve()
+            if resolved.is_relative_to(ROOT):
+                archived = ARCHIVED_RELEASE_LINKS.get((name, resolved.relative_to(ROOT).as_posix()))
+                if archived:
+                    resolved = ROOT / archived
             if resolved not in included or not resolved.exists():
                 yield f"{name}:{line}: {target}"
 

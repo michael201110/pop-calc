@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "popcalc") (type "KiCad") (uri "${KIPRJMOD}/libraries/symbols/popcalc.kicad_sym") (options "") (descr "Verified Waveshare V1.1 external module pins")) (lib (name "FocusAdapter") (type "KiCad") (uri "${KIPRJMOD}/libraries/symbols/FocusAdapter.kicad_sym") (options "") (descr "1.8 V regulator symbol")))
