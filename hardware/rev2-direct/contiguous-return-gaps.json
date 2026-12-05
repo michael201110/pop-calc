@@ -1,0 +1,1209 @@
+{
+  "metric": "Centreline spans outside native refilled nearest-layer GND, with any run below 0.025 mm omitted. Includes antipads and pad escapes, and does not represent impedance.",
+  "by_net": {
+    "/CSI_DATAN0": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4901,
+        "start_mm": [
+          90.757,
+          66.539
+        ],
+        "end_mm": [
+          90.9189,
+          66.962
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.245
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          97.6205,
+          72.878
+        ],
+        "end_mm": [
+          98.0201,
+          72.6692
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          97.2209,
+          72.6692
+        ],
+        "end_mm": [
+          97.6205,
+          72.878
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          90.4384,
+          66.2204
+        ],
+        "end_mm": [
+          90.757,
+          66.539
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      }
+    ],
+    "/CSI_DATAP0": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4901,
+        "start_mm": [
+          91.497,
+          66.539
+        ],
+        "end_mm": [
+          91.3351,
+          66.962
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.245
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          97.6205,
+          72.138
+        ],
+        "end_mm": [
+          98.0201,
+          72.3469
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          97.2209,
+          72.3469
+        ],
+        "end_mm": [
+          97.6205,
+          72.138
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4773,
+        "start_mm": [
+          91.4224,
+          66.0926
+        ],
+        "end_mm": [
+          91.497,
+          66.539
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2207
+      }
+    ],
+    "/CSI_DATAN1": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 2.2006,
+        "start_mm": [
+          95.4224,
+          63.3835
+        ],
+        "end_mm": [
+          97.255,
+          62.495
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 1.1003
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 1.3678,
+        "start_mm": [
+          106.2555,
+          69.8785
+        ],
+        "end_mm": [
+          106.8965,
+          70.876
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 4.2538
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4796,
+        "start_mm": [
+          110.51,
+          71.455
+        ],
+        "end_mm": [
+          110.6,
+          71.0127
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2216
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          97.255,
+          62.495
+        ],
+        "end_mm": [
+          97.7055,
+          62.495
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2253
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          110.51,
+          71.9055
+        ],
+        "end_mm": [
+          110.51,
+          71.455
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2253
+      }
+    ],
+    "/CSI_DATAP1": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 1.2746,
+        "start_mm": [
+          95.4224,
+          62.3835
+        ],
+        "end_mm": [
+          96.6764,
+          62.3336
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 1.3504
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4712,
+        "start_mm": [
+          109.65,
+          71.455
+        ],
+        "end_mm": [
+          109.6,
+          71.0045
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2206
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4701,
+        "start_mm": [
+          97.255,
+          61.755
+        ],
+        "end_mm": [
+          97.7055,
+          61.8024
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2351
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          96.9364,
+          62.0736
+        ],
+        "end_mm": [
+          97.255,
+          61.755
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          109.65,
+          71.9055
+        ],
+        "end_mm": [
+          109.65,
+          71.455
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2253
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.3352,
+        "start_mm": [
+          106.5778,
+          70.2008
+        ],
+        "end_mm": [
+          106.7585,
+          70.4612
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 3.2089
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.1683,
+        "start_mm": [
+          109.2061,
+          71.3709
+        ],
+        "end_mm": [
+          109.2061,
+          71.5391
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4439
+      }
+    ],
+    "/CSI_CLKN": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4901,
+        "start_mm": [
+          93.495,
+          64.22
+        ],
+        "end_mm": [
+          93.3331,
+          63.797
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.245
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          105.4259,
+          71.4491
+        ],
+        "end_mm": [
+          105.8561,
+          71.584
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          105.291,
+          71.0189
+        ],
+        "end_mm": [
+          105.4259,
+          71.4491
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.477,
+        "start_mm": [
+          93.4224,
+          64.6669
+        ],
+        "end_mm": [
+          93.495,
+          64.22
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2207
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.057,
+        "start_mm": [
+          107.6,
+          69.457
+        ],
+        "end_mm": [
+          107.6,
+          69.4
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 2.9681
+      }
+    ],
+    "/CSI_CLKP": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4901,
+        "start_mm": [
+          92.755,
+          64.22
+        ],
+        "end_mm": [
+          92.9169,
+          63.797
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.245
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          105.9491,
+          70.9259
+        ],
+        "end_mm": [
+          106.084,
+          71.3561
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          105.5189,
+          70.791
+        ],
+        "end_mm": [
+          105.9491,
+          70.9259
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          92.4364,
+          64.5386
+        ],
+        "end_mm": [
+          92.755,
+          64.22
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.3445,
+        "start_mm": [
+          106.6,
+          69.7445
+        ],
+        "end_mm": [
+          106.6,
+          69.4
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 1.502
+      }
+    ],
+    "/USB_FS_DP": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.8499,
+        "start_mm": [
+          124.1924,
+          108.5437
+        ],
+        "end_mm": [
+          124.1924,
+          109.3936
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 58.3976
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.8044,
+        "start_mm": [
+          117.0644,
+          81.2421
+        ],
+        "end_mm": [
+          117.0644,
+          82.0465
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 31.5979
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          96.3695,
+          57.3835
+        ],
+        "end_mm": [
+          96.82,
+          57.3835
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          126.3,
+          173.4089
+        ],
+        "end_mm": [
+          125.9814,
+          173.7274
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          96.82,
+          57.3835
+        ],
+        "end_mm": [
+          97.1386,
+          57.702
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          125.9814,
+          173.0903
+        ],
+        "end_mm": [
+          126.3,
+          173.4089
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      }
+    ],
+    "/USB_FS_DM": [
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.9366,
+        "start_mm": [
+          124.756,
+          172.5218
+        ],
+        "end_mm": [
+          124.6494,
+          173.2385
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.0176
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.9207,
+        "start_mm": [
+          116.7075,
+          80.8852
+        ],
+        "end_mm": [
+          116.7075,
+          81.8059
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 30.4317
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.8499,
+        "start_mm": [
+          123.8355,
+          108.9006
+        ],
+        "end_mm": [
+          123.8355,
+          109.7505
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 57.7154
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4925,
+        "start_mm": [
+          122.63,
+          177.4775
+        ],
+        "end_mm": [
+          122.63,
+          177.97
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2071
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4756,
+        "start_mm": [
+          96.7839,
+          58.3425
+        ],
+        "end_mm": [
+          97.1456,
+          58.6176
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2211
+      },
+      {
+        "signal_layer": "B.Cu",
+        "reference_layer": "In2.Cu",
+        "length_mm": 0.4672,
+        "start_mm": [
+          122.954,
+          177.5809
+        ],
+        "end_mm": [
+          122.664,
+          177.928
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2336
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.451,
+        "start_mm": [
+          96.3332,
+          58.3561
+        ],
+        "end_mm": [
+          96.7839,
+          58.3425
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2255
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4508,
+        "start_mm": [
+          124.4372,
+          172.8405
+        ],
+        "end_mm": [
+          124.1185,
+          173.1593
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2254
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.316,
+        "start_mm": [
+          122.63,
+          177.97
+        ],
+        "end_mm": [
+          122.63,
+          178.286
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2029
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.1308,
+        "start_mm": [
+          122.63,
+          178.286
+        ],
+        "end_mm": [
+          122.7225,
+          178.3785
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4044
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.0925,
+        "start_mm": [
+          122.63,
+          178.286
+        ],
+        "end_mm": [
+          122.63,
+          178.3785
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4057
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.054,
+        "start_mm": [
+          122.664,
+          177.928
+        ],
+        "end_mm": [
+          122.63,
+          177.97
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.027
+      }
+    ],
+    "/DSI_DATAP1": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 1.6117,
+        "start_mm": [
+          102.4936,
+          66.3663
+        ],
+        "end_mm": [
+          103.6939,
+          65.3731
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 2.762
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.9955,
+        "start_mm": [
+          100.4732,
+          68.3867
+        ],
+        "end_mm": [
+          101.2636,
+          67.8916
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4612
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.9894,
+        "start_mm": [
+          98.4935,
+          70.3664
+        ],
+        "end_mm": [
+          99.2796,
+          69.8756
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4585
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.8502,
+        "start_mm": [
+          95.2314,
+          71.3251
+        ],
+        "end_mm": [
+          96.0816,
+          71.3251
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 3.9023
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.8032,
+        "start_mm": [
+          118.0892,
+          54.6851
+        ],
+        "end_mm": [
+          118.1689,
+          53.915
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 21.6398
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.601,
+        "start_mm": [
+          118.0892,
+          55.9765
+        ],
+        "end_mm": [
+          118.0892,
+          55.3755
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 20.7923
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          101.2636,
+          67.8916
+        ],
+        "end_mm": [
+          101.3985,
+          67.4614
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          99.2796,
+          69.8756
+        ],
+        "end_mm": [
+          99.4145,
+          69.4454
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      }
+    ],
+    "/DSI_DATAN1": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 1.5564,
+        "start_mm": [
+          102.2657,
+          66.1384
+        ],
+        "end_mm": [
+          103.3716,
+          65.0508
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 2.7344
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 1.2273,
+        "start_mm": [
+          98.7564,
+          69.3524
+        ],
+        "end_mm": [
+          99.7107,
+          68.6934
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.567
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.9955,
+        "start_mm": [
+          100.2453,
+          68.1588
+        ],
+        "end_mm": [
+          100.7404,
+          67.3684
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4612
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.9894,
+        "start_mm": [
+          98.2656,
+          70.1385
+        ],
+        "end_mm": [
+          98.7564,
+          69.3524
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.4585
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.8342,
+        "start_mm": [
+          117.7669,
+          55.9379
+        ],
+        "end_mm": [
+          117.7669,
+          55.1037
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 20.7429
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.8036,
+        "start_mm": [
+          95.5537,
+          71.0028
+        ],
+        "end_mm": [
+          96.3573,
+          71.0028
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 3.251
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.6484,
+        "start_mm": [
+          117.7669,
+          54.3728
+        ],
+        "end_mm": [
+          117.8636,
+          53.7645
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 21.6175
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          100.7404,
+          67.3684
+        ],
+        "end_mm": [
+          101.1706,
+          67.2335
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      }
+    ],
+    "/DSI_CLKP": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 1.5552,
+        "start_mm": [
+          97.6757,
+          64.4044
+        ],
+        "end_mm": [
+          98.7796,
+          63.3148
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 14.7096
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.6371,
+        "start_mm": [
+          120.4263,
+          51.723
+        ],
+        "end_mm": [
+          120.7634,
+          52.023
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.3006
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.5172,
+        "start_mm": [
+          120.7634,
+          52.023
+        ],
+        "end_mm": [
+          120.3685,
+          52.24
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2507
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          111.1455,
+          57.5066
+        ],
+        "end_mm": [
+          111.2804,
+          57.0764
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          111.2804,
+          57.0764
+        ],
+        "end_mm": [
+          111.7106,
+          56.9415
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      }
+    ],
+    "/DSI_CLKN": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 1.6105,
+        "start_mm": [
+          97.9036,
+          64.6323
+        ],
+        "end_mm": [
+          99.1019,
+          63.6371
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 14.8149
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.6371,
+        "start_mm": [
+          118.0853,
+          53.1
+        ],
+        "end_mm": [
+          118.4224,
+          52.8
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.3006
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4883,
+        "start_mm": [
+          118.4224,
+          52.8
+        ],
+        "end_mm": [
+          118.5724,
+          52.3738
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2359
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          111.3734,
+          57.7345
+        ],
+        "end_mm": [
+          111.8036,
+          57.5996
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          111.8036,
+          57.5996
+        ],
+        "end_mm": [
+          111.9385,
+          57.1694
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      }
+    ],
+    "/DSI_DATAP0": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 2.0594,
+        "start_mm": [
+          96.2081,
+          64.0589
+        ],
+        "end_mm": [
+          97.7596,
+          62.8325
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 10.842
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4913,
+        "start_mm": [
+          120.82,
+          50.57
+        ],
+        "end_mm": [
+          120.3992,
+          50.74
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2441
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          107.2984,
+          61.8269
+        ],
+        "end_mm": [
+          107.698,
+          61.618
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          107.698,
+          61.618
+        ],
+        "end_mm": [
+          108.0976,
+          61.8269
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4856,
+        "start_mm": [
+          121.2512,
+          50.4388
+        ],
+        "end_mm": [
+          120.82,
+          50.57
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2428
+      }
+    ],
+    "/DSI_DATAN0": [
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 2.1305,
+        "start_mm": [
+          96.7345,
+          64.3134
+        ],
+        "end_mm": [
+          98.2767,
+          62.8931
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 10.2808
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          107.2984,
+          62.1491
+        ],
+        "end_mm": [
+          107.698,
+          62.358
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4861,
+        "start_mm": [
+          107.698,
+          62.358
+        ],
+        "end_mm": [
+          108.0976,
+          62.1491
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2247
+      },
+      {
+        "signal_layer": "F.Cu",
+        "reference_layer": "In1.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          120.82,
+          49.83
+        ],
+        "end_mm": [
+          120.5014,
+          50.1486
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2252
+      },
+      {
+        "signal_layer": "In2.Cu",
+        "reference_layer": "B.Cu",
+        "length_mm": 0.4505,
+        "start_mm": [
+          121.2705,
+          49.83
+        ],
+        "end_mm": [
+          120.82,
+          49.83
+        ],
+        "midpoint_to_nearest_own_signal_via_mm": 0.2253
+      }
+    ]
+  }
+}

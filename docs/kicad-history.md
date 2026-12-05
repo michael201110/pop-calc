@@ -1,6 +1,6 @@
 # KiCad source history
 
-**Rev1 is the current pop!calc main board.** Start with its KiCad project and the matching fabrication release for PCB orders. [Rev1 KiCad project](../hardware/popcalc.kicad_pro) · [Rev1 fabrication and assembly](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md)
+**Rev2 Direct is the active pop!calc main board.** The previous Rev1 bench design is archived with its original KiCad files and historical release. [Active Rev2 Direct](../hardware/rev2-direct/README.md) · [Main-board archive](../hardware/archive/README.md)
 
 The separate Focus adapter, bench cable, speaker carrier and slim display flex have their own KiCad sources because they are different physical parts. [Hardware index](../hardware/README.md)
 

@@ -4,7 +4,7 @@ The Focus E30RA-I-MS550-N is centered above the keys, with its native 480 × 854
 
 ## KiCad projects
 
-- [Main board](../popcalc.kicad_pro) uses J61 as the adapter host. Fit R94 with Yageo RC0603FR-0711R3L (11.3 Ω ±1%) for 18.1 mA nominal at full brightness. J62, C51 and the touch-only connections were removed. [Touch circuit source backup](../backups/popcalc-before-touch-removal-20261124.zip). [Backlight driver datasheet](https://www.ti.com/lit/ds/symlink/tps61169.pdf)
+- [Main board](../archive/rev1-bench/popcalc.kicad_pro) uses J61 as the adapter host. Fit R94 with Yageo RC0603FR-0711R3L (11.3 Ω ±1%) for 18.1 mA nominal at full brightness. J62, C51 and the touch-only connections were removed. [Touch circuit source backup](../backups/popcalc-before-touch-removal-20261124.zip). [Backlight driver datasheet](https://www.ti.com/lit/ds/symlink/tps61169.pdf)
 - [Display adapter](popcalc-focus-adapter.kicad_pro) is a 0.80 mm four-layer board. J1 is Omron XF2M-4015-1A. J2 is the panel manufacturer’s recommended Hirose FH12-20S-0.5SH(55), with the panel flex entering from the left and pin 1 toward the top of the calculator. [Omron connector datasheet](https://components.omron.com/system/files/2025-03/datasheet_pdf/G146-E1.pdf) · [Hirose connector drawing](https://www.hirose.com/en/product/p/CL0586-0524-9-55)
 - The adapter supplies the panel with the main board’s switched 3.0 V VCI and a local 1.8 V IOVCC rail. The open-drain buffer translates reset to 1.8 V. The panel’s optional TE output is open.
 

@@ -4,7 +4,7 @@ A pocket scientific calculator with 49 physical keys, a centered Focus LCD, USB-
 
 ![Slim pop!calc CAD preview](hardware/mechanical/print-v7-exam/finished-assembly.png)
 
-[First-article release and build sequence](docs/first-article-release.md)
+[Active Rev2 Direct development board](hardware/rev2-direct/README.md) · [Archived Rev1 bench build guide](docs/first-article-release.md)
 
 ## Build at home
 
@@ -19,7 +19,7 @@ The first hardware milestone is a bench-powered calculator with working keys and
 
 ## Project files
 
-- [Rev1 KiCad project](hardware/popcalc.kicad_pro) · [PCB fabrication and assembly](hardware/README.md) · [KiCad source history](docs/kicad-history.md)
+- [Active Rev2 Direct KiCad project](hardware/rev2-direct/README.md) · [Archived boards and historical releases](hardware/archive/README.md)
 - [Focus LCD and adapter](hardware/focus-display-adapter/README.md) · [Speaker carrier](hardware/speaker-contact-carrier/README.md)
 - [Printable bench fixtures](hardware/mechanical/home-bench/README.md) · [Bench print ZIP](hardware/mechanical/popcalc-home-bench-neptune4.zip) · [Mechanical revisions and compatibility](hardware/mechanical/README.md)
 - [First-article build guide](docs/home-build.md) · [Engineering handoff](docs/AI_HANDOFF.md)

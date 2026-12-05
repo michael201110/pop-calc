@@ -1,6 +1,6 @@
 # Rev1 front-assembly PCB stackup
 
-The Rev1 first-article artwork specifies an **85.00 × 163.70 mm, four-layer FR-4 board in the nominal 1.00 mm class**, with ENIG, 1 oz outer copper, 0.5 oz inner copper and front-side SMT. KiCad has dielectric constraints enabled. Use the released artwork for CAM review. [Rev1 release](../fabrication/rev1-20261129-single-sided/RELEASE.md) · [Native KiCad board](../popcalc.kicad_pcb)
+The Rev1 first-article artwork specifies an **85.00 × 163.70 mm, four-layer FR-4 board in the nominal 1.00 mm class**, with ENIG, 1 oz outer copper, 0.5 oz inner copper and front-side SMT. KiCad has dielectric constraints enabled. Use the released artwork for CAM review. [Rev1 release](../fabrication/rev1-20261129-single-sided/RELEASE.md) · [Native KiCad board](../archive/rev1-bench/popcalc.kicad_pcb)
 
 ## Native stack
 
@@ -30,7 +30,7 @@ The quoted finished thickness is the fabricator’s **1.00 mm class** and its st
 
 The 0.150 mm DSI sections modeled at 97–104 Ω on the nominal stack. Ask the fab to confirm acceptable trace geometry on the offered stack and agree the test coupon geometry and tolerances at quote. Obtain the coupon impedance results and bare-board electrical test result for the delivered lot. The panel, camera and USB links require separate assembled testing. [Board-specific power and signal analysis](../validation/pcb-power-display-20261129/README.md) · [Espressif PCB design guidelines](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32p4/pcb-layout-design-esp32p4.html)
 
-Review the 0.30 mm via drills, the four plated slots, four unplated holes, tenting and solder-mask registration on the actual Gerbers and drill files. U4 is fitted on the front using the TPS63070 RNM0015A footprint. Its scoped 0.15 mm spacing applies between pad 10 and pads 9 and 11. Ask CAM and assembly to review the copper, mask and paste at these pads. The default routed copper-to-edge rule is 0.25 mm. [KiCad rules](../popcalc.kicad_dru) · [TI TPS63070 package drawing](https://www.ti.com/lit/ds/symlink/tps63070.pdf) · [Drill summary](../fabrication/rev1-20261129-single-sided/main/check/drill-report.txt)
+Review the 0.30 mm via drills, the four plated slots, four unplated holes, tenting and solder-mask registration on the actual Gerbers and drill files. U4 is fitted on the front using the TPS63070 RNM0015A footprint. Its scoped 0.15 mm spacing applies between pad 10 and pads 9 and 11. Ask CAM and assembly to review the copper, mask and paste at these pads. The default routed copper-to-edge rule is 0.25 mm. [KiCad rules](../archive/rev1-bench/popcalc.kicad_dru) · [TI TPS63070 package drawing](https://www.ti.com/lit/ds/symlink/tps63070.pdf) · [Drill summary](../fabrication/rev1-20261129-single-sided/main/check/drill-report.txt)
 
 The U2 SYS_RAW plated via at Gerber X +118.760 mm, Y −75.300 mm uses standard solder-mask tenting. The plotted drill screen covers all 648 vias on both faces. [Via and drill review](../fabrication/rev1-20261129-single-sided/main/check/via-mask-review.json)
 

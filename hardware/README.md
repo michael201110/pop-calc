@@ -1,6 +1,6 @@
 # pop!calc hardware
 
-Open **Rev1** for calculator board work. It uses four copper layers and front-side assembly. Quote the 231-placement package for the first assembled board. [Rev1 KiCad project](popcalc.kicad_pro) · [Fabrication and assembly package](fabrication/rev1-20261129-single-sided/RELEASE.md) · [First-unit PCB review and U2 via treatment](validation/first-unit-pcb-review-20261129/README.md)
+Open [Rev2 Direct](rev2-direct/README.md) for calculator main-board work. It uses four copper layers and front-side assembly, and is **not cleared for fabrication**. The older [Rev1 bench project and released files](archive/README.md) are retained for the historical bench build.
 
 | Supporting part | Source and documentation |
 |---|---|

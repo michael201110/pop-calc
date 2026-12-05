@@ -1,0 +1,454 @@
+{
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-12-05T16:27:22",
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "included_severities": [
+    "error",
+    "warning",
+    "exclusion"
+  ],
+  "kicad_version": "10.0.5",
+  "schematic_parity": [],
+  "source": "popcalc.kicad_pcb",
+  "unconnected_items": [],
+  "violations": [
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW4] on F.Cu, length 0.1360 mm",
+          "pos": {
+            "x": 94.030902,
+            "y": 66.356481
+          },
+          "uuid": "117fff99-f569-4e29-b4ed-5d4377f6db05"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW4] on B.Cu, length 0.1923 mm",
+          "pos": {
+            "x": 104.557902,
+            "y": 73.742481
+          },
+          "uuid": "9f4de85e-e3be-4566-8f52-6c1562366ac5"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW6] on F.Cu, length 1.2374 mm",
+          "pos": {
+            "x": 96.0,
+            "y": 67.5
+          },
+          "uuid": "4af02d51-4359-47c0-ae83-123e752fa8d0"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW6] on B.Cu, length 1.0691 mm",
+          "pos": {
+            "x": 105.729191,
+            "y": 72.029567
+          },
+          "uuid": "24d54a8e-614c-4eff-9051-defa3fb72acf"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW6] on In2.Cu, length 1.8750 mm",
+          "pos": {
+            "x": 89.875,
+            "y": 65.875
+          },
+          "uuid": "926d623c-66bc-4211-9443-c6e3de663ebb"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/KEY_ROW6] on In2.Cu, length 0.1527 mm",
+          "pos": {
+            "x": 96.657191,
+            "y": 62.741567
+          },
+          "uuid": "d26b95c6-b89e-4825-aaa0-335fea19a14e"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Retractable camera/CAM_I2C_SCL] on In1.Cu, length 0.1414 mm",
+          "pos": {
+            "x": 105.4,
+            "y": 66.1
+          },
+          "uuid": "48d5f546-5567-43af-a846-7627164cf58a"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Retractable camera/CAM_I2C_SDA] on B.Cu, length 11.7953 mm",
+          "pos": {
+            "x": 132.0375,
+            "y": 56.3389
+          },
+          "uuid": "3d6fa34e-aabe-420f-8597-6d77f1b093ca"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Retractable camera/CAM_I2C_SDA] on B.Cu, length 1.8569 mm",
+          "pos": {
+            "x": 98.605,
+            "y": 72.634
+          },
+          "uuid": "b5022d97-5508-467b-bcbc-14cd7bb113cc"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Display and touch/LCD_TFT_VDD] on In2.Cu, length 1.8614 mm",
+          "pos": {
+            "x": 112.6718,
+            "y": 65.2299
+          },
+          "uuid": "2e3a1427-50c8-4208-852f-8825a6472fa5"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/MOTOR_IN1] on F.Cu, length 0.1360 mm",
+          "pos": {
+            "x": 105.978,
+            "y": 74.5932
+          },
+          "uuid": "95e1c7a6-63fe-40a2-a785-e696809ca00f"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/MOTOR_IN1] on In1.Cu, length 2.5169 mm",
+          "pos": {
+            "x": 114.3294,
+            "y": 70.4932
+          },
+          "uuid": "0fa50c68-8ef3-4afe-8292-909533df1489"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/MOTOR_IN1] on In1.Cu, length 5.5774 mm",
+          "pos": {
+            "x": 90.6204,
+            "y": 72.9526
+          },
+          "uuid": "7c8cd470-aadd-4c12-9707-bd4f724736cd"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/MOTOR_IN1] on In1.Cu, length 0.0952 mm",
+          "pos": {
+            "x": 115.1,
+            "y": 70.4
+          },
+          "uuid": "d50c3971-ad0d-4c95-8de6-b43fe7568468"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Processor/SIDE_POWER_REQUEST_N] on F.Cu, length 5.7398 mm",
+          "pos": {
+            "x": 92.820325,
+            "y": 55.92701
+          },
+          "uuid": "1a7780d3-4377-40a6-b58f-e0fefd1b4012"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Processor/SIDE_POWER_REQUEST_N] on B.Cu, length 3.1311 mm",
+          "pos": {
+            "x": 96.677,
+            "y": 74.381
+          },
+          "uuid": "6481cb51-9cf8-49c3-ba6c-abdb25cd8b9c"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Processor/SIDE_POWER_REQUEST_N] on In2.Cu, length 0.1923 mm",
+          "pos": {
+            "x": 104.828,
+            "y": 69.42
+          },
+          "uuid": "8d7bd1e0-d0b6-40f7-808c-3b425a1b4ab8"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Processor/SIDE_POWER_REQUEST_N] on In2.Cu, length 0.9924 mm",
+          "pos": {
+            "x": 92.596325,
+            "y": 61.442843
+          },
+          "uuid": "fd1b54a1-c986-484d-8c9f-bfbf7e820628"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/LCD_BL_PWM] on B.Cu, length 0.2160 mm",
+          "pos": {
+            "x": 100.263,
+            "y": 54.795
+          },
+          "uuid": "0e65963b-7407-4f27-99b6-78862d9ad615"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Power/PACK_NTC] on F.Cu, length 0.0599 mm",
+          "pos": {
+            "x": 105.25,
+            "y": 74.2
+          },
+          "uuid": "3a008675-00a7-41ca-91da-71b43443fc02"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [/Power/PACK_NTC] on F.Cu, length 1.4849 mm",
+          "pos": {
+            "x": 118.563,
+            "y": 67.8
+          },
+          "uuid": "a37f3c01-b04f-4e9d-b9cd-27afbda6bf91"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on F.Cu, length 1.9550 mm",
+          "pos": {
+            "x": 94.795687,
+            "y": 69.380991
+          },
+          "uuid": "5d02b00c-3388-49cc-8ab8-1303f30aa8f4"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Via is not connected or connected on only one layer",
+      "items": [
+        {
+          "description": "Via [FLASH_MISO] on F.Cu - B.Cu",
+          "pos": {
+            "x": 101.850687,
+            "y": 73.205991
+          },
+          "uuid": "5f1cbffd-0007-4bc6-ab15-ff5e8bdd35c1"
+        }
+      ],
+      "severity": "warning",
+      "type": "via_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on B.Cu, length 5.4663 mm",
+          "pos": {
+            "x": 88.869857,
+            "y": 53.517664
+          },
+          "uuid": "6517cb74-7160-413c-b00f-bd9a105ba0e0"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on B.Cu, length 0.2720 mm",
+          "pos": {
+            "x": 99.497857,
+            "y": 68.905664
+          },
+          "uuid": "fe980f80-d861-406c-96a8-d688d78b4174"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on In1.Cu, length 0.1700 mm",
+          "pos": {
+            "x": 99.810687,
+            "y": 71.165991
+          },
+          "uuid": "41bde59e-434e-49a8-a7fa-a027a7ceef9b"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on In2.Cu, length 0.6800 mm",
+          "pos": {
+            "x": 98.545857,
+            "y": 68.497664
+          },
+          "uuid": "123785e5-c730-4f2f-9ab2-f1668e0197b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "Track [FLASH_MISO] on In2.Cu, length 0.1012 mm",
+          "pos": {
+            "x": 91.337857,
+            "y": 61.289664
+          },
+          "uuid": "f35ead94-b346-410b-bc7d-9b4f5c4cfb74"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    }
+  ]
+}

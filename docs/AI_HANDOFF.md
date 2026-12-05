@@ -1,8 +1,11 @@
 # pop!calc engineering handoff
 
+> **Board scope:** The notes below cover the Rev1/V7 bench and slim work. New main-board work belongs in [Rev2 Direct](../hardware/rev2-direct/README.md). The [Rev1 project is archived](../hardware/archive/README.md).
+
+
 29 November 2026
 
-Rev1 is the current pop!calc main project. Use the front-side 231-placement release with the rigid Focus adapter and the straight host cable on an open bench. [KiCad](../hardware/popcalc.kicad_pro) · [Fabrication](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md) · [Board hash and counts](../hardware/fabrication/rev1-20261129-single-sided/main/check/release-counts.json)
+Rev1 is the current pop!calc main project. Use the front-side 231-placement release with the rigid Focus adapter and the straight host cable on an open bench. [KiCad](../hardware/archive/rev1-bench/popcalc.kicad_pro) · [Fabrication](../hardware/fabrication/rev1-20261129-single-sided/RELEASE.md) · [Board hash and counts](../hardware/fabrication/rev1-20261129-single-sided/main/check/release-counts.json)
 
 The four-layer board incorporates the parallel 3.3 V supply paths, C14–C17 beside U4, and the revised display trace widths and ground returns. Front-mounted J2 sits at KiCad X 61.880 mm, Y 86.100 mm. Pin 1 points toward the display. The connector-to-fuse route is 0.60 mm wide. [Current PCB verification](../hardware/validation/pcb-power-display-20261129/README.md) · [Battery connector and polarity](../hardware/docs/battery-selection.md)
 
