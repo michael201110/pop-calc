@@ -1,0 +1,7 @@
+(footprint "MotorWire_Land_REVIEW" (version 20240108) (generator "pcbnew")
+ (layer "F.Cu") (descr "Prototype hand solder motor wire land; no paste; separately strain relieve wires")
+ (attr smd board_only exclude_from_pos_files exclude_from_bom)
+ (fp_text reference "REF**" (at 0 -0.6) (layer "F.Fab") hide (effects (font (size 0.5 0.5) (thickness 0.1))))
+ (fp_text value "MotorWire_Land_REVIEW" (at 0 0.6) (layer "F.Fab") hide (effects (font (size 0.5 0.5) (thickness 0.1))))
+ (pad "1" smd rect (at 0 0) (size 0.74 0.62) (layers "F.Cu" "F.Mask"))
+)
