@@ -4,7 +4,7 @@ This document separates the work that can be specified from the workstation from
 
 ## Battery and harness
 
-The active V7 cloud V24 battery model is a **63.5 × 81 × 3.1 mm** maximum-finished pack envelope, not an installed battery. A practical part to request a sample/quote for is the [LiPol LP286380 2000 mAh protected 1S pack](https://www.lipolbattery.com/LiPo-Battery-Datahseet/LiPo_Battery_LP286380_3.7V_2000mAh.pdf). Its drawing permits 3.1 mm maximum thickness (including the stated thickness tolerance); the published maximum continuous discharge is 2 A, charge current 1 A, and the standard configuration uses a 10 kΩ B3380 thermistor and a JST SH plug. It is **not a drop-in qualified pack**.
+The active V7 cloud V24 battery model is a **63.5 × 81 × 3.1 mm** maximum-finished pack envelope, not an installed battery. **Chosen pack (13 December 2026): [LiPol LP286380 2000 mAh protected 1S pack](https://www.lipolbattery.com/LiPo-Battery-Datahseet/LiPo_Battery_LP286380_3.7V_2000mAh.pdf)**, sample-ordered direct from LiPol (MOQ 5) with the factory options below. Its drawing permits 3.1 mm maximum thickness (including the stated thickness tolerance); the published maximum continuous discharge is 2 A, charge current 1 A. The standard configuration uses a 10 kΩ B3380 thermistor and a JST SH plug — neither is accepted as-is (see harness and temperature rows). It is **not a drop-in qualified pack** until the fit dummy, harness fit, TS trip and load-current checks pass.
 
 | Property | Required for this build |
 |---|---|
@@ -16,6 +16,8 @@ The active V7 cloud V24 battery model is a **63.5 × 81 × 3.1 mm** maximum-fini
 | Temperature | Confirm a thermistor resistance curve and installed thermal contact that suspend charging outside the pack's permitted temperatures; verify open/short response. |
 
 The LP286380 nominal 2.8 mm drawing does not guarantee fit. Before buying a thin pack, print the 3.1 mm fit dummy and the 3.6 mm clearance study from `hardware/tools/generate_fit_gauges.py`. The latter is a space-reserve check, **not** a universal swelling allowance. Fit the unpowered mock assembly with a real mating connector and wire routing; never force a lithium pouch into a tight compartment or use an uninsulated conductive test piece.
+
+Chosen-pack order specification (LP286380, direct from LiPol): factory-terminated **JST ADHR-03V-H** harness (mates the board's BM03B-ADHKS-GAN-ETB header; SADH-002G-P0.2 contacts, AWG26, rated 3 A/contact) with pinout 1 = pack+, 2 = pack−, 3 = NTC and slim strain relief (no bulky overmold — lead envelope clearance at J2 is ~0.015 mm nominal); thermistor changed from standard B3380 to a B4500-class part (e.g. 8.2 kΩ at 25 °C) with the supplier's actual R-T curve meeting the TS window below; supplier-certified maximum finished dimensions including PCM, tape, leads and expansion allowance; PCM threshold certificate and IEC 62133 / UN38.3 documents. Sample an unpowered dummy harness/pack first and fit it with the real connector before ordering live packs. If max-tolerance samples foul the 63.5 mm width, fall back to LP286080 (60 mm wide, same thickness/capacity class). Do not accept the Enix-listed LP286380 (1600 mAh) without reconciling it against the LiPol datasheet.
 
 ### Charging window and power budget
 

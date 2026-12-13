@@ -1,6 +1,6 @@
 # Rev2 Direct startup revision · 12 December 2026
 
-Open [the active KiCad project](../hardware/popcalc.kicad_pro). Board SHA-256 is `6dc31e5c9a533bc3182417e9dc9133fb6a3032df343acb2ecc2e02b5631412c2`. This revision is installed in the one active project; no separate review project is maintained. The earlier board and the Fusion v29 mechanical document remain unchanged apart from the notes below.
+Open [the active KiCad project](../hardware/popcalc.kicad_pro). Board SHA-256 is `60a7e9374ac910a5348e0b3e7fdb94a1b68d3b64f5baacef84d525faf96a42d1`. This revision is installed in the one active project; no separate review project is maintained. The earlier board and the Fusion v29 mechanical document remain unchanged apart from the notes below.
 
 ## Changes
 
