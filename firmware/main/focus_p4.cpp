@@ -42,8 +42,10 @@ esp_err_t FocusDisplay::enable_rails() {
     if (heap_caps_get_largest_free_block(MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT) < focus::scan_bytes * 3)
         return ESP_ERR_NO_MEM;
 
-    // GPIO47's module supply must already be measured and reviewed. Only
-    // the display power switch is driven here; the code never changes LDO4.
+    // GPIO47 sits in the VDD_IO_5 (VO4) domain; Espressif states the VO4 default
+    // output is 0, so acquire it at the module's intended 1.8 V first.
+    if (ensure_io5_domain() != Status::Ok)
+        return ESP_ERR_INVALID_STATE;
     gpio_set_level(enable_pin, 0);
     gpio_set_level(reset_pin, 0);
     gpio_set_level(light_pin, 0);

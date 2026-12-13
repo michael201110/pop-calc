@@ -12,6 +12,16 @@ static bool alias_model(uint32_t capacity){
  return true;
 }
 int main(){
+ using namespace pc::w25q512;
+ for(auto part:{0xEF7020u,0xEF4020u}){
+  assert(matches(part,size));
+  assert(!matches(part,size/2) && !matches(part,size+1));
+  for(int sr=0;sr<256;sr++)assert(factory_qe(part,sr)==((part==0xEF4020u)==bool(sr&2)));
+ }
+ for(auto part:{0u,0xEF4019u,0xEF7021u,0xC24020u,0xEF6020u,0xFFFFFFFFu}){
+  assert(!matches(part,size) && !factory_qe(part,0) && !factory_qe(part,2));
+ }
+ puts("PASS: IM/IQ identity, capacity, QE and rejection tests.");
  assert(in_range(0,size));assert(in_range(size-1,1));assert(!in_range(size,1));
  assert(!in_range(0,0));assert(!in_range(0xffffffff,2));assert(!in_range(0,size_t(-1)));assert(!in_range(1,size_t(-1)));
  for(auto a:scratch){assert(a%sector==0);assert(writable(a,sector));assert(writable(a+255,256));assert(!writable(a+sector-1,2));}

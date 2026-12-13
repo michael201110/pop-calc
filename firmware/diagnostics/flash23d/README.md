@@ -23,7 +23,7 @@ Console is USB Serial/JTAG: GPIO24/25, module pads50 D-/51 D+, NOT dedicated HS 
 |---|---|
 | `info` | CPU/revision, reset/wake, raw strap register and read-only JTAG eFuses |
 | `fixture VERIFIED-3V3` | Operator attestation of inspected test fixture; does NOT measure or energise power |
-| `attach` | Set CS HIGH before enabling output; CLK/MOSI LOW;34 input/pulls disabled. Probe9F/05/35/15/5A; require M ID EF7020, valid SFDP, BUSY0/QE0/ADS0/ADP0. Then attach separate SPI2 FASTRD20MHz/input-delay7ns, require64MiB and dump four GPIO configurations |
+| `attach` | Set CS HIGH before enabling output; CLK/MOSI LOW;34 input/pulls disabled. Probe9F/05/35/15/5A; require IM EF7020 with QE0 or IQ EF4020 with QE1, matching raw and driver IDs, valid SFDP, BUSY0/ADS0/ADP0. Then attach separate SPI2 FASTRD20MHz/input-delay7ns, require64MiB and dump four GPIO configurations |
 | `scan` | Two bounded read-only64MiB sweeps,4KiB reads, per16MiB FNV32 comparison and wall times including hashing/yields |
 | `scratch SACRIFICIAL-CHIP` | Refuse if any designated sector is nonblank. Erase/program20 fixed sectors, verify all address-dependent patterns simultaneously, erase/check FF on success |
 | `detach` | Remove flash/free SPI2, restore CS HIGH and idle outputs; no supply switching |

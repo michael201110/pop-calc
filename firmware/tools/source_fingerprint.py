@@ -14,7 +14,7 @@ def project_inputs(firmware,profile=None,diagnostics=False,focus=False,target_va
                 paths.add(path)
     # Both native build entry points and generated-map inputs are part of the
     # recorded project identity, not substitutes for hashing keymap.inc itself.
-    for name in ('CMakeLists.txt','keymap.json','tools/keymap.py','tools/source_fingerprint.py','tools/phase27_validate.py'):
+    for name in ('CMakeLists.txt','keymap.json','tools/keymap.py','tools/source_fingerprint.py'):
         paths.add(firmware/name)
     if profile:
         if profile not in ('rev3','legacy'):
@@ -26,6 +26,13 @@ def project_inputs(firmware,profile=None,diagnostics=False,focus=False,target_va
             paths.add(firmware/'sdkconfig.diagnostics')
         if tag.endswith('-commissioning'):
             paths.add(firmware/'sdkconfig.commissioning')
+        if '-peripheral-bench' in tag:
+            paths.add(firmware/'sdkconfig.peripheral-bench')
+        if tag.endswith('-stationary-csi'):
+            for name in ('tools/verify_camera_components.py','sdkconfig.stationary-csi-bench',
+                         'diagnostics/camera-csi/main/camera_csi.c','diagnostics/camera-csi/main/camera_csi_shared.h',
+                         'diagnostics/camera-csi/dependencies.lock'):
+                paths.add(firmware/name)
         if focus:
             for name in ('sdkconfig.focus','tools/check_focus_panel.py',f'build-{tag}/focus/popcalc_focus_init.hpp',f'build-{tag}/focus/profile.defaults'):
                 paths.add(firmware/name)
@@ -37,7 +44,8 @@ def project_inputs(firmware,profile=None,diagnostics=False,focus=False,target_va
         # Otherwise changing their assertions could leave an apparently current
         # C++-only fingerprint beside results from an older test implementation.
         paths.update((firmware/'tests').glob('*.py'))
-        for name in ('tools/preview.py','tools/benchmark.py','tools/phase27_photo_benchmark.py','host/index.html'):
+        paths.update((firmware/'tools').glob('*.py'))
+        for name in ('tools/preview.py','tools/benchmark.py','host/index.html'):
             paths.add(firmware/name)
     missing=[str(path) for path in paths if not path.is_file()]
     if missing:
@@ -46,7 +54,7 @@ def project_inputs(firmware,profile=None,diagnostics=False,focus=False,target_va
 
 def source_scope(profile=None,diagnostics=False,focus=False):
     scope = {
-        'version':3,
+        'version':4,
         'roots':['components','main'] if profile else ['components','host','tests'],
         'suffixes':sorted(SOURCE_SUFFIXES),
         'configuration':'Project/component CMake, Kconfig, generated keymap and generator/build tools; selected SDK profile/defaults and resolved sdkconfig/sdkconfig.h for target',

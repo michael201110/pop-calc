@@ -48,5 +48,22 @@ config POPCALC_SPEAKER_DIAGNOSTIC
     help
         Enables the speaker test serial command on the speaker-equipped main PCB.
         Sends a low-volume test tone on GPIO39 through GPIO42.
+config POPCALC_PERIPHERAL_BENCH
+    bool "Build the supervised Rev2 motor/Hall and battery ADC bench backend"
+    depends on IDF_TARGET_ESP32P4 && POPCALC_SERIAL_DIAGNOSTICS && !POPCALC_FIRST_UNIT_COMMISSIONING && !POPCALC_EXAM_INDICATOR
+    default n
+    help
+        For a qualified and physically supervised open fixture only. Motor
+        motion is stopped until the operator enters a one-use arm command
+        with independently checked polarity, rail, end stops, and time limit.
+        The battery command only samples ADC2 channel 0; no charging writes.
+config POPCALC_STATIONARY_CSI_BENCH
+    bool "Enable pinned one-shot stationary CSI capture within the peripheral bench image"
+    depends on POPCALC_PERIPHERAL_BENCH && SPIRAM
+    default n
+    help
+        Build only with the checksum-verified OV5647 and SCCB packages. DSI
+        must stay disabled; motor physically disconnected. This is not an
+        integrated moving-camera or console-free user capture profile.
 endmenu
 rsource "Kconfig.focus"

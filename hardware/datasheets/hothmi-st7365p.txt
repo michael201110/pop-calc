@@ -1,0 +1,194 @@
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+2
+TFT Pin_SIGNAL
+TFT-H035A27HVTST4C20
+Liu.YL
+2025-06-10
+U60/D60/R70/L70
+VCI=3.0 ～ 3.3V,IOVCC=1.8 ～ 3.3V
+ST7365P<TFT>,GT911<CTP>
+Vf= 3.2±0.2V,If= 120 mA
+-20 ℃ ～ +70 ℃
+400
+2
+cd/m
+V0-1
+(Typ.)/恒流测试
+1:1
+1
+NC
+LEDK
+4
+3
+NC
+IOVCC
+6
+5
+NC
+GND
+8
+7
+NC
+NC
+10
+9
+DCP
+12
+11
+DCN
+14
+13
+GND
+15
+LEDA
+NC
+VCI
+RESX
+Viewing Diretion
+观看方向/角度
+Interface
+接口
+Operating Voltage
+工作电压
+Driver IC
+驱动芯片
+TFT Operating Temp
+TFT 工作温度
+Backlight conditions
+背光驱动条件
+LCM Brightness
+液晶模组亮度
+***为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。如果LCD需要显示固定图案，建议时间少于 2 分钟或者更短的时间内刷新显示内容一次或多次。
+***In order to prevent the LCD from producing image retention,do not display a fixed pattern for a long time when using a normally black panel.If the
+ LCD needs to display a fixed pattern, it is recommended to refresh the display one or more times in less than 2 minutes or less. 
+强烈建议使用黑色图像或移动图像作为屏幕保护程序。It is strongly recommended to use a black image or moving image as a screen saver.
+Product model
+Scale
+Ver
+设计制图
+Design
+日期
+Date
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+MIPI DSI 1 Lane
+GND
+D0P
+GND
+17
+16
+GND
+19
+18
+D0N
+20
+图纸字体：黑体
+Drawing Font: Bold
+A
+K1
+K2
+K3
+K4
+K5
+K6
+P0.5x19=9.50
+0.50
+0.30±0.05
+48.96<TFT A/A>
+2.77
+54.50±0.2<TFT>
+83.00±0.2<TFT>
+73.44<TFT A/A>
+2.60
+4.39±0.4<TFT+CTP>
+10.50±0.1
+22.00±0.5
+5.00±0.5
+20
+1
+43.24±0.5
+正面/FRONT
+背面/REAR
+PI Stiffener
+PI 加强板
+金手指接触面
+Contact Side
+1
+6
+V2
+INT
+VDD
+1
+6
+1
+6
+RTN
+SCL
+GND
+SDA
+CTPHJ035C19
+C5
+D5
+E4
+E3
+E2
+R5
+E1
+D1
+U1
+R4
+R3
+R2
+C6
+C3
+C2
+C1
+黑色/Black
+0.30
+1
+6
+P0.5x5=2.50
+1.00
+3.5 Inch TFT
+320(RGB)x 480 Pixels
+Normally White
+Color Gamut:NTSC 60%
+3.50±0.1
+-30 ℃ ～ +80 ℃
+TFT Storage Temp
+TFT 储存温度
+2
+Pin_SIGNAL
+1
+GND
+SDA
+4
+3
+SCL
+6
+5
+RST
+INT
+VDD

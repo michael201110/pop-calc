@@ -4,6 +4,7 @@
 #include "driver/i2s_std.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "pc/board.hpp"
 
 #include <algorithm>
 #include <array>
@@ -80,6 +81,8 @@ esp_err_t initialize_speaker_mute() {
 }
 
 esp_err_t play_speaker_test() {
+    if (pc::ensure_io5_domain() != pc::Status::Ok)
+        return ESP_ERR_INVALID_STATE;
     esp_err_t status = initialize_speaker_mute();
     if (status != ESP_OK)
         return status;

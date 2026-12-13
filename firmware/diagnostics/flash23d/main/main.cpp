@@ -73,7 +73,7 @@ static bool detach(){
  if(bus){if(!ok(spi_bus_free(SPI2_HOST),"free SPI2"))return false;bus=false;}
  return !fixture||idle_pins();
 }
-static bool probe_registers(){
+static bool probe_registers(uint32_t& found){
  spi_device_handle_t dev=nullptr;spi_device_interface_config_t c{};
  c.clock_speed_hz=20000000;c.mode=0;c.spics_io_num=53;c.queue_size=1;c.input_delay_ns=7;
  if(!ok(spi_bus_add_device(SPI2_HOST,&c,&dev),"probe device"))return false;
@@ -88,9 +88,9 @@ static bool probe_registers(){
  uint8_t idbytes[3]{},sr1=0,sr2=0,sr3=0,sfdp[8]{};
  bool pass=command(0x9f,idbytes,3,false)&&command(0x05,&sr1,1,false)&&command(0x35,&sr2,1,false)&&command(0x15,&sr3,1,false)&&command(0x5a,sfdp,8,true);
  if(pass){
-  const uint32_t found=(uint32_t(idbytes[0])<<16)|(uint32_t(idbytes[1])<<8)|idbytes[2];
+  found=(uint32_t(idbytes[0])<<16)|(uint32_t(idbytes[1])<<8)|idbytes[2];
   printf("RAW ID=%06" PRIx32 " SR1=%02x SR2=%02x SR3=%02x SFDP=%02x%02x%02x%02x\n",found,sr1,sr2,sr3,sfdp[0],sfdp[1],sfdp[2],sfdp[3]);
-  pass=found==id && !(sr1&1) && !(sr2&2) && !(sr3&3) && !memcmp(sfdp,"SFDP",4);
+  pass=pc::w25q512::factory_qe(found,sr2) && !(sr1&1) && !(sr3&3) && !memcmp(sfdp,"SFDP",4);
   if(!pass)puts("REFUSED unexpected ID/BUSY/QE/ADS/ADP/SFDP. No status/OTP/address-mode rewrite.");
  }
  bool removed=ok(spi_bus_remove_device(dev),"remove probe device");
@@ -105,13 +105,14 @@ static bool attach(){
  b.max_transfer_sz=sector;
  if(!ok(spi_bus_initialize(SPI2_HOST,&b,SPI_DMA_DISABLED),"SPI2 init"))return false;
  bus=true;
- if(!probe_registers()){detach();return false;}
+ uint32_t probed=0;
+ if(!probe_registers(probed)){detach();return false;}
  esp_flash_spi_device_config_t d{};d.host_id=SPI2_HOST;d.cs_io_num=53;d.io_mode=SPI_FLASH_FASTRD;d.freq_mhz=20;d.input_delay_ns=7;
  if(!ok(spi_bus_add_flash_device(&ext,&d),"add flash")||!ok(esp_flash_init(ext),"flash init")){detach();return false;}
  uint32_t actual=0,bytes=0;
  if(!ok(esp_flash_read_id(ext,&actual),"JEDEC ID")||!ok(esp_flash_get_size(ext,&bytes),"flash size")){detach();return false;}
  printf("DETECT ID=%06" PRIx32 " bytes=%" PRIu32 " SPI2 CLK12/MOSI13/MISO34/CS53 FASTRD20MHz\n",actual,bytes);
- if(actual!=id||bytes!=size||ext==esp_flash_default_chip){puts("REFUSED unexpected exact part/size/boot pointer");detach();return false;}
+ if(actual!=probed||!pc::w25q512::matches(actual,bytes)||ext==esp_flash_default_chip){puts("REFUSED unexpected exact part/size/boot pointer");detach();return false;}
  qualified=true;gpio_dump_io_configuration(stdout,(1ULL<<12)|(1ULL<<13)|(1ULL<<34)|(1ULL<<53));return true;
 }
 static uint32_t hash(uint32_t h,const uint8_t* b,size_t n){for(size_t i=0;i<n;++i){h^=b[i];h*=16777619u;}return h;}

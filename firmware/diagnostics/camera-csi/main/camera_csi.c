@@ -16,6 +16,7 @@
 #include "freertos/semphr.h"
 #include "freertos/task.h"
 #include "ov5647.h"
+#include "camera_csi_shared.h"
 
 enum {
     SENSOR_WIDTH = 800,
@@ -325,13 +326,11 @@ finish:
     printf("CSI DMA bytes=%u, transport flags=0x%02lx\n", (unsigned)state.dma_bytes, (unsigned long)state.errors);
     if (result == ESP_OK) {
         result = esp_cache_msync(frame, FRAME_SIZE, ESP_CACHE_MSYNC_FLAG_DIR_M2C);
-        if (result == ESP_OK) {
-            result = verify_frame(frame, pattern);
-            send_thumbnail(frame);
-        }
+        if (result == ESP_OK) result = verify_frame(frame, pattern);
         if (result == ESP_OK && state.errors != 0) {
             result = ESP_ERR_INVALID_RESPONSE;
         }
+        if (result == ESP_OK) send_thumbnail(frame);
     }
     if (csi_deleted) {
         heap_caps_free(frame);
@@ -342,6 +341,32 @@ finish:
     return result;
 }
 
+static bool prepared;
+static bool attempted;
+
+esp_err_t popcalc_csi_prepare(void)
+{
+    if (attempted) return ESP_ERR_INVALID_STATE;
+    if (gpio_set_level(camera_power, 0) != ESP_OK ||
+        gpio_set_direction(camera_power, GPIO_MODE_OUTPUT) != ESP_OK ||
+        gpio_set_level(camera_power, 0) != ESP_OK) {
+        return ESP_ERR_INVALID_STATE;
+    }
+    prepared = true;
+    return ESP_OK;
+}
+
+esp_err_t popcalc_csi_capture_once(int clock_mhz, bool pattern)
+{
+    if (!prepared || attempted) return ESP_ERR_INVALID_STATE;
+    if (clock_mhz != 24 && clock_mhz != 25) return ESP_ERR_INVALID_ARG;
+    // The static DMA/ISR state stays valid on partial driver cleanup failure.
+    // Never retry until the board is reset and the fault inspected.
+    attempted = true;
+    return take_frame(clock_mhz, pattern);
+}
+
+#ifndef POPCALC_CSI_EMBEDDED
 static bool parse_command(const char *input, int *clock_mhz, bool *pattern)
 {
     const char *clock = NULL;
@@ -365,9 +390,7 @@ static bool parse_command(const char *input, int *clock_mhz, bool *pattern)
 
 void app_main(void)
 {
-    if (gpio_set_level(camera_power, 0) != ESP_OK ||
-        gpio_set_direction(camera_power, GPIO_MODE_OUTPUT) != ESP_OK ||
-        gpio_set_level(camera_power, 0) != ESP_OK) {
+    if (popcalc_csi_prepare() != ESP_OK) {
         puts("Camera supply could not be held off. Stop bench test.");
         return;
     }
@@ -399,7 +422,7 @@ void app_main(void)
         int clock_mhz = 0;
         bool pattern = false;
         if (!overflow && parse_command(input, &clock_mhz, &pattern)) {
-            esp_err_t result = take_frame(clock_mhz, pattern);
+            esp_err_t result = popcalc_csi_capture_once(clock_mhz, pattern);
             printf("CSI result: %s. Reset the diagnostic to make another capture.\n", esp_err_to_name(result));
             return;
         }
@@ -408,3 +431,4 @@ void app_main(void)
         overflow = false;
     }
 }
+#endif

@@ -3,6 +3,7 @@
 #include <cstring>
 #ifdef ESP_PLATFORM
 #include "driver/gpio.h"
+#include "esp_ldo_regulator.h"
 #include "esp_rom_sys.h"
 #endif
 namespace pc {
@@ -19,6 +20,24 @@ const char *status_name(Status s) {
     default:
         return "IO ERROR";
     }
+}
+Status ensure_io5_domain() {
+#ifdef ESP_PLATFORM
+    static esp_ldo_channel_handle_t handle = nullptr;
+    if (handle)
+        return Status::Ok;
+    esp_ldo_channel_config_t config{};
+    config.chan_id = 4;
+    config.voltage_mv = 1800;
+    config.voltage_stable_delay_us = 1000;
+    if (esp_ldo_acquire_channel(&config, &handle) != ESP_OK) {
+        handle = nullptr;
+        return Status::IoError;
+    }
+    return Status::Ok;
+#else
+    return Status::Unavailable;
+#endif
 }
 Status Board::init() {
 #ifdef ESP_PLATFORM
@@ -39,7 +58,7 @@ Status Board::init() {
         if (gpio_config(&c) != ESP_OK)
             return Status::IoError;
     }
-    // Never configure GPIO39–48 here: LDO4 reset voltage remains unqualified.
+    // GPIO39-48 are never configured here; callers use ensure_io5_domain() first.
     initialized_=true;return Status::Ok;
 #else
     return Status::Unavailable;

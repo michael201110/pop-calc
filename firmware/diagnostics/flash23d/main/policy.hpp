@@ -1,9 +1,10 @@
 #pragma once
 #include <array>
+#include "../../../components/media/include/pc/w25q512_id.hpp"
 #include <cstdint>
 #include <cstddef>
 namespace flash23d {
-constexpr uint32_t size=0x04000000, sector=4096, id=0xEF7020;
+constexpr uint32_t size=0x04000000, sector=4096;
 // Sacrificial fixture only: base + address bits12..25 + all16MiB window ends/start48MiB.
 constexpr std::array<uint32_t,20> scratch={0,0x1000,0x2000,0x4000,0x8000,
  0x10000,0x20000,0x40000,0x80000,0x100000,0x200000,0x400000,0x800000,

@@ -1,0 +1,2270 @@
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第1 页共34 页
+2026 年06 月11 日
+Rev:0-1
+液晶模组说明书
+LCD Module Instructions
+初定规格Preliminary specification
+正式规格Official specifications
+项目编号
+Project No.
+TFT-H035B22 系列
+产品描述
+Product Description
+TFT LCD Module
+480(H) x 800(V) Pixels
+3.5 Inch TFT LCD
+客
+户
+确
+认
+签
+章：
+Signature by customer:
+小批量试产Trial Production
+大批量生产Mass Production
+请返回一份带有您的签名和评论的确认副本
+Please return one copy confirmation with signature and your comments
+HotDisplay Technology Co.,Ltd
+鑫洪泰科技（广东）有限公司
+深圳市鑫洪泰电子科技有限公司
+广东省东莞市凤岗镇东深公路凤岗段208 号天安数码城N3 栋3 楼
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第2 页共34 页
+2026 年06 月11 日
+Rev:0-1
+免责声明
+HotDisplay,HOTLCD 和HOTHMI 是深圳市鑫洪泰电子科技有限公司的商标，HOTHMI 拥有多项专
+利、商标、商业机密和其它知识产权。
+HOTHMI 对公司产品提供可靠性数据(包括数据表)、设计资料(包括参考设计)、应用或其它设
+计建议、技术支持和其它资源，但不就本司任何产品用于任何特定目的做出担保。HOTHMI 不承担任
+何因产品的使用产生责任，包括使用方须遵守的法律法规和安全使用标准。
+对于在规格书中提到的产品参数，在不同的应用条件下实际性能可能会产生变化。任何参数的
+配置和使用必须经由客户的技术支持进行验证，对本文档所涉及的内容进行变更，恕不另行通知。
+HOTHMI 对您的使用授权仅限于产品的应用，除此之外不得复制或展示所述资源，HOTHMI 也不
+提供任何人或第三方机构的知识产权授权许可。如因使用所述资源而产生任何索赔、赔偿、成本、
+债务及任何损失，HOTHMI 对此概不负责，并且您须赔偿由此对HOTHMI 造成的损害。
+HOTHMI 所提供产品均受HOTHMI 的销售条款以及www.hotlcd.com 上或随附HOTHMI 产品提
+供的其他可适用条款的约束。HOTHMI 提供所述资源并不扩展或以其他方式更改HOTHMI 针对
+HOTHMI 产品所发布的可适用的担保范围或担保免责声明。
+HOTHMI 反对并拒绝您可能提出的任何其他或不同的条款。
+Disclaimers
+HotDisplay,HOTLCD and HOTHMI are trademarks of Shenzhen HOTHMI Electronic Technology
+Co., Ltd. and HOTHMI owns several patents, trademarks, trade secrets and other intellectual
+property rights.
+HOTHMI
+provides
+reliability
+data
+(including
+data
+sheets),
+design
+information
+(including reference designs), application or other design advice, technical support and
+other resources for the Company's products, but does not warrant the use of any of its
+products for any particular purpose. HOTHMI assumes no liability arising from the use of
+its products, including compliance by the user with laws, regulations and standards for
+safe use.
+For the product parameters mentioned in the specification, the actual performance may
+vary under different application conditions. The configuration and use of any parameter
+must be verified by the customer's technical support.The content of this document is subject
+to change without notice.
+HOTHMI's license to use you is limited to the application of the product and no other
+reproduction or display of said resources is permitted, nor does HOTHMI provide a license
+to the intellectual property of any person or third party organization.HOTHMI shall not
+be liable for any claims, damages, costs, liabilities and any losses arising out of the
+use of said resources and you shall indemnify HOTHMI for any damage caused thereby.
+HOTHMI offers its products subject to HOTHMI's Terms of Sale and other applicable terms
+provided on or with HOTHMI products at www.hotlcd.com. HOTHMI provides the resources
+described and does not extend or otherwise modify the scope of applicable warranties or
+warranty disclaimers issued by HOTHMI with respect to HOTHMI products.
+HOTHMI objects to and rejects any other or different terms that you may offer.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第3 页共34 页
+2026 年06 月11 日
+Rev:0-1
+内容
+substance
+一、基本特征General Feature··············································· 4
+二、外形尺寸Outline Dimensions···········································5
+三、引脚说明Pin Description··············································· 8
+四、电气特性Electrical Characteristics·······························14
+五、液晶光学规格TFT OPTICAL SPECIFICATION························· 17
+六、交流特性AC characteristic··········································· 19
+七、可靠性测试RELIABILITY TEST··········································28
+八、处理和注意事项HANDDLING & CAUTIONS······························30
+九、初始化代码Initialization code····································· 32
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第4 页共34 页
+2026 年06 月11 日
+Rev:0-1
+一、基本特征General Feature:
+项目
+Item
+标准值
+Standard Value
+单位
+Unit
+TFT 显示尺寸
+TFT Display Size
+3.5
+英寸
+Inch
+TFT 分辨率
+TFT Number of Pixels
+480(RGB)（H）x 800（V）
+像素
+Pixel
+TFT 显示有效区域
+TFT Display Active Area
+45.36（H）x 75.60（V）
+毫米
+mm
+TFT 模组外形尺寸
+TFT Module Dimensions
+51.32(H) x 86.61(V) x 3.60(D) <TFT>
+56.00(H) x 92.50(V) x 5.10(D) <TFT+CTP>
+55.00(H) x 93.00(V) x 5.60(D) <TFT+CTP>
+毫米
+mm
+TFT 观看方向
+TFT Viewing Direction
+U85/D85/R85/L85(Typ.)
+度数
+Deg.
+TFT 模组接口
+TFT Module Interfaces
+TFT：MIPI Display Serial Interface
+CTP：IIC
+-
+TFT 驱动芯片
+TFT Driver IC
+ST7701S
+-
+电容触摸屏驱动芯片
+CTP Driver IC
+GT911
+触摸屏
+Touch Panel
+不带触摸屏
+No TP
+带电阻触摸屏
+Have RTP
+带电容触摸屏
+Have CTP
+-
+TFT 模组重量
+TFT Module Weight
+不带触摸屏
+Without TP
+26.0 ±5%
+克
+g
+带电容触摸屏
+With CTP
+T.B.D ±5%
+带电阻触摸屏
+With RTP
+T.B.D ±5%
+说明Description:
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第5 页共34 页
+2026 年06 月11 日
+Rev:0-1
+二、外形尺寸Outline Dimensions
+TFT-H035B22WVIST8N20_V3-0<No TP_800cd/m
+2>
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+TFT-H035B22WVIST8N20
+Liu.YL
+2025-01-07
+U85/D85/R85/L85(Typ.)
+VDD=VCI=3.0～3.3V,IOVCC=1.65.0～3.3V
+ST7701S<TFT>
+Vf= 12.0±1.0V,If= 80 mA
+-20 ℃ ～ +70 ℃
+800±100
+2
+V3-0
+cd/m /恒流测试
+1:1
+Viewing Diretion
+观看方向/角度
+Interface
+接口
+Operating Voltage
+工作电压
+Driver IC
+驱动芯片
+TFT Operating Temp
+TFT 工作温度
+Backlight conditions
+背光驱动条件
+LCM Brightness
+液晶模组亮度
+***为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。如果LCD需要显示固定图案，建议时间少于 2 分钟或者更短的时间内刷新显示内容一次或多次。
+***In order to prevent the LCD from producing image retention,do not display a fixed pattern for a long time when using a normally black panel.If the
+ LCD needs to display a fixed pattern, it is recommended to refresh the display one or more times in less than 2 minutes or less. 
+强烈建议使用黑色图像或移动图像作为屏幕保护程序。It is strongly recommended to use a black image or moving image as a screen saver.
+Product model
+Scale
+Ver
+设计制图
+Design
+日期
+Date
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+MIPI  2 Data Lanes
+-30 ℃ ～ +80 ℃
+TFT Storage Temp
+TFT 储存温度
+2
+TFT Pin_SIGNAL
+1
+INT
+SDA
+4
+3
+SCL
+IOVCC
+6
+5
+GND
+8
+7
+D1P
+D1N
+10
+9
+DCKP
+12
+11
+DCKN
+GND
+14
+13
+GND
+D0P
+16
+15
+D0N
+A
+18
+17
+20
+19
+RTN
+VDD
+VCI
+GND
+图纸字体：黑体
+Drawing font: bold
+RESX
+K
+PI Stiffener
+PI 补强
+金手指接触面
+Contact Side
+0.30±0.1
+正面/FRONT
+背面/REAR
+51.32±0.2<TFT>
+45.36<TFT A/A>
+3.03
+86.61±0.2<TFT>
+75.60<TFT A/A>
+2.98
+39.12±0.5
+3.60±0.2<TFT>
+P0.5x19=9.50
+0.50
+21.95
+10.50±0.2
+34.16±0.5
+480(RGB)x 800 Dots
+3.5 Inch TFT
+Normally Black
+Color Gamut: NTSC 69%
+IC
+TFT-H035B22 V3
+20
+1
+A
+K
+R4
+R3
+R2
+R1
+5.00±0.5<PI>
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第6 页共34 页
+2026 年06 月11 日
+Rev:0-1
+TFT-H035B22WVIST7C20_V3-1<Have CTP_700cd/m
+2>
+PANTONE Black 3 C
+45.36<TFT A/A>
+5.80
+75.60<TFT A/A>
+5.32
+56.00±0.2<CTP O/D>
+92.50±0.2<CTP O/D>
+480(RGB)x 800 Pixels
+3.5 Inch TFT
+Normally Black
+Color Gamut: NTSC 69%
+正面/FRONT
+背面/REAR
+3.60±0.2<TFT>
+5.10±0.3<CTP+TFT>
+0.55<Lens>
+51.32±0.2<TFT O/D>
+2.34
+86.61±0.2<TFT O/D>
+2.77
+DST:3M 9495/200MP
+T=0.15MM
+1
+20
+A
+K
+TFT-H035B22 V3
+R4
+R3
+R2
+R1
+D5
+E4
+E3
+E2
+E1
+D1
+U1
+R2
+C3
+C2
+C1
+FPC+元件限高
+T=1.6MM Max
+FPC+PI
+0.3±0.05MM
+10.50±0.1
+9.00±0.5
+36.00±0.5
+53.38
+0.5x19=9.50MM
+高温胶固定
+W=15.0MM
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+TFT-H035B22WVIST7C20
+Liu.YL
+2025-01-07
+U85/D85/R85/L85
+VDD=VCI=3.0～3.3V,IOVCC=1.65.0～3.3V
+ST7701S<TFT>,GT911<CTP>
+Vf= 12.0±1.0V,If= 80 mA
+-20 ℃ ～ +70 ℃
+V3-1
+1:1
+Viewing Diretion
+观看方向/角度
+Interface
+接口
+Operating Voltage
+工作电压
+Driver IC
+驱动芯片
+TFT Operating Temp
+TFT 工作温度
+Backlight conditions
+背光驱动条件
+LCM Brightness
+液晶模组亮度
+***为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。如果LCD需要显示固定图案，建议时间少于 2 分钟或者更短的时间内刷新显示内容一次或多次。
+***In order to prevent the LCD from producing image retention,do not display a fixed pattern for a long time when using a normally black panel.If the
+ LCD needs to display a fixed pattern, it is recommended to refresh the display one or more times in less than 2 minutes or less. 
+强烈建议使用黑色图像或移动图像作为屏幕保护程序。It is strongly recommended to use a black image or moving image as a screen saver.
+Product model
+Scale
+Ver
+设计制图
+Design
+日期
+Date
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+MIPI  2 Data Lanes
+-30 ℃ ～ +80 ℃
+TFT Storage Temp
+TFT 储存温度
+2
+TFT Pin_SIGNAL
+1
+INT
+SDA
+4
+3
+SCL
+IOVCC
+6
+5
+GND
+8
+7
+D1P
+D1N
+10
+9
+DCKP
+12
+11
+DCKN
+GND
+14
+13
+GND
+D0P
+16
+15
+D0N
+A
+18
+17
+20
+19
+RTN
+VDD
+VCI
+GND
+图纸字体：黑体
+Drawing font: bold
+模组亮度500±100 时背光驱动条件：Vf= 12.0±1.0V,If= 55 mA
+RESX
+K
+700±100
+2
+cd/m /恒流测试
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第7 页共34 页
+2026 年06 月11 日
+Rev:0-1
+TFT-H035B22WVIST7C20_V3-2<Have CTP_700cd/m
+2>
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+TFT-H035B22WVIST7C20
+Liu.YL
+2025-07-30
+U85/D85/R85/L85(Typ.)
+VDD=VCI=3.0～3.3V,IOVCC=1.65.0～3.3V
+ST7701S<TFT>,GT911<CTP>
+Vf= 12.0±1.0V,If= 80 mA
+-20 ℃ ～ +70 ℃
+V3-2
+1:1
+TFT Viewing Diretion
+TFT 观看角度
+TFT Interface
+TFT 接口
+Operating Voltage
+工作电压
+Driver IC
+驱动芯片
+TFT Operating Temp
+TFT 工作温度
+Backlight conditions
+背光驱动条件
+LCM Brightness
+液晶模组亮度
+***为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。如果LCD需要显示固定图案，建议时间少于 2 分钟或者更短的时间内刷新显示内容一次或多次。
+***In order to prevent the LCD from producing image retention,do not display a fixed pattern for a long time when using a normally black panel.If the
+ LCD needs to display a fixed pattern, it is recommended to refresh the display one or more times in less than 2 minutes or less. 
+强烈建议使用黑色图像或移动图像作为屏幕保护程序。It is strongly recommended to use a black image or moving image as a screen saver.
+Product model
+Scale
+Ver
+设计制图
+Design
+日期
+Date
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+MIPI  2 Data Lanes
+-30 ℃ ～ +80 ℃
+TFT Storage Temp
+TFT 储存温度
+2
+TFT Pin_SIGNAL
+1
+INT
+SDA
+4
+3
+SCL
+IOVCC
+6
+5
+GND
+8
+7
+D1P
+D1N
+10
+9
+DCKP
+12
+11
+DCKN
+GND
+14
+13
+GND
+D0P
+16
+15
+D0N
+A
+18
+17
+20
+19
+RTN
+VDD
+VCI
+GND
+图纸字体：黑体
+Drawing font: bold
+RESX
+K
+PI Stiffener
+PI 补强
+金手指接触面
+Contact Side
+0.30±0.05<TFT>
+正面/FRONT
+背面/REAR
+55.00±0.2<TFT>
+45.36<TFT A/A>
+8.70
+93.00±0.2<TFT>
+75.60<TFT A/A>
+4.82
+54.35±0.5
+3.60±0.2<TFT>
+P0.5x19=9.50
+0.50
+38.40±0.5
+10.50±0.1
+23.00±0.5
+480(RGB)x 800 Dots
+3.5 Inch TFT
+Normally Black
+Color Gamut: NTSC 69%
+TFT-H035B22 V3
+20
+1
+A
+K
+R4
+R3
+R2
+R1
+5.00±0.5<PI>
+黑色/Black
+6.VDD
+5.GND
+1 6
+4.SCL
+3.SDA
+1.RTN
+2.INT
+CTPH035B22_V0
+C5
+D5
+E4
+E3
+E2
+R5
+E1
+D1
+U1
+R4
+R3
+R2
+C6
+C3
+C2
+C1
+1.10<Lens>
+5.60±0.4<CTP+TFT>
+51.32±0.2<TFT>
+5.67
+86.61±0.2<TFT>
+1.84
+0.30±0.05<CTP>
+P0.5x5=2.50
+0.50
+3.50±0.1
+5.00±0.5<PI>
+9.50±0.5
+700±100
+2
+cd/m /恒流测试
+2
+Pin_SIGNAL
+1
+RTN
+INT
+4
+3
+SDA
+6
+5
+SCL
+GND
+VDD
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第8 页共34 页
+2026 年06 月11 日
+Rev:0-1
+三、引脚说明Pin Description
+3.1 模组引脚说明TFT Pin Description
+引脚编号
+Pin NO.
+标号
+Symbol
+详细描述
+Description
+1
+CTP_INT
+电容触摸中断信号
+CTP interrupt signal
+2
+CTP_SDA
+电容触摸I2C 数据信号
+CTP I2C data signals
+3
+CTP_SCL
+电容触摸I2C 时钟信号
+CTP I2C clock signal
+4
+CTP_RTN
+电容触摸重置复位引脚
+CTP Reset pin
+5
+CTP_VDD
+电容触摸电源
+CTP Power supply
+6
+VCI
+数字电源电压
+Digital supply voltage
+7
+IOVCC
+I/O 电源电压
+I/O supply voltage
+8
+GND
+电源地
+Power supply ground
+9
+D1P
+MIPI 数据通道1 正端输入引脚
+MIPI data Lane 1 positive-end input pin
+10
+D1N
+MIPI 数据通道1 负端输入引脚
+MIPI data Lane 1 negative-end input pin
+11
+GND
+电源地
+Power supply ground
+12
+DCKP
+MIPI 时钟线正端输入引脚
+MIPI clock Lane positive-end input pin
+13
+DCKN
+MIPI 时钟线负端输入引脚
+MIPI clock Lane negative-end input pin
+14
+GND
+电源地
+Power supply ground
+15
+D0P
+MIPI 数据通道0 正端输入引脚
+MIPI data Lane 0 positive-end input pin
+- 下一页-
+- Next Page -
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第9 页共34 页
+2026 年06 月11 日
+Rev:0-1
+引脚编号
+Pin NO.
+标号
+Symbol
+详细描述
+Description
+16
+D0N
+MIPI 数据通道0 负端输入引脚
+MIPI data Lane 0 negative-end input pin
+17
+GND
+电源地
+Power supply ground
+18
+RESX
+全局复位引脚。低电平进入复位状态
+Global reset pin. Active Low to enter Reset State.
+19
+LEDK
+LED阴极
+LED cathode
+20
+LEDA
+LED阳极
+LED anode
+- 结束-
+- END -
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第10 页共34 页
+2026 年06 月11 日
+Rev:0-1
+3.2 电容触摸引脚说明CTP Pin Description
+引脚编号
+Pin NO.
+标号
+Symbol
+详细描述
+Description
+1
+-
+-
+2
+-
+-
+3
+-
+-
+4
+-
+-
+5
+-
+-
+6
+-
+-
+- 结束-
+- END -
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第11 页共34 页
+2026 年06 月11 日
+Rev:0-1
+3.3 接线说明Wiring instructions
+1
+1
+2
+2
+3
+3
+4
+4
+D
+D
+C
+C
+B
+B
+A
+A
+Title
+Size
+Number
+Revision
+A
+Date:
+8/07/2025
+Sheet   of
+File:
+RESX
+10KΩ±5%/0603
+IOVCC = 1.7 ～ 3.3V
+鑫洪泰科技（广东）有限公司
+TFT-H035B22-接口参考电路
+V0
+C10
+0.1uF±10%/50V/0603
+C11
+0.1uF±10%/50V/0603
+RESX
+CTP_VDD = 3.0±0.3V
+CTP-SCL
+CTP-SDA
+R16
+2KΩ±5%/0603
+R17
+2KΩ±5%/0603
+如果主板上“SDA”,SCL 信号有上拉电阻时“R16”,“R17”必需要空着；
+If there are pull-up resistors for "SDA" and "SCL" signals on the motherboard, "R16" and "R17" must be left empty;
+如果主板上“SDA”,SCL 信号没有上拉电阻时“R16”,“R17”必需要焊接；阻值“2KΩ～4.7KΩ”
+If there is no pull-up resistor for "SDA" and "SCL" signals on the motherboard, "R16" and "R17" must be soldered;
+The resistance value is "2KΩ ~ 4.7K". ～R16", "R17" must be soldered if there is no pull-up resistor for "SDA" and "SCL" signals.
+触摸屏引脚定义说明
+Touch Panel Pin Definition Description
+显示屏引脚定义说明
+Display Pin Definition Description
+背光驱动模块
+Backlight Driver Module
+C12
+0.1uF±10%/50V/0603
+VCI = 3.0±0.3V
+C13
+0.1uF±10%/50V/0603
+CTP_VDD = 3.0±0.3V
+LEDK
+BL_PWM
+LEDK
+LEDA
+LEDA
+GND
+LEDA
+BL_POWER
+1
+LEDA
+2
+3
+LEDK
+4
+LEDK
+PWM
+5
+VIN＝5V
+EN
+6
+VIN
+GND
+7
+8
+背光驱动模块
+BL_PWM
+BL_POWER=DC 3.0 ～ 5.0V
+RESX
+VCI
+LEDA
+GND
+GND
+D1P
+D1N
+D0P
+D0N
+DCKP
+DCKN
+IOVCC
+LEDK
+GND
+GND
+1
+23
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+FPC-20PxP0.5
+CTP_VDD
+CTP-SCL
+CTP-SDA
+CTP-INT
+CTP-RTN
+说明1：为了方便调试，我司可以提供配套的驱动模块
+Note 1: In order to facilitate debugging,our company can provide matching drive
+Module
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第12 页共34 页
+2026 年06 月11 日
+Rev:0-1
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+T.B.D
+-40 ℃ ～ +85 ℃
+V0-0
+1:1
+Module Type
+模块类型
+Functional Description
+功能描述
+Operating Voltage
+工作电压
+Module Operating Temperature
+模块工作温度
+***为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。 如果LCD需要显示固定图案，建议时间少于 2 分钟或者更短的时间内刷新显示内容一次或多次。
+***In order to prevent the LCD from producing image retention,do not display a fixed pattern for a long time when using a normally black panel.If the
+ LCD needs to display a fixed pattern, it is recommended to refresh the display one or more times in less than 2 minutes or less. 
+强烈建议使用黑色图像或移动图像作为屏幕保护程序。It is strongly recommended to use a black image or moving image as a screen saver.
+Product model
+Scale
+Ver
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+Liu.YL
+2025-01-16
+设计制图
+Design
+日期
+Date
+-40 ℃ ～ +85 ℃
+Module Storage Temperature
+模块存储温度
+Power Buck Module
+电源降压模块
+Signal Conversion Module
+信号转换模块
+Backlight Driver Module
+背光驱动模块
+背面/REAR
+正面/FRONT
+18.00±0.2
+P2.54x3=7.62±0.1
+5.19
+22.00± 0.2
+1.60
+18.80± 0.1
+1.00±0.1<PCB>
+5.00 Max
+2.50
+4.00
+正面/FRONT
+背面/REAR
+K
+A
+PWM
+EN
++5V
+GND
+C5
+U1
+R9
+R7
+R6
+R5
+R2
+R1
+Q1
+D1
+C4
+C3
+C2
+C1
+R8
+L1
+IS2
+IS1
+Backlight Driver Module
+背光驱动模块
+背光模块尺寸Backlight Module Dimensions
+说明1：我司所有背光模块长，宽尺寸相同，引脚定义相同。使用的模块以实物为准.
+Note 1: All of our backlight modules have the same length and width dimensions and the
+same pin definition.Modules used are subject to physical.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第13 页共34 页
+2026 年06 月11 日
+Rev:0-1
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+D
+C
+B
+A
+产 品 型 号
+比例
+版本
+-20 ℃ ～ +85 ℃<"MOD-BM6230_V0-0">,-40 ℃ ～ +85 ℃<"MOD-BM6701_V0-1">
+V0-0
+1:1
+Module Type
+模块类型
+Functional Description
+功能描述
+Operating Voltage
+工作电压
+Module Operating Temperature
+模块工作温度
+Product model
+Scale
+Ver
+±0.3
+MM
+单位
+Unit
+公差
+Tol.
+MOD-BM6230
+Liu.YL
+2025-03-01
+设计制图
+Design
+日期
+Date
+-40 ℃ ～ +85 ℃
+Module Storage Temperature
+模块存储温度
+Power Booster Module
+电源升压模块
+Signal Conversion Module
+信号转换模块
+Backlight Driver Module
+背光驱动模块
+TFT LCD panel bias voltage supply
+TFT LCD 面板偏置电压电源
+背视图/Back View
+正视图/Front View
+18.00±0.2
+P1.27x3=3.81±0.1
+4.35
+45.00±0.2
+1.27
+42.46±0.1
+VGL
+MOD-BM6230_V0
+AVDD升压模块
+AVDD Boost Module
+VDD
+EN
+GND
+GND
+VCOM
+GND
+AVDD
+VGH
+AVDD升压模块
+GND
+VCOM
+AVDD
+VGL
+VGH
+VGH
+VGL
+AVDD
+VCOM
+U1
+D2
+R12
+R9
+R7
+R4
+R3
+R2
+R1
+L1
+C17
+C11
+C10
+C8
+C7
+C6
+C4
+1.00±0.1<PCB>
+2.50 Max
+1.00
+3.90±0.3
+正面/FRONT
+背面/REAR
+P1.27x4=5.08±0.1
+6.77
+侧视图/Side View
+VGH
+供给电压范围
+5.0 ～ 26.0V
+AVDD
+VGL
+-3.0 ～ -16.0V
+VCOM
+5.0 ～ 16.0V
+0.8 ～ 6.0V
+Supply Voltage Range
+2.8 ～ 3.6V
+AVDD 升压模块尺寸AVDD Boost Module Dimensions
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第14 页共34 页
+2026 年06 月11 日
+Rev:0-1
+四、电气特性Electrical Characteristics
+4-1 TFT 模组工作条件TFT LCD Module Operating Conditions
+项目
+Item
+标号
+Symbol
+条件
+Condition
+最小值
+Min
+典型值
+Type
+最大值
+Max
+单位
+Unit
+数字电源
+Digital Power
+VCI
+-
+Type
+-0.3
+3.0
+Type
++0.3
+伏
+V
+接口工作电压
+IO Supply Voltage
+IOVCC
+-
+1.7
+1.8
+3.3
+伏
+V
+模拟电路电源
+Power For Analog
+AVDD
+-
+Type
+-0.3
+-
+Type
++0.3
+伏
+V
+TFT 栅极导通电压
+TFT Gate ON Voltage
+VGH
+-
+Type
+-1.0
+-
+Type
++1.0
+伏
+V
+TFT 栅极关断电压
+TFT Gate OFF Voltage
+VGL
+-
+Type
+-1.0
+-
+Type
++1.0
+伏
+V
+TFT 公共电极电压
+TFT Common Electrode
+Voltage
+VCOM
+-
+Type
+-0.5
+-
+Type
++0.5
+伏
+V
+工作电流
+Operation Current
+Ioc
+-
+-
+-
+-
+毫安
+mA
+待机电流
+Standby Current
+Isc
+-
+-
+-
+-
+微安
+uA
+TFT 工作温度
+TFT Operating Temp
+TOPR
+-
+-20
++25
++70
+摄氏度
+℃
+TFT 储存温度
+TFT Storage Temp
+TSTG
+-
+-30
++25
++80
+摄氏度
+℃
+备注Notes :
+1. VGH 为TFT 栅极工作电压。VGH is TFT Gate operating voltage.
+2. VGL 为TFT 栅极工作电压。VGL 信号的低电平必须与Vcom 同相波动。
+VGL is TFT Gate operating voltage. The low voltage level of VGL signal must be
+fluctuates with same phase as Vcom.
+3. 必须调节Vcom 以优化显示质量，如串扰和对比度等。
+Vcom must be adjusted to optimize display quality, as Crosstalk and Contrast Ratio
+etc.
+4. 该值只是参考值。客户可通过不同的D-IC 优化设置值。
+The value is just the reference value. The customer can optimize the setting value
+by the different D-IC.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第15 页共34 页
+2026 年06 月11 日
+Rev:0-1
+4-2 背光工作条件LED back light specification
+项目
+Item
+标号
+Symbol
+条件
+Condition
+最小值
+Min
+典型值
+Type
+最大值
+Max
+单位
+Unit
+工作电压
+Forward voltage
+VF
+恒流
+constant
+current
+Type
+-1.0
+12.0
+Type
++1.0
+伏特
+V
+工作电流
+Forward current
+IF
+-
+80
+-
+毫安
+mA
+亮度（带LCD)
+Luminance(With LCD)
+Lv
+不带触摸
+Without TP
+Type
+-100
+800
+Type
++100
+坎德拉/平方米
+cd/m
+2
+带触摸
+With TP
+700
+LED 寿命
+LED life time
+Hr
+Ta=25±3 ℃
+20,000
+30,000
+-
+小时
+Hour
+不带触摸Without TP
+带触摸With Touch
+注释Note:
+1. LED 寿命(Hr) 定义为在Ta=25±3 ℃,上表所示的典型电压电流值条件下持续工作直
+至亮度低于50% 的时间。
+LED life time (Hr) can be defined as the time in which it continues to operate under
+the condition:Ta=25±3 ℃, typical IL value indicated in the above table until the
+brightness becomes less than 50%.
+2. 以上结果是按MTBF 計算方式预估判定的LED 失效时间，实际测试LED 在Ta=25±3 ℃点
+亮5000H，亮度衰减8%.
+The above results are estimated and judged by the MTBF calculation method of the
+LED failure time. The actual test LED is lit for 5000H at Ta=25±3 ℃, and the brightness
+decays by 8%.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第16 页共34 页
+2026 年06 月11 日
+Rev:0-1
+4-3 电容触摸屏工作条件CTP Operating Conditions
+项目
+Item
+标号
+Symbol
+条件
+Condition
+最小值
+Min
+典型值
+Type
+最大值
+Max
+单位
+Unit
+表面硬度
+Surface hardness
+-
+铅笔
+Pencil
+-
+6H
+-
+硬度
+Hard
+最大点数
+maximum point number
+-
+-
+-
+-
+5
+手指
+Fingers
+坐标原点
+origin
+-
+-
+A
+位置
+Position
+X 分辨率
+X resolution
+-
+-
+480
+-
+Y 分辨率
+Y resolution
+-
+-
+800
+-
+透光率
+Transmittance
+-
+-
+80
+-
+-
+百分比
+%
+USB 5V 输入电源
+USB 5V input power
+VDD5V
+-
+Type
+-0.3
+-
+Type
++0.3
+伏特
+V
+数字电源
+Digital Power
+VDD
+-
+Type
+-0.3
+3.3
+Type
++0.3
+伏特
+V
+I/O 电源
+I/O Power
+IOVDD
+-
+Type
+-0.3
+3.3
+Type
++0.3
+伏特
+V
+工作温度
+Operation Temperature
+-
+20%-90%RH;
+-20
++25
++70
+摄氏度
+℃
+储存温度
+Storage Temperature
+-
+-30
++25
++80
+摄氏度
+℃
+A
+B
+C
+D
+T
+P
+ 
+o
+r
+i
+g
+i
+n
+ 
+s
+c
+h
+e
+m
+a
+t
+i
+c
+ 
+d
+i
+a
+g
+r
+a
+m
+T
+P
+ 
+原
+点
+示
+意
+图
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第17 页共34 页
+2026 年06 月11 日
+Rev:0-1
+五、液晶光学规格TFT OPTICAL SPECIFICATION
+5.1 概述Overview
+光学规格的测试应在暗室（环境亮度
+1lux，温度=25
+2℃）中使用亮度计系统（测角仪系
+统和TOPCON BM-5）设备进行测量，测试单元应位于大约在θ 和Φ 等于0
+的视角下，距LCD
+表面50cm 的距离。显示面上测量点的中心应保持固定。测量前背光应工作30 分钟。
+The test of Optical specifications shall be measured in a dark room (ambient luminance
+1lux and temperature = 25
+2℃) with the equipment of Luminance meter system
+(Goniometer system and TOPCON BM-5) and test unit shall be located at an approximate
+distance 50cm from the LCD surface at a viewing angle of θ and Φ equal to 0
+. The
+center of the measuring spot on the Display surface shall stay fixed. The backlight should
+be operating for 30 minutes prior to measurement.
+5.2 光学规格Optical Specifications
+参数
+Parameter
+标号
+Symbol
+条件
+Condition
+最小值
+Min.
+典型值
+Typ.
+最大值
+Max.
+单位
+Unit
+备注
+Remark
+视角范围
+Viewing
+Angle
+Range
+水平
+Horizontal
+Θ左/L
+CR>10
+80
+85
+-
+Deg.
+Note 1
+Θ右/R
+80
+85
+-
+Deg.
+垂直
+Vertical
+Θ上/U
+80
+85
+-
+Deg.
+Θ下/D
+80
+85
+-
+Deg.
+对比度Contrast ratio
+CR
+Θ = 0°
+800
+1000
+-
+-
+Note2
+色域Color Gamut
+CG
+CIE1931
+64
+69
+-
+%
+白色色度
+White Chromaticity
+Wx
+Θ = 0°
+-0.03
+0.297
++0.03
+-
+Note4
+(Based
+on C
+Light)
+Wy
+0.323
+-
+色彩还原
+Reproduct
+ion of
+color
+红Red
+Rx
+0.655
+-
+Ry
+0.318
+-
+绿Green
+Gx
+0.249
+-
+Gy
+0.563
+-
+蓝Blue
+Bx
+0.139
+-
+By
+0.089
+-
+响应时间（上升+ 下降）
+Response Time
+(Rising + Falling)
+Tr＋Tf
+Θ = 0°
+Ta= 25℃
+-
+30
+40
+ms
+Note5
+注释Note:
+1.
+视角是对比度大于10的角度。视角确定为相对于光轴的水平或3、9点钟方向和垂直或6、
+12点钟方向垂直于LCD 表面（见图1）。
+Viewing angle is the angle at which the contrast ratio is greater than 10. The viewing
+angles are determined for the horizontal or 3, 9 o’clock direction and the vertical
+or 6, 12 o’clock direction with respect to the optical axis which is normal to the LCD
+surface (see FIGURE 1).
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第18 页共34 页
+2026 年06 月11 日
+Rev:0-1
+2.
+对比度测量应在θ= 0 的视角和LCD 表面的中心进行。亮度测量时，视场中的所有
+像素首先设置为白色，然后设置为暗（黑色）状态。（参见图1）亮度对比度(CR) 是通过数学
+定义的。
+Contrast measurements shall be made at viewing angle of Θ= 0 and at the center of
+the LCD surface. Luminance shall be measured with all pixels in the view field set first
+to white, then to the dark (black) state . (see FIGUR 1) Luminance Contrast Ratio (CR)
+is defined mathematically.
+3.
+透射率是没有APF 和没有CG 的值。
+Transmittance is the Value without APF and without CG.
+4.
+上表中规定的色度坐标应由所有像素首先测量的光谱数据计算为红色、绿色、蓝色和白
+色。测量应在面板的中心进行。
+The color chromaticity coordinates specified in the above table shall be calculated
+from the spectral data measured with all pixels first in red, green, blue and white.
+Measurements shall be made at the center of the panel.
+5.
+电光响应时间测量应如图2 所示，通过打开和关闭“数据”输入信号来进行。亮度从
+10%变化到90%所需的时间是Tr，90%到10%是Tf。
+The electro-optical response time measurements shall be made as FIGURE 2 by switching
+the “data” input signal ON and OFF. The times needed for the luminance to change from
+10% to 90% is Tr, and 90% to 10% is Tf.
+图1
+图2
+CR=
+Luminance when displaying a white raster
+Luminance when displaying a black raster
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第19 页共34 页
+2026 年06 月11 日
+Rev:0-1
+六、交流特性AC characteristic
+6.1.
+MIPI 直流特性MIPI DC characteristic
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第20 页共34 页
+2026 年06 月11 日
+Rev:0-1
+6.2.
+MIPI 交流特性MIPI AC characteristic
+1.
+MIPI 低功耗模式
+MIPI Lowe Power Mode
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第21 页共34 页
+2026 年06 月11 日
+Rev:0-1
+2.
+MIPI 高速模式
+MIPI High Speed Mode
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第22 页共34 页
+2026 年06 月11 日
+Rev:0-1
+3.
+DSI 突发模式DSI Bursts Mode
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第23 页共34 页
+2026 年06 月11 日
+Rev:0-1
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第24 页共34 页
+2026 年06 月11 日
+Rev:0-1
+6.3.
+复位时序Reset Timing
+注释Notes:
+1. 复位取消还包括将ID 字节、VCOM 设置和其他设置从NVM（或类似设备）加载到寄存器所
+需的时间。每次在RESX 上升沿后5 ms 内有硬件复位取消时间(tRT) 时，都会执行此加载。
+The reset cancel includes also required time for loading ID bytes, VCOM setting
+and other settings from NVM (or similar device) to registers. This loading is done every
+time when there is HW reset cancel time (tRT) within 5 ms after a rising edge of RESX.
+2. 根据下表，由于RESX 线路上的静电放电引起的尖峰不会导致不规则的系统复位
+Spike due to an electrostatic discharge on RESX line does not cause irregular
+system reset according to the table below:
+3. 在复位期间，显示屏将被消隐（显示屏进入消隐序列，最长持续时间为120 毫秒，此时
+Reset Starts in Sleep Out –mode。显示屏在Sleep In –mode 中保持消隐状态。）然后返
+回硬件复位的默认条件。
+4.
+During the Resetting period, the display will be blanked (The display is
+entering blanking sequence, which maximum time is 120 ms, when Reset Starts in Sleep
+Out –mode. The display remains the blank state in Sleep In –mode.) and then return
+to Default condition for Hardware Reset.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第25 页共34 页
+2026 年06 月11 日
+Rev:0-1
+4. 尖峰抑制也适用于有效复位脉冲期间，如下所示：
+Spike Rejection also applies during a valid reset pulse as shown below:
+5. 在进入睡眠期间应用复位时
+When Reset applied during Sleep In Mode.
+6. 在退出睡眠期间应用复位时
+When Reset applied during Sleep Out Mode.
+7. 释放RESX 后需要等待5 毫秒以上才能发送命令。也不能在120 毫秒内发送睡眠退出命令。
+It is necessary to wait 5msec after releasing RESX before sending commands. Also
+Sleep Out command cannot be sent for 120msec.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第26 页共34 页
+2026 年06 月11 日
+Rev:0-1
+6.4.
+开机上电顺序Power-on sequence
+IOVCC 和VCI 可以按任何顺序应用或断电。在关机序列期间，如果LCD 处于休眠模式，则VCI
+和IOVCC 必须在至少120 毫秒内断电。如果LCD 处于休眠模式，VCI 和IOVCC 可以在RESX 释
+放后至少0 毫秒内断电。CSX 可以在任何时间应用，也可以永久接地。RESX 的优先级高于CSX。
+IOVCC and VCI can be applied or powered down in any order. During the Power Off sequence,
+if the LCD is in the Sleep Out mode, VCI and IOVCC must be powered down with minimum 120msec.
+If the LCD is in the Sleep In mode, VCI and IOVCC can be powered down with minimum 0msec
+after the RESX is released. CSX can be applied at any timing or can be permanently grounded.
+RESX has high priority over CSX.
+备注Notes：
+1. 如果不满足电源顺序，TFT 不会损坏。
+TFT will not be damaged if the power sequence is not met.
+2. 在电源开/关序列期间，显示面板上不会有异常的可见效果。
+There will be no abnormal visible effects on the display panel during the Power On/Off
+Sequences.
+3. 在Power On Sequence 结束和收到Sleep Out 命令之前，以及在收到Sleep In 命令和Power
+Off Sequence 之间，显示屏上不会出现异常可见的效果。
+There will be no abnormal visible effects on the display between the end of Power
+On Sequence and before receiving the Sleep Out command, and also between receiving the
+Sleep In command and the Power Off Sequence.
+4. 如果在第6.4.1 节中定义的开机序列期间主机没有稳定地保持RESX 线，则有必要在主机开
+机序列完成后应用硬件复位(RESX) 以确保正确的操作。否则，无法保证所有功能。
+If the RESX line is not steadily held by the host during the Power On Sequence as
+defined in Sections 6.4.1, then it will be necessary to apply the Hardware Reset (RESX)
+after the completion of the Host Power On Sequence to ensure correct operations. Otherwise,
+all the functions are not guaranteed.
+6.4.1.
+不受控制的断电Uncontrolled Power Off
+非受控断电是指在没有受控断电序列的情况下取出电池的情况。它不会损坏模块或主机接口。
+The
+uncontrolled
+power-off
+means
+a
+situation
+which
+removed
+a
+battery
+without
+the
+controlled
+power
+off sequence. It will neither damage the module or the
+host interface.
+如果发生不受控制的断电，显示屏将变为空白，显示屏上不会有任何可见效果（空白显示）并保
+持空白，直到“Power On Sequence”启动它。
+If uncontrolled power-off happened, the display will go blank and there will not any
+visible effect on the display (blank display) and remains blank until “Power On Sequence”
+powers it up.
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第27 页共34 页
+2026 年06 月11 日
+Rev:0-1
+电源开/关顺序如下图所示
+The power on/off sequence is illustrated below
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第28 页共34 页
+2026 年06 月11 日
+Rev:0-1
+七、可靠性测试RELIABILITY TEST
+7-1 温度和湿度Temperature and Humidity
+测试项目
+TEST ITEMS
+条件
+CONDITIONS
+注释
+NOTE
+高温储存
+High Temperature Storage
+Ta=+80 ℃, 120hrs
+低温储存
+Low Temperature Storage
+Ta=-30 ℃, 120hrs
+高温运行试验
+High Temperature Operation
+Ta=+70 ℃, 120hrs
+低温运行试验
+Low Temperature Operation
+Ta=-20 ℃, 120hrs
+高温高湿（运行测试）
+High Temperature and High
+Humidity (Operating)
+Ta=+60 ℃, 90%RH, 120hrs
+注释Note:
+1. 液晶驱动电压。由于液晶材料的特性，该电压随环境温度而变化。
+Liquid Crystal driving voltage。Due to the characteristics of LC Material, this
+voltage varies with environmental temperature.
+2. 温度和相对湿度范围如下图所示。湿球温度最高应为39℃。并且没有冷凝水。
+Temperature and relative humidity range are shown in the figure below.Wet bulb
+temperature should be 39 ℃max. and no condensation of water.
+3. 产品经可靠性测试后，仅保证功能正常，无任何致命缺陷（不显示、线路缺陷、显示异
+常等）。
+After the reliability test, the product only guarantee function normally without
+any fatal defect(non-display, line defect, abormal display etc ).
+4. 所有显示判断均在面板温度恢复到室温2小时后进行
+All display judgments are made after the panel temperature returns to room
+temperature for 2 hours
+5. Ta：环境温度
+Ta：Ambient temperature
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第29 页共34 页
+2026 年06 月11 日
+Rev:0-1
+7-2 冲击和振动Shock and Vibration
+测试项目
+TEST ITEMS
+条件
+CONDITIONS
+包装冲击(非操作)
+Packing Shock
+(Non-Operation)
+●Shock level:980m/s
+2
+●Waveform:1/2 Sine wave,6msec
+●±X, ±Y ±Z,each axis 1 times
+包装振动(非操作)
+Packing Vibration
+(Non-Operation)
+●Frequency range:8-33.3HZ
+●Stoke:1.0mm
+●Sweep: 10Hz-50Hz
+●x,y,z 2 hours for each direction
+7-3 静电放电测试Electrostatic Discharge
+测试项目
+TEST ITEMS
+条件
+CONDITIONS
+ESD
+(Non-operation)
+150pF,330Ω，Contact±4KV,Air :±8KV.Note 1
+200pF,0Ω，±200V Contact test.Note 2
+测量点Measure Point:
+1. LCD玻璃和金属边框
+LCD glass and metal bezel
+2. 连接器引脚
+IF connector pins
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第30 页共34 页
+2026 年06 月11 日
+Rev:0-1
+八、处理和注意事项HANDDLING & CAUTIONS
+8-1 操作注意事项Caution For Operation
+♦由于液晶模组是玻璃材质，请勿对其施加强烈的机械冲击或静载荷。请小心搬运，因为
+冲击、振动和粗心的搬运可能会严重影响产品。如果从高处坠落或受到强烈冲击，玻璃可能
+碎了。
+Since the LCM is made of glass, do not apply strong mechanical impact or static
+load onto it.Handling with care since shock, vibration, and careless handling may
+seriously affect the product.If it falls from a high place or receives a strong shock,
+the glass maybe broken.
+♦在规定的电压限制内驱动LCM 是必不可少的，因为高于限制的电压会导致LCM 的寿命
+缩短。由直流引起的电化学反应会导致LCM 出现不良劣化，因此应避免使用直流驱动。
+It is indispensable to drive the LCM within the specified voltage limit since the
+higher voltage than the limit causes LCM's life shorter. An electro-chemical reaction
+due to DC causes undesirable deterioration of the LCM so that the use of DC drive should
+avoid.
+♦请勿在电源开启时将LCM 连接到系统或从系统断开连接。
+Do not connect or disconnect the LCM to or from the system when power is on.
+♦切勿在高温高湿的异常条件下使用LCM。
+Never use the LCM under abnormal conditions of high temperature and high humidity.
+♦当暴露于剧烈的温度波动（热到冷或冷到热）时，LCM可能会受到影响；具体来说，从
+冷到热的剧烈温度波动会在LCM 表面产生露水，这可能会影响LCM 上偏振片的运行。
+When expose to drastic fluctuation of temperature(hot to cold or cold to hot),
+the LCM may be affected; specifically, drastic temperature fluctuation from cold to
+hot, produces dew on the LCM's surface which may affect the operation of the polarizer
+on the LCM.
+♦在低于工作温度范围的温度下，响应时间将极度延迟，另一方面，在高于其工作范围的
+温度下，LCM 可能会变黑。然而，这些现象并不意味着LCM 出现故障或故障。一旦温度恢
+复到正常运行的推荐温度范围，LCM 将恢复正常运行。
+Response time will be extremely delay at lower temperature than the operating
+temperature range and on the other hand LCM may turn black at temperature above its
+operational range. However those phenomenon do not mean malfunction or out of order
+with the LCM. The LCM will revert to normal operation once the temperature returns
+to the recommended temperature range for normal operation.
+♦为防止LCD产生图像残留，在使用常黑面板时不要长时间显示固定图案。如果LCD需要显
+示固定图案，建议时间少于2 分钟或者更短的时间内刷新显示内容一次或多次。强烈建议使
+用黑色图像或移动图像作为屏幕保护程序。
+In order to prevent the LCD from producing image retention, do not display a fixed
+pattern for a long time when using a normally black panel. If the LCD needs to display
+a fixed pattern, it is recommended to refresh the display one or more times in less
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第31 页共34 页
+2026 年06 月11 日
+Rev:0-1
+than 2 minutes or less. It is strongly recommended to use a black image or moving image
+as a screen saver.
+♦强烈的光照会导致LCD 偏光片和彩色滤光片退化。不准在强光或高温高湿下长期存放
+或直接运行。
+Strong sunlight can cause LCD polarizers and color filters to degrade. Long-term
+storage or direct operation under strong light or high temperature and humidity is
+not allowed.
+8-2 防静电措施Caution Against Static Charge
+♦LCM 使用C-MOS LSI 驱动器，因此建议客户将任何未使用的输入端连接到Vdd 或Vss，
+上电前不要输入任何信号，并将您的身体、工作/装配区、装配设备接地防止静电。
+The LCM use C-MOS LSI drivers, so customers are recommended that any unused input
+terminal would be connected to Vdd or Vss, do not input any signals before power is
+turn on, and ground you body, work/assembly area, assembly equipments to protect
+against static electricity.
+♦缓慢去除保护膜，保持去除方向与面板表面不垂直约30 度，如有可能，在离子风机等
+ESD 控制装置下，工作室内湿度应保持在50%RH 以上，以减少静电风险
+Remove the protective film slowly, keeping the removing direction approximate
+30-degree not vertical from panel surface, if possible, under ESD control device like
+ion blower, and the humidity of working room should be kept over 50%RH to reduce the
+risk of static charge.
+♦避免使用合成纤维制成的工作服。我们推荐棉质衣服或其他经过导电处理的纤维。
+Avoid the use work clothing made of synthetic fibers. We recommend cotton clothing
+or other conductivity-treated fibers.
+♦在处理LCM 时，请戴上不带电材料的手套。对地导电手腕和对地导电鞋是必需的
+In handling the LCM, wear non-charged material gloves. And the conducting wrist
+to the earth and the conducting shoes to the earth are necessary
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第32 页共34 页
+2026 年06 月11 日
+Rev:0-1
+九、初始化代码Initialisation code
+HBP
+HPW
+Hdisp
+HFP
+VPW
+VBP
+Vdisp
+VFP
+10
+48
+480
+48
+10
+20
+800
+20
+PCLK:
+30
+MHz
+ 请根据您使用的平台优化参数。
+Description : These parameter values are for reference only and
+ may not be fully applicable to all software platforms, please 
+ optimise the parameters according to  the platform you are using.
+说明：这些参数值仅供参考，可能并不完全适用于所有软件平台，
+Data Lane Num:
+2
+Void Panel_Initial_code(void)
+{
+//=================上电复位操作================//
+LCD_RESET=1;
+Delayms(1);
+//Delay 1ms
+LCD_RESET=0;
+Delayms(10);
+//Delay 10ms
+LCD_RESET=1;
+Delayms(120);
+//Delay 120ms
+//==============================================//
+//H035B22_ST7701S_3.5IPS_480x800
+SSD_SEND(0x11,0xff,0x77,0x01,0x00,0x00,0x13);
+SSD_SEND(0x11,0xef,0x08);
+SSD_SEND(0x11,0xff,0x77,0x01,0x00,0x00,0x10);
+SSD_SEND(0x11,0xc0,0x63,0x00);
+SSD_SEND(0x11,0xc1,0x14,0x0C);
+SSD_SEND(0x11,0xc2,0x37,0x02);
+SSD_SEND(0x11,0xcc,0x10);
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第33 页共34 页
+2026 年06 月11 日
+Rev:0-1
+SSD_SEND(0x11,0xB0,0xC5,0x11,0x1B,0x0D,0x11,0x07,0x0A,0x09,0x08,0x24,0x05,0x12,0x10,0xA9,
+0x32,0xDF);
+SSD_SEND(0x11,0xB1,0xC5,0x19,0x21,0x0B,0x0E,0x03,0x0C,0x07,0x07,0x26,0x04,0x12,0x11,0xAA,
+0x32,0xDF);
+SSD_SEND(0x11,0xff,0x77,0x01,0x00,0x00,0x11);
+SSD_SEND(0x11,0xb0,0x4D);
+SSD_SEND(0x11,0xb1,0x59);//0x56
+SSD_SEND(0x11,0xb2,0x81);
+SSD_SEND(0x11,0xb3,0x80);
+SSD_SEND(0x11,0xb5,0x4E);
+SSD_SEND(0x11,0xb7,0x85);
+SSD_SEND(0x11,0xb8,0x32);
+SSD_SEND(0x11,0xBB,0x03);
+SSD_SEND(0x11,0xc1,0x08);
+SSD_SEND(0x11,0xc2,0x08);
+SSD_SEND(0x11,0xd0,0x88);
+SSD_SEND(0x11,0xe0,0x00,0x00,0x02);
+SSD_SEND(0x11,0xE1,0x06,0x28,0x08,0x28,0x05,0x28,0x07,0x28,0x0E,0x33,0x33);
+SSD_SEND(0x11,0xE2,0x30,0x30,0x33,0x33,0x34,0x00,0x00,0x00,0x34,0x00,0x00,0x00);
+SSD_SEND(0x11,0xe3,0x00,0x00,0x33,0x33);
+SSD_SEND(0x11,0xe4,0x44,0x44);
+SSD_SEND(0x11,0xE5,0x09,0x2F,0x2C,0x8C,0x0B,0x31,0x2C,0x8C,0x0D,0x33,0x2C,0x8C,0x0F,0x35,
+0x2C,0x8C);
+SSD_SEND(0x11,0xE6,0x00,0x00,0x33,0x33);
+SSD_SEND(0x11,0xE7,0x44,0x44);
+SSD_SEND(0x11,0xE8,0x08,0x2E,0x2C,0x8C,0x0A,0x30,0x2C,0x8C,0x0C,0x32,0x2C,0x8C,0x0E,0x34,
+0x2C,0x8C);
+SSD_SEND(0x11,0xE9,0x36,0x00);
+SSD_SEND(0x11,0xEB,0x00,0x01,0xE4,0xE4,0x44,0x88,0x40);
+SSD_SEND(0x11,0xED,0xFF,0xFC,0xB2,0x45,0x67,0xFA,0x01,0xFF,0xFF,0x10,0xAF,0x76,0x54,0x2B,
+0xCF,0xFF);
+SSD_SEND(0x11,0xef,0x08,0x08,0x08,0x45,0x3f,0x54);
+SSD_SEND(0x11,0xff,0x77,0x01,0x00,0x00,0x13);
+SSD_SEND(0x11,0xe8,0x00,0x0e);
+SSD_SEND(0x11,0x11);
+Delayms(500);
+SSD_SEND(0x11,0xe8,0x00,0x0c);
+Delayms(500);
+SSD_SEND(0x11,0xe8,0x00,0x00);
+/*
+
+www.hotlcd.com 优质源于专业EXCELLENT QUALITY BASED ON PROFESSION
+Shenzhen Hot Display Technology Co.,Ltd
+TFT-H035B22 Series
+第34 页共34 页
+2026 年06 月11 日
+Rev:0-1
+//程序初始化下载是否成功检测，打开后下载成功只会显示彩条画面
+Generic_Long_Write_5P(0xFF,0x77,0x01,0x00,0x00,0x12);
+SSD_SEND(0x11,0xD1,0x81,0x08,0x03,0x20,0x08,0x01,0xA0,0x01,0xE0,0xA0,0x01,0xE0,0x03,0x56);
+//800
+Generic_Long_Write_5P(0xD2,0x08,0x08,0x90,0x0A,0x08);//选择图片彩条画面（图片表格从左上角
+开始0x00，最右下角0x0f)
+*/
+SSD_SEND(0x11,0xff,0x77,0x01,0x00,0x00,0x00);
+SSD_SEND(0x11,0x36,0x00);
+SSD_SEND(0x11,0x29);
+Delayms(500);
+}
+Void Panel_SleepIn_Mode (void)
+{
+SPI_WriteComm(0x28);
+Delayms (120);
+SPI_WriteComm(0x10);
+Delayms (120);
+}
+Void Panel_SleepOut_Mode (void)
+{
+SPI_WriteComm(0x11);
+Delayms (120);
+SPI_WriteComm(0x29);
+Delayms (120);
+}
+文档修订记录Document revision history :
+版本
+Version
+日期
+DATE
+修改说明
+Modify description
+编著
+Editorial
+0-0
+2025-08-07
+初次编制
+First compilation.
+YL
+0-1
+2026-06-11
+修正产品名称
+Revise product name.
+YL
+- - 结束- -
+- - END - -

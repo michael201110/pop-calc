@@ -7,6 +7,7 @@ void run_phase27_jpeg_tests();
 void run_phase27_image_ui_tests();
 void run_phase27_nor_tests();
 void run_phase13_tests();
+void run_peripheral_bench_tests();
 #include "pc/camera.hpp"
 #include "pc/connectivity.hpp"
 #include "pc/storage.hpp"
@@ -393,6 +394,7 @@ int main() {
     run_phase27_jpeg_tests();
     run_phase27_image_ui_tests();
     run_phase27_nor_tests();
+    run_peripheral_bench_tests();
     std::cout << "PASS " << count << " assertions; native host only; no hardware results\n";
     return 0;
 }

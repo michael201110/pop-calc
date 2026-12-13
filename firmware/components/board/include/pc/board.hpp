@@ -20,6 +20,10 @@ struct PinPlan {
     static constexpr int exam_led = 50; // U1 pad 78 sources D50 through R11.
     static constexpr int module_radio_reset = 54; // Waveshare internal C6 CHIP_PU.
 };
+// GPIO39-48 sit in the VDD_IO_5 domain powered by internal LDO VO4 (module pad 66).
+// Espressif's hardware guidelines state the VO3/VO4 default output is 0, so this
+// acquires VO4 at the module's intended 1.8 V before any GPIO39-48 use. Idempotent.
+Status ensure_io5_domain();
 // All raw matrix bits use SW1=bit0 ... SW49=bit48; true means closed.
 class Board {
     BoardConfig config_;

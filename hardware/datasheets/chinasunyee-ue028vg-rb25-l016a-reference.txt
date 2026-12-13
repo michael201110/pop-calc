@@ -1,0 +1,789 @@
+www.chinasunyee.com
+电话：400-660-3306
+Page: 1 / 17
+LCD MODULE
+SPECIFICATION
+Model:
+UE028VG-RB25-L016A
+Version:
+V1.0
+Date:
+20200226
+
+Preliminary Specification
+样品规格书
+
+Final Specification
+量产规格书
+Customer Confirmation 客户确认
+Approved by
+Notes
+Please return one of the copies of the specification with your signature to us within two weeks after you receive
+this document. If it is not returned, we will assume that you agree to the entire contents of this specification document.
+请贵司在收到规格书的两周内，将签好字的规格书原件或者复印件寄回.如果没有返回，我司将会认为贵司
+已经默认接受产品规格书中的全部资料和规范.
+VIEWE Confirmation 优奕确认
+Prepared by
+Reviewed by
+Approved by
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 2 / 17
+REVISION HISTORY
+Revision
+版本号
+Date
+日期
+Contents of Revision Change
+修改内容
+Remark
+备注
+V1.0
+2020.02.26
+Preliminary release
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 3 / 17
+TABLE of CONTENTS
+1. GENERAL INFORMATION...................................................................................4
+1.1 Features.................................................................................................................4
+1.2 Mechanical Specification.....................................................................................4
+2. ABSOLUTE MAXIMUM RATINGS..................................................................... 5
+3. MECHANICAL DRAWING....................................................................................6
+4. I/O CONNECTION & BLOCK DIAGRAM......................................................... 7
+4.1 I/O Connection..................................................................................................... 7
+4.2 Block Diagram......................................................................................................8
+5. ELECTRICAL CHARACTERISTICS.................................................................. 9
+5.1 TFT-LCD Panel Driving Section......................................................................... 9
+5.2 Back Light Driving Section................................................................................. 9
+5.3 Power On/Off Sequence.....................................................................................10
+5.4 Timing Characteristics..................................................................................12-13
+5.5 Timing Diagram................................................................................................. 12
+6. OPTICAL CHARACTERISTICS...................................................................12-17
+7. RELIABILITY.........................................................................................................16
+8. PACKAGE DRAWING..........................................................................................17
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 4 / 17
+1. GENERAL INFORMATION
+1.1 Features
+1) Pixel Arrangement：RGB Vertical Stripe
+2) Interface Mode：
+MIPI
+3) Driver IC：ST7701S
+4) Operation Temperature：-20~70℃
+5) Storage Temperature：-30~80℃
+6) Backlight Type：White LED
+7) Display mode：Normally Black,
+8) Pixel Density：283 PPI
+9) LED life time：30,000 Hours
+1.2 Mechanical Specification
+Item
+项目
+Specification
+规格
+Unit
+单位
+Remark
+备注
+Pixel Driving element
+A-Si TFT
+-
+-
+Screen Size
+2.83
+Inch
+Diagonal
+Resolution
+480(W)*3(RGB)*640(H)
+Dots
+-
+Interface
+MIPI
+-
+2 LANES
+Module Power Consumption
+0.35
+Watt
+Typ.
+VActive VArea
+43.2(W)*58.40(H)
+mm
+-
+Pixel pitch (W*H)
+0.030(W)*0.090(H)
+mm
+-
+Module Size (W*H*D)
+45.9(W)*65.2(H)*1.7(D)
+mm
+-
+Luminance
+350
+cd/m2
+Typ.
+Viewing Direction
+All
+O’clock
+-
+Display Color
+16.7M
+Colors
+24bits
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 5 / 17
+2. ABSOLUTE MAXIMUM RATINGS
+(Ta=+25°C,GND=0V)
+Note1:If the module exceeds the absolute maximum ratings, it may be damaged permanently. Also
+if the module operates with the absolute maximum ratings for a long time, the reliability may
+drop.
+Note2: In case of temperature below 0℃,the response time of liquid crystal (LC) becomes slower
+and the color of panel darker than normal one.
+Note3: Temp. ≤60℃, 90% RH MAX.
+Temp. ＞60℃, Absolute humidity shall be less than 90% RH.
+Item
+项目
+Symbol
+符号
+Min.
+最小
+值
+Max.
+最大值
+Unit
+单位
+Remark
+备注
+Power supply voltage1
+VIO28_PMU
+-0.5
+3.6
+V
+Note1
+Power supply voltage2
+VIO18_PMU
+-0.5
+3.6
+V
+LED forward current
+IF
+-0.001
+30
+mA
+For each led,Note1
+LED Reverse Voltage
+VR
+-
+5
+V
+For each led,Note1
+Operating temperature
+Top
+-20
+70
+°C
+Note1,2
+Storage temperature
+Tst
+-30
+80
+°C
+Note1,2
+Humidity
+Hst
+10
+90
+%RH
+Note1,3
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 6 / 17
+3. MECHANICAL DRAWING
+正视图
+侧视图
+背视图
+* 45.9±0.1 BL.OD
+* 45.7 LCD.OD
+43.2 LCD.AA
+1.35
+* 0.1
+* 65.2±0.1 BL.OD
+* 64.65 LCD.OD
+57.6 LCD.AA
+*1.35
+* 0.1
+AG
+匹配连接器:HRS
+FH26W-25S-0.3SHW(60)
+两侧点银浆位置
+* MAX:1.7
+* 7.68±0.3
+* 17.75±0.3
+表面贴黄色高温
+胶.H:0.45MAX
+易撕贴
+MAX:0.5
+BL-028VG-RB25-A016-1
+生产日期
+喷码内容
+(49.75)
+(5.41)
+FPC+PI
+T=0.2±0.03
+A
+K
+T=0.1mm双面导电胶
+GND
+GND
+A
+K
+GND
+两侧贴T=0.25
+硬质泡棉
+D-IC
+   2.83" TFT
+  480*RGB*640
+     ALL
+1
+202
+AG
+AG
+PANEL ID
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 7 / 17
+4. I/O CONNECTION & BLOCK DIAGRAM
+4.1 I/O Connection
+Pin No.
+序号
+Symbol
+符号
+I/O
+Description
+描述
+1
+LMIPI_D0P
+P
+MIPI-DSI data lane 0 positive-end input pin
+2
+LMIPI_D0N
+P
+MIPI-DSI data lane 0 negative-end input pin
+3
+GND
+I
+Power Ground
+4
+LMIPI_CP
+M
+MIPI-DSI clock lane positive-end input pin
+5
+LMIPI_CN
+P
+MIPI-DSI clock lane negative-end input pin
+6
+GND
+I
+Power Ground
+7
+LMIPI_D1P
+I
+MIPI-DSI data lane 1 positive-end input pin
+8
+LMIPI_D1N
+I
+MIPI-DSI data lane 1 negative-end input pin
+9
+GND
+I
+Power Ground
+10
+GND
+I
+Power Ground
+11
+VCAM_2V8
+I
+VCAM_2V8 Power Supply for TP
+12
+TP_SCL0
+P
+I2C clock signals for TP
+13
+TP_SDA0
+I
+I2C data signals for TP
+14
+TP_EINT10
+I
+Interrupt signals for TP
+15
+TP_RST
+I
+The signal will reset the TP, Signal is active low
+16
+ID
+I
+ID Select.
+17
+GND
+Power Ground
+18
+LPTE
+P
+Tearing effect output pin to synchronize MCU to frame writing
+19
+LCM_RSTN
+P
+The signal will reset the LCM, Signal is active low.
+20
+GND
+P
+Power Ground
+21
+VIO28_PMU
+P
+Power supply to the internal logic power regulator( 2.8V)
+22
+VIO18_PMU
+I
+Power supply to the internal power regulator( 1.8V)
+23
+GND
+P
+Power Ground
+24
+LED_P
+I
+Power supply for backlight anode
+25
+LED_N
+I
+Power supply for backlight cathode
+I：Input；O：Output；P：Power
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 8 / 17
+4.2 Block Diagram
+MCU and Display Module Interface Configuration
+MCU
+Display Module
+VIO18_PMU
+VIO28_PMU
+LED_P
+LED_N
+GND
+D[1:0]P
+D[1:0]N
+CLK_P
+CLK_N
+XRES
+TE
+Power
+Block
+Interface Block
+Mipi
+DSI Signal
+Interface Block
+Display
+Power
+Block
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 9 / 17
+5. ELECTRICAL CHARACTERISTICS
+5.1 TFT-LCD Panel Driving Section
+(Ta=+25°C,GND=0V)
+Note1:Measurement Conditions (Video Mode): Full Screen Red Pattern,VDD=3.3V,60Hz Refresh.
+Note2: PLCM= PVDD+ PBL，About PBL information, inference to 5.2 Back Light Driving Section.
+5.2 Back Light Driving Section
+(Ta=+25°C,GND=0V)
+Note1: The LED driving condition is defined for each LED module (8 LED Serial)。For each LED ：
+IF=20mA,VF=3.2V(Typ.)/3.4V(Max.),Ta=25℃。
+Note2:The “LED life time” is defined as the module brightness decrease to 50% of original
+brightness at ILED=20mA(Per Led). The LED life time could be decreased if operating
+ILED is larger than 20mA.
+Item
+项目
+Symbol符号
+Min.
+最小
+值
+Typ.
+典型
+值
+Max.
+最大值
+Unit
+单位
+Remark
+备注
+Power Supply Voltage1
+VIO28_PMU
+2.6
+2.8
+3.6
+V
+-
+Power Supply Voltage2
+VIO18_PMU
+1.6
+1.8
+3.6
+V
+Power Supply Current
+IVDD
+-
+30
+-
+mA
+Note1
+Logic Input High Voltage
+VIH
+0.7VCC
+-
+VCC
+V
+-
+Logic Input Low Voltage
+VIL
+0
+-
+0.3VCC
+V
+-
+Panel Power Consumption
+PVDD
+-
+0.099
+-
+Watt
+Note1
+Module Power Consumption
+PLCM
+-
+0.483
+-
+Watt
+Note1,2
+Item
+项目
+Symbol
+符号
+Min.
+最小值
+Typ.
+典型值
+Max.
+最大值
+Unit
+单位
+Remark
+备注
+Forward Voltage
+VF
+-
+19.2
+V
+Note1
+Forward Current
+IF
+-
+20
+-
+mA
+Note1
+Backlight Power consumption
+PBL
+-
+0.384
+-
+Watt
+Note1
+LED life time
+-
+30000
+-
+-
+Hrs
+Note2
+LED Quantity
+8
+PCS
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 10 / 17
+5.3 Power On/Off Sequence
+5.31 Power Off Sequence
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 11 / 17
+5.4 Timing Characteristics
+5.4.1 Timing for 3-Wire SPI Interface
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 12 / 17
+5.5 Timing Diagram
+5.5.1 Horizontal and Vertical Timings
+5.5.3 Timing Parameters
+Parameter
+Symbol
+Value
+Unit
+Min.
+Typ.
+MAX.
+Bit rate per lane
+BRPHY
+80
+-
+1000
+Mbps
+Active pixel per line
+HACT
+-
+480
+-
+Pixels
+Horizontal back porch
+tHBP
+-
+10
+-
+DCLK
+Horizontal sync active
+tHSA
+-
+10
+-
+DCLK
+Horizontal front porch
+tHFP
+-
+38
+-
+DCLK
+Active pixel per frame
+VACT
+-
+640
+-
+H
+Vertical back porch
+tVBP
+-
+4
+-
+H
+Vertical sync active
+tVSA
+-
+4
+-
+H
+Vertical front porch
+tVFP
+-
+8
+-
+H
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 13 / 17
+6. OPTICAL CHARACTERISTICS
+Test Conditions:
+1. VDD=2.8V, IF=40mA (Backlight current), the ambient temperature is+25℃.
+2. The test systems refer to Note 8.
+Parameter
+参数
+Symbol
+符号
+Condition
+条件
+Min.
+最小值
+Typ.
+典型值
+Max.
+最大值
+Unit
+单位
+Remark
+备注
+Contrast Ratio
+C/R
+= 0
+1000
+1500
+-
+-
+Note(4)
+NTSC Ratio
+S
+=0
+-
+70
+-
+%
+Note(7)
+Luminance
+L
+=0
+-
+350
+-
+cd/m2
+Note(5)
+Luminance
+uniformity
+UW
+=0
+-
+70
+-
+
+Note(3)
+Response Time
+TR+ TF
+25 C
+-
+30
+35
+ms
+Note(2)
+Color
+Coordination
+WX
+= 0
+(Center)
+Normal
+viewing
+angle
+B/L On
+-0.03
+0.294
++0.03
+NTSC
+(x,y)
+Note(6)
+WY
+0.313
+RX
+0.658
+RY
+0.318
+GX
+0.250
+Gy
+0.570
+BX
+0.139
+BY
+0.087
+Viewing Angle
+θL
+C/R10
+-
+80
+-
+Degree
+Note(1)
+θR
+-
+80
+-
+θU
+-
+80
+-
+θD
+-
+80
+-
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 14 / 17
+Note1: Definition of Viewing Angle: The viewing angle range that the CR10
+Note2: Definition of Response time: Sum of TR and TF
+Note 3: Definition of Luminance Uniformity: Active area is divided into 9 measuring areas,
+every measuring point is placed at the center of each measuring area.
+Note4: Definition of Contrast Ratio (CR): measured at the center point of panel
+Luminance Uniformity =
+x100%
+Min Luminance of white among 9-points
+Max Luminance of white among 9-points
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 15 / 17
+Note 5: Definition of Luminance: Center Luminance of white is defined as luminance values of
+1point average across the LCD surface.
+Note 6: Definition of Color Chromaticity (CIE 1931)
+Color coordinates of white & red, green, blue measured at center point of LCD.
+Note 7: Definition of NTSC ratio:
+Note 8: Definition of
+optical
+measurement system.
+The optical characteristics should be measured in dark room. After 5 minutes operation, the
+optical properties are measured at the center point of the LCD screen.(Response time is measured by
+Photo detector TOPCON BM-7, Field of view: 1°/Height: 500mm.)
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 16 / 17
+7. RELIABILITY
+Item
+项目
+Test Condition
+测试条件
+Remark
+备注
+High Temperature Storage
+Ta =+80°C / 96Hours
+Note1,2,3
+Low Temperature Storage
+Ta =-30°C / 96Hours
+Note1,2,3
+High Temperature Operating
+Ta =+70°C / 96Hours
+Note1,2,3
+Low Temperature Operating
+Ta =-20°C / 96Hours
+Note1,2,3
+Temperature Cycle storage Test
+-30°C/30min +80°C /30min for
+30cycles,Transfer time less than 5min
+Note2,3
+Thermal humidity storage Test
+60°C x 90%RH / 96Hours
+Note2,3
+Package Vibration Test
+Frequency: 10Hz~55Hz,Amplitude:1.5mm, 1
+hrs for each direction of X, Y, Z
+Note2
+Inspection after Test:
+Note1:Ta is the ambient temperature of samples.
+Note 2: In the standard condition, there shall be no practical problem that may affect the display
+function. After the reliability test, the product only guarantees operation, but doesn’t guarantee all the
+cosmetic specification.
+Note 3: Before cosmetic and function tests , the product must have enough recovery time, at least 2
+hours at room temperature.
+
+www.chinasunyee.com
+电话：400-660-3306
+Page: 17 / 17
+8. PACKAGE DRAWING

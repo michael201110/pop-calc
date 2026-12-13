@@ -31,6 +31,12 @@
 #include "esp_err.h"
 esp_err_t play_speaker_test();
 #endif
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+#include "peripheral_bench.hpp"
+#endif
+#ifdef CONFIG_POPCALC_STATIONARY_CSI_BENCH
+#include "camera_csi_shared.h"
+#endif
 namespace {
 constexpr const char *tag = "popcalc";
 std::atomic<unsigned> allocation_failures{0};
@@ -259,6 +265,7 @@ class SerialDiagnostics {
 };
 #ifdef CONFIG_POPCALC_SERIAL_DIAGNOSTICS
 int decimal_argument(std::string_view command,std::string_view prefix,int low,int high) {
+    if(command.size()<prefix.size() || command.substr(0,prefix.size())!=prefix) return -1;
     command.remove_prefix(prefix.size());
     int value=0;
     auto end=command.data()+command.size();
@@ -299,14 +306,29 @@ extern "C" void app_main() {
 #else
     constexpr bool development_user_data=false;
 #endif
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+    static PeripheralBenchMotor bench_motor;
+    const bool bench_motor_ready = bench_motor.initialize();
+    static pc::Runtime runtime(false,&journal,development_user_data,&bench_motor);
+#else
     static pc::Runtime runtime(false,&journal,development_user_data);
+#endif
     runtime.attach_exam_policy(policy, mode_store);
     auto storage_status=runtime.start();
+#ifdef CONFIG_POPCALC_STATIONARY_CSI_BENCH
+    const bool csi_ready = popcalc_csi_prepare() == ESP_OK;
+    bool csi_capture_attempted = false;
+    ESP_LOGW(tag,"Stationary one-shot CSI backend %s; camera rail held off; no display PHY or motor during capture",csi_ready ? "ready" : "unavailable");
+#endif
 #ifdef CONFIG_POPCALC_EXAM_INDICATOR
     runtime.set_exam_indicator_health(exam_indicator_initialized);
 #endif
     ESP_LOGI(tag,"Calculator runtime started; headless backend; scanner %s; storage %s",pc::status_name(initialized),pc::status_name(storage_status));
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+    ESP_LOGW(tag,"Supervised motor backend %s; no motion at boot, arm once for each measured operation. Capture remains separate.",bench_motor_ready ? "available" : "unavailable");
+#else
     ESP_LOGW(tag,"Camera motor backend unavailable; no motor pins, sensor driver or photo capture enabled");
+#endif
     ESP_LOGW(tag,"Policy %s; development user data %d; no exam approval / qualified panel / charging",pc::status_name(policy.persistence()),development_user_data);
     static pc::Framebuffer framebuffer;
 #ifdef CONFIG_POPCALC_RENDER_DIAGNOSTIC
@@ -418,6 +440,12 @@ extern "C" void app_main() {
             } else if(command=="help") {
                 ESP_LOGI(tag,"Commands: calc EXPRESSION, result, tap 1..49, matrix, diag, diag shutdown");
                 ESP_LOGI(tag,"Render commands: pattern 0..7, pattern off.");
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+                ESP_LOGI(tag,"Open-fixture only: motor status; motor stop; motor arm verified in1-extends MS or in2-extends MS (50..2500), then camera extend/retract once; power sense verified.");
+#endif
+#ifdef CONFIG_POPCALC_STATIONARY_CSI_BENCH
+                ESP_LOGI(tag,"Motor disconnected, stationary verified camera only: stationary capture bars verified-24mhz or verified-25mhz; replace bars with scene after the bar test; one capture per restart.");
+#endif
 #ifdef CONFIG_POPCALC_FIRST_UNIT_COMMISSIONING
                 ESP_LOGW(tag,"First-unit bench image: commission virgin normal");
 #endif
@@ -434,6 +462,59 @@ extern "C" void app_main() {
             }
 #endif
             else if(command=="diag")diagnostics(runtime,compute,storage,framebuffer,scan,active_display!=&display);
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+            else if(command=="motor status") bench_motor.report();
+            else if(command=="motor stop") {
+                bench_motor.disarm();
+                runtime.command("camera stop");
+                bench_motor.report();
+            }
+            else if(command.rfind("motor arm verified ",0)==0) {
+                if(shutdown_requested || runtime.restricted() || runtime.exam_requested() || runtime.power_state()!=pc::PowerState::Active
+#ifdef CONFIG_POPCALC_STATIONARY_CSI_BENCH
+                   || csi_capture_attempted || !csi_ready
+#endif
+                ) {
+                    bench_motor.disarm();
+                    ESP_LOGW(tag,"Motor arm blocked by application state or the one-shot capture lock");
+                } else {
+                    const auto one=decimal_argument(command,"motor arm verified in1-extends ",50,2500);
+                    const auto two=decimal_argument(command,"motor arm verified in2-extends ",50,2500);
+                    if((one>=0 || two>=0) && bench_motor.arm(one>=0,unsigned(one>=0?one:two))) {
+                        // Re-establish the already-initialized motion controller's Hall snapshot.
+                        // If it is currently idle rather than faulted, acknowledge is a harmless refusal.
+                        runtime.command("camera acknowledge");
+                        ESP_LOGW(tag,"One supervised operation armed; verify fixture current limit, Hall stops and polarity before camera extend/retract.");
+                    } else {
+                        bench_motor.disarm();
+                        ESP_LOGW(tag,"Not armed (bad argument, conflicting limits or GPIO/active-motion state)");
+                    }
+                }
+            }
+            else if(command=="power sense verified") {
+                if(shutdown_requested || runtime.restricted() || runtime.exam_requested()) ESP_LOGW(tag,"ADC command blocked by application state");
+                else bench_battery_sense();
+            }
+#endif
+#ifdef CONFIG_POPCALC_STATIONARY_CSI_BENCH
+            else if(command=="stationary capture bars verified-24mhz" || command=="stationary capture bars verified-25mhz" ||
+                    command=="stationary capture scene verified-24mhz" || command=="stationary capture scene verified-25mhz") {
+                // Do not permit CSI and motor/camera movement at the same time.
+                // The fixture also requires that the motor be physically disconnected.
+                bench_motor.disarm();
+                runtime.command("camera stop");
+                if(!csi_ready || shutdown_requested || runtime.restricted() || runtime.exam_requested() || runtime.power_state()!=pc::PowerState::Active) {
+                    ESP_LOGW(tag,"Stationary CSI capture blocked by configuration or policy");
+                } else {
+                    const bool bars=command.rfind("stationary capture bars ",0)==0;
+                    const int mhz=command.find("verified-24mhz")!=std::string::npos?24:25;
+                    csi_capture_attempted = true; // never re-arm motor after driver cleanup was attempted
+                    ESP_LOGW(tag,"Stationary capture: motor commands disarmed; ensure motor and display PHY physically isolated");
+                    const auto result=popcalc_csi_capture_once(mhz,bars);
+                    ESP_LOGI(tag,"CSI result: %s. Restart for another capture.",esp_err_to_name(result));
+                }
+            }
+#endif
 #ifdef CONFIG_POPCALC_SPEAKER_DIAGNOSTIC
             else if(command=="speaker test" && !shutdown_requested) {
                 const auto status = play_speaker_test();
@@ -506,6 +587,10 @@ extern "C" void app_main() {
                 if(command.rfind("calc ",0)==0 || command=="equals")serial_result(runtime.application());
             }
         }
+#endif
+#ifdef CONFIG_POPCALC_PERIPHERAL_BENCH
+        if(shutdown_requested || runtime.restricted() || runtime.exam_requested() || runtime.power_state()!=pc::PowerState::Active)
+            bench_motor.disarm();
 #endif
         runtime.update(now);
 #ifdef CONFIG_POPCALC_EXAM_INDICATOR

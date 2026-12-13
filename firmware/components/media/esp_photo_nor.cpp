@@ -1,6 +1,7 @@
 #include "pc/esp_photo_nor.hpp"
 #ifdef ESP_PLATFORM
 #include "esp_flash_spi_init.h"
+#include "pc/w25q512_id.hpp"
 namespace pc {
 bool EspPhotoNor::identified_external() const {return identified_ && chip_ && chip_!=esp_flash_default_chip;}
 Status EspPhotoNor::identify() {
@@ -8,7 +9,7 @@ Status EspPhotoNor::identify() {
     if(!chip_ || chip_==esp_flash_default_chip)return Status::Blocked;
     uint32_t id=0,size=0;
     if(esp_flash_read_id(chip_,&id)!=ESP_OK || esp_flash_get_size(chip_,&size)!=ESP_OK)return Status::IoError;
-    if(id!=0xef7020 || size!=64u*1024*1024)return Status::Invalid;
+    if(!w25q512::matches(id, size))return Status::Invalid;
     identified_=true;return Status::Ok;
 }
 bool EspPhotoNor::range(uint32_t a,std::size_t n) const {

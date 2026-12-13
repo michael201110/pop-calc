@@ -1,0 +1,695 @@
+PAGE 1
+2025.7
+Tactile Switches
+3.0 mm × 2.6 mm SMD
+Product Catalog
+
+PAGE 2
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB15E   202507
+Panasonic Industry Co., Ltd. 2025
+EXPLANATION OF PART NO.
+FEATURES
+●External dimensions: 3.0 mm × 2.6 mm, 
+Height 0.65 mm, 0.7 mm
+● High operability
+Equipped with an actuator ( push plate ) 
+RECOMMENDED APPLICATIONS
+● Operation switches for portable electronic 
+equipment ( Mobile phone, Portable audio )
+3.0 mm × 2.6 mm SMD
+Low profile ( 0.65 mm ) and Small size ( 3.0 × 2. 6 mm )
+Tactile Switches
+SPECIFICATIONS
+■Characteristics
+Type
+Snap action/Push-on type SPST
+Electrical
+Rating
+10 µA 2 V DC to 20 mA 15 V DC ( Resistive load ) 
+Contact Resistance
+Max. 500 mΩ
+Insulation Resistance
+Min. 50 MΩ ( at 100 V DC )
+Dielectric Withstanding Voltage
+250 V AC for 1 minute
+Bouncing
+Max. 10 ms ( ON, OFF )
+Mechanical
+Operating Force
+1.3 N, 1.6 N, 2.4 N, 3.4 N
+Travel
+0.15 mm
+Endurance
+Operating Life
+1.3 N, 1.6 N, 3.4 N             : Min. 100,000 cycles
+1.6 N ( Low profile ), 2.4 N: Min. 500,000 cycles
+Operating Temperature
+－40 to ＋85 ℃
+Storage Temperature
+－40 to ＋85 ℃ ( Bulk )
+－20 to ＋60 ℃ ( Taping ) 
+Minimum Quantity/Packing Unit
+8,000 pcs. Embossed Taping ( Reel Pack ) 
+Quantity/Carton
+40,000 pcs.
+Note) Non washable
+B
+P
+V
+E
+0A
+FA
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Product Code
+Type・Operating Force
+Product Height
+ー 1 ー
+
+PAGE 3
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB15E   202507
+Panasonic Industry Co., Ltd. 2025
+Tactile Switches 3.0 mm × 2.6 mm SMD
+The CAD data of the products with a " CAD " mark can be downloaded from our Website.
+CAD
+DIMENSIONS ( Unit: mm )
+Part No.
+Operating Force
+Height
+Operating Life
+EVPAFKB65
+1.3 N
+0.65 mm
+100,000 cycles
+EVPAFFB65
+1.6 N
+0.65 mm
+100,000 cycles
+Part No.
+Operating Force
+Height
+Operating Life
+EVPAF5B70
+3.4 N
+0.7 mm
+100,000 cycles
+EVPAF7B70
+2.4 N
+0.7 mm
+500,000 cycles
+■ EVPAF
+ ( Embossed Taping ) 
+With J-bent terminals
+■ EVPAF
+ ( Embossed Taping ) 
+With J-bent terminals
+External dimensions
+CAD
+External dimensions
+CAD
+Circuit diagram
+PWB land pattern for reference
+PWB land pattern for reference
+Circuit diagram
+B'
+A'
+B
+A
+B'
+A'
+B
+A
+0.44
+4-0.35
+2-3.4
+2.6
+3
+4-0.5
+2-1.8
+(0.4)
+(0.65)
+(0.8)
+(1.15)
+(1.5)
+(2-2.5)
+B'
+A'
+B
+A
+φ0.65
+0.65
+(Push plate)
+(Without the remainder of the gate)
+(
+)
+EVPAFKB65
+4-0.35 +0.1
+‒0.15
+(Adhesive)
+(0.75)
+General dimension tolerance: ±0.1
+(  ) dimensions are reference dimensions.
+Note ) Part of A-A' terminal is exposed at      area.
+ 
+Any land pattern or vias shall not be 
+ 
+provided at      area.
+2-2.4±0.05
+2-3.5±0.05
+2-1.2±0.05
+2-2.4±0.05
+A
+B
+B'
+A'
+1.6
+2.6
+No
+soldering
+0.48
+4-0.35
+2-3.4
+2.6
+3
+4-0.5
+2-1.8
+B'
+A'
+B
+A
+φ0.65
+0.70
+(Push plate)
+(Without the remainder of the gate)
+(Adhesive)
+(0.75)
+(0.4)
+(0.65)
+(0.8)
+(1.15)
+(1.5)
+(2-2.5)
+General dimension tolerance: ±0.1
+(  ) dimensions are reference dimensions.
+Note ) Part of A-A' terminal is exposed at      area.
+ 
+Any land pattern or vias shall not be 
+ 
+provided at      area.
+2-2.4±0.05
+2-3.5±0.05
+2-1.2±0.05
+2-2.4±0.05
+A
+B
+B'
+A'
+1.6
+2.6
+No
+soldering
+ー 2 ー
+
+PAGE 4
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB15E   202507
+Panasonic Industry Co., Ltd. 2025
+Tactile Switches 3.0 mm × 2.6 mm SMD
+EMBOSSED TAPE DIMENSIONS ( Unit: mm ) 
+Part No.
+Operating Force
+Height
+Height
+EVP0AFB65
+1.6 N
+0.65 mm
+500,000 cycles
+EVPAF7B65
+2.4 N
+0.65 mm
+500,000 cycles
+EVPAF5B65
+3.4 N
+0.65 mm
+100,000 cycles
+■ EVP0A
+EVPAF
+Low profile
+ ( Embossed Taping ) 
+With J-bent terminals
+External dimensions
+CAD
+PWB land pattern for reference
+Circuit diagram
+B'
+A'
+B
+A
+0.39
+4-0.3
+2-3.4
+2.6
+3
+4-0.5
+2-1.8
+(0.4)
+(0.65)
+(0.8)
+(1.15)
+(1.5)
+(2-2.5)
+B'
+A'
+B
+A
+φ0.65
+0.65
+(Push plate)
+(Without the remainder of the gate)
+(Adhesive)
+(0.75)
++0.15
+‒0.1
+General dimension tolerance: ±0.1
+(  ) dimensions are reference dimensions.
+Note ) Part of A-A' terminal is exposed at      area.
+ 
+Any land pattern or vias shall not be 
+ 
+provided at      area.
+2-2.4±0.05
+2-3.5±0.05
+2-1.2±0.05
+2-2.4±0.05
+A
+B
+B'
+A'
+1.6
+2.6
+No
+soldering
+■Specifications for taping
+●Part No.: EVPAF, EVP0A/Height: 0.65 mm, 0.7 mm
+K
+B'
+A'
+A
+B
+J
+A
+B
+B'
+A'
+H
+I
+E
+F
+D
+A
+B
+C
+t
+φG
+Teminal 
+expose area
+Notes) 1: Peeling oﬀ strength of top tape: It should be within 
+ 
+0.2 N to 1.0 N at 165 degree in peeling oﬀ angle.
+ 
+2: Taping condition: Lack of products in the middle of 
+ 
+taping should be one MAX, but total quantity speciﬁed in the
+ 
+speciﬁcations should be secured.
+ 
+3: Joint of carrier tape: One joint per one reel may exist.
+Products 
+Insert direction
+Tape running direction
+( Back side )
+Unit: mm
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+t
+12±0.3
+1.75±0.1
+5.5±0.1
+8±0.1
+4±0.1
+2±0.1
+1.5±0.3
+2.95±0.2
+3.75±0.2
+0.8±0.2
+( 10.25 )
+0.3±0.1
+ー 3 ー
+
+PAGE 5
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB15E   202507
+Panasonic Industry Co., Ltd. 2025
+Tactile Switches 3.0 mm × 2.6 mm SMD
+REFERENCE DATA
+ 
+■Recommended Shape of Test Pole
+Unit: mm
+ 
+■Recommended Reflow Soldering Conditions
+180
+260
+MAX.
+150
+90±30
+40±10
+230
+Fan or 
+Normal Temp.
+Operation Top ( ℃ )
+( Normal 
+Temp )
+Soldering Time ( s )
+φ1.5 ~ φ2.0
+R 0.3 mm ± 0.05 mm
+Design and specifications are each subject to change without notice. Ask our sales representative for the current technical specifications before purchase and/or use.
+Should a safety concern arise regarding this product, please be sure to contact our sales representative immediately.
+ー 4 ー
+
+PAGE 6
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB124E   202408
+Panasonic Industry Co., Ltd. 2024
+Requests to customers
+Speciﬁcations and warranty range of this product
+The contents and data of this product and its speciﬁcations 
+and Web site ( hereinafter referred to as " speciﬁcations " ) are 
+subject to change ( including speciﬁcations, manufacturing 
+facility, discontinuing products). Consequently, when you use 
+this product for mass production, Panasonic Industry Co., 
+Ltd., Electromechanical Control Business Division ( hereinafter 
+referred to as " Panasonic Industry " ) asks you to contact one 
+of our customer service representatives and check that the 
+details listed in Web site and catalog are commensurate with 
+the most up-to-date information. 
+Even if there is a mistake, inaccurate description, or incomplete 
+description in the contents of Web site and catalog or the 
+disclosure related to any product, Panasonic Industry Co., Ltd. 
+and its aﬃliates, agents, employees, or all persons act for us 
+( hereinafter collectively referred to as " Panasonic Industry " ) 
+are not responsible for it and we will not take any liability.
+Panasonic Industry guarantees that this product will 
+correspond to the contents described in speciﬁcations 
+during the warranty period speciﬁed in speciﬁcations. 
+Further, the data described in speciﬁcations is the initial 
+value at the time of shipment of this product, and it shall not 
+guarantee that it operates in a speciﬁc application, whether 
+explicitly or implicitly. Panasonic Industry will not guarantee 
+the suitability of this product for any particular purpose. 
+Panasonic Industry asks you to check the suitability for 
+speciﬁc applications of this product.
+Panasonic Industry refuses to the maximum extent permitted 
+by law for the followings: 
+1) any liability that may occur due to the use or
+application of the product,
+2) all liability including special damage, indirect or
+incidental damage, and all other damages,
+3) all implied warranties, including the implied warranty of
+suitability for a particular purpose, the implied warranty
+of non-infringement, and the implied warranty of
+merchantability.
+The description of suitability of a product for certain 
+applications is based on typical requirements we may know 
+of using our products for general purpose use. 
+These descriptions are not binding on the suitability of 
+the product for a particular application. It is a customer's 
+responsibility to verify whether or not the speciﬁc product, 
+which has the usage rights described in the speciﬁcations 
+exchanged with us, is suitable for use in a speciﬁc purpose. 
+The parameters given in catalogs or speciﬁcations may 
+vary depending on the application and performance may 
+change over time. All operating parameters, including 
+general parameters, must be veriﬁed by customer for each 
+application.
+The terms and conditions of  purchase contract with 
+Panasonic Industry, including warranty contents stated in 
+contract and any other contents, will not be expanded or 
+modiﬁed by product speciﬁcations.
+Unless explicitly stated otherwise, our products are not 
+designed for medical described in [ Safety Precautions ] 
+below, lifesaving, life support, or for any application where 
+failure of our products may cause physical injury or death. 
+If you use or sell our product for any purpose other than its 
+stated use, that action is at your own responsibility.
+Nothing in this document or any actions of Panasonic 
+Industry is permitted to enforce or use  any intellectual 
+property right, whether expressly or implicitly, and whether 
+it is estoppel or not.
+ー 5 ー
+
+PAGE 7
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB124E   202408
+Panasonic Industry Co., Ltd. 2024
+Requests to customers
+Panasonic Industry is consistently striving to improve quality 
+and reliability. However, the fact remains that electrical 
+components and devices generally cause failures at a given 
+statistical probability.
+Furthermore, their durability varies with use environments 
+or use conditions. In this respect, check for actual electrical 
+components and devices under actual conditions before 
+use. Continued usage in a state of degraded condition may 
+cause abnormal heat, smoke or ﬁre due to deteriorated 
+insulation, or may cause loss of product functionality due 
+to continuity failure. Carry out safety design and periodic 
+maintenance including redundancy design, design for ﬁre 
+spread prevention, and design for malfunction prevention so 
+that no accidents resulting in injury or death, ﬁre accidents, 
+or social damage will be caused as a result of failure of the 
+products or ending life of the products.
+The products are designed and manufactured for the 
+purpose of being used for general electronic equipment 
+( such as AV equipment, household products, business 
+equipment, oﬃce equipment, communication equipment ) 
+for general purpose standard applications. 
+Make sure standards, laws and regulations in case the 
+products are incorporated to machinery, system, apparatus, 
+and so forth.
+With regard to the mentioned above, conﬁrm the conformity 
+of the Products by yourself.
+Do not use the Products for the application which 
+breakdown or malfunction of Products may cause damage 
+to the body or property.
+1) usage intended to protect the body and ensure security
+of life
+2) application which the performance degradation or
+quality problems, such as breakdown, of the products
+may directly result in damage to the body or property
+It is not allowed the use of products by incorporating 
+into machinery and systems indicated below because the 
+conformity, performance, and quality of products are not 
+guaranteed under such usage.
+1) transport machinery
+( cars, trains, boats and ships, etc. )
+2) control equipment for transportation
+3) disaster-prevention equipment / security equipment
+4) control equipment for electric power generation
+5) nuclear control system
+6) aircraft equipment, aerospace equipment, and
+submarine repeater
+7) burning appliances
+8) military devices
+9) medical devices ( except for general controls )
+10) machinery and systems which especially require the
+high level of reliability and safety
+If you use for the above purposes without exchanging the 
+speciﬁcations with us, we shall not guarantee any quality.
+Safety precautions
+Disclaimers
+We will not accept any quality guarantee, liability for damages and other claims for any reason, if you use it under speciﬁc 
+conditions without prior consent to individual speciﬁcations. Regarding damage to life/body/property including third party 
+ ( including reasonable attorney/lawsuit costs ) caused by the use of our products under speciﬁc conditions by you or a third 
+party including your customer, in addition to being responsible for resolution, we ask you to agree that Panasonic Industry 
+Co., Ltd./aﬃliates and the executives/employees/agents ( hereinafter referred to as Panasonic Industry ) are protected, and 
+not make us to incur cost and liability and do not claim damages to us. " Our aﬃliated company " means a company in which 
+Panasonic Industry directly or indirectly holds a majority of voting rights, or a company that directly or indirectly holds a majority 
+of voting rights of Panasonic Industry, and a company whose majority of voting rights are held directly or indirectly by the 
+holder who has the majority of voting rights of Panasonic Industry directly or indirectly. 
+ー 6 ー
+
+PAGE 8
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB124E   202408
+Panasonic Industry Co., Ltd. 2024
+Requests to customers
+In the event that Panasonic Industry conﬁrms any failures 
+or defects of the products by reasons solely attributable to 
+Panasonic Industry during the warranty period, Panasonic 
+Industry shall supply the replacements of the products, parts 
+or replace and/or repair the defective portion by free of 
+charge at the location where the products were purchased 
+or delivered to your premises as soon as possible.
+However, the following failures and defects are not covered 
+by the warranty, and we are not responsible for such failures 
+and defects.
+1) When the failure or defect was caused by a
+speciﬁcation, standard, handling method, etc. which
+was speciﬁed by you.
+2) When the failure or defect was caused after purchase
+or delivery to your premises by an alteration in
+construction, performance, speciﬁcation, etc. which
+did not involve us.
+3) When the failure or defect was caused by a
+phenomenon that could not be predicted by the
+technology at purchasing or contracted time.
+4) When the use of our Products deviated from the scope
+of the conditions and environment set forth in the
+catalogs and speciﬁcations.
+5) When, after our Products were incorporated into your
+products or equipment for use, damage resulted which
+could have been avoided if your products or equipment
+had been equipped with the functions, construction,
+etc. the provision of which is accepted practice in the
+industry.
+6) When the failure or defect was caused by a natural
+disaster or other force majeure.
+The above terms and conditions shall not cover any induced 
+damages by the failure or defects of the products, and 
+not cover your production items which are produced or 
+fabricated by using the products or are re-mounted after 
+disassembly or removal from mounting substrates. In any 
+case, our responsibility for compensation is limited to the 
+amount paid for the products.
+Acceptance inspection
+In connection with the products, you have purchased from us or with the products delivered to your premises, please perform 
+an acceptance inspection with all due speed and, in connection with the handling of our products both before and during the 
+acceptance inspection, please give full consideration to the control and preservation of our products.
+Warranty period
+Unless otherwise stipulated by both parties, the warranty period of our products is one year after the purchase by you or after 
+their delivery to the location speciﬁed by you. However, the period for soldering and mounting our products on substrates 
+shall not exceed 6 months at the maximum, after purchase or after delivery to your designated location, under the storage 
+conditions speciﬁed separately.
+Scope of warranty
+ー 7 ー
+
+PAGE 9
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB124E   202408
+Panasonic Industry Co., Ltd. 2024
+Requests to customers
+Usage environment
+Our products are intended for general-purpose and standard 
+use in electronic devices and are not designed for use in 
+special environments shown belows.
+Therefore, use and conditions in the following special 
+environments may aﬀect the product characteristics,  please 
+check the performance and reliability at your company 
+before use.
+1) Use in liquids such as water, oil, chemicals and organic
+solvents
+2) Use in direct sunlight, outdoor exposure, and dust
+3) Use in locations with a lot of corrosive gas such as
+moisture ( such as condensation of resistor, water
+leakage ) , sea breeze, Cl2, H2S, NH3, SO2, NOx.
+4) Use in an environment where static electricity and
+electromagnetic waves are strong
+5) When mounting in proximity to heat-generating
+components or when placing ﬂammable materials such
+as vinyl wiring in proximity to our products
+6) When using this product after sealing with resin etc.
+7) When using solvent, water or water-soluble cleaning
+agent for ﬂux cleaning after soldering ( be especially
+careful with water-soluble ﬂux )
+8) Use in an environment with acid or alkali atmosphere
+9) Use in an environment where there is excessive shock
+or vibration
+Please make  sure to use the voltage below the rated 
+voltage, when using an impact voltage circuit, a transient 
+phenomenon in which a high voltage is applied for a short 
+time, or when a pulsed high voltage is applied. 
+Product handling
+In order to prevent failures and characteristic ﬂuctuations due to external factors ( electrostatic stress, overvoltage/overcurrent 
+stress, thermal stress, mechanical stress ) during product handling, mounting, and in your process, be sure to observe and use 
+within speciﬁcations, considering the range expected for standard applications of general electronic devices.
+Certiﬁcate of compliance to RoHS directive
+The timing for switching to compliant RoHS varies depending on the product. 
+When you are using stock items and uncertain whether or not it is RoHS compliant, please contact us. 
+Storage
+1) Environment where temperature is －10 ℃ or less,
+＋40 ℃ or more, and humidity is 85 % RH or more
+2) In an atmosphere of corrosive gas
+3) Long-term storage of more than 6 months after
+product delivery
+4) A place exposed to direct sunlight
+• Please keep it in a packaged state so as not to apply
+load stress.
+•  Please use as soon as possible, within 3 months as a
+guide and up to 6 months.
+•  If there are remaining items after opening the
+packing, take appropriate measures to prevent
+moisture and gas before storing.
+Our products may be aﬀected by performance deterioration 
+and performance such as solderability, so please avoid 
+storing in the following environment and conditions.
+ー 8 ー
+
+PAGE 10
+Panasonic Industry Co., Ltd. Electromechanical Control Business Division
+industry.panasonic.com
+ANCTB124E   202408
+Panasonic Industry Co., Ltd. 2024
+Requests to customers
+After discontinuing production
+It is not possible to supply products ( including supplies ) after production is discontinued.
+Intellectual property rights and licenses
+The technical information on Web site and catalog shows the typical operation and application circuit examples of the product, 
+so it does not mean to guarantee not to infringe the intellectual property rights of our company or a third party, or to grant 
+licenses.
+Export
+Please follow the laws and regulations of the country concerned, especially the laws and regulations regarding security 
+export control, and carry out the necessary procedures, when you export or provide to non-residents the product, product 
+speciﬁcations and technical information on Web site and catalog.
+Reprinting/Reproduction
+All or part of the information on Web site and catalog are strictly prohibited from being reprinted or reproduced without the 
+written consent of our company.
+Resale
+If the product on Web site and catalog are resold to another companies without permission, and you receive any claims from 
+them, please note that you will be responsible for it.
+ー 9 ー
+
+PAGE 11
+Electromechanical Control Business Division
+industry.panasonic.com
+1006, Oaza Kadoma, Kadoma-shi, Osaka 571-8506, Japan
+■ Global Sales Network Information: industry.panasonic.com/global/en/salesnetwork/globalnetwork
+©Panasonic Industry Co., Ltd. 2025
+Specifications are subject to change without notice.
+モワヤヵャヒブユチチチビパビブパヘ
+2025.7
