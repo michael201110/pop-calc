@@ -641,7 +641,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1116,6 +1116,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03c61d0c-0b1d-4e76-8ce1-59aa2972deb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/f66d141b-a690-4085-83f6-2222d2211094/4c1c7f84-1b76-4331-924b-89738ec7a969")
@@ -1276,7 +1288,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Samsung"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1639,6 +1651,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a3471422-b8a4-43c7-b4e5-9331dde7b79c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15e9d25c-f804-40bf-91cd-514806b85ee8")
 			(effects
 				(font
 					(size 1 1)
@@ -2880,7 +2904,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4149,7 +4173,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4320,6 +4344,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "731d9831-812f-4af2-be16-d5fb855fedaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/ee9422be-8906-5c6f-993b-eb9e148a874f")
@@ -4480,7 +4516,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4903,6 +4939,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "601f3727-0871-423d-87b9-0ecf61ba2772")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d88f5e3a-12ad-4d71-883a-9ebbfba5500c")
 			(effects
 				(font
 					(size 1 1)
@@ -5621,7 +5669,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5793,7 +5841,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7126,7 +7174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Samsung"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9537,7 +9585,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10025,6 +10073,17 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a24a3d19-eac3-4087-acfd-1002c80b1154")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
 		)
 		(path "/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4/1af3e039-e4b0-5afa-a62d-90745d313085")
 		(attr smd)
@@ -10496,7 +10555,7 @@
 				)
 			)
 		)
-		(property "Value" "1.78k 1%"
+		(property "Value" "1.8k 1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "f036d439-662b-4b0e-9d27-06668aa99070")
@@ -10542,7 +10601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13114,7 +13173,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14198,7 +14257,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14363,6 +14422,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0bc0dca5-a875-46a9-91d1-88a2111bdb83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecd51039-b8e9-45e1-b52a-9922f963d346")
 			(effects
 				(font
 					(size 1 1)
@@ -14897,6 +14968,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efacd61d-2c49-40c5-b7ce-01cfb3eb8610")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/c28ac399-f3bb-5f15-aaa8-b1aa589620fd")
@@ -15057,7 +15140,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15229,7 +15312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15585,7 +15668,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16169,7 +16252,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic Industry"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16532,6 +16615,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2b8e11db-c340-43dc-9b30-88c0d0490f38")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "690404e8-aa2b-4b03-ad22-3e34e5a2bd61")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17924,6 +18018,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2a85d08-2a99-40d8-b0ac-1e70b879f6e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a3c623d-db91-442b-9708-c8c6a03b4e23")
 			(effects
 				(font
 					(size 1 1)
@@ -20057,6 +20163,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "975eb2ca-25c5-4938-8aea-990763cd2080")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/00deaaac-7a83-5cc3-bf2c-9f7eba97fc0a")
@@ -20813,6 +20931,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b81b8bae-a992-4a2c-b32c-9a2e63172325")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/f66d141b-a690-4085-83f6-2222d2211094/d778037c-e466-400f-88fd-d0966d5daff6")
@@ -20966,6 +21096,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e51a919-0b8c-47c6-b3ae-cf3544501d74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dc71c73-c7a4-4da7-9597-236ce826f3dc")
 			(effects
 				(font
 					(size 1 1)
@@ -21613,6 +21755,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bfe55942-653e-42ab-b0ab-1660b1eb1e70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d182ed8-19a8-4348-a5a5-66f1bf053faa")
 			(effects
 				(font
 					(size 1 1)
@@ -22387,7 +22541,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22743,7 +22897,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24917,7 +25071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25199,7 +25353,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25678,6 +25832,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e127ae1-f103-4375-bc13-6e59b37faaa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/c542814a-74ff-5cc4-8ce7-f0b7d57c9d97/d22d3e65-e9b4-5eb6-b8d6-a2915e726982")
@@ -25838,7 +26004,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic Industry"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26003,6 +26169,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d6cc585-de2d-49d1-96b7-dc2004daaca6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3af4288a-0052-408a-847d-72fa3bb0f63e")
 			(effects
 				(font
 					(size 1 1)
@@ -26352,6 +26530,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2969c582-4825-4369-a38b-27f3d31a18fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/3ee049d2-8671-5eb5-9129-4f9ba205636c")
@@ -26512,7 +26702,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27840,6 +28030,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9e42345-9f69-4ffe-a187-0ab1ec0dd79b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4/53baba1f-0323-590a-8fc0-9e96ad057643")
@@ -28115,6 +28317,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7507a715-43c5-41c5-8d9b-18111f4822d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41dd5bb5-2ff4-47f5-a737-af7b5baa74cf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29498,7 +29711,7 @@
 				)
 			)
 		)
-		(property "Value" "68.1k 1%"
+		(property "Value" "68k 1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "e860e799-be8b-402b-a8e4-f7076fa071bb")
@@ -29544,7 +29757,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29716,7 +29929,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29966,6 +30179,17 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fb061bce-b04d-47b5-aaeb-0f7b4228d4e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "987066d4-5491-46ee-9361-32d027246df0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30313,6 +30537,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0aa2cc99-42f4-4e5b-9e21-6b32b0faa9fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3636bb8f-0c1d-431c-aeaf-3d5fcb6991ae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30966,7 +31201,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic Industry"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31137,6 +31372,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da14da5e-cccb-450b-9e24-219e9ef9f1a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/f66d141b-a690-4085-83f6-2222d2211094/c53b7153-80b2-476e-bb08-81aa2f693754")
@@ -31290,6 +31537,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9f61608e-473e-4141-b8a6-8a718da81f47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "100db0f0-abb6-4a54-bd41-0279bb40f1b3")
 			(effects
 				(font
 					(size 1 1)
@@ -31456,7 +31715,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31621,6 +31880,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9903a63e-6b14-4b79-95b5-17e2780bf438")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12778b22-88c9-45c3-9b2f-58dac7d8db56")
 			(effects
 				(font
 					(size 1 1)
@@ -33200,7 +33471,7 @@
 				)
 			)
 		)
-		(property "Value" "91k 1%"
+		(property "Value" "100k 1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a1113b27-9b8a-4ed1-b4eb-9beb4b0e3d6c")
@@ -33246,7 +33517,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33418,7 +33689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33698,6 +33969,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e0573b6-44ec-4d74-8127-56e9f092614e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/f66d141b-a690-4085-83f6-2222d2211094/80c4ea12-8af7-4795-9d76-6702cad5ddea")
@@ -33858,7 +34141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36861,7 +37144,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38474,7 +38757,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38646,7 +38929,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38927,7 +39210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39092,6 +39375,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "994763ab-5f42-463d-9e16-6a239eb74032")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cdb4b5a-09ec-49ef-998f-402af3cf6573")
 			(effects
 				(font
 					(size 1 1)
@@ -39975,6 +40270,17 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9b37d5c7-4e98-48b0-9b30-940390209a93")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
 		)
 		(path "/19e9b05b-2fd0-51a8-8341-e90ccb0908bb/65e9d6c4-43ab-50dc-82ba-a5a5fe9fa465")
 		(sheetname "/Speaker/")
@@ -40119,6 +40425,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2d5f36dc-f736-4211-af8b-a2559e5b0369")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5c13fb2-88ff-4ba1-af6e-980b8506d89f")
 			(effects
 				(font
 					(size 1 1)
@@ -40763,7 +41081,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41881,7 +42199,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42420,6 +42738,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "898c551c-5c87-49b7-b6e5-e9cdcd673ab7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/43a21764-dfa9-533b-ade8-db635c2ea016")
@@ -42776,7 +43106,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44625,7 +44955,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Samsung"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45113,7 +45443,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45750,6 +46080,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Murata"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b43fc001-455c-4041-b8d2-f043ae5223bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4/a602fd65-565a-49c8-bb8b-b260d205cdd5")
@@ -45910,7 +46252,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46449,7 +46791,7 @@
 				)
 			)
 		)
-		(property "Value" "220k"
+		(property "Value" "220k 1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "c6788465-a65a-4d61-9016-8ae72e5fe3a5")
@@ -46495,7 +46837,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46660,6 +47002,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "79796f78-1316-48ce-845a-13d0a6010f02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc1dea54-66d4-4805-9190-24f31f04415e")
 			(effects
 				(font
 					(size 1 1)
@@ -47130,7 +47484,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48209,6 +48563,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Samsung"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66d23328-e114-4dbf-8233-24ee39a0b720")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/321643b4-10e4-57ea-a8a9-435b0251ce51/2c666d27-0550-5b6e-8378-9084aa698a8a")
@@ -48369,7 +48735,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48534,6 +48900,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0666d0a4-5c25-44dd-b6bb-42b87fa702e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d89435bd-8f72-43f8-a96c-7bedf61a505f")
 			(effects
 				(font
 					(size 1 1)
@@ -48997,6 +49375,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb3cc4a8-6c38-445a-b20f-3cf7d7831992")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ccecc50a-a6bd-44ff-90a9-7d2043ecc31e")
 			(effects
 				(font
 					(size 1 1)
@@ -50588,7 +50978,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51116,7 +51506,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51872,6 +52262,18 @@
 					(thickness 0.15)
 				)
 			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "672ba011-feeb-4dd8-8e51-ef96c2793805")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/d687b0a1-d3c2-59f4-9f86-dff3fb21bdd4/85ff3b18-b6dc-5d8b-a65d-5166ee104a44")
@@ -52438,6 +52840,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "caaf9e27-c6c4-4099-9fa7-79e6a7b31ef4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee088e37-2439-471b-9635-bb12682f9fa0")
 			(effects
 				(font
 					(size 1 1)
@@ -53455,6 +53869,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4fd41753-a71d-4cb2-86a9-7a368d918f79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a19f6bc-9c9b-4c53-a542-6583e7d8cbf6")
 			(effects
 				(font
 					(size 1 1)
@@ -54959,6 +55385,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e27cca1-f87c-41df-8732-2040923a2ab1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)(property "Manufacturer" "Yageo"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d13a98c-6f69-42e3-9e6b-86cf1952e0b3")
 			(effects
 				(font
 					(size 1 1)
@@ -58426,7 +58864,7 @@
 				)
 			)
 		)
-		(property "Value" "30k 1%"
+		(property "Value" "33k 1%"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "b06cbeb2-1cda-46d9-995a-baf43add3386")
@@ -58472,7 +58910,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58644,7 +59082,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58937,139 +59375,7 @@
 			)
 		)
 	)
-	(gr_circle
-		(center 60 30)
-		(end 60.5 30)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Cu")
-		(uuid "703cb67f-e8cd-407b-91ab-9a653dbae4ff")
-	)
-	(gr_circle
-		(center 60 183)
-		(end 60.5 183)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Cu")
-		(uuid "4f5a99cf-cc7c-41df-b506-16c2a7faa383")
-	)
-	(gr_circle
-		(center 138 184)
-		(end 138.5 184)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Cu")
-		(uuid "cd15faa6-85ba-42d6-9a59-903fcff4b8a4")
-	)
-	(gr_circle
-		(center 60 30)
-		(end 61 30)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Mask")
-		(uuid "b13e3fa2-dc5a-4f20-8ba5-7e417b167228")
-	)
-	(gr_circle
-		(center 60 183)
-		(end 61 183)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Mask")
-		(uuid "92af7f85-3494-4b10-8824-7db475e42a01")
-	)
-	(gr_circle
-		(center 138 184)
-		(end 139 184)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Mask")
-		(uuid "400e858f-e084-42bf-943b-ac4625d24893")
-	)
-	(gr_circle
-		(center 60 30)
-		(end 60.5 30)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Cu")
-		(uuid "e843bf07-ca35-4440-9d2a-8088acfe4619")
-	)
-	(gr_circle
-		(center 60 183)
-		(end 60.5 183)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Cu")
-		(uuid "704f49a5-3fb9-47fe-aab2-79c227951da2")
-	)
-	(gr_circle
-		(center 135.5 182.9)
-		(end 136 182.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Cu")
-		(uuid "ebe81d16-ca90-47c0-9ed2-c8f014ecebe9")
-	)
-	(gr_circle
-		(center 60 30)
-		(end 61 30)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Mask")
-		(uuid "0cf42ea9-5cd3-49fc-8f41-8cda4a109d06")
-	)
-	(gr_circle
-		(center 60 183)
-		(end 61 183)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Mask")
-		(uuid "068e2690-d1ff-4512-a13a-fdf15bb27e2f")
-	)
-	(gr_circle
-		(center 135.5 182.9)
-		(end 136.5 182.9)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "B.Mask")
-		(uuid "e0923326-78d5-439c-ae46-c9777dc80997")
-	)
-	(gr_circle
+													(gr_circle
 		(center 117.6 59.25)
 		(end 117.8 59.25)
 		(stroke

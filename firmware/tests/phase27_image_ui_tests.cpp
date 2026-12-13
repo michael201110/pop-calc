@@ -66,7 +66,7 @@ void run_phase27_image_ui_tests() {
               "preview renderer fixture allocates exact supported resolution budgets");
         app->render(frame);
         auto at = [&](int x, int y) {
-            return frame.at(int(int64_t(x) * dimensions[0] / 800),
+            return frame.at(int(int64_t(x) * dimensions[0] / 854),
                             int(int64_t(y) * dimensions[1] / 480));
         };
         check(at(300, 140) == 0xf800 && at(500, 140) == 0x07e0 &&
@@ -74,16 +74,16 @@ void run_phase27_image_ui_tests() {
               "RGB565 renderer preserves synthetic quadrant colors at every supported resolution");
         int image_left = dimensions[0], image_right = -1;
         const int test_row = 150 * dimensions[1] / 480;
-        for (int x = 24 * dimensions[0] / 800; x < 776 * dimensions[0] / 800; ++x)
+        for (int x = 24 * dimensions[0] / 854; x < 776 * dimensions[0] / 854; ++x)
             if (frame.at(x, test_row)) {image_left = std::min(image_left, x);image_right = x;}
         const int physical_height = 380 * dimensions[1] / 480 - 92 * dimensions[1] / 480;
         const int physical_width = image_right - image_left + 1;
         const int difference = physical_width - physical_height;
         check(difference >= -2 && difference <= 2 && at(30, 150) == 0 && at(770, 150) == 0,
               "square preview remains physically square within two pixel rounding at every resolution");
-        clipped.logical_size(800, 480); clipped.clear(0x5294);
+        clipped.logical_size(854, 480); clipped.clear(0x5294);
         clipped.clip(24, 92, 376, 288); app->render(clipped);
-        const int left = 24 * dimensions[0] / 800, right = 400 * dimensions[0] / 800;
+        const int left = 24 * dimensions[0] / 854, right = 400 * dimensions[0] / 854;
         const int top = 92 * dimensions[1] / 480, bottom = 380 * dimensions[1] / 480;
         bool matches = true;
         for (int y = 0; y < dimensions[1]; ++y) for (int x = 0; x < dimensions[0]; ++x) {

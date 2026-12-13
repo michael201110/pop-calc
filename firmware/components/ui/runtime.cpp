@@ -240,7 +240,7 @@ std::string Runtime::graph_key() const {
     for(int i=0;i<4;++i)key+=std::to_string(app_.functions_[i].size())+":"+app_.functions_[i]+(app_.visible_[i]?"1":"0");
     for(double value:{app_.viewport_.xmin,app_.viewport_.xmax,app_.viewport_.ymin,app_.viewport_.ymax,app_.env_.ans})key+="/"+format_number(value,17);
     for(double value:app_.env_.variables)key+="/"+format_number(value,17);
-    key+=app_.env_.degrees?"D":"R";return key;
+    key+=app_.env_.gradian?"G":app_.env_.degrees?"D":"R";return key;
 }
 void Runtime::schedule_graph() {
     if(app_.page_!=Page::Graph) {
@@ -385,7 +385,7 @@ bool Runtime::render(Framebuffer &frame,bool force) {
     {std::lock_guard<std::mutex> lock(mutex_);diagnostics="JOB "+job_status_+" / STORE "+storage_status_;}
     if(app_.page_==Page::Diagnostics)state+=diagnostics;
     if(app_.page_==Page::Keyboard)state+=std::to_string(app_.last_key_)+std::to_string(int(app_.last_type_));
-    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()));
+    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.env_.gradian)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()));
     bool same_buffer=frame.data()==previous_buffer_ && frame.width()==previous_width_ && frame.height()==previous_height_;
     if(!force && same_buffer && state==previous_visual_) {
         app_.frame_ms_=0;++skipped_;
@@ -396,8 +396,8 @@ bool Runtime::render(Framebuffer &frame,bool force) {
         return false;
     }
     bool partial=!force && same_buffer && header==previous_header_ && app_.page_==Page::Home;
-    frame.logical_size(800,480);
-    if(partial) {frame.clip(0,80,800,374);++partial_;}else frame.reset_clip();
+    frame.logical_size(854,480);
+    if(partial) {frame.clip(0,80,854,374);++partial_;}else frame.reset_clip();
     app_.render(frame);
     if(app_.page_==Page::Diagnostics)frame.text(20,350,diagnostics,0x25b8,1,false);
     frame.reset_clip();

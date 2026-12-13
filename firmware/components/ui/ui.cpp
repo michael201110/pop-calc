@@ -12,6 +12,15 @@ constexpr const char *function_catalog[] = {
     "log(", "exp(", "abs(", "sinh(",  "cosh(", "tanh(", "asinh(", "acosh(", "atanh(",
     "ncr(", "npr(", "mod(", "round(", "floor(", "ceil(", "deg(",  "rad(",  "!",      "%",      ","};
 constexpr int catalog_count = sizeof(function_catalog) / sizeof(function_catalog[0]);
+const char *catalog_group(int i) {
+    if (i < 6) return "TRIG";
+    if (i < 12) return "FUNCTIONS";
+    if (i < 18) return "HYPERBOLIC";
+    if (i < 20) return "PROBABILITY";
+    if (i < 24) return "ARITHMETIC";
+    if (i < 26) return "CONVERSION";
+    return "SYMBOLS";
+}
 const char *page_name(Page p) {
     switch (p) {
     case Page::Home:
@@ -38,8 +47,30 @@ const char *page_name(Page p) {
     case Page::Variables: return "variables";
     case Page::Camera: return "camera";
     case Page::Photos: return "photos";
+    case Page::Table: return "table";
     default:
         return "diagnostics";
+    }
+}
+// Casio fx-CG100-style display titles; page_name() above stays the stable JSON id.
+const char *title_name(Page p) {
+    switch (p) {
+    case Page::Home: return "RUN-MAT";
+    case Page::Graph: return "GRAPH";
+    case Page::Table: return "TABLE";
+    case Page::Settings: return "SETUP";
+    case Page::Keyboard: return "KEY TEST";
+    case Page::Apps: return "MAIN MENU";
+    case Page::History: return "HISTORY";
+    case Page::Functions: return "CATALOG";
+    case Page::Equations: return "EQUATION SOLVER";
+    case Page::Matrices: return "MATRIX";
+    case Page::Statistics: return "STATISTICS";
+    case Page::Tools: return "TOOLS";
+    case Page::Variables: return "MEMORY";
+    case Page::Camera: return "CAMERA";
+    case Page::Photos: return "PHOTOS";
+    default: return "SYSTEM";
     }
 }
 std::string quote(std::string_view s) {
@@ -209,7 +240,7 @@ void Application::key(const KeyEvent &e) {
         return;
     const auto &k = keymap_[e.key];
     std::string a = (alpha_ || (e.alpha && e.key!=1)) ? k.alpha : (shift_ || e.shift) ? k.shifted : k.action;
-    if (page_ != Page::Settings || a != ":EQUALS") exam_armed_ = false;
+    if (page_ != Page::Settings || (a != ":EQUALS" && a != ":OK")) exam_armed_ = false;
     if (e.type == KeyType::Repeat && a.size() && a[0] == ':' && a != ":BACK" && a != ":LEFT" &&
         a != ":RIGHT" && a != ":UP" && a != ":DOWN")
         return;
@@ -225,14 +256,21 @@ void Application::key(const KeyEvent &e) {
     }
     bool selecting=shift_ || e.shift;
     shift_ = alpha_ = false;
+    if (a == ":HOME" && page_ == Page::Home) { page_ = Page::Apps; return; }
     if(page_==Page::Home && selecting && (a==":LEFT" || a==":RIGHT")) {edit(a==":LEFT"?"select-left":"select-right");return;}
     if (context_key(a)) return;
     if (page_ == Page::Apps) {
-        if (a == ":UP" || a == ":LEFT")
+        // Main Menu tiles fill column-major (4 rows x 3 cols): UP/DOWN step
+        // within a column, LEFT/RIGHT jump a whole column.
+        if (a == ":UP")
             app_selected_ = (app_selected_ + 11) % 12;
-        else if (a == ":DOWN" || a == ":RIGHT")
+        else if (a == ":DOWN")
             app_selected_ = (app_selected_ + 1) % 12;
-        else if (a == ":EQUALS") {
+        else if (a == ":LEFT")
+            app_selected_ = (app_selected_ + 8) % 12;
+        else if (a == ":RIGHT")
+            app_selected_ = (app_selected_ + 4) % 12;
+        else if ((a == ":EQUALS" || a == ":OK")) {
             const Page pages[] = {Page::Home,       Page::Graph,     Page::History,
                                   Page::Functions,  Page::Equations, Page::Matrices,
                                   Page::Statistics, Page::Settings,  Page::Keyboard,
@@ -248,7 +286,7 @@ void Application::key(const KeyEvent &e) {
     if (page_ == Page::History) {
         if (a == ":CLEAR") { clear_pending_ = true; message_ = "CLEAR ALL? = confirms / HOME cancels"; return; }
         if (clear_pending_) {
-            if (a == ":EQUALS") command("history clear confirm");
+            if ((a == ":EQUALS" || a == ":OK")) command("history clear confirm");
             clear_pending_ = false; return;
         }
         if (a == ":EXACT") { command("history copy"); return; }
@@ -256,7 +294,7 @@ void Application::key(const KeyEvent &e) {
             --history_selected_;
         else if (a == ":DOWN" && history_selected_ + 1 < history_count_)
             ++history_selected_;
-        else if (a == ":EQUALS" && history_count_) {
+        else if ((a == ":EQUALS" || a == ":OK") && history_count_) {
             set_expression(history_[history_selected_].expression);
             page_ = Page::Home;
         } else if (a == ":BACK" && history_count_)
@@ -270,7 +308,7 @@ void Application::key(const KeyEvent &e) {
             function_selected_ = (function_selected_ + catalog_count - 1) % catalog_count;
         else if (a == ":DOWN")
             function_selected_ = (function_selected_ + 1) % catalog_count;
-        else if (a == ":EQUALS") {
+        else if ((a == ":EQUALS" || a == ":OK")) {
             insert(function_catalog[function_selected_]);
             page_ = Page::Home;
         } else if (a == ":HOME") page_ = Page::Home;
@@ -310,7 +348,7 @@ void Application::key(const KeyEvent &e) {
                            (matrix_.rows * matrix_.cols);
             return;
         }
-        if (a == ":EQUALS") {
+        if ((a == ":EQUALS" || a == ":OK")) {
             if (page_ == Page::Matrices) {
                 auto r = calc_.evaluate(expr_, env_);
                 if (r) {
@@ -361,8 +399,16 @@ void Application::key(const KeyEvent &e) {
         trace_x_ += (viewport_.xmax-viewport_.xmin)/100 * (a == ":LEFT" ? -1 : 1);
         command("trace " + format_number(trace_x_,17)); return;
     }
+    if (page_ == Page::Table) {
+        if (a == ":UP") { if (table_offset_ > 0) --table_offset_; }
+        else if (a == ":DOWN") ++table_offset_;
+        else if (a == ":GRAPH" || a == ":BACK" || a == ":EQUALS" || a == ":OK") page_ = Page::Graph;
+        else if (a == ":HOME") page_ = Page::Home;
+        else if (a == ":APPS") page_ = Page::Apps;
+        return;
+    }
     graph_dirty_ = true;
-    if (a == ":EQUALS") {
+    if ((a == ":EQUALS" || a == ":OK")) {
         if (page_ == Page::Graph) {
             function_ = expr_.empty() ? "sin(x)" : expr_;
             functions_[graph_selected_] = function_;
@@ -375,9 +421,14 @@ void Application::key(const KeyEvent &e) {
     else if (a == ":HISTORY")
         page_ = Page::History;
     else if (a == ":GRAPH") {
-        function_ = expr_.empty() ? "sin(x)" : expr_;
-        functions_[graph_selected_] = function_;
-        page_ = Page::Graph;
+        if (page_ == Page::Graph) {
+            if (!table_spec_set_) sync_table_from_viewport();
+            page_ = Page::Table;
+        } else {
+            function_ = expr_.empty() ? "sin(x)" : expr_;
+            functions_[graph_selected_] = function_;
+            page_ = Page::Graph;
+        }
     } else if (a == ":SETTINGS")
         page_ = Page::Settings;
     else if (a == ":POWER")
@@ -418,7 +469,7 @@ void Application::key(const KeyEvent &e) {
             viewport_.pan(0, (viewport_.ymax - viewport_.ymin) / 10 * (a == ":UP" ? 1 : -1));
         else if (page_ == Page::Home && edit(a == ":UP" ? "up" : "down")) {
         } else if (page_ == Page::Settings)
-            env_.degrees = !env_.degrees;
+            cycle_angle(1);
         else if (history_count_)
             set_expression(history_[history_count_ - 1].expression);
     } else {
@@ -500,12 +551,19 @@ Status Application::command(std::string_view cmd) {
         page_ = Page::Equations;
         return r.ok ? Status::Ok : Status::Invalid;
     }
+    if (cmd == "table") {
+        if (!table_spec_set_) sync_table_from_viewport();
+        page_ = Page::Table;
+        return Status::Ok;
+    }
     if (cmd.substr(0, 6) == "table ") {
         std::istringstream in{std::string(cmd.substr(6))};
         double x, step;
         int n;
         if (!(in >> x >> step >> n) || !std::isfinite(x) || !std::isfinite(step) || n < 1 || n > 12)
             return Status::Invalid;
+        table_start_ = x; table_step_ = step; table_rows_ = n;
+        table_offset_ = 0; table_spec_set_ = true;
         tool_output_.clear();
         auto env = env_;
         for (int i = 0; i < n; ++i) {
@@ -514,8 +572,8 @@ Status Application::command(std::string_view cmd) {
             tool_output_ += format_number(env.x, 6) + " : " +
                             (r ? format_number(r.value, 8) : math_error_name(r.error)) + "\n";
         }
-        tool_conditions_ = "Selected graph function table (max12 rows)";
-        page_ = Page::Equations;
+        tool_conditions_ = "Graph & Table values; GRAPH key returns to graph";
+        page_ = Page::Table;
         return Status::Ok;
     }
     if (cmd == "equations" || cmd == "matrices" || cmd == "statistics") {
@@ -690,13 +748,18 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd == "stats") {
+        double sum = 0, sumsq = 0;
+        for (unsigned i = 0; i < stats_count_; ++i) {
+            sum += stats_data_[i];
+            sumsq += stats_data_[i] * stats_data_[i];
+        }
         auto s = statistics(stats_data_.data(), stats_count_);
         page_ = Page::Statistics;
         tool_output_ = s.ok ? "MEAN " + format_number(s.mean) + "\nMEDIAN " +
                                   format_number(s.median) + "\nSAMPLE VAR " +
                                   format_number(s.sample_variance) + "\nPOP VAR " +
                                   format_number(s.population_variance) + "\nQ1 " +
-                                  format_number(s.q1) + "  Q3 " + format_number(s.q3) + "\nMIN " + format_number(s.min) + "  MAX " + format_number(s.max) + "\nSAMPLE SD " + format_number(std::sqrt(s.sample_variance)) + "\nPOP SD " + format_number(std::sqrt(s.population_variance))
+                                  format_number(s.q1) + "  Q3 " + format_number(s.q3) + "\nMIN " + format_number(s.min) + "  MAX " + format_number(s.max) + "\nSAMPLE SD " + format_number(std::sqrt(s.sample_variance)) + "\nPOP SD " + format_number(std::sqrt(s.population_variance)) + "\nN " + std::to_string(stats_count_) + "  SUM " + format_number(sum) + "  SUMSQ " + format_number(sumsq)
                             : s.error;
         tool_conditions_ = "Welford variance; quartiles exclude odd median";
         return s.ok ? Status::Ok : Status::Invalid;
@@ -831,12 +894,17 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd == "degrees") {
-        env_.degrees = true;
+        env_.degrees = true; env_.gradian = false;
         graph_dirty_ = true;
         return Status::Ok;
     }
     if (cmd == "radians") {
-        env_.degrees = false;
+        env_.degrees = false; env_.gradian = false;
+        graph_dirty_ = true;
+        return Status::Ok;
+    }
+    if (cmd == "gradian") {
+        env_.degrees = false; env_.gradian = true;
         graph_dirty_ = true;
         return Status::Ok;
     }
@@ -928,11 +996,26 @@ bool Application::set_photo_preview(std::shared_ptr<const JpegPreview> preview, 
     photo_delete_id_ = 0;
     return true;
 }
+void Application::cycle_angle(int delta) {
+    int mode = env_.gradian ? 2 : env_.degrees ? 1 : 0;
+    mode = (mode + delta) % 3;
+    if (mode < 0) mode += 3;
+    env_.degrees = mode == 1;
+    env_.gradian = mode == 2;
+    graph_dirty_ = true;
+}
+void Application::sync_table_from_viewport() {
+    table_start_ = viewport_.xmin;
+    table_step_ = (viewport_.xmax - viewport_.xmin) / 10;
+    table_rows_ = 11;
+    table_offset_ = 0;
+    table_spec_set_ = false;
+}
 void Application::render(Framebuffer &f) {
     auto start = std::chrono::steady_clock::now();
     if (!f.ready())
         return;
-    f.logical_size(800, 480);
+    f.logical_size(854, 480);
     constexpr uint16_t bg = 0xef7d, ink = 0x10e5, accent = 0x25b8, muted = 0x5b4e, white = 0xffff;
     if (power_.state() != PowerState::Active) {
         f.clear(0);
@@ -940,9 +1023,9 @@ void Application::render(Framebuffer &f) {
         return;
     }
     f.clear(bg);
-    f.rect(0, 0, 800, 34, ink);
+    f.rect(0, 0, 854, 34, ink);
     f.text(16, 9, "pop!calc", white, 2);
-    f.text(340, 9, env_.degrees ? "DEG" : "RAD", white, 2);
+    f.text(340, 9, env_.gradian ? "GRA" : env_.degrees ? "DEG" : "RAD", white, 2);
     if (exam_confirmed_)
         f.text(430, 9, "EXAM LOCK", white, 2);
     else if (restricted_)
@@ -950,7 +1033,7 @@ void Application::render(Framebuffer &f) {
     if (shift_ || alpha_)
         f.text(267, 9, shift_ ? "SHIFT" : "ALPHA", white, 2);
     f.text(600, 9, "BAT --  OFFLINE", white, 2);
-    f.text(20, 50, page_name(page_), accent, 3);
+    f.text(20, 50, title_name(page_), accent, 3);
     if (page_ == Page::Tools || page_ == Page::Variables) {
         render_context(f);
     } else if (page_ == Page::Home) {
@@ -985,19 +1068,19 @@ void Application::render(Framebuffer &f) {
         }
     } else if (page_ == Page::Apps) {
         const char *names[] = {
-            "CALCULATE", "GRAPH",      "HISTORY",  "FUNCTIONS",      "EQUATIONS / SYMBOLIC",
-            "MATRICES",  "STATISTICS", "SETTINGS", "KEY DIAGNOSTIC", "POWER DIAGNOSTIC",
-            "CAMERA / HARDWARE UNAVAILABLE", "PHOTOS / FILES AND INTEGRITY"};
+            "RUN-MAT", "GRAPH/TABLE", "HISTORY", "CATALOG",
+            "EQUATION", "MATRIX", "STATISTICS", "SETUP",
+            "KEY TEST", "SYSTEM", "CAMERA", "PHOTOS"};
         app_selected_ = std::clamp(app_selected_, 0, 11);
-        const int begin = std::clamp(app_selected_ - 3, 0, 4);
-        for (int i = begin; i < begin + 8; ++i) {
-            int y = 90 + (i - begin) * 34;
+        // Tiles fill column-major (4 rows x 3 cols), matching key navigation.
+        for (int i = 0; i < 12; ++i) {
+            const int x = 24 + (i / 4) * 256, y = 84 + (i % 4) * 80;
             if (i == app_selected_)
-                f.rect(18, y - 5, 760, 30, 0xdedb);
-            f.text(30, y, names[i], i == app_selected_ ? accent : ink, 2, false);
+                f.rect(x - 4, y - 6, 244, 62, 0xdedb);
+            f.text(x + 10, y + 12, names[i], i == app_selected_ ? accent : ink, 2, false);
+            f.text(x + 10, y + 40, std::to_string(i + 1), muted, 1, false);
         }
-        f.text(24, 390, "UP/DOWN SELECT / = OPEN / HOME RETURN", muted, 1, false);
-        f.text(24, 416, std::to_string(app_selected_ + 1) + " / 12 APPLICATIONS", muted, 1, false);
+        f.text(24, 414, "ARROWS SELECT / OK OPEN / HOME = RUN-MAT", muted, 1, false);
     } else if (page_ == Page::Camera || page_ == Page::Photos) {
         if (restricted_) {
             f.text(24, 112, "BLOCKED IN RESTRICTED MODE", ink, 2, false);
@@ -1025,8 +1108,8 @@ void Application::render(Framebuffer &f) {
             // The supported screens have slightly different aspect ratios.
             // Compensate for logical-to-physical scaling so photos are not
             // stretched when the surrounding UI uses its 800 x 480 canvas.
-            const uint64_t ratio_width = uint64_t(image.width) * f.height() * 800;
-            const uint64_t ratio_height = uint64_t(image.height) * f.width() * 480;
+            const uint64_t ratio_width = uint64_t(image.width) * f.height() * uint64_t(f.logical_width());
+            const uint64_t ratio_height = uint64_t(image.height) * f.width() * uint64_t(f.logical_height());
             int width = box_width, height = int((uint64_t(box_width) * ratio_height + ratio_width / 2) / ratio_width);
             if (height > box_height) {
                 height = box_height;
@@ -1084,7 +1167,7 @@ void Application::render(Framebuffer &f) {
         }
         f.text(24,420,message_.substr(0,90),accent,1,false);
     } else if (page_ == Page::Functions) {
-        f.text(24, 90, "ALPHA SEARCH " + function_query_ + " / = INSERT", muted, 2);
+        f.text(24, 90, std::string(catalog_group(function_selected_)) + "  ALPHA SEARCH " + function_query_ + " / OK INSERT", muted, 2);
         int begin = std::max(0, function_selected_ - 3);
         for (int i = begin; i < catalog_count && i < begin + 7; ++i) {
             int y = 130 + (i - begin) * 38;
@@ -1093,7 +1176,7 @@ void Application::render(Framebuffer &f) {
             f.text(30, y, function_catalog[i], ink, 2, false);
         }
     } else if (page_ == Page::Equations) {
-        f.text(24, 95, "SYMBOLIC AND NUMERICAL TOOLS", muted, 2);
+        f.text(24, 95, "SOLVE f(x)=0 BELOW / SHIFT+ALPHA ALL TOOLS", muted, 2);
         if (ast_source_ != "tool:" + tool_output_) {
             ast_.parse(tool_output_);
             ast_source_ = "tool:" + tool_output_;
@@ -1114,6 +1197,7 @@ void Application::render(Framebuffer &f) {
                muted, 1);
         f.text(24, 400, "ENTRY: " + expr_.substr(0, 58), accent, 2, false);
     } else if (page_ == Page::Matrices) {
+        f.text(24, 72, "MAT A   (MAT B VIA SHIFT+ALPHA TOOLS)", muted, 2, false);
         for (int r = 0; r < matrix_.rows; ++r)
             for (int c = 0; c < matrix_.cols; ++c) {
                 int scale = matrix_.cols <= 4 ? 2 : 1;
@@ -1124,15 +1208,56 @@ void Application::render(Framebuffer &f) {
                 f.text(x, y, format_number(matrix_.at(r, c), 6).substr(0, 13), ink, scale, false);
             }
         f.text(24, 365, tool_output_.substr(0, 60), accent, 2, false);
-        f.text(24, 400, "ENTRY " + expr_.substr(0, 28) + "   = SAVE CELL / EXACT INVERSE", ink, 1,
+        f.text(24, 400, "ENTRY " + expr_.substr(0, 28) + "   OK SAVE CELL / EXACT INVERSE", ink, 1,
                false);
     } else if (page_ == Page::Statistics) {
-        f.text(24, 95, "DATA COUNT " + std::to_string(stats_count_) + " / 256", muted, 2);
+        f.text(24, 95, "LIST 1  DATA COUNT " + std::to_string(stats_count_) + " / 256", muted, 2);
+        {
+            std::string preview = "LIST1:";
+            for (unsigned i = 0; i < stats_count_ && i < 6; ++i)
+                preview += " " + format_number(stats_data_[i], 6);
+            if (stats_count_ > 6) preview += " ...";
+            f.text(24, 114, preview.substr(0, 72), ink, 1, false);
+        }
         f.text(24, 130, tool_output_.substr(0,420), ink, 2);
         f.text(24, 335, tool_conditions_.substr(0, 100), muted, 1);
-        f.text(24, 400, "ENTRY " + expr_.substr(0, 30) + "   = ADD / EXACT STATISTICS", ink, 1,
+        f.text(24, 400, "ENTRY " + expr_.substr(0, 30) + "   OK ADD / EXACT 1VAR CALC", ink, 1,
                false);
+    } else if (page_ == Page::Table) {
+        f.text(540, 52, "GRAPH", muted, 2, false);
+        f.text(636, 52, "| TABLE", accent, 2, false);
+        std::array<int, 4> cols{};
+        int ncols = 0;
+        for (int i = 0; i < 4; ++i)
+            if (!functions_[i].empty() && visible_[i]) cols[ncols++] = i;
+        if (!ncols) {
+            f.text(24, 130, "NO VISIBLE FUNCTIONS / GRAPH KEY TO EDIT", ink, 2, false);
+        } else {
+            f.text(30, 92, "x", ink, 2, false);
+            for (int c = 0; c < ncols; ++c)
+                f.text(190 + c * 160, 92, "Y" + std::to_string(cols[c] + 1), ink, 2, false);
+            f.line(24, 116, 776, 116, muted);
+            auto env = env_;
+            for (int r = 0; r < table_rows_; ++r) {
+                const int y = 126 + r * 27;
+                const double x = table_start_ + (r + table_offset_) * table_step_;
+                env.x = x;
+                f.text(30, y, format_number(x, 6).substr(0, 12), ink, 2, false);
+                for (int c = 0; c < ncols; ++c) {
+                    auto v = calc_.evaluate(functions_[cols[c]], env);
+                    f.text(190 + c * 160, y,
+                           (v ? format_number(v.value, 8) : std::string("ERR")).substr(0, 13),
+                           ink, 2, false);
+                }
+            }
+            f.text(24, 428,
+                   "START " + format_number(table_start_, 6) + " STEP " + format_number(table_step_, 6) +
+                       " / UP DOWN SCROLL / GRAPH KEY = GRAPH",
+                   muted, 1, false);
+        }
     } else if (page_ == Page::Graph) {
+        f.text(540, 52, "GRAPH", accent, 2, false);
+        f.text(636, 52, "| TABLE", muted, 2, false);
         constexpr uint16_t colors[] = {0x25b8, 0xd263, 0x7292, 0x6485};
         for (int i = 0; i < 4; ++i)
             if (!functions_[i].empty())
@@ -1197,10 +1322,10 @@ void Application::render(Framebuffer &f) {
                    "   STO NEXT / EXACT SHOW-HIDE   " + tool_output_.substr(0, 40),
                muted, 1, false);
     } else if (page_ == Page::Settings) {
-        const std::string rows[] = {"ANGLE " + std::string(env_.degrees ? "DEG" : "RAD"),
-            "FORMAT " + std::string(number_format_==NumberFormat::General?"GENERAL":number_format_==NumberFormat::Scientific?"SCIENTIFIC":"ENGINEERING"), "PRECISION " + std::to_string(precision_),
-            exam_guard_ ? "EXACT LOCKED" : "EXACT " + std::string(exact_mode_ ? "ON" : "OFF"),
-            "SAVE SESSION", "RESTORE DISPLAY DEFAULTS",
+        const std::string rows[] = {"ANGLE MODE " + std::string(env_.gradian ? "GRA" : env_.degrees ? "DEG" : "RAD"),
+            "DISPLAY FORMAT " + std::string(number_format_==NumberFormat::General?"GENERAL":number_format_==NumberFormat::Scientific?"SCIENTIFIC":"ENGINEERING"), "SIG. FIGURES " + std::to_string(precision_),
+            exam_guard_ ? "EXACT LOCKED" : "EXACT MODE " + std::string(exact_mode_ ? "ON" : "OFF"),
+            "SAVE SESSION", "RESET ALL",
             exam_confirmed_ ? (exam_led_healthy_ ? "EXAM LOCK ACTIVE" : "EXAM LOCK / INDICATOR OFFLINE")
                             : exam_armed_ ? "CONFIRM EXAM LOCK" : "START EXAM LOCK"};
         for (int i=0;i<settings_count_;++i) {
@@ -1227,9 +1352,9 @@ void Application::render(Framebuffer &f) {
                "POWER TRANSITIONS: UNVERIFIED",
                ink, 2);
     }
-    f.rect(0, 454, 800, 26, ink);
-    f.text(12, 461, "SHIFT+HOME APPS   SHIFT+ALPHA TOOLS   SHIFT+ANS HISTORY", white,
-           1);
+    f.rect(0, 454, 854, 26, ink);
+    f.text(12, 461, "MENU: HOME   APPS: SHIFT+HOME   TOOLS: SHIFT+ALPHA   HISTORY: SHIFT+ANS",
+           white, 1);
     frame_ms_ =
         std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count();
 }
@@ -1238,6 +1363,7 @@ std::string Application::json() const {
         "{\"page\":" + quote(page_name(page_)) + ",\"expression\":" + quote(expr_) +
         ",\"result\":" + quote(result_) + ",\"message\":" + quote(message_) +
         ",\"degrees\":" + (env_.degrees ? "true" : "false") +
+        ",\"gradian\":" + (env_.gradian ? "true" : "false") +
         ",\"restricted\":" + (restricted_ ? "true" : "false") +
         ",\"exam_confirmed\":" + (exam_confirmed_ ? "true" : "false") +
         ",\"exam_indicator_healthy\":" + (exam_led_healthy_ ? "true" : "false") +
@@ -1260,6 +1386,8 @@ std::string Application::json() const {
         ",\"evaluation_ms\":" + format_number(evaluation_ms_, 8) +
         ",\"tool_output\":" + quote(tool_output_) +
         ",\"tool_conditions\":" + quote(tool_conditions_) +
+        ",\"table_start\":" + format_number(table_start_, 17) + ",\"table_step\":" +
+        format_number(table_step_, 17) + ",\"table_rows\":" + std::to_string(table_rows_) +
         ",\"graph_selected\":" + std::to_string(graph_selected_ + 1) +
         ",\"graph_note\":" + quote(graph_note_) +
         ",\"graph_samples_ready\":" + (graph_samples_ready_ ? "true" : "false") +

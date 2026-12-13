@@ -562,8 +562,8 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW3",
     "diode_pin2": "A / switch pin1",
-    "action": ":EQUALS",
-    "shifted": ":EQUALS",
+    "action": ":OK",
+    "shifted": ":OK",
     "alpha": "A"
   },
   {

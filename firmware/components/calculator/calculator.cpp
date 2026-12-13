@@ -258,7 +258,7 @@ struct Parser {
                     fail(MathError::UnknownName);
                     return 0;
                 }
-                double radians = env.degrees ? a * pi / 180 : a;
+                double radians = env.gradian ? a * pi / 200 : env.degrees ? a * pi / 180 : a;
                 if (name == "sin")
                     return checked(std::sin(radians));
                 if (name == "cos")
@@ -269,7 +269,7 @@ struct Parser {
                     double b = name == "asin"   ? std::asin(a)
                                : name == "acos" ? std::acos(a)
                                                 : std::atan(a);
-                    return checked(env.degrees ? b * 180 / pi : b);
+                    return checked(env.gradian ? b * 200 / pi : env.degrees ? b * 180 / pi : b);
                 }
                 if (name == "sqrt")
                     return checked(std::sqrt(a));

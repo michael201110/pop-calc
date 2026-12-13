@@ -8,7 +8,7 @@ namespace pc {
 std::string Application::session() const {
     if(restricted_)return {};
     std::ostringstream out;
-    out<<"SESSION 1 "<<env_.degrees<<' '<<int(number_format_)<<' '<<precision_<<' '<<exact_mode_<<' '<<std::setprecision(17)<<env_.ans<<'\n';
+    out<<"SESSION 1 "<<(env_.gradian?2:env_.degrees?1:0)<<' '<<int(number_format_)<<' '<<precision_<<' '<<exact_mode_<<' '<<std::setprecision(17)<<env_.ans<<'\n';
     for(int i=0;i<26;++i)out<<env_.variables[i]<<' '<<std::quoted(exact_variables_[i])<<'\n';
     out<<history_count_<<'\n';
     for(std::size_t i=0;i<history_count_;++i)out<<std::quoted(history_[i].expression)<<' '<<std::quoted(history_[i].result)<<'\n';
@@ -24,8 +24,8 @@ bool Application::restore_session(std::string_view bytes) {
     if(!next)return false;
     auto &n=*next;std::istringstream in{std::string(bytes)};std::string magic,tail;
     int version,degrees,format,exact;
-    if(!(in>>magic>>version>>degrees>>format>>n.precision_>>exact>>n.env_.ans) || magic!="SESSION" || version!=1 || degrees<0 || degrees>1 || exact<0 || exact>1 || format<0 || format>2 || n.precision_<1 || n.precision_>17 || !std::isfinite(n.env_.ans))return false;
-    n.env_.degrees=degrees;n.number_format_=NumberFormat(format);n.exact_mode_=exact;
+    if(!(in>>magic>>version>>degrees>>format>>n.precision_>>exact>>n.env_.ans) || magic!="SESSION" || version!=1 || degrees<0 || degrees>2 || exact<0 || exact>1 || format<0 || format>2 || n.precision_<1 || n.precision_>17 || !std::isfinite(n.env_.ans))return false;
+    n.env_.degrees=degrees==1;n.env_.gradian=degrees==2;n.number_format_=NumberFormat(format);n.exact_mode_=exact;
     for(int i=0;i<26;++i) {
         if(!(in>>n.env_.variables[i]>>std::quoted(n.exact_variables_[i])) || !std::isfinite(n.env_.variables[i]) || n.exact_variables_[i].size()>256)return false;
         if(!n.exact_variables_[i].empty()) {

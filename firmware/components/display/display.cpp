@@ -1,4 +1,5 @@
 #include "pc/display.hpp"
+#include "pc/font_atlas.hpp"
 #include <algorithm>
 #include <array>
 #include <cctype>
@@ -194,9 +195,47 @@ const uint8_t *glyph(char c) {
 }
 } // namespace
 void Framebuffer::text(int x, int y, std::string_view s, uint16_t color, int scale, bool wrap) {
-    if (scale < 1 || scale > 8)
+    if (scale < 1 || scale > 8 || !pixels_)
         return;
     int start = x;
+    auto blend565 = [](uint16_t bg, uint16_t fg, int num, int den) {
+        int r = (((bg >> 11) & 31) * (den - num) + ((fg >> 11) & 31) * num) / den;
+        int g = (((bg >> 5) & 63) * (den - num) + ((fg >> 5) & 63) * num) / den;
+        int b = ((bg & 31) * (den - num) + (fg & 31) * num) / den;
+        return uint16_t((r << 11) | (g << 5) | b);
+    };
+    // Anti-aliased atlas glyphs (DejaVu Sans Mono, scales 1-3): 4-bit coverage
+    // per pixel, blended against the current background. Same 6*scale advance
+    // and 9*scale pitch as the bitmap font, so all layout metrics are unchanged.
+    auto draw_atlas = [&](int glyph_id, int gx, int gy) {
+        const int gw = 6 * scale, gh = 9 * scale;
+        const uint8_t *cell = font_atlas::data_for_scale(scale) +
+                              std::size_t(glyph_id) * std::size_t(gw * gh / 2);
+        for (int dy = 0; dy < gh; ++dy) {
+            const int ly = gy + dy;
+            if (ly < clip_y_ || ly >= clip_y_ + clip_h_)
+                continue;
+            for (int dx = 0; dx < gw; ++dx) {
+                const int lx = gx + dx;
+                if (lx < clip_x_ || lx >= clip_x_ + clip_w_)
+                    continue;
+                const int idx = dy * gw + dx;
+                const uint8_t byte = cell[idx / 2];
+                const int cov = (idx % 2 == 0) ? byte >> 4 : byte & 15;
+                if (!cov)
+                    continue;
+                if (cov == 15) {
+                    pixel(lx, ly, color);
+                    continue;
+                }
+                int px = int(int64_t(std::max(lx, 0)) * width_ / logical_width());
+                int py = int(int64_t(std::max(ly, 0)) * height_ / logical_height());
+                px = std::clamp(px, 0, width_ - 1);
+                py = std::clamp(py, 0, height_ - 1);
+                pixel(lx, ly, blend565(pixels_[std::size_t(py) * width_ + px], color, cov, 15));
+            }
+        }
+    };
     for (std::size_t i = 0; i < s.size(); ++i) {
         unsigned char c = s[i];
         if (c == '\n') {
@@ -205,22 +244,74 @@ void Framebuffer::text(int x, int y, std::string_view s, uint16_t color, int sca
             continue;
         }
         if (c == 0xcf && i + 1 < s.size() && static_cast<unsigned char>(s[i + 1]) == 0x80) {
-            line(x, y + scale, x + 4 * scale, y + scale, color);
-            rect(x + scale, y + scale, scale, 6 * scale, color);
-            rect(x + 3 * scale, y + scale, scale, 6 * scale, color);
+            if (scale <= 3) {
+                draw_atlas(95, x, y);
+            } else {
+                line(x, y + scale, x + 4 * scale, y + scale, color);
+                rect(x + scale, y + scale, scale, 6 * scale, color);
+                rect(x + 3 * scale, y + scale, scale, 6 * scale, color);
+            }
             ++i;
         } else if (c == 0xe2 && i + 2 < s.size() && static_cast<unsigned char>(s[i + 1]) == 0x88 &&
                    static_cast<unsigned char>(s[i + 2]) == 0x9a) {
-            line(x, y + 4 * scale, x + scale, y + 6 * scale, color);
-            line(x + scale, y + 6 * scale, x + 2 * scale, y, color);
-            line(x + 2 * scale, y, x + 5 * scale, y, color);
+            if (scale <= 3) {
+                draw_atlas(96, x, y);
+            } else {
+                line(x, y + 4 * scale, x + scale, y + 6 * scale, color);
+                line(x + scale, y + 6 * scale, x + 2 * scale, y, color);
+                line(x + 2 * scale, y, x + 5 * scale, y, color);
+            }
             i += 2;
+        } else if (scale <= 3) {
+            const unsigned char up = static_cast<unsigned char>(std::toupper(c));
+            if (up >= 32 && up <= 126)
+                draw_atlas(up - 32, x, y);
         } else {
+            // Coverage-anti-aliased glyphs: supersample each destination pixel
+            // 3x3 against the 5x7 bitmap and blend RGB565 edges instead of
+            // stamping hard-edged blocks (removes the pixelated look at
+            // scale 2-3; identical output at scale 1).
+            constexpr int SS = 3;
             auto bits = glyph(static_cast<char>(c));
-            for (int col = 0; col < 5; ++col)
-                for (int row = 0; row < 7; ++row)
-                    if (bits[col] & (1 << row))
-                        rect(x + col * scale, y + row * scale, scale, scale, color);
+            auto blend = [](uint16_t bg, uint16_t fg, int num) {
+                const int den = SS * SS;
+                int r = (((bg >> 11) & 31) * (den - num) + ((fg >> 11) & 31) * num) / den;
+                int g = (((bg >> 5) & 63) * (den - num) + ((fg >> 5) & 63) * num) / den;
+                int b = ((bg & 31) * (den - num) + (fg & 31) * num) / den;
+                return uint16_t((r << 11) | (g << 5) | b);
+            };
+            for (int dy = 0; dy < 7 * scale; ++dy) {
+                const int ly = y + dy;
+                if (ly < clip_y_ || ly >= clip_y_ + clip_h_)
+                    continue;
+                for (int dx = 0; dx < 5 * scale; ++dx) {
+                    const int lx = x + dx;
+                    if (lx < clip_x_ || lx >= clip_x_ + clip_w_)
+                        continue;
+                    int cov = 0;
+                    for (int sy = 0; sy < SS; ++sy) {
+                        const int brow = (dy * SS + sy) / (scale * SS);
+                        if (brow > 6)
+                            continue;
+                        for (int sx = 0; sx < SS; ++sx) {
+                            const int bcol = (dx * SS + sx) / (scale * SS);
+                            if (bcol <= 4 && (bits[bcol] & (1 << brow)))
+                                ++cov;
+                        }
+                    }
+                    if (!cov)
+                        continue;
+                    if (cov == SS * SS) {
+                        pixel(lx, ly, color);
+                        continue;
+                    }
+                    int px = int(int64_t(std::max(lx, 0)) * width_ / logical_width());
+                    int py = int(int64_t(std::max(ly, 0)) * height_ / logical_height());
+                    px = std::clamp(px, 0, width_ - 1);
+                    py = std::clamp(py, 0, height_ - 1);
+                    pixel(lx, ly, blend(pixels_[std::size_t(py) * width_ + px], color, cov));
+                }
+            }
         }
         x += 6 * scale;
         if (x > logical_width() - 6 * scale) {

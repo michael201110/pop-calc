@@ -118,7 +118,7 @@ bool Application::context_key(const std::string &a) {
         if (page_ == Page::Camera) {
             if (a == ":UP" || a == ":DOWN")
                 camera_selected_ = (camera_selected_ + (a == ":UP" ? 3 : 1)) % 4;
-            else if (a == ":EQUALS") {
+            else if ((a == ":EQUALS" || a == ":OK")) {
                 static constexpr const char *commands[] = {
                     "camera extend", "camera retract", "camera stop", "camera capture"};
                 camera_selected_ = std::clamp(camera_selected_, 0, 3);
@@ -149,7 +149,7 @@ bool Application::context_key(const std::string &a) {
             photo_delete_pending_ = false;
             const auto confirmed_id = photo_delete_id_;
             photo_delete_id_ = 0;
-            if (a == ":EQUALS" && count && !photo_busy_ &&
+            if ((a == ":EQUALS" || a == ":OK") && count && !photo_busy_ &&
                 confirmed_id == photo_catalog_.entries[photo_selected_].id) {
                 pending_job_ = "photo delete confirm " + std::to_string(confirmed_id);
                 message_ = "Photo deletion requested";
@@ -171,7 +171,7 @@ bool Application::context_key(const std::string &a) {
                 photo_delete_id_ = photo_catalog_.entries[photo_selected_].id;
                 message_ = "DELETE SELECTED? = confirms / another key cancels";
             }
-        } else if (a == ":EQUALS" && count) {
+        } else if ((a == ":EQUALS" || a == ":OK") && count) {
             if (photo_busy_) message_ = "Photo storage busy";
             else {
                 pending_job_ = "photo verify " + std::to_string(photo_catalog_.entries[photo_selected_].id);
@@ -196,16 +196,16 @@ bool Application::context_key(const std::string &a) {
         if (a == ":UP" || a == ":DOWN")
             settings_selected_ = (settings_selected_ + (a == ":UP" ? settings_count_ - 1 : 1)) % settings_count_;
         int delta=a==":LEFT"?-1:1;
-        if (a==":LEFT" || a==":RIGHT" || a==":EQUALS") {
+        if (a==":LEFT" || a==":RIGHT" || (a==":EQUALS"||a==":OK")) {
             switch(settings_selected_) {
-            case 0: env_.degrees=!env_.degrees;graph_dirty_=true;break;
+            case 0: cycle_angle(delta);break;
             case 1: number_format_=NumberFormat((int(number_format_)+3+delta)%3);break;
             case 2: precision_=(precision_-1+17+delta)%17+1;break;
             case 3: if (!exam_guard_) exact_mode_=!exact_mode_;break;
             case 4: pending_job_="save session";message_="Session save requested";break;
-            case 5: if(a==":EQUALS") {precision_=12;number_format_=NumberFormat::General;env_.degrees=false;exact_mode_=false;graph_dirty_=true;}break;
+            case 5: if((a==":EQUALS"||a==":OK")) {precision_=12;number_format_=NumberFormat::General;env_.degrees=false;env_.gradian=false;exact_mode_=false;graph_dirty_=true;}break;
             case exam_setting_:
-                if (a != ":EQUALS") break;
+                if (a != ":EQUALS" && a != ":OK") break;
                 if (exam_confirmed_) {
                     message_ = "Exam lock survives restart";
                 } else if (last_type_ != KeyType::Repeat) {
@@ -214,7 +214,7 @@ bool Application::context_key(const std::string &a) {
                         pending_job_ = "exam";
                     } else {
                         exam_armed_ = true;
-                        message_ = "Existing work will be hidden. Press = again to lock.";
+                        message_ = "Existing work will be hidden. Press OK or = again to lock.";
                     }
                 }
                 break;
@@ -226,7 +226,7 @@ bool Application::context_key(const std::string &a) {
         if(a==":UP" || a==":DOWN") variable_selected_=(variable_selected_+(a==":UP"?25:1))%26;
         else if(a==":HOME") {store_pending_=false;page_=Page::Home;}
         else if(a==":STORE") {store_pending_=true;message_="= STORE ANS / HOME CANCEL";}
-        else if(a==":EQUALS") {
+        else if((a==":EQUALS"||a==":OK")) {
             if(store_pending_) {store_answer(variable_selected_);store_pending_=false;}
             else {insert(std::string(1,char('A'+variable_selected_)));page_=Page::Home;}
         } else if(a.size()==1 && a[0]>='A' && a[0]<='Z') variable_selected_=a[0]-'A';
@@ -239,7 +239,7 @@ bool Application::context_key(const std::string &a) {
     if(a==":HOME") {page_=tools_origin_;tool_field_=-1;return true;}
     if(tool_field_<0) {
         if(a==":UP" || a==":DOWN") tool_selected_=(tool_selected_+(a==":UP"?count-1:1))%count;
-        if(a!=":EQUALS") return true;
+        if(a!=":EQUALS" && a!=":OK") return true;
         if(tool.fields) {
             tool_field_=0;tool_fields_={};tool_entry_=tool.prompts[0]==std::string("EXPRESSION")?expr_:"";
             return true;
@@ -247,7 +247,7 @@ bool Application::context_key(const std::string &a) {
     } else {
         if(a==":CLEAR") tool_entry_.clear();
         else if(a==":BACK") {if(!tool_entry_.empty())tool_entry_.pop_back();}
-        else if(a==":EQUALS") {
+        else if((a==":EQUALS"||a==":OK")) {
             if(tool_entry_.empty()) {message_="A value is required";return true;}
             auto prompt=std::string(tool.prompts[tool_field_]);
             if(prompt!="EXPRESSION" && prompt.find("ALPHA VARIABLE")==std::string::npos) {
@@ -257,7 +257,7 @@ bool Application::context_key(const std::string &a) {
             } else tool_fields_[tool_field_]=tool_entry_;
             if(++tool_field_<tool.fields) {tool_entry_=tool.prompts[tool_field_]==std::string("EXPRESSION")?expr_:"";return true;}
         } else if(!a.empty() && a[0]!=':' && tool_entry_.size()+a.size()<=256) tool_entry_+=a;
-        if(a!=":EQUALS")return true;
+        if(a!=":EQUALS" && a!=":OK")return true;
     }
     std::string cmd=tool.command;
     if(cmd=="data clear confirm") {

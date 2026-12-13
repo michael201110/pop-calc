@@ -26,7 +26,8 @@ enum class Page {
     Tools,
     Variables,
     Camera,
-    Photos
+    Photos,
+    Table
 };
 struct HistoryEntry {
     std::string expression, result;
@@ -69,6 +70,11 @@ class Application {
     std::string graph_note_="Sampling / input remains active";
     int graph_selected_ = 0;
     double trace_x_ = 0;
+    double table_start_ = -10, table_step_ = 2;
+    int table_rows_ = 11, table_offset_ = 0;
+    bool table_spec_set_ = false;
+    void cycle_angle(int delta);
+    void sync_table_from_viewport();
     std::string tool_output_, tool_conditions_;
     Matrix matrix_{2, 2};
     Matrix matrix_operand_{2,2};
@@ -130,6 +136,7 @@ class Application {
     const std::string &message() const { return message_; }
     std::size_t history_count() const { return history_count_; }
     bool degrees() const { return env_.degrees; }
+    bool gradian() const { return env_.gradian; }
     const Viewport &viewport() const { return viewport_; }
     bool exact_mode() const { return exact_mode_; }
     bool edit(std::string_view action);

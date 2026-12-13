@@ -117,6 +117,6 @@ void run_phase11_tests() {
     a.render(f);
     check(f.allocate(1280, 720, 1843200), "higher resolution allocation explicit budget");
     a.render(f);
-    check(f.width() == 1280 && f.height() == 720 && f.logical_width() == 800,
+    check(f.width() == 1280 && f.height() == 720 && f.logical_width() == 854,
           "logical physical separation");
 }

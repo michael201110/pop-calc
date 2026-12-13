@@ -24,7 +24,7 @@ const char *math_error_name(MathError);
 struct Environment {
     double x = 0, ans = 0;
     std::array<double, 26> variables{};
-    bool degrees = false;
+    bool degrees = false, gradian = false;
 };
 // Approximate binary64 backend. Exact/CAS backends can implement this contract later.
 class Calculator {

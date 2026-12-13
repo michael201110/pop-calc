@@ -3,7 +3,7 @@
 Scope: schematic-to-PCB pad/net parity, primary datasheet checks, firmware/hardware agreement, and the
 reproducible native checks. No physical board has been measured yet; every item below that needs a
 meter is listed as a first-power gate, not as a CAD result. The current board
-(SHA-256 `56c6ff0a9257ee752ebd426fcdd90d862dde295eccb4fd8a90a95051640994bf`) includes the R37/R1
+(SHA-256 `6dc31e5c9a533bc3182417e9dc9133fb6a3032df343acb2ecc2e02b5631412c2`) includes the R37/R1
 ILIM strap described below; fabrication, allocation and physical-test gates remain open exactly as
 in [the prototype status](prototype.md).
 
