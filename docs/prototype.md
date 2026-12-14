@@ -1,8 +1,10 @@
 # Rev2 Direct prototype
 
-This is the sole active mainboard (Rev2 Direct, 12 December 2026). It passes local native design checks; it is not a physically qualified assembly or an automatically generated order release.
+J3 and J4 now take spring probes. Review the [component changes and fixture requirements](REVIEW.md) and [prior audit](production-readiness-audit-20261214.md) before ordering.
 
-- [Main PCB and schematic](../hardware/popcalc.kicad_pro): four copper layers, 257 front footprints including three fiducials, 718 standard through vias. J60 is a stencil-free, unpopulated solder-tail footprint. MP1 and MP2 are hand-soldered motor wire lands. Their solder joints must not carry cable pull.
+This is the sole active mainboard (Rev2 Direct, 14 December 2026). It passes local native design checks; it is not a physically qualified assembly or an automatically generated order release.
+
+- [Main PCB and schematic](../hardware/popcalc.kicad_pro): four copper layers, 258 front footprints including three fiducials, 717 standard through vias. J60 is a stencil-free, unpopulated solder-tail footprint. MP1 and MP2 are hand-soldered motor wire lands. Their solder joints must not carry cable pull.
 - Editable calculator: **pop!calc V7 - Complete Parametric Calculator**, in Autodesk Fusion's Admin Project. Cloud version 29 is the working mechanical design, not an as-built release or certified model of the final harness.
 - [Firmware and native tests](../firmware/README.md): use the profile for the measured ESP32-P4 silicon. Native tests prove software behavior on a computer, not the LCD, keypad or camera wiring.
 - [Portable build and fit plan](portable-build.md) and [assembly sourcing](assembly-sourcing-review.csv) and [supplier/prototype procurement](prototype-procurement.md): exact-part review, battery constraints, dynamic flex, and home-print fit checks.
@@ -13,7 +15,7 @@ The current PCB passed native KiCad DRC with schematic parity and native ERC: **
 
 The [first-try audit](first-try-audit-20261212.md) records the claims checked against primary datasheets (including the non-inverting U16 reset buffer, D51 orientation, Focus timings, and the GPIO39–48/VO4 margins) and the measurement-only gates that remain. All six routed MIPI pairs are within 0.254 mm intra-pair skew, and the camera/display average lane spreads are 0.269/0.681 mm against the 0.762 mm project limit. The local motor reroute substantially reduces a nearby display reference interruption. This is geometry evidence, not impedance measurement; the actual pressed stack, transitions and reference interruptions still require CAM/first-article review. Run `python hardware/tools/check_prototype.py --help` for the reproducible native source check.
 
-The [updated JLC assembly revision](jlc-assembly-20261212.md) uses 236 machine placements and one hand-fitted processor module. All 236 machine placements have JLC codes. J1 uses the stocked C3025063 variant. SW53 uses Nidec CL-SB-22B-12T (C2921665). U17 is the TLV803EA29DBZR supervisor (C1852114, SOT-23-3), R33 is 100 kΩ (C25803, paired with R34 33k), R37 is the 220 kΩ ILIM strap (C22961) and R1 is the 3.6 kΩ ILIM resistor (C22980).
+The [current Economic revision](REVIEW.md) uses 235 machine placements and one hand-fitted processor module. All 235 machine placements have JLC codes. J1 uses the stocked C3025063 variant. SW53 uses Nidec CL-SB-22B-12T (C2921665). U17 is the TLV803EA29DBZR supervisor (C1852114, SOT-23-3), R33 is 100 kΩ (C25803, paired with R34 33k), R37 is the 220 kΩ ILIM strap (C22961) and R1 is the 3.6 kΩ ILIM resistor (C22980).
 
 The [13.92 mm sleeve and matching cap checks](depth-review-20261212.md) cover Fusion version 29. Use its sleeve and both caps together with four M1.6 × 6 mm T5 screws.
 
