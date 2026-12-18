@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101c2a'/%3E%3Cpath fill='white' fill-rule='evenodd' d='M5 8h14v14H10v5H5zM10 13v4h4v-4zM22 5h5v12h-5zM22 19h5v5h-5z'/%3E%3C/svg%3E">
+<title>pop!calc — interactive 3D model</title>
+<style>
+:root { color-scheme: light; --bg:#e9eeec; --panel:#f7faf9; --ink:#1c2a2c; --muted:#5a6d6d; --line:#cfdad7; --accent:#0d7f8a; --accent-soft:#d8eef0; --dark:#18232a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, "Segoe UI", sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100vh; }
+header.top { display: flex; align-items: center; gap: 14px; padding: 10px 18px; background: #fff; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+header.top h1 { margin: 0; font-size: 19px; letter-spacing: -.02em; }
+header.top .sub { color: var(--muted); font-size: 12.5px; }
+header.top .spacer { flex: 1; }
+.pill { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--panel); border-radius: 99px; padding: 4px 10px; font-size: 12px; color: var(--muted); }
+.pill b { color: var(--ink); font-weight: 600; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #279b62; box-shadow: 0 0 0 3px #279b6229; }
+main { flex: 1; display: flex; min-height: 0; }
+#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(120% 95% at 50% 42%, #f8fbfa 0%, #e6edeb 52%, #cddbd8 100%); }
+#view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+#ring { position: absolute; display: none; border: 2.5px solid #16a6b8; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #ffffffcc, 0 0 16px #16a6b899; z-index: 5; transition: border-color .08s, box-shadow .08s; }
+#ring.pressed { border-color: #ffffff; box-shadow: 0 0 0 3px #16a6b8, 0 0 22px #16a6b8cc; background: #16a6b822; }
+#keytip { position: absolute; display: none; background: #14242de6; color: #fff; padding: 4px 9px; border-radius: 7px; font-size: 12px; pointer-events: none; transform: translate(14px, -50%); white-space: nowrap; z-index: 6; }
+#keytip small { opacity: .65; margin-left: 4px; }
+#loading { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; background: #e9eeecdd; color: var(--muted); z-index: 3; font-size: 13px; }
+#loading .bar { width: 220px; height: 4px; border-radius: 9px; background: #cfdad7; overflow: hidden; }
+#loading .bar i { display: block; height: 100%; width: 0%; background: var(--accent); transition: width .2s; }
+.stage-foot { position: absolute; left: 14px; bottom: 12px; display: flex; gap: 8px; flex-wrap: wrap; z-index: 4; }
+.stage-foot .btn { background: #ffffffd9; backdrop-filter: blur(4px); }
+.hint { position: absolute; right: 14px; bottom: 14px; color: #4d6262; font-size: 12px; background: #ffffffb8; border: 1px solid #cfdad780; border-radius: 8px; padding: 4px 9px; z-index: 4; pointer-events: none; }
+aside { width: 336px; flex-shrink: 0; background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px 12px; box-shadow: 0 1px 2px #1c2a2c0a; }
+.card h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; justify-content: space-between; align-items: baseline; }
+.card h2 span.val { color: var(--accent); font-weight: 700; letter-spacing: 0; text-transform: none; font-size: 13px; }
+.btn { font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 6px 11px; border-radius: 8px; cursor: pointer; }
+.btn:hover { background: var(--accent-soft); border-color: #a9d0d4; }
+.btn:active, .btn.pressed { transform: translateY(1px); background: var(--accent-soft); border-color: #a9d0d4; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { background: #0b6d77; }
+.row { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.row:first-of-type { margin-top: 0; }
+.row .grow { flex: 1; }
+.row label { color: var(--muted); font-size: 12.5px; }
+input[type=range] { width: 100%; accent-color: var(--accent); height: 22px; margin: 0; }
+.switch { position: relative; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; font-size: 13px; }
+.switch input { position: absolute; opacity: 0; pointer-events: none; }
+.switch .track { width: 36px; height: 20px; border-radius: 99px; background: #c6d1cf; position: relative; transition: background .15s; flex-shrink: 0; }
+.switch .track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px #0003; transition: transform .15s; }
+.switch input:checked + .track { background: var(--accent); }
+.switch input:checked + .track::after { transform: translateX(16px); }
+.switch input:disabled + .track { opacity: .45; }
+.screenbox { background: #0d1416; border-radius: 8px; padding: 8px 10px; color: #d9efe9; font: 12px/1.5 ui-monospace, "Cascadia Mono", monospace; min-height: 56px; }
+.screenbox .big { font-size: 15px; color: #fff; }
+.screenbox .dim { color: #7fa3a0; }
+.lastkey { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+.lastkey b { color: var(--ink); }
+.note { color: var(--muted); font-size: 11.5px; line-height: 1.45; margin: 0; }
+kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; font-size: 11px; }
+@media (max-width: 860px) {
+  body { height:auto; }
+  header.top { gap:6px; padding:8px 12px; }
+  header.top .sub, .hint { display:none; }
+  header.top .pill { font-size:11px; }
+  main { flex-direction: column; flex:none; }
+  .stage-foot { left:0; width:100%; justify-content:center; bottom:7px; }
+  #view { height:calc(100% - 48px); }
+  #stage-wrap { height: min(78svh, 166vw); min-height:380px; flex:none; }
+  aside { width: 100%; border-left: 0; border-top: 1px solid var(--line); overflow: visible; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>pop!calc <span style="font-weight:400;color:var(--muted)">3D</span></h1>
+  <span class="sub">Live firmware screen · press-and-hold keys · firmware-driven camera &amp; battery simulation</span>
+  <span class="spacer"></span>
+  <span class="pill"><span class="dot"></span>firmware <b id="fwState">connecting…</b></span>
+  <span class="pill">page <b id="pageLabel">—</b></span>
+</header>
+<main>
+  <section id="stage-wrap">
+    <canvas id="view" tabindex="0"></canvas>
+    <div id="ring"></div>
+    <div id="keytip"></div>
+    <div id="loading"><div id="loadingText">Loading 3D model…</div><div class="bar"><i id="loadingBar"></i></div></div>
+    <div class="stage-foot">
+      <button class="btn" id="viewReset" title="Reset camera">Reset view</button>
+      <button class="btn" id="viewFront" title="Front view">Front</button>
+      <button class="btn" id="viewAngle" title="Three-quarter view">Angle</button>
+    </div>
+    <div class="hint">drag to orbit · scroll to zoom · press or hold keys</div>
+  </section>
+  <aside>
+    <div class="card">
+      <h2>Firmware <span class="val" id="fwLive">live</span></h2>
+      <div class="screenbox">
+        <div class="big" id="screenTitle">—</div>
+        <div id="screenExpr" class="dim">—</div>
+      </div>
+      <div class="lastkey">Last key: <b id="lastKey">—</b></div>
+      <p class="note" style="margin-top:8px">Tap 1 to open Calculate from Home. You can also type using a keyboard. Drag to rotate, pinch or scroll to zoom. Hold a key to repeat. The side button wakes the calculator or puts it to sleep.</p>
+    </div>
+
+    <div class="card">
+      <h2>Battery <span class="val" id="batteryLabel">76% · 3.91 V</span></h2>
+      <input type="range" id="battery" min="0" max="100" step="1" value="76" aria-label="Battery level" autocomplete="off">
+      <div class="row" style="justify-content:space-between">
+        <label class="switch"><input type="checkbox" id="batteryOn" checked autocomplete="off"><span class="track"></span>Battery connected</label>
+        <label class="switch"><input type="checkbox" id="charging" autocomplete="off"><span class="track"></span>Charging</label>
+      </div>
+      <div class="row" style="justify-content:space-between">
+        <label class="switch" style="color:var(--muted)"><input type="checkbox" id="autoSim" autocomplete="off"><span class="track"></span>Auto drain / charge</label>
+        <button class="btn" id="sideBtn" title="Press and hold the simulated side wake button">Side button</button>
+      </div>
+      <p class="note" style="margin-top:8px">Battery voltage maps 3.00–4.20 V across 0–100%. Green indicates charging and red indicates low battery.</p>
+    </div>
+
+    <div class="card">
+      <h2>Pop-out camera <span class="val" id="camLabel">retracted · 0.0 mm</span></h2>
+      <p class="note">Firmware-controlled: press <b>HOME</b>, choose <b>CAMERA</b> in the main menu with the arrow keys and <b>OK</b>, then <b>OK</b> to run <b>EXTEND CAMERA</b> or <b>▼</b> then <b>OK</b> for <b>RETRACT CAMERA</b>. The 3D carriage follows the firmware's camera motor state and position (0–8 mm); there are no separate camera controls in this page.</p>
+    </div>
+
+    <div class="card">
+      <h2>PCB &amp; internals <span class="val">inside the shell</span></h2>
+      <label class="switch"><input type="checkbox" id="xray"><span class="track"></span>Ghost shell (reveal PCB)</label>
+      <p class="note" style="margin-top:8px">The KiCad PCB assembly sits inside the sleeve beneath the keypad and display. Enable the ghost shell to see the board, components and camera mechanism through the housing; the pill side button stays solid and clickable for sleep / wake.</p>
+    </div>
+
+    <div class="card">
+      <h2>About this model</h2>
+      <p class="note">Geometry from the Fusion <b>pop!calc V7</b> assembly plus the KiCad PCB, with the 49-key CG100 layout (no keypad ON key; side button owns wake/sleep) and white primary/SHIFT/ALPHA legends. The LCD texture and key events (press, release, long-press, repeat) come from the calculator firmware running in your browser; all 49 keycaps and the side pill button move with those events. Battery, charging and camera motion are driven by firmware simulation state for demonstration.</p>
+    </div>
+  </aside>
+</main>
+
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const $ = id => document.getElementById(id);
+const canvas = $('view');
+const stage = $('stage-wrap');
+
+// ---------------- renderer / scene ----------------
+if (!canvas.getContext('webgl2',{antialias:true,alpha:true})) {
+  $('loadingText').textContent = 'Enable WebGL 2 or try a newer browser to explore pop!calc.';
+  throw Error('WebGL 2 unavailable');
+}
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth < 860 ? 1.5 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 6);
+camera.position.set(0.09, 0.02, 0.42);
+
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.dampingFactor = 0.085;
+controls.minDistance = 0.10;
+controls.maxDistance = 1.4;
+controls.rotateSpeed = 0.8;
+controls.zoomSpeed = 0.9;
+controls.target.set(0, 0, 0.004);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.9;
+
+const keyLight = new THREE.DirectionalLight(0xfff5e6, 2.6);
+keyLight.position.set(0.28, 0.42, 0.55);
+scene.add(keyLight);
+const rimLight = new THREE.DirectionalLight(0xb9d9ff, 1.2);
+rimLight.position.set(-0.5, 0.1, 0.25);
+scene.add(rimLight);
+const fillLight = new THREE.DirectionalLight(0xffffff, 0.6);
+fillLight.position.set(0.0, -0.4, 0.4);
+scene.add(fillLight);
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight - (innerWidth<=860 ? 48 : 0);
+  renderer.setSize(w, h, false);
+  camera.aspect = w / Math.max(h, 1);
+  camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stage);
+resize();
+
+// ---------------- model ----------------
+let model = null, camMoving = null, sideButton = null;
+let outerMeshes = [];
+const keyNodes = {}, keyHeld = {}, keyAnim = {};
+let sideHeld = false, sidePulseUntil = 0, sidePress = 0;
+let viewCenter = new THREE.Vector3(0, 0, 0.004);
+let fitDist = 0.42;
+
+function setView(mode) {
+  const d = fitDist;
+  if (mode === 'front') camera.position.set(viewCenter.x, viewCenter.y, viewCenter.z + d);
+  else if (mode === 'angle') camera.position.set(viewCenter.x + d * 0.26, viewCenter.y + d * 0.06, viewCenter.z + d * 0.965);
+  else camera.position.set(viewCenter.x + d * 0.27, viewCenter.y + d * 0.04, viewCenter.z + d * 0.96);
+  controls.target.copy(viewCenter);
+  controls.update();
+}
+$('viewReset').onclick = () => setView('reset');
+$('viewFront').onclick = () => setView('front');
+$('viewAngle').onclick = () => setView('angle');
+
+// Desktop and external mobile keyboards share the same physical switch numbers.
+const keyCodes = {
+  Home:1, PageUp:6, PageDown:7, Escape:5, ArrowLeft:25, ArrowUp:26, ArrowDown:28,
+  ArrowRight:29, Enter:49, '=':49, Backspace:33, Delete:34, '+':43, '-':44, '*':38,
+  '/':39, '.':46, '^':16, '(':23, ')':24, ',':19, x:13,
+  0:45, 1:40, 2:41, 3:42, 4:35, 5:36, 6:37, 7:30, 8:31, 9:32
+};
+const keyboardHeld = new Map();
+window.addEventListener('keydown', ev => {
+  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.matches('input,textarea,select,button')) return;
+  const n = keyCodes[ev.key];
+  if (!Number.isInteger(n) || !model) return;
+  ev.preventDefault();
+  if (ev.repeat || keyHeld[n]) return;
+  keyboardHeld.set(ev.code,n);
+  keyHeld[n] = 1;
+  sendCommand('down ' + n);
+});
+function releaseKeyboard(code) {
+  const n = keyboardHeld.get(code);
+  if (!n) return;
+  keyboardHeld.delete(code);
+  keyHeld[n] = 0;
+  sendCommand('up ' + n);
+}
+window.addEventListener('keyup', ev => releaseKeyboard(ev.code));
+window.addEventListener('blur', () => { for (const code of keyboardHeld.keys()) releaseKeyboard(code); });
+
+const loadingBar = $('loadingBar'), loadingText = $('loadingText');
+import { MeshoptDecoder } from './decoder.js';
+const gltfLoader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+gltfLoader.load('./popcalc.glb', gltf => {
+  model = gltf.scene;
+  model.traverse(o => {
+    if (o.isMesh) {
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      for (const m of mats) {
+        if (!m) continue;
+        m.envMapIntensity = 0.85;
+        if ('metalness' in m) m.metalness = Math.min(m.metalness ?? 0, 0.85);
+      }
+    }
+  });
+  scene.add(model); dirty = true;
+  camMoving = model.getObjectByName('cam_moving') || null;
+  sideButton = model.getObjectByName('side_button') || null;
+  if (!camMoving) console.warn('cam_moving node not found; camera animation disabled');
+  // collect outer shell meshes + per-key nodes (ghost copies for x-ray toggle)
+  for (const n of model.children) {
+    const isKey = /^key_\d+$/.test(n.name);
+    if (isKey) keyNodes[parseInt(n.name.slice(4), 10)] = n;
+    const isOuter = isKey || ['enclosure', 'display', 'display_surround', 'cg100_alt_legends'].includes(n.name);
+    if (!isOuter) continue;
+    n.traverse(o => {
+      if (!o.isMesh) return;
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      const ghosts = mats.map(m => {
+        const g = m.clone();
+        g.transparent = true;
+        g.opacity = 0.16;
+        g.depthWrite = false;
+        g.needsUpdate = true;
+        return g;
+      });
+      o.userData.ghostMats = ghosts;
+      outerMeshes.push(o);
+    });
+  }
+  const box = new THREE.Box3().setFromObject(model);
+  const size = box.getSize(new THREE.Vector3());
+  viewCenter = box.getCenter(new THREE.Vector3());
+  viewCenter.z = 0.004;
+  fitDist = (size.y * 1.16) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
+  setView('reset');
+  $('loading').style.display = 'none';
+  startScreen();
+}, ev => {
+  if (ev.lengthComputable && ev.total) {
+    const pct = Math.round(ev.loaded / ev.total * 100);
+    loadingBar.style.width = pct + '%';
+    loadingText.textContent = `Loading 3D model… ${pct}%`;
+  } else {
+    loadingText.textContent = `Loading 3D model… ${(ev.loaded / 1048576).toFixed(1)} MB`;
+  }
+}, err => {
+  console.error(err);
+  loadingText.textContent = 'Failed to load model — see console';
+});
+
+// ---------------- screen texture ----------------
+const lcdCanvas = document.createElement('canvas');
+lcdCanvas.width = 854; lcdCanvas.height = 480;
+const lcdCtx = lcdCanvas.getContext('2d');
+lcdCtx.fillStyle = '#0e1517'; lcdCtx.fillRect(0, 0, 854, 480);
+const screenTex = new THREE.CanvasTexture(lcdCanvas);
+screenTex.colorSpace = THREE.SRGBColorSpace;
+screenTex.generateMipmaps = false;
+screenTex.minFilter = THREE.LinearFilter;
+screenTex.magFilter = THREE.LinearFilter;
+let screenMesh = null;
+let screenMeta = null;
+
+fetch('./model_meta.json').then(r => r.json()).then(meta => {
+  const s = meta.screen;
+  const w = (s.xmax_mm - s.xmin_mm) / 1000, h = (s.ymax_mm - s.ymin_mm) / 1000;
+  const cx = (s.xmax_mm + s.xmin_mm) / 2000, cy = (s.ymax_mm + s.ymin_mm) / 2000;
+  screenMesh = new THREE.Mesh(
+    new THREE.PlaneGeometry(w, h),
+    new THREE.MeshBasicMaterial({ map: screenTex, toneMapped: false, color: 0xffffff })
+  );
+  screenMesh.position.set(cx, cy, (s.z_mm + 0.05) / 1000);
+  screenMesh.renderOrder = 2;
+  scene.add(screenMesh); dirty = true;
+}).catch(e => console.warn('screen meta missing', e));
+
+// ---------------- key map + picking ----------------
+let keys = [];
+let hoverTarget = null, pointerInside = false, pointerX = 0, pointerY = 0;
+const ring = $('ring'), keytip = $('keytip');
+const raycaster = new THREE.Raycaster();
+const keyPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), -0.0100);
+const tmpHit = new THREE.Vector3(), tmpVec = new THREE.Vector3();
+
+function setRay(clientX, clientY) {
+  const r = canvas.getBoundingClientRect();
+  const nx = ((clientX - r.left) / r.width) * 2 - 1;
+  const ny = -((clientY - r.top) / r.height) * 2 + 1;
+  raycaster.setFromCamera({ x: nx, y: ny }, camera);
+}
+function pickSide(clientX, clientY) {
+  if (!sideButton) return false;
+  setRay(clientX, clientY);
+  const hits = raycaster.intersectObject(sideButton, true);
+  return hits.length > 0;
+}
+function pickKey(clientX, clientY) {
+  if (!model) return null;
+  setRay(clientX, clientY);
+  if (!raycaster.ray.intersectPlane(keyPlane, tmpHit)) return null;
+  const mx = tmpHit.x * 1000, my = tmpHit.y * 1000;
+  if (mx < -48 || mx > 48 || my < -88 || my > 36) return null;
+  let best = null, bestD = 1e9;
+  for (const k of keys) {
+    const dx = mx - k.x_mm, dy = my - k.y_mm;
+    const d = dx * dx + dy * dy;
+    const lim = k.group === 'numerical' ? 7.6 : 6.4;
+    if (d < lim * lim && d < bestD) { bestD = d; best = k; }
+  }
+  return best;
+}
+function pickTarget(clientX, clientY) {
+  if (pickSide(clientX, clientY)) return { type: 'side' };
+  const k = pickKey(clientX, clientY);
+  return k ? { type: 'key', key: k } : null;
+}
+
+function updateHover() {
+  if (!pointerInside || !model) { hoverTarget = null; ring.style.display = 'none'; keytip.style.display = 'none'; canvas.style.cursor = 'grab'; return; }
+  const target = pickTarget(pointerX, pointerY);
+  hoverTarget = target;
+  if (!target) { ring.style.display = 'none'; keytip.style.display = 'none'; canvas.style.cursor = 'grab'; return; }
+  canvas.style.cursor = 'pointer';
+  const st = canvas.getBoundingClientRect();
+  const sx = pointerX - st.left, sy = pointerY - st.top;
+  keytip.style.display = 'block';
+  keytip.style.left = sx + 'px';
+  keytip.style.top = sy + 'px';
+  keytip.innerHTML = '';
+  if (target.type === 'side') {
+    ring.style.display = 'block';
+    ring.style.left = sx + 'px';
+    ring.style.top = sy + 'px';
+    ring.style.width = '34px';
+    ring.style.height = '34px';
+    keytip.append('Side button');
+    const s = document.createElement('small'); s.textContent = 'sleep / wake'; keytip.append(s);
+    return;
+  }
+  const k = target.key;
+  tmpVec.set(k.x_mm / 1000, k.y_mm / 1000, 0.0100);
+  const dist = camera.position.distanceTo(tmpVec);
+  tmpVec.project(camera);
+  const px = (tmpVec.x * 0.5 + 0.5) * st.width;
+  const py = (-tmpVec.y * 0.5 + 0.5) * st.height;
+  const ppm = st.height / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * Math.max(dist, 0.02));
+  const dia = Math.max(12, ppm * (k.group === 'numerical' ? 12.5 : 10.8) / 1000);
+  ring.style.display = 'block';
+  ring.style.left = px + 'px';
+  ring.style.top = py + 'px';
+  ring.style.width = dia + 'px';
+  ring.style.height = dia + 'px';
+  const legend = k.label || '—';
+  const extras = [];
+  if (k.action && !k.action.startsWith(':') && k.action !== legend) extras.push(k.action);
+  if (k.shift_label) extras.push(`SHIFT ${k.shift_label}`);
+  if (k.alpha_label) extras.push(`ALPHA ${k.alpha_label}`);
+  keytip.append(`${k.switch} · ${legend}`);
+  if (extras.length) { const s = document.createElement('small'); s.textContent = extras.join(' · '); keytip.append(s); }
+}
+
+const heldKeys = new Map(); // pointerId -> key pressed down (hold)
+let sidePointer = null, panelSidePointer = null, sideSource = null, downPos = null;
+
+function releaseKeyPointer(pointerId) {
+  if (!heldKeys.has(pointerId)) return;
+  const k = heldKeys.get(pointerId);
+  heldKeys.delete(pointerId);
+  keyHeld[k.n] = 0;
+  ring.classList.remove('pressed');
+  sendCommand('up ' + k.n);
+}
+function beginSide(source) {
+  if (sideSource) return;
+  sideSource = source;
+  sideHeld = true;
+  $('lastKey').textContent = 'Side button · sleep / wake';
+  ring.classList.add('pressed');
+  $('sideBtn').classList.add('pressed');
+  sendCommand('side down');
+}
+function endSide(source) {
+  if (sideSource !== source) return;
+  sideSource = null;
+  sideHeld = false;
+  ring.classList.remove('pressed');
+  $('sideBtn').classList.remove('pressed');
+  sendCommand('side up');
+}
+function releaseSidePointer(pointerId) {
+  if (sidePointer !== pointerId) return;
+  sidePointer = null;
+  endSide('side3d:' + pointerId);
+}
+function releasePanelPointer(pointerId) {
+  if (panelSidePointer !== pointerId) return;
+  panelSidePointer = null;
+  endSide('panel:' + pointerId);
+}
+function releasePointer(pointerId) {
+  releaseKeyPointer(pointerId);
+  releaseSidePointer(pointerId);
+  releasePanelPointer(pointerId);
+  if (downPos && downPos.id === pointerId) downPos = null;
+}
+function releaseAllPointers() {
+  for (const id of [...heldKeys.keys()]) releaseKeyPointer(id);
+  if (sidePointer !== null) releaseSidePointer(sidePointer);
+  if (panelSidePointer !== null) releasePanelPointer(panelSidePointer);
+  downPos = null;
+}
+function tapSideButton() {
+  if (sideSource) return;
+  $('lastKey').textContent = 'Side button · sleep / wake';
+  sidePulseUntil = performance.now() + 180;
+  $('sideBtn').classList.add('pressed');
+  ring.classList.add('pressed');
+  setTimeout(() => {
+    if (sideSource) return;
+    $('sideBtn').classList.remove('pressed');
+    ring.classList.remove('pressed');
+  }, 180);
+  sendCommand('side tap');
+}
+
+canvas.addEventListener('pointermove', ev => {
+  pointerX = ev.clientX; pointerY = ev.clientY; pointerInside = true;
+  if (downPos && downPos.id === ev.pointerId) {
+    const moved = Math.hypot(ev.clientX - downPos.x, ev.clientY - downPos.y);
+    if (moved > 8) { // dragged off a held button: release it (cancels hold/repeat)
+      releasePointer(ev.pointerId);
+    }
+  }
+});
+canvas.addEventListener('pointerleave', () => { pointerInside = false; });
+canvas.addEventListener('pointerdown', ev => {
+  downPos = { x: ev.clientX, y: ev.clientY, id: ev.pointerId };
+  const target = pickTarget(ev.clientX, ev.clientY);
+  if (!target) return;
+  if (target.type === 'side') {
+    if (sideSource) return;
+    sidePointer = ev.pointerId;
+    beginSide('side3d:' + ev.pointerId);
+  } else {
+    const k = target.key;
+    heldKeys.set(ev.pointerId, k);
+    keyHeld[k.n] = 1;
+    $('lastKey').textContent = `${k.switch} · ${k.label}`;
+    ring.classList.add('pressed');
+    sendCommand('down ' + k.n);
+  }
+});
+canvas.addEventListener('pointerup', ev => { releasePointer(ev.pointerId); });
+canvas.addEventListener('pointercancel', ev => { releasePointer(ev.pointerId); });
+window.addEventListener('pointerup', ev => {
+  if (heldKeys.has(ev.pointerId) || sidePointer === ev.pointerId || panelSidePointer === ev.pointerId)
+    releasePointer(ev.pointerId);
+});
+window.addEventListener('blur', releaseAllPointers);
+
+const sideBtn = $('sideBtn');
+sideBtn.addEventListener('pointerdown', ev => {
+  if (ev.button !== 0 || sideSource || panelSidePointer !== null) return;
+  panelSidePointer = ev.pointerId;
+  try { sideBtn.setPointerCapture(ev.pointerId); } catch (e) {}
+  beginSide('panel:' + ev.pointerId);
+});
+const panelSideRelease = ev => { releasePanelPointer(ev.pointerId); };
+sideBtn.addEventListener('pointerup', panelSideRelease);
+sideBtn.addEventListener('pointercancel', panelSideRelease);
+sideBtn.addEventListener('lostpointercapture', panelSideRelease);
+sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
+
+// ---------------- firmware bridge ----------------
+import createCalculator from './calculator.js';
+let lastState, run, wasm;
+const image = lcdCtx.createImageData(854,480);
+const pending = [];
+function sendCommand(cmd) {
+  if (!run) { pending.push(cmd); return; }
+  const state = run(cmd);
+  const next = JSON.parse(state);
+  if (!lastState || next.page !== lastState.page || next.message !== lastState.message ||
+      next.expression !== lastState.expression || next.camera_motion !== lastState.camera_motion ||
+      next.camera_position_mm !== lastState.camera_position_mm) pollState(next);
+  const ptr = wasm._pixels();
+  if (!ptr) return;
+  const src = wasm.HEAPU16, dest = image.data;
+  for (let i=ptr>>>1, j=0; j<dest.length; ++i,j+=4) {
+    const c = src[i];
+    dest[j] = (c>>>11)*255/31;
+    dest[j+1] = ((c>>>5)&63)*255/63;
+    dest[j+2] = (c&31)*255/31;
+    dest[j+3] = 255;
+  }
+  lcdCtx.putImageData(image,0,0);
+  screenTex.needsUpdate = true;
+}
+async function startScreen() {
+  try {
+    wasm = await createCalculator();
+    wasm._boot();
+    run = wasm.cwrap('dispatch','string',['string']);
+    sendCommand('');
+    for (const cmd of pending.splice(0)) sendCommand(cmd);
+    setInterval(() => { if (!document.hidden) sendCommand(''); }, 80);
+  } catch (error) {
+    console.error(error);
+    $('fwState').textContent = 'Reload to retry';
+  }
+}
+
+const PAGE_NAMES = { home: 'Calculate', graph: 'Graph & Table', settings: 'Settings', keyboard: 'Key Test', apps: 'Home', history: 'History', functions: 'Catalog', equations: 'Equation', matrices: 'Matrix', statistics: 'Statistics', tools: 'Tools', variables: 'Memory', camera: 'Camera', photos: 'Photos', diagnostics: 'System', table: 'Table', distribution: 'Distribution', spreadsheet: 'Spreadsheet', dyna: 'Dyna Graph', conic: 'Conic Graphs', graph3d: '3D Graph', recursion: 'Recursion', numineq: 'Number Ineq', python: 'Python', basen: 'Base-N', financial: 'Financial', geometry: 'Geometry', database: 'Database', probsim: 'Probability Sim', econ5: 'E-CON5', exammode: 'Exam Mode', getstarted: 'Get Started', formatmenu: 'Format', converter: 'Unit Converter', help: 'Key Help', vector: 'Vector' };
+let camFromFirmware = 0;
+function pollState(s=lastState) {
+  if (!s) return;
+  try {
+    lastState = s;
+    $('fwState').textContent = 'online';
+    $('pageLabel').textContent = PAGE_NAMES[s.page] || s.page || '—';
+    $('screenTitle').textContent = (PAGE_NAMES[s.page] || s.page || '').toUpperCase();
+    $('screenExpr').textContent = s.expression ? ('› ' + s.expression) : (s.message || '');
+    const camState = s.camera_motion || 'unavailable';
+    const camMm = Number(s.camera_position_mm || 0);
+    camFromFirmware = camMm;
+    $('camLabel').textContent = `${camState} · ${camMm.toFixed(1)} mm`;
+  } catch (e) {
+    $('fwState').textContent = 'offline';
+  }
+}
+
+// ---------------- battery / charging simulation ----------------
+let batteryPct = 76, charging = false, batteryOn = true, autoSim = false;
+function batteryMv(pct) { return 3000 + Math.round(pct * 12); }
+function updateBatteryLabel() {
+  if (!batteryOn) { $('batteryLabel').textContent = 'offline'; return; }
+  $('batteryLabel').textContent = `${batteryPct}% · ${(batteryMv(batteryPct) / 1000).toFixed(2)} V`;
+}
+let batteryTimer = null, pendingBatteryCmd = null, batterySending = false;
+function pushBatteryCommand(cmd) {
+  pendingBatteryCmd = cmd;
+  if (batteryTimer) return;
+  if (batterySending) return;
+  batteryTimer = setTimeout(async () => {
+    batteryTimer = null;
+    const c = pendingBatteryCmd; pendingBatteryCmd = null;
+    if (!c) return;
+    batterySending = true;
+    await sendCommand(c);
+    batterySending = false;
+    if (pendingBatteryCmd) pushBatteryCommand(pendingBatteryCmd);
+  }, 60);
+}
+function sendBatteryState() {
+  if (!batteryOn) { pushBatteryCommand('sim battery off'); return; }
+  pushBatteryCommand('sim battery ' + batteryMv(batteryPct));
+  if (charging) sendCommand('sim charging 1');
+}
+
+$('battery').addEventListener('input', () => {
+  batteryPct = Number($('battery').value);
+  updateBatteryLabel();
+  sendBatteryState();
+});
+$('batteryOn').addEventListener('change', () => {
+  batteryOn = $('batteryOn').checked;
+  $('battery').disabled = !batteryOn;
+  $('charging').disabled = !batteryOn;
+  $('autoSim').disabled = !batteryOn;
+  updateBatteryLabel();
+  if (!batteryOn) {
+    pushBatteryCommand('sim battery off');
+  } else {
+    pushBatteryCommand('sim battery ' + batteryMv(batteryPct));
+    if (charging) sendCommand('sim charging 1');
+  }
+});
+$('charging').addEventListener('change', () => {
+  charging = $('charging').checked;
+  if (!batteryOn) { $('charging').checked = false; charging = false; return; }
+  sendCommand('sim charging ' + (charging ? 1 : 0));
+});
+$('autoSim').addEventListener('change', () => { autoSim = $('autoSim').checked; });
+setInterval(() => {
+  if (!autoSim || !batteryOn) return;
+  if (charging && batteryPct < 100) batteryPct = Math.min(100, batteryPct + 1);
+  else if (!charging && batteryPct > 0) batteryPct = Math.max(0, batteryPct - 1);
+  else return;
+  $('battery').value = batteryPct;
+  updateBatteryLabel();
+  pushBatteryCommand('sim battery ' + batteryMv(batteryPct));
+}, 1800);
+
+// ---------------- camera pop-out animation (firmware driven via /api/state) ----------------
+let camCurrent = 0;
+$('xray').addEventListener('change', () => {
+  const on = $('xray').checked;
+  for (const o of outerMeshes) {
+    const normal = o.material;
+    if (!o.userData.normalMats) o.userData.normalMats = normal;
+    if (on) o.material = Array.isArray(o.userData.normalMats) ? o.userData.ghostMats : o.userData.ghostMats[0];
+    else o.material = o.userData.normalMats;
+  }
+});
+
+// ---------------- boot ----------------
+fetch('./keys.json').then(r => r.json()).then(k => { keys = k; });
+// Keep form controls and the local simulation state in sync even if the
+// browser restores form values across a reload.
+$('battery').value = batteryPct;
+$('batteryOn').checked = batteryOn;
+$('charging').checked = charging;
+$('autoSim').checked = autoSim;
+updateBatteryLabel();
+setTimeout(async () => {
+  // initial simulated battery state, then poll
+  sendCommand('sim battery ' + batteryMv(batteryPct));
+  setTimeout(() => sendCommand('sim charging 0'), 80);
+  pollState();
+  
+}, 600);
+
+// small hook for hovering/clicking keys and debugging from the console
+window.popcalc = {
+  model: () => model,
+  keys: () => keys,
+  projectKey(n) {
+    const k = keys.find(x => x.n === n);
+    if (!k) return null;
+    const v = new THREE.Vector3(k.x_mm / 1000, k.y_mm / 1000, 0.0100).project(camera);
+    const st = canvas.getBoundingClientRect();
+    return { x: st.left + (v.x * 0.5 + 0.5) * st.width, y: st.top + (-v.y * 0.5 + 0.5) * st.height };
+  },
+  projectPoint(xmm, ymm, zmm) {
+    const v = new THREE.Vector3(xmm / 1000, ymm / 1000, zmm / 1000).project(camera);
+    const st = canvas.getBoundingClientRect();
+    return { x: st.left + (v.x * 0.5 + 0.5) * st.width, y: st.top + (-v.y * 0.5 + 0.5) * st.height };
+  },
+  projectSide() { return this.projectPoint(46.2, 18.2, 1.65); },
+  cameraPos: () => camera.position.toArray()
+};
+
+// ---------------- render loop ----------------
+let dirty = true, drawnVersion = -1;
+controls.addEventListener('change', () => { dirty = true; });
+new ResizeObserver(() => { dirty = true; }).observe(stage);
+$('xray').addEventListener('change', () => { dirty = true; });
+let lastT = performance.now();
+function animate(now) {
+  requestAnimationFrame(animate);
+  const dt = Math.min(0.05, (now - lastT) / 1000);
+  lastT = now;
+  if (Math.abs(camFromFirmware-camCurrent)>0.001) dirty = true;
+  camCurrent += (camFromFirmware - camCurrent) * Math.min(1, dt * 14);
+  if (camMoving) camMoving.position.y = camCurrent / 1000;
+  // all 49 keys: press-and-hold depression along Z
+  for (const nStr in keyNodes) {
+    const node = keyNodes[nStr];
+    const target = keyHeld[nStr] ? 1 : 0;
+    let cur = keyAnim[nStr] || 0;
+    cur += (target - cur) * Math.min(1, dt * 24);
+    if (Math.abs(target - cur) < 0.002) cur = target;
+    if (node.position.z !== -0.0014 * cur) dirty = true;
+    keyAnim[nStr] = cur;
+    node.position.z = -0.0014 * cur;
+  }
+  if (sideButton) {
+    const target = (sideHeld || performance.now() < sidePulseUntil) ? 1 : 0;
+    if (Math.abs(target-sidePress)>0.001) dirty = true;
+    sidePress += (target - sidePress) * Math.min(1, dt * 18);
+    sideButton.position.x = -0.0012 * sidePress;
+  }
+  controls.update();
+  updateHover();
+  if (dirty || screenTex.version !== drawnVersion) {
+    renderer.render(scene, camera);
+    drawnVersion = screenTex.version;
+    dirty = false;
+  }
+}
+requestAnimationFrame(animate);
+</script>
+</body>
+</html>
