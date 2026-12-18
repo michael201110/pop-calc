@@ -18,3 +18,15 @@ firmware/preview-session-*/
 
 .history/
 firmware/validation/
+firmware/model3d-session/
+
+# Host preview state and private reference material
+/frame.ppm
+/frame.ppm.session.*
+/docs/cg100-research/*
+!/docs/cg100-research/features.md
+!/docs/cg100-research/sources.md
+!/docs/cg100-research/ux_patterns.md
+!/docs/cg100-research/ui_measurements.md
+/popCalc-Day4/source/root_meta_info.before_day4.json
+/popCalc-Day4/capcut_project_popCalc-Day4-23s.zip

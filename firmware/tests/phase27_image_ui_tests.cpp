@@ -130,22 +130,22 @@ void run_phase27_image_ui_tests() {
         check(drawn && std::equal(fast.data(),fast.data()+800*480,reference.data()),
               "maximum320x240 preview blit matches complete legacy raster without an image-sized temporary buffer");
     }
-    tap(*app, 6);
+    tap(*app, 5);
     check(!preview_visible(*app) && app->take_job().empty() &&
           app->json().find("\"photo_delete_pending\":false") != std::string::npos,
           "physical BACK closes image without initiating deletion");
-    app->set_photo_preview(image, 7); tap(*app, 44);
+    app->set_photo_preview(image, 7); tap(*app, 48);
     check(!preview_visible(*app) && app->take_job().empty(), "physical EXACT returns from image to catalog");
     app->set_photo_preview(image, 7); tap(*app, 27);
     check(preview_visible(*app) && app->take_job().empty(), "image equals does not silently delete or launch another operation");
     tap(*app, 28);
     check(!preview_visible(*app) && app->take_job().empty(), "image DOWN closes preview for catalog selection without implicit loading");
-    app->set_photo_preview(image, 7); tap(*app, 7);
+    app->set_photo_preview(image, 7); tap(*app, 34);
     check(!preview_visible(*app) && app->take_job() == "photo list", "idle image AC closes image and requests catalog refresh");
-    app->set_photo_preview(image, 7); tap(*app, 3);
-    check(app->page() == Page::Home && !preview_visible(*app) && image.use_count() == 1,
-          "physical HOME releases preview memory and returns to calculation");
-    app->command("photos"); app->set_photo_preview(image, 7); tap(*app, 1); tap(*app, 3);
+    app->set_photo_preview(image, 7); tap(*app, 1);
+    check(app->page() == Page::Apps && !preview_visible(*app) && image.use_count() == 1,
+          "physical HOME releases preview memory and opens launcher");
+    app->command("photos"); app->set_photo_preview(image, 7); tap(*app, 8); tap(*app, 1);
     check(app->page() == Page::Apps && image.use_count() == 1, "physical SHIFT HOME releases image before Apps navigation");
     app->command("photos"); app->set_photo_preview(image, 7); app->set_page(Page::Graph);
     check(image.use_count() == 1 && !preview_visible(*app), "explicit page change releases the retained image");

@@ -1,5 +1,5 @@
 {
-  "source_board_sha256": "c9fb0e138dc6fc927e5605d1dadfd95bf5d873ae4e8c58e067961aeaa73bc355",
+  "source_board_sha256": "597f79f5fe1e11a81c42bcef0bbcb8ae47212b08259a95a3fa5bdb1ae2545b1c",
   "board_unchanged_during_check": true,
   "native_violations": 0,
   "native_unconnected": 0,
@@ -8,6 +8,7 @@
   "ignored_board_checks": [],
   "ignored_schematic_checks": [],
   "board": {
+    "j60_socket": true,
     "u1_hand_lands": true,
     "layers": 4,
     "footprints": 258,
@@ -34,6 +35,7 @@
       "R404": true,
       "C15": true,
       "R24": true,
+      "J60": true,
       "R91": true,
       "SW10": true,
       "SW7": true,
@@ -103,6 +105,7 @@
       "SW47": true,
       "D4": true,
       "C17": true,
+      "R101": true,
       "SW6": true,
       "D42": true,
       "TP13": false,
@@ -248,7 +251,6 @@
       "R88": true,
       "D46": true,
       "R94": true,
-      "R101": true,
       "U13": true,
       "C56": true,
       "SW45": true,
@@ -273,21 +275,20 @@
       "R42": true,
       "SW39": true
     },
-    "dnp": [
-      "J60"
-    ]
+    "dnp": []
   },
   "sourcing_reference_and_mpn_match": true,
-  "assembly_reference_count": 236,
-  "machine_placements": 235,
+  "assembly_reference_count": 237,
+  "machine_placements": 236,
   "hand_fitted_references": [
     "U1"
   ],
   "machine_positions_match": true,
+  "j60_order_code_and_pose": true,
   "machine_paste_mask_coverage_ok": true,
-  "exact_catalogue_count_not_live_stock": 235,
+  "exact_catalogue_count_not_live_stock": 236,
   "catalogue_conflicts": [],
-  "machine_order_codes": 57,
+  "machine_order_codes": 58,
   "hardware_qualified": false,
   "scope": "Native DRC/ERC, schematic, actual source and catalogue mapping only. Stack/CAM, allocation, placement preview, dynamic flex and physical tests are separate.",
   "local_checks_pass": true

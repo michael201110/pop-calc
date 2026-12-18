@@ -87,7 +87,7 @@ void run_phase12_tests() {
     double large[] = {1e12 + 1, 1e12 + 2, 1e12 + 3};
     stats = pc::statistics(large, 3);
     check(stats.ok && std::abs(stats.sample_variance - 1) < 1e-9, "large-offset stable variance");
-    check(!pc::statistics(values, 0).ok && !pc::statistics(values, 257).ok, "statistics bound");
+    check(!pc::statistics(values, 0).ok && !pc::statistics(values, 1000).ok, "statistics bound");
     pc::Application app(true);
     check(app.command("function 1 x^2") == pc::Status::Ok &&
               app.command("function 2 sin(x)") == pc::Status::Ok,

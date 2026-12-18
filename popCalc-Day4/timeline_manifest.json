@@ -1,0 +1,202 @@
+{
+ "project_name": "popCalc Day 4 - 23s Short",
+ "draft_folder": "C:\\Users\\michael\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\popCalc Day 4 - 23s Short",
+ "duration_seconds": 23.0,
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "tracks_bottom_to_top": [
+  {
+   "name": "SHOTS - clean plates",
+   "clips": [
+    {
+     "name": "01_calculator_mockup",
+     "start": 0.0,
+     "end": 3.8,
+     "desc": "01  Calculator mock-up - type it in"
+    },
+    {
+     "name": "02a_lens_hero",
+     "start": 3.8,
+     "end": 5.6,
+     "desc": "02a  CAD lens hero - pop-up"
+    },
+    {
+     "name": "02b_captured_photo",
+     "start": 5.6,
+     "end": 7.966666666666667,
+     "desc": "02b  Camera added - sum captured as photo (mock-up + UI overlay)"
+    },
+    {
+     "name": "03a_photo_sits",
+     "start": 7.966666666666667,
+     "end": 9.733333333333333,
+     "desc": "03a  Photo just sits there"
+    },
+    {
+     "name": "03b_chip_ai",
+     "start": 9.733333333333333,
+     "end": 11.066666666666666,
+     "desc": "03b  Faster chip + AI - real PCB render"
+    },
+    {
+     "name": "03c_editable_text",
+     "start": 11.066666666666666,
+     "end": 13.6,
+     "desc": "03c  Close-up: photo becomes editable text"
+    },
+    {
+     "name": "04a_cramped_screen",
+     "start": 13.6,
+     "end": 15.4,
+     "desc": "04a  Close-up: photo + text + keyboard fight for space"
+    },
+    {
+     "name": "04b_highres_closeup",
+     "start": 15.4,
+     "end": 16.566666666666666,
+     "desc": "04b  Match-cut: real CAD high-res display close-up"
+    },
+    {
+     "name": "04c_highres_device",
+     "start": 16.566666666666666,
+     "end": 18.2,
+     "desc": "04c  Real CAD + high-res display - room for both"
+    },
+    {
+     "name": "05_payoff_hint",
+     "start": 18.2,
+     "end": 23.0,
+     "desc": "05  Payoff - same page, scan, one hint, page returns"
+    }
+   ]
+  },
+  {
+   "name": "SCREEN UI OVERLAYS (alpha MOV)",
+   "clips": [
+    {
+     "name": "ov_01_lcd_typing",
+     "start": 0.0,
+     "end": 3.8,
+     "desc": "UI 01  LCD typing (mock-up screen)"
+    },
+    {
+     "name": "ov_02_captured_photo",
+     "start": 5.6,
+     "end": 9.733333333333333,
+     "desc": "UI 02  Photo capture on small screen (mock-up)"
+    },
+    {
+     "name": "ov_03_recognized_text",
+     "start": 11.066666666666666,
+     "end": 13.6,
+     "desc": "UI 03  Photo scan -> editable text (small screen)"
+    },
+    {
+     "name": "ov_04_cramped_editor",
+     "start": 13.6,
+     "end": 15.4,
+     "desc": "UI 04  Cramped editor with keyboard (small screen)"
+    },
+    {
+     "name": "ov_05_highres_closeup",
+     "start": 15.4,
+     "end": 16.566666666666666,
+     "desc": "UI 05  High-res editor close-up (real CAD display)"
+    },
+    {
+     "name": "ov_06_highres_device",
+     "start": 16.566666666666666,
+     "end": 18.2,
+     "desc": "UI 06  High-res editor on device (real CAD display)"
+    },
+    {
+     "name": "ov_07_scan_and_hint",
+     "start": 18.2,
+     "end": 23.0,
+     "desc": "UI 07  Payoff: capture -> one hint (real CAD display)"
+    }
+   ]
+  },
+  {
+   "name": "CAPTIONS (native CapCut text)",
+   "clips": [
+    {
+     "start": 0.0,
+     "end": 1.33,
+     "text": "This is a calculator."
+    },
+    {
+     "start": 1.36,
+     "end": 3.78,
+     "text": "It can do the maths —\nbut I still have to type it in."
+    },
+    {
+     "start": 3.86,
+     "end": 5.56,
+     "text": "So I gave it a camera."
+    },
+    {
+     "start": 5.76,
+     "end": 7.93,
+     "text": "No typing — it's a photo."
+    },
+    {
+     "start": 7.98,
+     "end": 8.93,
+     "text": "Now it's got a photo."
+    },
+    {
+     "start": 8.95,
+     "end": 10.43,
+     "text": "It still doesn't know\nwhat it says."
+    },
+    {
+     "start": 10.47,
+     "end": 11.55,
+     "text": "Faster chip + AI,\nto read the handwriting."
+    },
+    {
+     "start": 11.73,
+     "end": 13.57,
+     "text": "Now it's editable text."
+    },
+    {
+     "start": 13.67,
+     "end": 15.37,
+     "text": "Except I can barely see\nwhat it read."
+    },
+    {
+     "start": 15.48,
+     "end": 18.14,
+     "text": "High-res display.\nRoom for both."
+    },
+    {
+     "start": 18.25,
+     "end": 19.57,
+     "text": "Same test. Same page."
+    },
+    {
+     "start": 20.36,
+     "end": 22.96,
+     "text": "One hint: Multiply first.\n4 × 2 = 8."
+    }
+   ]
+  },
+  {
+   "name": "AUDIO - VO",
+   "file": "media/audio/vo.wav"
+  },
+  {
+   "name": "AUDIO - Music bed",
+   "file": "media/audio/music.wav"
+  },
+  {
+   "name": "AUDIO - SFX",
+   "file": "media/audio/sfx.wav"
+  }
+ ],
+ "notes": "Simulated UI only. Mock-up used for earlier steps; final device is the actual CAD assembly. See README.md."
+}

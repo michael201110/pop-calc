@@ -29,14 +29,14 @@ At low cell voltage the battery current can be larger than the 3.3 V output curr
 
 ## Camera interconnect and mechanism
 
-The camera stays the Waveshare RPi FPC Camera (B), SKU 20869; keep the factory module and short tail. J60 is a bare 1.00 mm-pitch solder land with no stencil paste. The motor wires have dedicated MP1/MP2 lands. Neither moving ribbon nor motor wire should load a solder joint. The two-socket moving coupler is a separate 18.4 × 15.0 mm, nominal 0.6 mm FR-4 review design; keep the 15-pin column mapping and verify its components, positive tongue retention, and the actual cable mating surfaces. No mainboard connector substitution is needed.
+The camera stays the Waveshare RPi FPC Camera (B), SKU 20869; keep the factory module and short tail. [J60](camera-j60.md) is a 0.5 mm rear-flip dual-contact socket. The motor wires have dedicated MP1/MP2 lands. Neither moving ribbon nor motor wire should load a solder joint. The socket for the factory tongue is now mounted on the rolling FPC. Omit the separate carrier PCB and both HFW sockets.
 
-The 8 December reviewed CAD path (29.815 mm) is extended at the fixed end in V24 by 1.05 mm for a total modeled neutral-axis path of 30.865 mm, with approximately R2.00/R2.05 mm and an 8.5 mm rolling neck. Seventeen sampled positions 0–8 mm cleared the modeled glass, coupler, motor wires and chassis. Neither that length nor the nominal 0.12 mm envelope is a released cable manufacturing dimension.
+Use the [V72 interconnect dimensions and limits](camera-j60.md). The old solder-tail path and bridge are obsolete.
 
 ### What to request from a flex supplier
 
-1. A low-quantity custom dynamic flex with 15 signal lands at 1.00 mm pitch on each end, fixed bare board solder-tail termination and a mating moving tongue for the exact HFW connector. Confirm contact-face orientation and installed terminal dimensions against the actual stock tongue and moving coupler. Tie J60 pin 12 high at the flex tail (status-LED enable on compatible modules; sensor-clock enable on some references — high is safe under both) and preserve the CSI polarity, power, grounds and SCCB signals per the host pin schedule.
-2. Free bend span no wider than 8.5 mm or thicker than the CAD envelope without a new fit study; vendor-supported finished stack, copper type, stiffener and solder-end process. The CAD neutral bend radius is around 2 mm: request data for the actual thickness, radius, stroke, temperature and required life, including print/assembly tolerance. Keep plated vias, pads, adhesive/stiffener ends, solder and sharp transitions out of the repeatedly flexed region.
+1. Request the two-layer rolling extension with a 0.50 mm tongue and a factory-assembled 1 mm socket on the reinforced end. Confirm switched power at camera pin 12 via flex column 4. The motherboard J60 pin 12 is ground.
+2. Request endurance and impedance data for the 4.10 mm rolling neck and 2.168 mm neutral radius. Keep vias, plating and stiffener ends out of the moving bend.
 3. Controlled 100 Ω differential camera clock/two data pairs, actual signal/return geometry and electrical test evidence, no signal polarity swap. Report contact resistance, DC power drop, insulation and continuity for samples.
 4. Quote a small sample quantity with delivered cost and documented dynamic qualification. A generic stock ribbon with matching pitch or a generic multilayer flex is not equivalent. For example, [JLCPCB's flex design guide](https://jlcpcb.com/blog/fpc-thickness-guide) discusses substantially larger repeated-flex bend ratios than static folds. If the vendor cannot rate the exact construction for the installed radius, widen the local cable corridor or use another qualified interconnect; do not force the current cable geometry.
 
@@ -54,7 +54,7 @@ Actual Fusion temporary solid checks found no overlaps for 63.5 × 81 mm packs a
 
 Native Fusion V12 corrects a non-manifold tangent edge at the upper arrow collar by a local +0.12 mm diameter allowance without changing the key opening or cap shape. All 129 sketches are fully constrained; all 49 keycaps now have the PETG design material. Thirty-one native STL meshes were checked; 22 distinct printable mesh types (157 physical parts) individually sliced successfully with the 0.2 mm audit profile, including the corrected sleeve. Camera supports, acrylic and optical surround are reference-only; the six coupler support bodies remain disconnected and need a connected holder and strain relief. See [prototype procurement](prototype-procurement.md) for the exact review parts and supplier request constraints.
 
-## 12 December V24 — current mechanical follow-up (supersedes V12 fit status)
+## Historical V24 fit study (superseded for the camera flex)
 
 The single editable cloud model now has 175/175 fully constrained sketches, 128 visible timeline items with named groups and 49 entirely native cap/actuator/retainer mechanisms. Smooth 0.70 mm key crowns, correct OK centre, tactile 5, flat digit artwork, rounded black optical surround, closed side wall. The obsolete Rev1 PCB and floating supports were removed without changing any active visible geometry.
 

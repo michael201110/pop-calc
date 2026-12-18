@@ -102,7 +102,7 @@ void run_phase11_tests() {
     a.command("apps");
     a.key({26, pc::KeyType::Press});
     check(a.page() == pc::Page::Home, "launcher keyboard selection");
-    a.key({2, pc::KeyType::Long});
+    a.key({0, pc::KeyType::Long});
     check(a.page() == pc::Page::Apps, "long home launcher");
     pc::Framebuffer f;
     check(f.allocate(800, 480), "layout framebuffer");

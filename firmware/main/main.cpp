@@ -352,29 +352,33 @@ extern "C" void app_main() {
     if(xTaskCreate(worker_entry,"pc_storage",16384,&storage,2,&storage.handle)!=pdPASS) {runtime.set_storage_available(false);ESP_LOGE(tag,"Storage task unavailable");}
     runtime.set_wakers(wake_worker,&compute,wake_worker,&storage);
 #ifdef CONFIG_POPCALC_FOCUS_QUALIFIED
-    if(framebuffer.allocate(pc::focus::landscape_width,pc::focus::landscape_height)) {
+    auto start_panel = [&](bool cold_start) {
 #ifdef CONFIG_POPCALC_FOCUS_COUNTERCLOCKWISE
         constexpr bool clockwise = false;
 #else
         constexpr bool clockwise = true;
 #endif
-        auto panel_status = focus_panel.enable_rails();
-        if(panel_status==ESP_OK) panel_status=focus_panel.start(clockwise);
-        if(panel_status==ESP_OK) {
+        auto status=focus_panel.enable_rails();
+        if (status==ESP_OK) status=focus_panel.start(clockwise);
+        if (status==ESP_OK) {
             active_display=&focus_panel;
             runtime.attach_display(active_display);
+            if (cold_start) runtime.begin_startup();
+            runtime.update(uint64_t(esp_timer_get_time()/1000));
             runtime.render(framebuffer,true);
-            if(runtime.display_status()!=pc::Status::Ok ||
-               focus_panel.brightness(CONFIG_POPCALC_FOCUS_START_DUTY)!=pc::Status::Ok) {
-                focus_panel.stop();
-                active_display=&display;
-                runtime.attach_display(active_display);
-                ESP_LOGE(tag,"Qualified Focus frame startup failed. Backlight remains dark.");
-            }
-        } else {
-            ESP_LOGE(tag,"Qualified Focus startup: %s",esp_err_to_name(panel_status));
+            if (runtime.display_status()==pc::Status::Ok &&
+                focus_panel.brightness(CONFIG_POPCALC_FOCUS_START_DUTY)==pc::Status::Ok)
+                return true;
         }
-    }
+        focus_panel.stop();
+        active_display=&display;
+        runtime.attach_display(active_display);
+        ESP_LOGE(tag,"Qualified Focus startup failed (%s); backlight remains dark.",esp_err_to_name(status));
+        return false;
+    };
+    const bool side_power_ready=framebuffer.allocate(pc::focus::landscape_width,pc::focus::landscape_height)
+                               && start_panel(true) && side_available;
+    if (side_power_ready) runtime.qualify_side_power();
 #endif
     pc::Keyboard keyboard;std::array<bool,49> raw{};pc::Status previous_scan=pc::Status::Unavailable;
     uint64_t next_diagnostic=0;SerialDiagnostics serial;
@@ -389,27 +393,52 @@ extern "C" void app_main() {
     bool shutdown_requested=false,quiescent=false,workers_stop_sent=false,pattern_active=false;
     bool display_blanked = false;
 #ifdef CONFIG_POPCALC_FOCUS_QUALIFIED
-    pc::SideButton side_button(!side_available || gpio_get_level(side_pin) != 0,
-                               uint64_t(esp_timer_get_time()/1000));
-    bool wait_for_matrix_release = false;
+    bool wait_for_matrix_release=false, panel_stopped=false;
 #endif
     for(;;) {
         auto now=uint64_t(esp_timer_get_time()/1000);
 #ifdef CONFIG_POPCALC_FOCUS_QUALIFIED
-        if(side_available && active_display == &focus_panel &&
-           side_button.update(gpio_get_level(side_pin) != 0, now)) {
-            if (!display_blanked) {
-                display_blanked = focus_panel.sleep(true) == pc::Status::Ok;
-                wait_for_matrix_release = display_blanked;
-            } else if (focus_panel.sleep(false) == pc::Status::Ok) {
-                runtime.render(framebuffer, true);
-                display_blanked = runtime.display_status() != pc::Status::Ok ||
-                                  focus_panel.brightness(CONFIG_POPCALC_FOCUS_START_DUTY) != pc::Status::Ok;
-                if (display_blanked) focus_panel.sleep(true);
+        if (side_power_ready && !shutdown_requested) {
+            const auto before=runtime.power_state();
+            pc::Status gesture_status{};
+            runtime.side_button_sample(gpio_get_level(side_pin)!=0,now,gesture_status);
+            const auto after=runtime.power_state();
+            if (after!=pc::PowerState::Active) {
+                if (before==pc::PowerState::Active) wait_for_matrix_release=true;
+                if (!display_blanked && !runtime.display_fading(now)) {
+                    if (!panel_stopped) focus_panel.sleep(true);
+                    display_blanked=true;
+                }
+                // Blank immediately; turn off DSI and rails after pending writes drain.
+                if (after==pc::PowerState::Shutdown && !panel_stopped && !runtime.storage_pending()) {
+                    if (focus_panel.stop()!=ESP_OK)
+                        ESP_LOGE(tag,"Focus shutdown did not fully release panel resources");
+                    panel_stopped=true;
+                    active_display=&display;
+                    runtime.attach_display(active_display);
+                }
+            } else if (before!=after) {
+                bool recovered=false;
+                if (panel_stopped) {
+                    recovered=start_panel(false);
+                } else if (!display_blanked || focus_panel.sleep(false)==pc::Status::Ok) {
+                    runtime.update(now);
+                    runtime.render(framebuffer,true);
+                    recovered=runtime.display_status()==pc::Status::Ok &&
+                              focus_panel.brightness(CONFIG_POPCALC_FOCUS_START_DUTY)==pc::Status::Ok;
+                }
+                if (!recovered) {
+                    focus_panel.stop();
+                    active_display=&display;
+                    runtime.attach_display(active_display);
+                }
+                panel_stopped=display_blanked=!recovered;
             }
         }
 #endif
-        auto scan=shutdown_requested?pc::Status::Blocked:board.scan(raw);
+        const auto power=runtime.power_state();
+        const bool keypad_suspended=power==pc::PowerState::Idle || power==pc::PowerState::Shutdown;
+        auto scan=shutdown_requested||keypad_suspended?pc::Status::Blocked:board.scan(raw);
         if(scan==pc::Status::Ok) {
 #ifdef CONFIG_POPCALC_FOCUS_QUALIFIED
             if (wait_for_matrix_release) {
@@ -420,7 +449,7 @@ extern "C" void app_main() {
 #endif
             keyboard.update(raw,now);
         }
-        else if(scan!=previous_scan) {keyboard.reset(now);runtime.input_fault(scan);}
+        else if(scan!=previous_scan) {keyboard.reset(now);if (!keypad_suspended)runtime.input_fault(scan);}
         previous_scan=scan;pc::KeyEvent event;
         while(keyboard.pop(event))if(!shutdown_requested)runtime.key(event);
 #ifdef CONFIG_POPCALC_SERIAL_DIAGNOSTICS
@@ -604,7 +633,7 @@ extern "C" void app_main() {
         }
         if(!runtime.exam_requested() && now>=next_diagnostic && runtime.application().page()==pc::Page::Diagnostics) {next_diagnostic=now+5000;diagnostics(runtime,compute,storage,framebuffer,scan,active_display!=&display);}
         // Let the idle task run even when 5 ms rounds down at 100 Hz.
-        const TickType_t loop_delay = pdMS_TO_TICKS(5);
+        const TickType_t loop_delay = pdMS_TO_TICKS(keypad_suspended?20:5);
         vTaskDelay(loop_delay > 0 ? loop_delay : 1);
     }
 }

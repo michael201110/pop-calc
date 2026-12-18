@@ -4,7 +4,7 @@
     "diode": "D1",
     "matrix_row": "1",
     "matrix_column": "1",
-    "label": "S01",
+    "label": "HOME",
     "x": "8.0",
     "y": "66.52",
     "width": "9.0",
@@ -16,16 +16,18 @@
     "switch_pin2": "KEY_COL0",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": ":SHIFT",
-    "shifted": ":SHIFT",
-    "alpha": "A"
+    "action": ":HOME",
+    "shifted": ":APPS",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW2",
     "diode": "D2",
     "matrix_row": "1",
     "matrix_column": "2",
-    "label": "S02",
+    "label": "TAB◀",
     "x": "22.0",
     "y": "66.52",
     "width": "9.0",
@@ -37,16 +39,18 @@
     "switch_pin2": "KEY_COL1",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": ":ALPHA",
-    "shifted": ":ALPHA",
-    "alpha": "B"
+    "action": ":TABPREV",
+    "shifted": ":TABPREV",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW3",
     "diode": "D3",
     "matrix_row": "1",
     "matrix_column": "3",
-    "label": "S03",
+    "label": "TAB▶",
     "x": "36.0",
     "y": "66.52",
     "width": "9.0",
@@ -58,16 +62,18 @@
     "switch_pin2": "KEY_COL2",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": ":HOME",
-    "shifted": ":APPS",
-    "alpha": "C"
+    "action": ":TABNEXT",
+    "shifted": ":TABNEXT",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW4",
     "diode": "D4",
     "matrix_row": "1",
     "matrix_column": "4",
-    "label": "S04",
+    "label": "SETTINGS",
     "x": "8.0",
     "y": "78.02",
     "width": "9.0",
@@ -79,16 +85,18 @@
     "switch_pin2": "KEY_COL3",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": "sin(",
-    "shifted": "asin(",
-    "alpha": "D"
+    "action": ":SETTINGS",
+    "shifted": ":SETTINGS",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW5",
     "diode": "D5",
     "matrix_row": "1",
     "matrix_column": "5",
-    "label": "S05",
+    "label": "BACK",
     "x": "22.0",
     "y": "78.02",
     "width": "9.0",
@@ -100,16 +108,18 @@
     "switch_pin2": "KEY_COL4",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": "cos(",
-    "shifted": "acos(",
-    "alpha": "E"
+    "action": ":BACK",
+    "shifted": ":BACK",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW6",
     "diode": "D6",
     "matrix_row": "1",
     "matrix_column": "6",
-    "label": "S06",
+    "label": "PAGEUP",
     "x": "78.0",
     "y": "66.52",
     "width": "9.0",
@@ -121,16 +131,18 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": ":BACK",
-    "shifted": ":DELETE",
-    "alpha": "F"
+    "action": ":PAGEUP",
+    "shifted": ":PAGEUP",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW7",
     "diode": "D7",
     "matrix_row": "1",
     "matrix_column": "7",
-    "label": "S07",
+    "label": "PAGEDOWN",
     "x": "78.0",
     "y": "78.02",
     "width": "9.0",
@@ -142,16 +154,18 @@
     "switch_pin2": "KEY_COL6",
     "diode_pin1": "K / KEY_ROW0",
     "diode_pin2": "A / switch pin1",
-    "action": ":CLEAR",
-    "shifted": ":HOME",
-    "alpha": "G"
+    "action": ":PAGEDOWN",
+    "shifted": ":PAGEDOWN",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW8",
     "diode": "D8",
     "matrix_row": "2",
     "matrix_column": "1",
-    "label": "S08",
+    "label": "SHIFT",
     "x": "8.0",
     "y": "89.52",
     "width": "9.0",
@@ -163,16 +177,18 @@
     "switch_pin2": "KEY_COL0",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "ln(",
-    "shifted": "exp(",
-    "alpha": "H"
+    "action": ":SHIFT",
+    "shifted": ":SHIFT",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW9",
     "diode": "D9",
     "matrix_row": "2",
     "matrix_column": "2",
-    "label": "S09",
+    "label": "ALPHA",
     "x": "22.0",
     "y": "89.52",
     "width": "9.0",
@@ -184,16 +200,18 @@
     "switch_pin2": "KEY_COL1",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "log(",
-    "shifted": "10^(",
-    "alpha": "I"
+    "action": ":ALPHA",
+    "shifted": ":ALPHA",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW10",
     "diode": "D10",
     "matrix_row": "2",
     "matrix_column": "3",
-    "label": "S10",
+    "label": "VARIABLE",
     "x": "36.0",
     "y": "89.52",
     "width": "9.0",
@@ -205,16 +223,18 @@
     "switch_pin2": "KEY_COL2",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "sqrt(",
-    "shifted": "^(1/2)",
-    "alpha": "J"
+    "action": ":VARIABLE",
+    "shifted": ":STORE",
+    "alpha": ":NOOP",
+    "shift_label": "STO",
+    "alpha_label": ""
   },
   {
     "switch": "SW11",
     "diode": "D11",
     "matrix_row": "2",
     "matrix_column": "4",
-    "label": "S11",
+    "label": "CATALOG",
     "x": "64.0",
     "y": "89.52",
     "width": "9.0",
@@ -226,16 +246,18 @@
     "switch_pin2": "KEY_COL3",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "^",
-    "shifted": ":POWER",
-    "alpha": "K"
+    "action": ":CATALOG",
+    "shifted": ":CATALOG",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW12",
     "diode": "D12",
     "matrix_row": "2",
     "matrix_column": "5",
-    "label": "S12",
+    "label": "TOOLS",
     "x": "78.0",
     "y": "89.52",
     "width": "9.0",
@@ -247,16 +269,18 @@
     "switch_pin2": "KEY_COL4",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "/",
-    "shifted": ":FRACTION",
-    "alpha": "L"
+    "action": ":TOOLS",
+    "shifted": ":TOOLS",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW13",
     "diode": "D13",
     "matrix_row": "2",
     "matrix_column": "6",
-    "label": "S13",
+    "label": "XθT",
     "x": "8.0",
     "y": "101.02",
     "width": "9.0",
@@ -268,16 +292,18 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": "(",
-    "shifted": "(",
-    "alpha": "M"
+    "action": "x",
+    "shifted": ":CONVERT",
+    "alpha": "A",
+    "shift_label": "→",
+    "alpha_label": "A"
   },
   {
     "switch": "SW14",
     "diode": "D14",
     "matrix_row": "2",
     "matrix_column": "7",
-    "label": "S14",
+    "label": "a/b",
     "x": "22.0",
     "y": "101.02",
     "width": "9.0",
@@ -289,16 +315,18 @@
     "switch_pin2": "KEY_COL6",
     "diode_pin1": "K / KEY_ROW1",
     "diode_pin2": "A / switch pin1",
-    "action": ")",
-    "shifted": ")",
-    "alpha": "N"
+    "action": ":FRACTION",
+    "shifted": ":MIXED",
+    "alpha": "B",
+    "shift_label": "a b/c",
+    "alpha_label": "B"
   },
   {
     "switch": "SW15",
     "diode": "D15",
     "matrix_row": "3",
     "matrix_column": "1",
-    "label": "S15",
+    "label": "√",
     "x": "36.0",
     "y": "101.02",
     "width": "9.0",
@@ -310,16 +338,18 @@
     "switch_pin2": "KEY_COL0",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": "pi",
-    "shifted": "e",
-    "alpha": "O"
+    "action": "sqrt(",
+    "shifted": "root(",
+    "alpha": "C",
+    "shift_label": "x√",
+    "alpha_label": "C"
   },
   {
     "switch": "SW16",
     "diode": "D16",
     "matrix_row": "3",
     "matrix_column": "2",
-    "label": "S16",
+    "label": "^",
     "x": "50.0",
     "y": "101.02",
     "width": "9.0",
@@ -331,16 +361,18 @@
     "switch_pin2": "KEY_COL1",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": "e",
-    "shifted": "ans",
-    "alpha": "P"
+    "action": "^",
+    "shifted": "logb(",
+    "alpha": "D",
+    "shift_label": "log□",
+    "alpha_label": "D"
   },
   {
     "switch": "SW17",
     "diode": "D17",
     "matrix_row": "3",
     "matrix_column": "3",
-    "label": "S17",
+    "label": "x²",
     "x": "64.0",
     "y": "101.02",
     "width": "9.0",
@@ -352,16 +384,18 @@
     "switch_pin2": "KEY_COL2",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": ":STORE",
-    "shifted": "A",
-    "alpha": "Q"
+    "action": "^2",
+    "shifted": "log(",
+    "alpha": "E",
+    "shift_label": "log",
+    "alpha_label": "E"
   },
   {
     "switch": "SW18",
     "diode": "D18",
     "matrix_row": "3",
     "matrix_column": "4",
-    "label": "S18",
+    "label": "eˣ",
     "x": "78.0",
     "y": "101.02",
     "width": "9.0",
@@ -373,16 +407,18 @@
     "switch_pin2": "KEY_COL3",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": "*",
-    "shifted": "*",
-    "alpha": "R"
+    "action": "exp(",
+    "shifted": "ln(",
+    "alpha": "F",
+    "shift_label": "ln",
+    "alpha_label": "F"
   },
   {
     "switch": "SW19",
     "diode": "D19",
     "matrix_row": "3",
     "matrix_column": "5",
-    "label": "S19",
+    "label": ",",
     "x": "8.0",
     "y": "112.52",
     "width": "9.0",
@@ -394,16 +430,18 @@
     "switch_pin2": "KEY_COL4",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": "tan(",
-    "shifted": "atan(",
-    "alpha": "S"
+    "action": ",",
+    "shifted": ":",
+    "alpha": "G",
+    "shift_label": ":",
+    "alpha_label": "G"
   },
   {
     "switch": "SW20",
     "diode": "D20",
     "matrix_row": "3",
     "matrix_column": "6",
-    "label": "S20",
+    "label": "sin",
     "x": "22.0",
     "y": "112.52",
     "width": "9.0",
@@ -415,16 +453,18 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": ":GRAPH",
-    "shifted": ":HOME",
-    "alpha": "T"
+    "action": "sin(",
+    "shifted": "asin(",
+    "alpha": "H",
+    "shift_label": "sin⁻¹",
+    "alpha_label": "H"
   },
   {
     "switch": "SW21",
     "diode": "D21",
     "matrix_row": "3",
     "matrix_column": "7",
-    "label": "S21",
+    "label": "cos",
     "x": "36.0",
     "y": "112.52",
     "width": "9.0",
@@ -436,16 +476,18 @@
     "switch_pin2": "KEY_COL6",
     "diode_pin1": "K / KEY_ROW2",
     "diode_pin2": "A / switch pin1",
-    "action": ":SETTINGS",
-    "shifted": ":POWER",
-    "alpha": "U"
+    "action": "cos(",
+    "shifted": "acos(",
+    "alpha": "I",
+    "shift_label": "cos⁻¹",
+    "alpha_label": "I"
   },
   {
     "switch": "SW22",
     "diode": "D22",
     "matrix_row": "4",
     "matrix_column": "1",
-    "label": "S22",
+    "label": "tan",
     "x": "50.0",
     "y": "112.52",
     "width": "9.0",
@@ -457,16 +499,18 @@
     "switch_pin2": "KEY_COL0",
     "diode_pin1": "K / KEY_ROW3",
     "diode_pin2": "A / switch pin1",
-    "action": "-",
-    "shifted": "-",
-    "alpha": "V"
+    "action": "tan(",
+    "shifted": "atan(",
+    "alpha": "J",
+    "shift_label": "tan⁻¹",
+    "alpha_label": "J"
   },
   {
     "switch": "SW23",
     "diode": "D23",
     "matrix_row": "4",
     "matrix_column": "2",
-    "label": "S23",
+    "label": "(",
     "x": "64.0",
     "y": "112.52",
     "width": "9.0",
@@ -478,16 +522,18 @@
     "switch_pin2": "KEY_COL1",
     "diode_pin1": "K / KEY_ROW3",
     "diode_pin2": "A / switch pin1",
-    "action": "ans",
-    "shifted": ":HISTORY",
-    "alpha": "W"
+    "action": "(",
+    "shifted": "=",
+    "alpha": "K",
+    "shift_label": "=",
+    "alpha_label": "K"
   },
   {
     "switch": "SW24",
     "diode": "D24",
     "matrix_row": "4",
     "matrix_column": "3",
-    "label": "S24",
+    "label": ")",
     "x": "78.0",
     "y": "112.52",
     "width": "9.0",
@@ -499,16 +545,18 @@
     "switch_pin2": "KEY_COL2",
     "diode_pin1": "K / KEY_ROW3",
     "diode_pin2": "A / switch pin1",
-    "action": "x",
-    "shifted": "A",
-    "alpha": "X"
+    "action": ")",
+    "shifted": ")",
+    "alpha": "L",
+    "shift_label": "",
+    "alpha_label": "L"
   },
   {
     "switch": "SW25",
     "diode": "D25",
     "matrix_row": "4",
     "matrix_column": "4",
-    "label": "L",
+    "label": "◀",
     "x": "36.0",
     "y": "78.02",
     "width": "9.0",
@@ -522,14 +570,16 @@
     "diode_pin2": "A / switch pin1",
     "action": ":LEFT",
     "shifted": ":LEFT",
-    "alpha": "Y"
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW26",
     "diode": "D26",
     "matrix_row": "4",
     "matrix_column": "5",
-    "label": "U",
+    "label": "▲",
     "x": "50.0",
     "y": "66.52",
     "width": "9.0",
@@ -543,7 +593,9 @@
     "diode_pin2": "A / switch pin1",
     "action": ":UP",
     "shifted": ":ZOOMIN",
-    "alpha": "Z"
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW27",
@@ -564,14 +616,16 @@
     "diode_pin2": "A / switch pin1",
     "action": ":OK",
     "shifted": ":OK",
-    "alpha": "A"
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW28",
     "diode": "D28",
     "matrix_row": "4",
     "matrix_column": "7",
-    "label": "D",
+    "label": "▼",
     "x": "50.0",
     "y": "89.52",
     "width": "9.0",
@@ -585,14 +639,16 @@
     "diode_pin2": "A / switch pin1",
     "action": ":DOWN",
     "shifted": ":ZOOMOUT",
-    "alpha": "B"
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW29",
     "diode": "D29",
     "matrix_row": "5",
     "matrix_column": "1",
-    "label": "R",
+    "label": "▶",
     "x": "64.0",
     "y": "78.02",
     "width": "9.0",
@@ -606,7 +662,9 @@
     "diode_pin2": "A / switch pin1",
     "action": ":RIGHT",
     "shifted": ":RIGHT",
-    "alpha": "C"
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW30",
@@ -626,8 +684,10 @@
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
     "action": "7",
-    "shifted": "7",
-    "alpha": "D"
+    "shifted": "pi",
+    "alpha": "M",
+    "shift_label": "π",
+    "alpha_label": "M"
   },
   {
     "switch": "SW31",
@@ -647,8 +707,10 @@
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
     "action": "8",
-    "shifted": "8",
-    "alpha": "E"
+    "shifted": ":ANGLE",
+    "alpha": "N",
+    "shift_label": "∠",
+    "alpha_label": "N"
   },
   {
     "switch": "SW32",
@@ -668,15 +730,17 @@
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
     "action": "9",
-    "shifted": "9",
-    "alpha": "F"
+    "shifted": "i",
+    "alpha": "O",
+    "shift_label": "i",
+    "alpha_label": "O"
   },
   {
     "switch": "SW33",
     "diode": "D33",
     "matrix_row": "5",
     "matrix_column": "5",
-    "label": "/",
+    "label": "DEL",
     "x": "59.0",
     "y": "124.52",
     "width": "11.0",
@@ -688,16 +752,18 @@
     "switch_pin2": "KEY_COL4",
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
-    "action": "(",
-    "shifted": "(",
-    "alpha": "G"
+    "action": ":DELETE",
+    "shifted": ":INSERT",
+    "alpha": ":NOOP",
+    "shift_label": "INS",
+    "alpha_label": ""
   },
   {
     "switch": "SW34",
     "diode": "D34",
     "matrix_row": "5",
     "matrix_column": "6",
-    "label": "DEL",
+    "label": "AC",
     "x": "76.0",
     "y": "124.52",
     "width": "11.0",
@@ -709,9 +775,11 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
-    "action": ")",
-    "shifted": ")",
-    "alpha": "H"
+    "action": ":CLEAR",
+    "shifted": ":CLEAR",
+    "alpha": ":NOOP",
+    "shift_label": "",
+    "alpha_label": ""
   },
   {
     "switch": "SW35",
@@ -731,8 +799,10 @@
     "diode_pin1": "K / KEY_ROW4",
     "diode_pin2": "A / switch pin1",
     "action": "4",
-    "shifted": "4",
-    "alpha": "I"
+    "shifted": "[",
+    "alpha": "P",
+    "shift_label": "[",
+    "alpha_label": "P"
   },
   {
     "switch": "SW36",
@@ -752,8 +822,10 @@
     "diode_pin1": "K / KEY_ROW5",
     "diode_pin2": "A / switch pin1",
     "action": "5",
-    "shifted": "5",
-    "alpha": "J"
+    "shifted": "]",
+    "alpha": "Q",
+    "shift_label": "]",
+    "alpha_label": "Q"
   },
   {
     "switch": "SW37",
@@ -774,14 +846,16 @@
     "diode_pin2": "A / switch pin1",
     "action": "6",
     "shifted": "6",
-    "alpha": "K"
+    "alpha": "R",
+    "shift_label": "",
+    "alpha_label": "R"
   },
   {
     "switch": "SW38",
     "diode": "D38",
     "matrix_row": "6",
     "matrix_column": "3",
-    "label": "*",
+    "label": "×",
     "x": "59.0",
     "y": "137.52",
     "width": "11.0",
@@ -795,14 +869,16 @@
     "diode_pin2": "A / switch pin1",
     "action": "*",
     "shifted": "*",
-    "alpha": "L"
+    "alpha": "S",
+    "shift_label": "",
+    "alpha_label": "S"
   },
   {
     "switch": "SW39",
     "diode": "D39",
     "matrix_row": "6",
     "matrix_column": "4",
-    "label": "(",
+    "label": "÷",
     "x": "76.0",
     "y": "137.52",
     "width": "11.0",
@@ -816,7 +892,9 @@
     "diode_pin2": "A / switch pin1",
     "action": "/",
     "shifted": "/",
-    "alpha": "M"
+    "alpha": "T",
+    "shift_label": "",
+    "alpha_label": "T"
   },
   {
     "switch": "SW40",
@@ -836,8 +914,10 @@
     "diode_pin1": "K / KEY_ROW5",
     "diode_pin2": "A / switch pin1",
     "action": "1",
-    "shifted": "1",
-    "alpha": "N"
+    "shifted": "r",
+    "alpha": "U",
+    "shift_label": "r",
+    "alpha_label": "U"
   },
   {
     "switch": "SW41",
@@ -857,8 +937,10 @@
     "diode_pin1": "K / KEY_ROW5",
     "diode_pin2": "A / switch pin1",
     "action": "2",
-    "shifted": "2",
-    "alpha": "O"
+    "shifted": "theta",
+    "alpha": "V",
+    "shift_label": "θ",
+    "alpha_label": "V"
   },
   {
     "switch": "SW42",
@@ -879,14 +961,16 @@
     "diode_pin2": "A / switch pin1",
     "action": "3",
     "shifted": "3",
-    "alpha": "P"
+    "alpha": "W",
+    "shift_label": "",
+    "alpha_label": "W"
   },
   {
     "switch": "SW43",
     "diode": "D43",
     "matrix_row": "7",
     "matrix_column": "1",
-    "label": "- ",
+    "label": "+",
     "x": "59.0",
     "y": "150.52",
     "width": "11.0",
@@ -898,16 +982,18 @@
     "switch_pin2": "KEY_COL0",
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
-    "action": "-",
-    "shifted": "-",
-    "alpha": "Q"
+    "action": "+",
+    "shifted": ":DMS",
+    "alpha": "X",
+    "shift_label": "°′″",
+    "alpha_label": "X"
   },
   {
     "switch": "SW44",
     "diode": "D44",
     "matrix_row": "7",
     "matrix_column": "2",
-    "label": ")",
+    "label": "−",
     "x": "76.0",
     "y": "150.52",
     "width": "11.0",
@@ -919,9 +1005,11 @@
     "switch_pin2": "KEY_COL1",
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
-    "action": ":EXACT",
-    "shifted": ":EXACT",
-    "alpha": "R"
+    "action": "-",
+    "shifted": "-",
+    "alpha": "Y",
+    "shift_label": "(−)",
+    "alpha_label": "Y"
   },
   {
     "switch": "SW45",
@@ -941,8 +1029,10 @@
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
     "action": "0",
-    "shifted": "0",
-    "alpha": "S"
+    "shifted": ":SELECT",
+    "alpha": "Z",
+    "shift_label": "▣",
+    "alpha_label": "Z"
   },
   {
     "switch": "SW46",
@@ -962,15 +1052,17 @@
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
     "action": ".",
-    "shifted": ".",
-    "alpha": "T"
+    "shifted": ":COPY",
+    "alpha": " ",
+    "shift_label": "COPY",
+    "alpha_label": "␣"
   },
   {
     "switch": "SW47",
     "diode": "D47",
     "matrix_row": "7",
     "matrix_column": "5",
-    "label": "EXP",
+    "label": "×10ˣ",
     "x": "42.0",
     "y": "163.52",
     "width": "11.0",
@@ -983,15 +1075,17 @@
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
     "action": "*10^",
-    "shifted": "e",
-    "alpha": "U"
+    "shifted": ":CAPTURE",
+    "alpha": "\"",
+    "shift_label": "CAPTURE",
+    "alpha_label": "\""
   },
   {
     "switch": "SW48",
     "diode": "D48",
     "matrix_row": "7",
     "matrix_column": "6",
-    "label": "+",
+    "label": "FORMAT",
     "x": "59.0",
     "y": "163.52",
     "width": "11.0",
@@ -1003,16 +1097,18 @@
     "switch_pin2": "KEY_COL5",
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
-    "action": "+",
-    "shifted": "+",
-    "alpha": "V"
+    "action": ":EXACT",
+    "shifted": ":EXACT",
+    "alpha": "ans",
+    "shift_label": "MENU",
+    "alpha_label": "Ans"
   },
   {
     "switch": "SW49",
     "diode": "D49",
     "matrix_row": "7",
     "matrix_column": "7",
-    "label": "=",
+    "label": "EXE",
     "x": "76.0",
     "y": "163.52",
     "width": "11.0",
@@ -1025,7 +1121,9 @@
     "diode_pin1": "K / KEY_ROW6",
     "diode_pin2": "A / switch pin1",
     "action": ":EQUALS",
-    "shifted": ":EQUALS",
-    "alpha": "W"
+    "shifted": ":APPROX",
+    "alpha": ":NOOP",
+    "shift_label": "≈",
+    "alpha_label": ""
   }
 ]

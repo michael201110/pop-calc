@@ -23,6 +23,8 @@ class CameraMotorBackend {
     virtual ~CameraMotorBackend() = default;
     virtual Status sample(CameraMotorInputs &) = 0;
     virtual Status drive(CameraDrive) = 0;
+    // Optional telemetry for simulation/display: carriage extension in mm (0..8).
+    virtual double position_mm() const { return 0.0; }
 };
 class UnavailableCameraMotor final : public CameraMotorBackend {
   public:
@@ -66,5 +68,6 @@ class CameraMotion {
     void inhibit(bool);
     void shutdown();
     const CameraMotionStatus &status() const {return status_;}
+    double position_mm() const {return backend_.position_mm();}
 };
 } // namespace pc

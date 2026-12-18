@@ -578,11 +578,11 @@ MatrixResult matrix_inverse(const Matrix &input) {
 }
 StatisticsResult statistics(const double *data, unsigned count) {
     StatisticsResult out;
-    if (!data || count < 2 || count > 256) {
-        out.error = "Statistics needs 2..256 values";
+    if (!data || count < 2 || count > 999) {
+        out.error = "Statistics needs 2..999 values";
         return out;
     }
-    std::array<double, 256> a{};
+    std::array<double, 999> a{};
     double mean = 0, m2 = 0;
     for (unsigned i = 0; i < count; ++i) {
         if (!std::isfinite(data[i])) {

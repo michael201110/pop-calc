@@ -18,10 +18,16 @@ class Framebuffer {
     const uint16_t *data() const { return pixels_.get(); }
     bool ready() const { return bool(pixels_); }
     void clear(uint16_t);
+    // Full-frame fades and a packed 4-bit alpha mask. Both are in-place.
+    void scale_to_black(unsigned level);
+    void blend_mask4(const uint8_t *, int sw, int sh, int x, int y, int w, int h,
+                     uint16_t color, unsigned opacity);
     void clip(int x,int y,int w,int h) {clip_x_=x;clip_y_=y;clip_w_=w;clip_h_=h;}
     void reset_clip() {clip_x_=clip_y_=0;clip_w_=clip_h_=4096;}
     void pixel(int, int, uint16_t);
     uint16_t at(int, int) const;
+    // Move already-drawn pixels within a logical band. No second framebuffer is needed.
+    void slide_band(int top, int bottom, int dx, int dy, uint16_t background);
     void rect(int, int, int, int, uint16_t);
     // Bounded software previews: source at most320x240, no temporary framebuffer.
     // Nearest-cell scaling follows rect()'s logical/physical clipping exactly.

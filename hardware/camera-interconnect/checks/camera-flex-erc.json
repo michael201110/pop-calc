@@ -1,0 +1,20 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-18T15:19:57",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/10ec6ae5-2e56-5c9b-bff0-f2bc7cb34f9f",
+            "violations": []
+        }
+    ],
+    "source": "camera-flex.kicad_sch"
+}

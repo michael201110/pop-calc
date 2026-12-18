@@ -1,0 +1,53 @@
+1
+00:00:00,000 --> 00:00:01,330
+This is a calculator.
+
+2
+00:00:01,360 --> 00:00:03,780
+It can do the maths —
+but I still have to type it in.
+
+3
+00:00:03,860 --> 00:00:05,560
+So I gave it a camera.
+
+4
+00:00:05,760 --> 00:00:07,930
+No typing — it's a photo.
+
+5
+00:00:07,980 --> 00:00:08,930
+Now it's got a photo.
+
+6
+00:00:08,950 --> 00:00:10,430
+It still doesn't know
+what it says.
+
+7
+00:00:10,470 --> 00:00:11,550
+Faster chip + AI,
+to read the handwriting.
+
+8
+00:00:11,730 --> 00:00:13,570
+Now it's editable text.
+
+9
+00:00:13,670 --> 00:00:15,370
+Except I can barely see
+what it read.
+
+10
+00:00:15,480 --> 00:00:18,140
+High-res display.
+Room for both.
+
+11
+00:00:18,250 --> 00:00:19,570
+Same test. Same page.
+
+12
+00:00:20,360 --> 00:00:22,960
+One hint: Multiply first.
+4 × 2 = 8.

@@ -15,8 +15,8 @@ struct Keys {
     pc::Runtime &runtime;pc::Keyboard keyboard;std::array<bool,49> raw{};uint64_t time=0;
     void drain() {pc::KeyEvent e;while(keyboard.pop(e))runtime.key(e);}
     void tap(int sw) {raw[sw-1]=true;keyboard.update(raw,time+=25);keyboard.update(raw,time+=25);drain();raw[sw-1]=false;keyboard.update(raw,++time);keyboard.update(raw,time+=25);drain();}
-    void tools() {tap(1);tap(2);}
-    void app(int index) {tap(1);tap(3);for(int i=0;i<index;++i)tap(28);tap(27);}
+    void tools() {tap(8);tap(9);}
+    void app(int index) {tap(8);tap(1);for(int i=0;i<index/12;++i)tap(7);for(int i=0;i<index%12;++i)tap(29);tap(27);}
 };
 bool same(const pc::Framebuffer &a,const pc::Framebuffer &b) {
     if(a.width()!=b.width()||a.height()!=b.height())return false;
@@ -25,8 +25,8 @@ bool same(const pc::Framebuffer &a,const pc::Framebuffer &b) {
 }
 }
 void run_phase13_tests() {
-    pc::Runtime alpha_input(true);Keys alpha_keys{alpha_input};alpha_keys.tap(2);alpha_keys.tap(2);
-    check(alpha_input.application().expression()=="B","physical ALPHA does not insert its own alternate on initial press");
+    pc::Runtime alpha_input(true);Keys alpha_keys{alpha_input};alpha_keys.tap(9);alpha_keys.tap(30);
+    check(alpha_input.application().expression()=="M","physical ALPHA selects the printed alternate on the next key");
     MemoryStore store;pc::SessionJournal journal(store);
     std::string payload;
     check(journal.load(payload)==pc::Status::Unavailable,"missing storage is recoverable");
@@ -67,14 +67,14 @@ void run_phase13_tests() {
     check(!restricted.restore_session(bytes) && restricted.session().empty(),"restricted mode blocks session restore and disclosure");
 
     pc::Runtime scientific(true);Keys keys{scientific};
-    keys.tap(4);keys.tap(45);keys.tap(14);keys.tap(48);keys.tap(40);keys.tap(27);
+    keys.tap(20);keys.tap(45);keys.tap(24);keys.tap(43);keys.tap(40);keys.tap(27);
     check(scientific.application().result()=="1","A scientific input entirely via physical scanner");
-    keys.tap(44);check(scientific.application().exact_mode(),"A representation toggle by key");
-    keys.tap(1);keys.tap(23);keys.tap(27);
+    keys.tap(48);check(scientific.application().exact_mode(),"A representation toggle by key");
+    keys.tap(34);keys.tap(26);keys.tap(27);
     check(scientific.application().page()==pc::Page::Home && scientific.application().expression()=="sin(0)+1","A history reuse by key");
 
-    pc::Runtime fraction(true);Keys f{fraction};f.tap(1);f.tap(12);f.tap(41);f.tap(28);
-    f.tap(10);f.tap(35);f.tap(14);f.tap(27);
+    pc::Runtime fraction(true);Keys f{fraction};f.tap(14);f.tap(41);f.tap(28);
+    f.tap(15);f.tap(35);f.tap(24);f.tap(27);
     check(fraction.application().result()=="1","B fraction nested root input");
     f.tools();for(int i=0;i<4;++i)f.tap(28);f.tap(27);
     check(fraction.application().page()==pc::Page::Home,"B leave nested group tool");
@@ -82,15 +82,15 @@ void run_phase13_tests() {
     fraction.command("edit undo");check(fraction.application().expression()!=edited_fraction,"undo restores previous source");
     fraction.command("edit redo");check(fraction.application().expression()==edited_fraction,"redo restores edited source");
 
-    pc::Runtime graph(true);Keys g{graph};g.tap(24);g.tap(11);g.tap(41);g.tap(20);g.tap(17);g.tap(7);g.tap(4);g.tap(24);g.tap(14);g.tap(27);g.tap(44);g.tap(25);g.tap(1);g.tap(26);
+    pc::Runtime graph(true);Keys g{graph};g.app(4);g.tap(13);g.tap(16);g.tap(41);g.tap(27);g.tap(8);g.tap(10);g.tap(34);g.tap(20);g.tap(13);g.tap(24);g.tap(27);g.tap(48);g.tap(25);g.tap(8);g.tap(26);
     check(graph.application().page()==pc::Page::Graph && graph.json().find("sin(x)")!=std::string::npos,"C two graph functions through keys");
     g.tools();g.tap(27);g.tap(45);g.tap(27);g.tap(29);
-    check(graph.json().find("x=")!=std::string::npos,"C trace coordinate visible through keypad");g.tap(3);
+    check(graph.json().find("x=")!=std::string::npos,"C trace coordinate visible through keypad");g.tap(1);g.tap(40);
     check(graph.application().page()==pc::Page::Home,"C return to calculation");
 
-    pc::Runtime variables(true);Keys v{variables};v.tap(40);v.tap(12);v.tap(42);v.tap(27);v.tools();v.tap(28);v.tap(27);v.tap(28);v.tap(17);v.tap(27);
+    pc::Runtime variables(true);Keys v{variables};v.tap(40);v.tap(39);v.tap(42);v.tap(27);v.tools();v.tap(28);v.tap(27);v.tap(28);v.tap(8);v.tap(10);v.tap(27);
     check(variables.json().find("\"exact\":\"1/3\"")!=std::string::npos,"D keypad stores selected exact variable");
-    v.tap(3);v.tap(21);v.tap(29);v.tap(28);v.tap(29);
+    v.tap(1);v.tap(4);v.tap(29);v.tap(28);v.tap(29);
     check(variables.application().degrees(),"D settings keyboard changes angle");
     MemoryStore session_store;pc::SessionJournal session_journal(session_store);pc::Runtime persisted(true,&session_journal);
     persisted.start();persisted.application().restore_session(variables.application().session());
@@ -100,7 +100,7 @@ void run_phase13_tests() {
     pc::Runtime jobs(true);Keys j{jobs};
     check(jobs.submit("integral 0 1 sin(100000*x)"),"E bounded worker queue accepts operation");
     check(!jobs.submit("diff x^2"),"E second simultaneous job rejected");
-    j.tap(39);j.tap(7);
+    j.tap(39);j.tap(34);
     check(!jobs.work_once() && jobs.json().find("cancelled")!=std::string::npos,"E physical AC cancels queued work");
     check(jobs.application().expression().empty(),"E cancellation leaves editable state intact");
     check(jobs.submit("diff x^2"),"worker accepts next job after cancel");
@@ -113,14 +113,14 @@ void run_phase13_tests() {
     std::thread worker([&]{jobs.work_once();});worker.join();
     check(jobs.json().find("(2)*x")!=std::string::npos,"worker publishes valid result");
 
-    pc::Runtime matrix_ui(true);Keys mk{matrix_ui};mk.app(5);mk.tools();mk.tap(27);mk.tap(42);mk.tap(27);mk.tap(42);mk.tap(27);
+    pc::Runtime matrix_ui(true);Keys mk{matrix_ui};mk.app(23);mk.tools();mk.tap(27);mk.tap(42);mk.tap(27);mk.tap(42);mk.tap(27);
     check(matrix_ui.json().find("matrix_rows\":3")!=std::string::npos,"matrix dimensions by keypad form");
-    mk.tap(40);mk.tap(27);mk.tap(29);mk.tap(7);mk.tap(41);mk.tap(27);
+    mk.tap(40);mk.tap(27);mk.tap(29);mk.tap(34);mk.tap(41);mk.tap(27);
     check(matrix_ui.json().find("matrix_values\":[1,2,")!=std::string::npos,"matrix navigation and cell editing by keypad");
     matrix_ui.command("matrix new 2 2");matrix_ui.command("matrix set 1 1 2");matrix_ui.command("matrix set 2 2 2");matrix_ui.command("matrix save operand");
     check(matrix_ui.command("matrix multiply")==pc::Status::Ok && matrix_ui.json().find("matrix_values\":[4,0,0,4]")!=std::string::npos,"matrix operand multiplication integrated");
-    pc::Runtime equation_ui(true);Keys ek{equation_ui};ek.app(4);ek.tools();for(int i=0;i<8;++i)ek.tap(28);ek.tap(27);
-    ek.tap(40);ek.tap(27);ek.tap(43);ek.tap(42);ek.tap(27);ek.tap(41);ek.tap(27);
+    pc::Runtime equation_ui(true);Keys ek{equation_ui};ek.app(9);ek.tools();for(int i=0;i<8;++i)ek.tap(28);ek.tap(27);
+    ek.tap(40);ek.tap(27);ek.tap(44);ek.tap(42);ek.tap(27);ek.tap(41);ek.tap(27);
     check(equation_ui.work_once(),"equation coefficient form queues shared worker");
     check(equation_ui.json().find("X2")!=std::string::npos,"quadratic roots available through keypad");
     check(equation_ui.command("solution next")==pc::Status::Ok && equation_ui.command("solution store E")==pc::Status::Ok,"select and store real equation solution");
@@ -129,7 +129,7 @@ void run_phase13_tests() {
     check(jobs.command("expr "+std::string(257,'1'))==pc::Status::Invalid,"F oversized expression rejected");
     check(jobs.command("calc 2+2")==pc::Status::Ok && jobs.application().result()=="4","F calculator usable after resource rejection");
     pc::Framebuffer denied;check(!denied.allocate(1280,720,1000),"framebuffer memory budget rejected");
-    jobs.command("keyboard");jobs.key({2,pc::KeyType::Long});
+    jobs.command("keyboard");jobs.key({0,pc::KeyType::Long});
     check(jobs.application().page()==pc::Page::Home,"diagnostics exits using long physical HOME");
 
     for(auto size: {std::pair<int,int>{800,480},{1024,600},{1280,720}}) {
@@ -144,7 +144,7 @@ void run_phase13_tests() {
         for(const auto *page:{"apps","history","functions","settings","matrices","tools","equations","tools","variables"}) {
             renderer.command(page);renderer.render(incremental);renderer.application().render(reference);
             check(same(incremental,reference),"context initial rendering matches full reference");
-            for(int key:{27,28,26,39,5}) {
+            for(int key:{27,28,26,39,4}) {
                 renderer.key({key,pc::KeyType::Press});renderer.render(incremental);renderer.application().render(reference);
                 check(same(incremental,reference),"context navigation dirty state matches full reference");
             }

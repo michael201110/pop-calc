@@ -1,5 +1,9 @@
 #include "pc/runtime.hpp"
 #include "pc/work.hpp"
+#include "pc/apps.hpp"
+#include "pc/ui_draw.hpp"
+#include "pc/startup_wordmark.inc"
+#include <cmath>
 #include <chrono>
 #include <new>
 namespace pc {
@@ -14,17 +18,69 @@ std::string visual(std::string s) {
     return s;
 }
 }
+namespace {
+constexpr PowerState power_choices[]={PowerState::Active, PowerState::DisplaySleep, PowerState::Idle, PowerState::Shutdown};
+}
+unsigned Runtime::screen_level(uint64_t now) const {
+    if (!display_fading(now)) return screen_fade_.to;
+    const double t=now<screen_fade_.since?0.0:double(now-screen_fade_.since)/160;
+    const double smooth=t*t*(3-2*t);
+    return unsigned(std::lround(screen_fade_.from*(1-smooth)+screen_fade_.to*smooth));
+}
+void Runtime::begin_startup() {
+    if (app_.restricted_) return;
+    app_.command("apps");
+    ++generation_;
+    cancel();
+    startup_pending_=ui_motion_.enabled;
+    startup_running_=false;
+}
+Status Runtime::apply_side_power(PowerState next,uint64_t now) {
+    const auto before=app_.power_.state();
+    const auto level=screen_level(now);
+    if (app_.restricted_ && (next==PowerState::Idle || next==PowerState::Shutdown))
+        return Status::Blocked;
+    const auto status=app_.power_.side_transition(next,side_power_qualified_);
+    if (status!=Status::Ok) return status;
+    side_managed_=next!=PowerState::Active;
+    if (next==PowerState::DisplaySleep ||
+        (next==PowerState::Active && (before==PowerState::DisplaySleep || before==PowerState::Idle)))
+        screen_fade_={level,next==PowerState::Active?255u:0u,now};
+    else
+        screen_fade_={next==PowerState::Active?255u:0u,next==PowerState::Active?255u:0u,now};
+    if (before==PowerState::Shutdown && next==PowerState::Active) begin_startup();
+    if (next==PowerState::Idle || next==PowerState::Shutdown) {
+        ++generation_;
+        cancel();
+    }
+    if (next==PowerState::Shutdown && journal_ && !app_.restricted_ && app_.session()!=saved_)
+        request_save();
+    camera_policy();
+    photo_policy();
+    return status;
+}
 bool Runtime::side_button_sample(bool high,uint64_t now,Status &outcome) {
     if (!side_button_initialized_) {
-        side_button_=SideButton(high,now);
+        side_button_=SidePowerButton(high,now);
         side_button_initialized_=true;
         return false;
     }
-    if (!side_button_.update(high,now)) return false;
-    const auto state=app_.power_.state();
-    const auto next=state==PowerState::Active ? PowerState::DisplaySleep : PowerState::Active;
-    outcome=app_.power_.transition(next);
-    if (outcome==Status::Ok) { camera_policy(); photo_policy(); }
+    const auto gesture=side_button_.update(high,now);
+    if (gesture==SideGesture::None) return false;
+    outcome=Status::Blocked;
+    if (shutting_down_ || !app_.power_.side_available(side_power_qualified_))
+        return true;
+    stop_startup();
+    if (app_.power_.state()!=PowerState::Active) {
+        outcome=apply_side_power(PowerState::Active,now);
+    } else if (power_menu_>=0) {
+        if (gesture==SideGesture::Tap) { power_menu_=(power_menu_+1)%4;outcome=Status::Ok; }
+        else { const auto selected=power_choices[power_menu_];power_menu_=-1;outcome=apply_side_power(selected,now); }
+    } else if (gesture==SideGesture::Hold) {
+        if (!app_.restricted_) { power_menu_=0;outcome=Status::Ok; }
+    } else {
+        outcome=apply_side_power(PowerState::DisplaySleep,now);
+    }
     return true;
 }
 Status Runtime::start() {
@@ -243,7 +299,7 @@ std::string Runtime::graph_key() const {
     key+=app_.env_.gradian?"G":app_.env_.degrees?"D":"R";return key;
 }
 void Runtime::schedule_graph() {
-    if(app_.page_!=Page::Graph) {
+    if(app_.page_!=Page::Graph || app_.power_.state()==PowerState::Idle || app_.power_.state()==PowerState::Shutdown) {
         std::lock_guard<std::mutex> lock(mutex_);
         if(!graph_desired_.empty()) {graph_cancel_=true;graph_pending_.reset();graph_desired_.clear();++graph_version_;}
         return;
@@ -274,13 +330,27 @@ void Runtime::requests() {
     else if(!submit(cmd))app_.message_="Worker unavailable or busy / AC cancels";
 }
 void Runtime::key(const KeyEvent &event) {
-    if(shutting_down_)return;
+    if (shutting_down_ || side_managed_) return;
+    if (event.type==KeyType::Press) stop_startup();
+    if (power_menu_>=0) {
+        if (event.type==KeyType::Press && event.key>=0 && event.key<49) {
+            const auto action=app_.keymap_[event.key].action;
+            if (action==":UP") power_menu_=(power_menu_+3)%4;
+            if (action==":DOWN") power_menu_=(power_menu_+1)%4;
+            if (action==":BACK" || action==":EXIT") power_menu_=-1;
+            if (action==":OK" || action==":EQUALS") {
+                const auto selected=power_choices[power_menu_];power_menu_=-1;
+                apply_side_power(selected,camera_now_);
+            }
+        }
+        return;
+    }
     collect();auto begin=Clock::now();auto page=app_.page_;
     const auto previous_photo_selected=app_.photo_selected_;
     const auto previous_photo_viewing=app_.photo_viewing_;
     if(event.type!=KeyType::Release)++generation_;
-    bool photo_cancel_key=event.type==KeyType::Press&&event.key==6&&app_.photo_busy_;
-    if(event.type==KeyType::Press && event.key==6)cancel();
+    bool photo_cancel_key=event.type==KeyType::Press&&event.key==33&&app_.photo_busy_;
+    if(event.type==KeyType::Press && event.key==33)cancel();
     if(!photo_cancel_key)app_.key(event);
     else {app_.last_key_=event.key;app_.last_type_=event.type;app_.shift_=app_.alpha_=false;}
     camera_policy();photo_policy();
@@ -295,7 +365,7 @@ void Runtime::key(const KeyEvent &event) {
     requests();schedule_graph();key_ms_=elapsed(begin);
 }
 Status Runtime::command(std::string_view cmd) {
-    if(shutting_down_ && cmd!="status")return Status::Blocked;
+    if((shutting_down_ || side_managed_) && cmd!="status")return Status::Blocked;
     if (app_.exam_command_blocked(cmd)) {
         app_.message_ = "Unavailable in exam lock";
         return Status::Blocked;
@@ -354,7 +424,7 @@ Status Runtime::command(std::string_view cmd) {
     schedule_graph();return Status::Ok;
 }
 void Runtime::camera_policy() {
-    if(app_.power_.state()==PowerState::Shutdown) {
+    if(app_.power_.state()==PowerState::Shutdown && !side_managed_) {
         if(!shutting_down_)shutdown();
         else camera_motion_.shutdown();
     } else camera_motion_.inhibit(app_.restricted_ || app_.power_.state()!=PowerState::Active);
@@ -362,9 +432,11 @@ void Runtime::camera_policy() {
     app_.camera_status_=std::string(camera_motion_state_name(camera.state))+" / "+camera_motion_fault_name(camera.fault);
 }
 void Runtime::update(uint64_t now) {
+    ui_clock_ready_=true;
     camera_now_=now;camera_policy();photo_policy();camera_motion_.update(now);camera_policy();
     collect();schedule_graph();
-    if(!journal_||app_.restricted_||shutting_down_)return;
+    if(!shutting_down_)app_.advance_time(now);
+    if(!journal_||app_.restricted_||shutting_down_||app_.power_.state()==PowerState::Shutdown)return;
     auto bytes=app_.session();
     if(bytes!=observed_) {observed_=std::move(bytes);changed_ms_=now;}
     if(observed_!=saved_ && now>=changed_ms_+1500 && now>=last_attempt_ms_+30000) {last_attempt_ms_=now;request_save();}
@@ -379,13 +451,146 @@ void Runtime::shutdown() {
 void Runtime::input_fault(Status status) {
     app_.shift_=app_.alpha_=false;app_.message_="Input "+std::string(status_name(status));cancel();
 }
+void Runtime::track_ui_motion() {
+    auto &m=ui_motion_;
+    const auto page=app_.page_;
+    const int grid=app_.app_page_;
+    const int slot=std::clamp(app_.app_selected_,0,std::max(0,app_page_size(grid)-1));
+    const int tx=22+204*(slot%4), ty=92+112*(slot/4);
+    const bool eligible=ui_clock_ready_ && m.enabled && app_.power_.state()==PowerState::Active &&
+        !app_.restricted_ && !app_.exam_guard_ && !app_.modal_open_ && power_menu_<0 && !startup_running_ && !display_fading(camera_now_) &&
+        page!=Page::ExamMode && page!=Page::Diagnostics && page!=Page::Keyboard;
+    // Timestamp from the main loop; drawing has no sleeps and never gates input.
+    const auto now=camera_now_;
+    const uint64_t cadence=display_ ? 32 : 16;
+    const auto rest=[&](uint64_t start,unsigned duration){
+        if(!duration||now<start||now-start>=duration) return 0.0;
+        const double t=1.0-double((now-start)/cadence*cadence)/duration;
+        return t*t*t; // ease out, with zero velocity at the destination
+    };
+    if(!m.primed||!eligible||!m.eligible) {
+        m.duration=m.focus_duration=0;
+        m.focus_x=tx;m.focus_y=ty;
+    } else if(page!=m.page) {
+        m.duration=m.focus_duration=0;
+        m.focus_x=tx;m.focus_y=ty;
+        if(page==Page::Apps||m.page==Page::Apps) {
+            m.started=now;m.duration=176;m.slide_x=0;m.slide_y=page==Page::Apps?-14:20;
+        }
+    } else if(page==Page::Apps && grid!=m.grid) {
+        m.started=now;m.duration=160;m.slide_x=grid>m.grid?28:-28;m.slide_y=0;
+        m.focus_x=tx;m.focus_y=ty;m.focus_duration=0;
+    } else if(page==Page::Apps && slot!=m.slot) {
+        m.from_x=m.focus_x;m.from_y=m.focus_y;m.focus_started=now;m.focus_duration=145;
+    }
+    const auto a=rest(m.started,m.duration);
+    m.shown_x=int(std::lround(m.slide_x*a));m.shown_y=int(std::lround(m.slide_y*a));
+    if(a==0.0)m.duration=0;
+    const auto b=rest(m.focus_started,m.focus_duration);
+    m.focus_x=tx+int(std::lround((m.from_x-tx)*b));
+    m.focus_y=ty+int(std::lround((m.from_y-ty)*b));
+    if(b==0.0)m.focus_duration=0;
+    app_.launcher_focus_x_=m.focus_x;app_.launcher_focus_y_=m.focus_y;
+    m.page=page;m.grid=grid;m.slot=slot;m.primed=true;m.eligible=eligible;
+}
+void Runtime::draw_power_menu(Framebuffer &frame) {
+    ui::ThemeScope theme(app_.dark_theme_);
+    frame.rect(0,0,854,480,ui::paper());
+    ui::label(frame,200,65,"Power",ui::ink(),ui::DisplayFace);
+    constexpr const char *names[]={"Cancel","Display sleep","Idle","Shut down"};
+    for (int i=0;i<4;++i)
+        ui::option_row(frame,195,131+i*59,464,48,i+1,names[i],"",power_menu_==i);
+    ui::label(frame,200,403,"Side button: tap to move, hold to select",ui::muted(),ui::Caption);
+}
+namespace {
+constexpr unsigned startup_duration_ms=2304;
+constexpr unsigned startup_reveal_ms=1650;
+constexpr unsigned startup_tiles_ms=1190;
+constexpr int startup_width=266;
+constexpr int startup_units_per_tile=2;
+unsigned logo_cell(int x,int y) {
+    const int i=y*startup_art::width+x;
+    const unsigned packed=startup_art::mask[i/2];
+    return (i&1)?packed&15:packed>>4;
+}
+void draw_startup_tiles(Framebuffer &frame,unsigned elapsed,int left,int top,int h) {
+    using namespace startup_art;
+    // The letters share two-unit CAD pixels but have one-unit gutters.
+    constexpr int drift_x[]={-170,-38,165,28},drift_y[]={-34,145,40,-149};
+    for (int glyph=0;glyph<4;++glyph) for (int y=0;y<height;y+=startup_units_per_tile)
+        for (int col=0;col<(glyph==3?1:3);++col) {
+            const int x=glyph*7+col*startup_units_per_tile;
+            if (!logo_cell(x,y)) continue;
+            unsigned seed=unsigned(x+1+y*width)*0x9e3779b1u;
+            seed^=seed>>13;
+            const unsigned delay=70+glyph*101+y*9+col*28+(seed&63u)
+                                +(glyph==3?74:0);
+            if (elapsed<=delay) continue;
+            const unsigned flight=390+((seed>>7)&79u);
+            const double t=std::min(1.0,double(elapsed-delay)/flight);
+            const double rem=1-t;
+            const double travel=rem*rem*rem;
+            const double arc=4*t*rem*rem;
+            const int x0=(x*startup_width+width-1)/width,x1=((x+2)*startup_width+width-1)/width;
+            const int y0=(y*h+height-1)/height,y1=((y+2)*h+height-1)/height;
+            const double scale=.19+.81*(t*t*(3-2*t));
+            const int tw=std::max(1,int(std::lround((x1-x0)*scale)));
+            const int th=std::max(1,int(std::lround((y1-y0)*scale)));
+            const int from_x=drift_x[glyph]+int((seed>>15)%177u)-88;
+            const int from_y=drift_y[glyph]+int((seed>>23)%119u)-59;
+            const int px=left+x0+(x1-x0-tw)/2+int(std::lround(from_x*travel+((seed&128u)?40:-40)*arc));
+            const int py=top+y0+(y1-y0-th)/2+int(std::lround(from_y*travel-36*arc));
+            const double alpha=std::min(1.0,t*5);
+            const auto shade=[&](int a,int b){return unsigned(std::lround((a+(b-a)*t)*alpha));};
+            frame.rect(px,py,tw,th,ui::rgb565(shade(93,238),shade(174,245),shade(248,255)));
+        }
+}
+}
+void Runtime::draw_startup(Framebuffer &frame,unsigned elapsed) {
+    using namespace startup_art;
+    const int w=startup_width,h=w*height/width,left=(854-w)/2;
+    const double f=std::clamp((double(elapsed)-startup_reveal_ms)/
+                              (startup_duration_ms-startup_reveal_ms),0.0,1.0);
+    const double reveal=f*f*(3-2*f);
+    const int top=(480-h)/2-int(std::lround(9*reveal));
+    if (elapsed<startup_tiles_ms) {
+        draw_startup_tiles(frame,elapsed,left,top,h);
+        return;
+    }
+    if (reveal>0) frame.scale_to_black(unsigned(std::lround(255*reveal)));
+    const auto logo_opacity=unsigned(std::lround(255*(1-reveal)));
+    frame.blend_mask4(mask,width,height,left,top,w,h,ui::rgb565(238,245,255),logo_opacity);
+    if (elapsed<1630) {
+        uint8_t shine[sizeof(mask)]{};
+        const double center=-8.0+43.0*(elapsed-startup_tiles_ms)/(1630-startup_tiles_ms);
+        for (int i=0;i<width*height;++i) {
+            const unsigned ink=(i&1)?mask[i/2]&15:mask[i/2]>>4;
+            if (!ink) continue;
+            const double distance=std::abs(i%width+.42*(i/width)-center);
+            const double sheen=std::max(0.0,1.0-distance/5.5);
+            const unsigned a=unsigned(std::lround(ink*sheen*sheen));
+            shine[i/2]|=uint8_t(a<<((i&1)?0:4));
+        }
+        frame.blend_mask4(shine,width,height,left,top,w,h,ui::rgb565(113,200,255),logo_opacity*5/6);
+    }
+}
 bool Runtime::render(Framebuffer &frame,bool force) {
-    collect();schedule_graph();auto state=visual(app_.json())+std::to_string(int(app_.power_.state()));
+    if (startup_pending_) { startup_pending_=false;startup_running_=true;startup_since_=camera_now_; }
+    const auto startup_ms=camera_now_>=startup_since_?camera_now_-startup_since_:0;
+    if (startup_ms>=startup_duration_ms) startup_running_=false;
+    const int startup_frame=startup_running_?int(startup_ms/16*16):-1;
+    const unsigned luminance=screen_level(camera_now_);
+    collect();schedule_graph();track_ui_motion();
+    const auto &m=ui_motion_;
+    auto motion_key=":"+std::to_string(m.shown_x)+":"+std::to_string(m.shown_y)+":"+std::to_string(power_menu_)+":"+std::to_string(startup_frame)+":"+std::to_string(luminance);
+    if(app_.page_==Page::Apps)
+        motion_key+=":"+std::to_string(m.focus_x)+":"+std::to_string(m.focus_y);
+    auto state=visual(app_.json())+std::to_string(int(app_.power_.state()))+motion_key;
     std::string diagnostics;
     {std::lock_guard<std::mutex> lock(mutex_);diagnostics="JOB "+job_status_+" / STORE "+storage_status_;}
     if(app_.page_==Page::Diagnostics)state+=diagnostics;
     if(app_.page_==Page::Keyboard)state+=std::to_string(app_.last_key_)+std::to_string(int(app_.last_type_));
-    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.env_.gradian)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()));
+    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.env_.gradian)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()))+":"+std::to_string(app_.sim_battery_mv_)+":"+std::to_string(app_.sim_charging_)+":"+std::to_string(app_.exact_mode_)+":"+std::to_string(int(app_.number_format_))+":"+std::to_string(app_.precision_)+":"+std::to_string(app_.complex_mode_)+":"+std::to_string(app_.format_view_)+":"+std::to_string(app_.show_option_numbers_)+":"+std::to_string(app_.home_history_browse_)+":"+std::to_string(app_.home_history_selected_)+":"+std::to_string(app_.dark_theme_)+":"+std::to_string(power_menu_)+":"+std::to_string(startup_frame)+":"+std::to_string(luminance);
     bool same_buffer=frame.data()==previous_buffer_ && frame.width()==previous_width_ && frame.height()==previous_height_;
     if(!force && same_buffer && state==previous_visual_) {
         app_.frame_ms_=0;++skipped_;
@@ -395,12 +600,22 @@ bool Runtime::render(Framebuffer &frame,bool force) {
         }
         return false;
     }
-    bool partial=!force && same_buffer && header==previous_header_ && app_.page_==Page::Home;
+    // During the entrance, present the whole interior, including the final unshifted frame.
+    bool partial=!force && same_buffer && header==previous_header_ && app_.page_==Page::Home &&
+        power_menu_<0 && startup_frame<0 && luminance==255 && m.duration==0 && previous_header_.find(":entering")==std::string::npos;
+    if(m.duration!=0)header+=":entering";
     frame.logical_size(854,480);
     if(partial) {frame.clip(0,80,854,374);++partial_;}else frame.reset_clip();
-    app_.render(frame);
-    if(app_.page_==Page::Diagnostics)frame.text(20,350,diagnostics,0x25b8,1,false);
+    if (startup_frame>=0 && unsigned(startup_frame)<=startup_reveal_ms) frame.clear(0);
+    else if (power_menu_>=0) draw_power_menu(frame);
+    else if (side_managed_ && luminance==0) frame.clear(0);
+    else if (side_managed_) app_.render_overhauled(frame,true);
+    else app_.render(frame);
+    if(power_menu_<0 && !side_managed_ && (m.shown_x||m.shown_y))frame.slide_band(82,430,m.shown_x,m.shown_y,ui::paper_color(app_.dark_theme_));
+    if(power_menu_<0 && !side_managed_ && app_.page_==Page::Diagnostics)frame.text(20,350,diagnostics,0x25b8,1,false);
     frame.reset_clip();
+    if (startup_frame>=0) draw_startup(frame,unsigned(startup_frame));
+    else if (luminance!=255) frame.scale_to_black(luminance);
     int top=partial?int(int64_t(80)*frame.height()/480):0;
     int bottom=partial?int((int64_t(454)*frame.height()+479)/480):frame.height();
     dirty_={0,top,frame.width(),bottom-top};updated_pixels_+=uint64_t(dirty_.width)*dirty_.height;
@@ -409,16 +624,16 @@ bool Runtime::render(Framebuffer &frame,bool force) {
         display_status_=display_->present(frame,dirty_.x,dirty_.y,dirty_.width,dirty_.height);
         display_retry_=display_status_!=Status::Ok;if(display_retry_) {++display_errors_;++display_retry_attempts_;}
     }
-    previous_visual_=visual(app_.json())+std::to_string(int(app_.power_.state()));
+    previous_visual_=visual(app_.json())+std::to_string(int(app_.power_.state()))+motion_key;
     if(app_.page_==Page::Diagnostics)previous_visual_+=diagnostics;
     previous_header_=header;previous_buffer_=frame.data();previous_width_=frame.width();previous_height_=frame.height();++rendered_;return true;
 }
 std::string Runtime::json() {
     collect();std::lock_guard<std::mutex> lock(mutex_);auto result=app_.json();result.pop_back();
     const char *power=app_.power_.state()==PowerState::Active?"active":app_.power_.state()==PowerState::DisplaySleep?"display_sleep":app_.power_.state()==PowerState::Idle?"idle":"shutdown";
-    result+=",\"power_state\":\""+std::string(power)+"\"";
+    result+=",\"power_state\":\""+std::string(power)+"\",\"power_menu\":"+std::to_string(power_menu_)+",\"startup_animating\":"+(startup_pending_||startup_running_?"true":"false");
     const auto camera=camera_motion_.status();
-    result+=",\"camera_motion\":\""+std::string(camera_motion_state_name(camera.state))+"\",\"camera_motion_fault\":\""+camera_motion_fault_name(camera.fault)+"\",\"camera_operation\":"+std::to_string(camera.operation)+",\"camera_moving\":"+(camera.moving?"true":"false")+",\"camera_inhibited\":"+(camera.inhibited?"true":"false")+",\"camera_stop_confirmed\":"+(camera.stop_confirmed?"true":"false");
+    result+=",\"camera_motion\":\""+std::string(camera_motion_state_name(camera.state))+"\",\"camera_motion_fault\":\""+camera_motion_fault_name(camera.fault)+"\",\"camera_operation\":"+std::to_string(camera.operation)+",\"camera_moving\":"+(camera.moving?"true":"false")+",\"camera_inhibited\":"+(camera.inhibited?"true":"false")+",\"camera_stop_confirmed\":"+(camera.stop_confirmed?"true":"false")+",\"camera_position_mm\":"+format_number(camera_motion_.position_mm(), 3);
     result+=",\"photo_operation\":"+std::to_string(photo_ticket_)+",\"photo_completed\":"+std::to_string(photo_completed_)+",\"photo_queued\":"+(photo_ready_?"true":"false")+",\"photo_running\":"+(photo_running_?"true":"false")+",\"photo_cancel_requested\":"+(photo_cancel_?"true":"false")+",\"photo_ms\":"+format_number(photo_ms_,8);
     result+=",\"photo_job_bytes\":"+std::to_string(sizeof(PhotoJob))+",\"photo_repository_bytes\":"+std::to_string(sizeof(PhotoRepository));
     result+=",\"display_status\":\""+std::string(status_name(display_status_))+"\",\"display_errors\":"+std::to_string(display_errors_)+",\"updated_pixels\":"+std::to_string(updated_pixels_)+",\"dirty_region\":["+std::to_string(dirty_.x)+","+std::to_string(dirty_.y)+","+std::to_string(dirty_.width)+","+std::to_string(dirty_.height)+"]";

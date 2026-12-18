@@ -21,8 +21,17 @@ class Runtime {
         std::string key;
     };
     Application app_;
-    SideButton side_button_{false};
-    bool side_button_initialized_=false;
+    SidePowerButton side_button_{false};
+    bool side_button_initialized_=false, side_power_qualified_=false, side_managed_=false;
+    int power_menu_=-1; // Cancel is the safe initial choice.
+    void draw_power_menu(Framebuffer &);
+    Status apply_side_power(PowerState,uint64_t now);
+    struct ScreenFade { unsigned from=255,to=255; uint64_t since=0; } screen_fade_;
+    unsigned screen_level(uint64_t now) const;
+    uint64_t startup_since_=0;
+    bool startup_pending_=false,startup_running_=false;
+    void stop_startup() { startup_pending_=startup_running_=false; }
+    void draw_startup(Framebuffer &,unsigned elapsed);
     SessionJournal *journal_;
     ExamPolicy *exam_policy_ = nullptr;
     ModeStore *mode_store_ = nullptr;
@@ -68,6 +77,17 @@ class Runtime {
     uint64_t save_id_=0,active_save_id_=0,completed_save_id_=0,save_coalesced_=0,save_writes_=0;
     double worker_ms_=0,graph_ms_=0,storage_ms_=0,key_ms_=0;
     std::string previous_visual_,previous_header_;
+    struct UiMotion {
+        Page page=Page::Home;
+        int grid=0, slot=0;
+        int focus_x=22, focus_y=92, from_x=22, from_y=92;
+        int slide_x=0, slide_y=0, shown_x=0, shown_y=0;
+        uint64_t started=0, focus_started=0;
+        unsigned duration=0, focus_duration=0;
+        bool primed=false, eligible=false, enabled=true;
+    } ui_motion_;
+    bool ui_clock_ready_=false;
+    void track_ui_motion();
     const uint16_t *previous_buffer_=nullptr;
     int previous_width_=0,previous_height_=0;
     unsigned rendered_=0,skipped_=0,partial_=0;
@@ -94,7 +114,7 @@ class Runtime {
     std::string graph_key() const;
     bool create_job(std::string_view,uint64_t id=0);
   public:
-    explicit Runtime(bool simulation=false,SessionJournal *journal=nullptr,bool development_user_data=false,CameraMotorBackend *camera_backend=nullptr,PhotoRepository *photos=nullptr):app_(simulation),journal_(journal),camera_motion_(camera_backend?*camera_backend:unavailable_camera_),photos_(photos) {
+    explicit Runtime(bool simulation=false,SessionJournal *journal=nullptr,bool development_user_data=false,CameraMotorBackend *camera_backend=nullptr,PhotoRepository *photos=nullptr,CameraMotionLimits camera_limits={}):app_(simulation),journal_(journal),camera_motion_(camera_backend?*camera_backend:unavailable_camera_,camera_limits),photos_(photos) {
         if(development_user_data)app_.restricted_=false;
         app_.background_graphs(true);
     }
@@ -112,8 +132,9 @@ class Runtime {
     void set_exam_indicator_health(bool healthy) { app_.exam_led_healthy_ = healthy; }
     Status command(std::string_view);
     void key(const KeyEvent &);
-    // UI-owner thread only. Returns true if a debounced press was handled;
-    // outcome receives the power transition status. No GPIO is configured.
+    // UI owner only; enable only with a working, qualified display path.
+    void qualify_side_power() { side_power_qualified_=true; }
+    // Returns true for a completed gesture, with its operation status.
     bool side_button_sample(bool high,uint64_t now_ms,Status &outcome);
     PowerState power_state() const { return app_.power_.state(); }
     bool submit(std::string_view);
@@ -134,6 +155,18 @@ class Runtime {
     void update(uint64_t now_ms);
     void shutdown(); // then join compute worker and drain/join storage worker
     bool render(Framebuffer &,bool force=false);
+    void begin_startup();
+    bool display_fading(uint64_t now) const {
+        return ui_motion_.enabled && screen_fade_.from!=screen_fade_.to &&
+               (now<screen_fade_.since || now-screen_fade_.since<160);
+    }
+    bool ui_motion_active() const {
+        return ui_motion_.duration!=0||ui_motion_.focus_duration!=0||startup_pending_||
+               startup_running_||display_fading(camera_now_);
+    }
+    void set_ui_motion(bool enabled) {
+        if(ui_motion_.enabled!=enabled){ui_motion_.enabled=enabled;ui_motion_.primed=false;if(!enabled)stop_startup();}
+    }
     Status display_status() const { return display_status_; }
     std::string json();
     void input_fault(Status);

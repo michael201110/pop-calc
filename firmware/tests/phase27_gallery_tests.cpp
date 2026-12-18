@@ -70,7 +70,7 @@ void run_phase27_gallery_tests(){
     Session session;SessionJournal journal(session);
     auto runtime=std::make_unique<Runtime>(true,&journal,false,nullptr,repository.get());runtime->start();
     // The whole entry workflow uses the same 49 physical identities as the device.
-    tap(*runtime,1);tap(*runtime,3);tap(*runtime,26);tap(*runtime,27);
+    tap(*runtime,8);tap(*runtime,1);tap(*runtime,6);tap(*runtime,25);tap(*runtime,27);
     check(runtime->application().page()==Page::Photos&&runtime->storage_pending(),"physical Apps navigation opens Photos and queues listing");
     check(runtime->json().find("\"photo_count\":0")!=std::string::npos,"queued listing does not fabricate repository results");
     drain(*runtime);
@@ -85,9 +85,9 @@ void run_phase27_gallery_tests(){
         check(dirty.x>=0&&dirty.y>=0&&dirty.x+dirty.width<=size[0]&&dirty.y+dirty.height<=size[1],"gallery dirty-region delivery remains within physical framebuffer bounds");
         tap(*runtime,26);
     }
-    tap(*runtime,44);drain(*runtime);
+    tap(*runtime,48);drain(*runtime);
     check(runtime->json().find("\"photo_preview_visible\":true")!=std::string::npos&&runtime->json().find("\"photo_preview_id\":"+std::to_string(first))!=std::string::npos,"physical EXACT decodes and publishes the selected real JPEG through the storage worker");
-    tap(*runtime,6);
+    tap(*runtime,5);
     check(runtime->json().find("\"photo_preview_visible\":false")!=std::string::npos&&runtime->json().find("\"photo_delete_pending\":false")!=std::string::npos,"BACK closes the actual image without initiating deletion");
     runtime->command("photo view "+std::to_string(first));backend->arm();
     std::thread stale_view([&]{runtime->storage_once();});bool view_entered=backend->wait();
@@ -97,12 +97,12 @@ void run_phase27_gallery_tests(){
     tap(*runtime,26);
     tap(*runtime,27);drain(*runtime);
     check(runtime->application().message()=="Stored JPEG checksum verified","physical equals verifies selected stored object on worker");
-    tap(*runtime,6);
+    tap(*runtime,5);
     check(runtime->json().find("\"photo_delete_pending\":true")!=std::string::npos&&!runtime->storage_pending(),"physical delete requires confirmation before any storage mutation");
     tap(*runtime,28);tap(*runtime,27);drain(*runtime);
     PhotoCatalog catalog;repository->list(catalog);
     check(catalog.count==2,"navigation cancels pending delete instead of deleting a different selection");
-    tap(*runtime,6);tap(*runtime,27);drain(*runtime);repository->list(catalog);
+    tap(*runtime,5);tap(*runtime,27);drain(*runtime);repository->list(catalog);
     check(catalog.count==1&&catalog.entries[0].id==first,"confirmed physical delete removes exactly selected stable identity");
     check(runtime->command("photo delete 1")==Status::Invalid&&runtime->command("photo verify 1junk")==Status::Invalid&&runtime->command("photo verify 4294967296")==Status::Invalid,"developer requests cannot bypass confirmation grammar or numeric identity bounds");
 
@@ -118,7 +118,7 @@ void run_phase27_gallery_tests(){
     if(!entered){backend->release();slow.join();check(false,"blocking photo fixture entered worker");}
     check(runtime->command("photo list")==Status::Blocked,"one bounded photo slot rejects overlapping requests");
     check(runtime->request_save()==Status::Ok&&!runtime->storage_once()&&session.writes==0,"second service caller cannot overlap photo IO with session writes");
-    tap(*runtime,3);tap(*runtime,30);
+    tap(*runtime,1);tap(*runtime,40);tap(*runtime,30);
     check(runtime->application().page()==Page::Home&&!runtime->application().expression().empty(),"ordinary physical input completes while photo IO remains stalled");
     backend->release();slow.join();runtime->update(100);drain(*runtime);
     check(runtime->application().page()==Page::Home&&runtime->application().message()!="Stored JPEG checksum verified","late photo completion cannot overwrite the new application state");
@@ -126,13 +126,13 @@ void run_phase27_gallery_tests(){
     runtime->command("photos");drain(*runtime);runtime->command("photo verify "+std::to_string(first));backend->arm();
     std::thread cancelled([&]{runtime->storage_once();});entered=backend->wait();
     if(!entered){backend->release();cancelled.join();check(false,"cancellation fixture entered worker");}
-    tap(*runtime,7);backend->release();cancelled.join();runtime->update(101);
+    tap(*runtime,34);backend->release();cancelled.join();runtime->update(101);
     check(!runtime->storage_pending()&&runtime->json().find("\"photo_cancel_requested\":true")!=std::string::npos,"AC cancels publication without queuing a second operation or interrupting an unsafe IO primitive");
 
     runtime->command("photo delete confirm "+std::to_string(first));backend->arm(true);
     std::thread committed([&]{runtime->storage_once();});entered=backend->wait();
     if(!entered){backend->release();committed.join();check(false,"delete commit fixture entered worker");}
-    tap(*runtime,7);backend->release();committed.join();runtime->update(102);
+    tap(*runtime,34);backend->release();committed.join();runtime->update(102);
     check(runtime->json().find("\"photo_count\":0")!=std::string::npos&&runtime->application().message().find("Photo deleted")==std::string::npos,"late-cancelled committed deletion never leaves a stale selected file or claims rollback");
     runtime->command("photo list");drain(*runtime);repository->list(catalog);
     check(catalog.count==0,"refresh after cancellation reports committed deletion truthfully");
@@ -178,7 +178,7 @@ void run_phase27_gallery_tests(){
         auto gallery=std::make_unique<Runtime>(true,nullptr,false,nullptr,recovered.get());gallery->start();gallery->command("photos");drain(*gallery);
         check(gallery->application().message().find("READ ONLY")!=std::string::npos&&gallery->json().find("\"photo_count\":1")!=std::string::npos,"recovered catalog visibly explains read-only state while permitting verified older data");
         const auto before=damaged->mutations;
-        tap(*gallery,6);tap(*gallery,27);drain(*gallery);
+        tap(*gallery,5);tap(*gallery,27);drain(*gallery);
         check(damaged->mutations==before&&gallery->application().message().find("read-only")!=std::string::npos,"physical confirmed deletion cannot mutate degraded recovery data");
     }
 }

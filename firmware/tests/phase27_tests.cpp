@@ -154,7 +154,7 @@ void run_phase27_tests() {
         check(runtime.command("camera extend")==Status::Ok && test.output==CameraDrive::Extend,"shared runtime invokes injected camera control interface");
         runtime.command("calc 2+2");runtime.update(20);
         check(runtime.json().find("\"camera_moving\":true")!=std::string::npos,"ordinary calculations continue while bounded motor state advances");
-        runtime.key({6,KeyType::Press,21});
+        runtime.key({33,KeyType::Press,21});
         check(test.output==CameraDrive::Stop && runtime.json().find("\"camera_moving\":false")!=std::string::npos,"physical AC identity cancels camera motion through actual runtime");
         runtime.command("camera extend");runtime.command("exam");
         check(test.output==CameraDrive::Stop && runtime.command("camera extend")==Status::Blocked,"exam policy stops and prohibits injected motor backend");

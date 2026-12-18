@@ -1,8 +1,8 @@
-# Rev2 Direct Economic assembly | 14 December 2026
+# Rev2 Direct Economic assembly | 18 December 2026
 
 Current [KiCad project](../hardware/popcalc.kicad_pro). Use the [sourcing list](assembly-sourcing-review.csv) and [grouped parts](parts-review.csv) for review. Physical qualification remains outstanding. Earlier quotes predate these changes.
 
-36 original Extended types to 29 with seven provisional substitutions to 27 with two connector deletions. 30 Basic types and 235 automatic front placements. U1 remains manual. The 14 December CDFER snapshot and JLC Economic rate of $3.07 imply $82.89 gross feeder charges, $27.63 below the original and $6.14 below the 29-type version. Excludes fixture, parts, allocations, discounts and live classification.
+The [J60 socket](camera-j60.md) adds one Extended type to the previous 27. The new total is 28 Extended and 30 Basic across 236 front placements, plus U1 fitted manually. At the previous $3.07 rate, budget $85.96 gross feeder fees, up $3.07. J60 is now GUOCONN C52722651. JLC showed 187 available for presale and SMT assembly on 18 December. Confirm allocation, placement preview and any minimum order.
 
 J3 and J4 retain the original contact centres without anchor pads, paste or placement. Use a keyed spring fixture, verify contact resistance and clearance before powered use. J3 pins 1 and 2 are BENCH_3V3 and GND. Keep JP3 source selection. J4 pins 1 through 3 are C6 UART RX, TX and ground. No cable sockets at these positions. Check fixture polarity, alignment and retention. Existing socket instructions in inherited documents do not apply.
 

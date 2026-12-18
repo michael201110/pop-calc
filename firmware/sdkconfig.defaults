@@ -1,5 +1,9 @@
 CONFIG_IDF_TARGET="esp32p4"
 CONFIG_ESP_MAIN_TASK_STACK_SIZE=32768
 CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+# Size optimisation keeps the shared calculator UI compact in the 2 MiB factory app partition (partitions.csv).
+CONFIG_COMPILER_OPTIMIZATION_SIZE=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
 # No guessed PSRAM timing, DSI init, LDO4 switching or hosted transport.
 # Actual silicon must match the selected explicit revision profile before flashing.

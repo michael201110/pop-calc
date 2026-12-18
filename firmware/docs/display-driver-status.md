@@ -48,3 +48,9 @@ The qualified build renders the first calculator frame before illuminating the p
 Runtime retains one application framebuffer and keeps dirty-region rendering for the UI. The Focus scanout submits a complete frame so both DMA buffers retain coherent pixels. Measure scanout, UI latency and memory with the physical device before tuning.
 
 Mock tests cover the portable renderer and transport. The normal diagnostic build exercises patterns in RAM. After explicit Focus setup, the same patterns submit to the hardware backend. On Focus, `display sleep` only blanks the backlight. `display wake` prepares video for another explicit backlight command. The separate `brightness N` command remains a simulation. The physical LCD, cable and power sequencing still need a bench result.
+
+### Side-button power controls
+
+On the browser preview and the display-qualified build, tap to enter Display Sleep or return to Active. Hold for about 0.65 seconds to open Power; tap to cycle and hold again to select. Cancel is selected first. Tap to wake from Idle or Shut Down too. During exam restriction the menu is blocked; display sleep/wake remains available.
+
+Display Sleep fades to black before blanking the backlight; wake fades back to the same page. Waking from Shut Down instead plays the CAD wordmark and opens the Home app grid. Idle also suspends keypad scanning and cancels background calculations/graphs. Shut Down saves the session when allowed and switches off the LCD logic supplies after storage finishes. This is software standby: the processor remains powered so it can watch the side switch. Verify panel reinitialization, retained work and current draw on the assembled board before relying on the power states.

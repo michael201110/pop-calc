@@ -1,27 +1,17 @@
 #include "pc/ui.hpp"
+#include "pc/apps.hpp"
+#include "pc/catalog_data.hpp"
+#include "pc/complex_calc.hpp"
+#include "pc/database_data.hpp"
 #include "pc/math_layout.hpp"
 #include <algorithm>
 #include <chrono>
 #include <cmath>
 #include <cctype>
-#include <sstream>
+#include "pc/fast_stream.hpp"
 namespace pc {
 namespace {
-constexpr const char *function_catalog[] = {
-    "sin(", "cos(", "tan(", "asin(",  "acos(", "atan(", "sqrt(",  "root(",  "ln(",
-    "log(", "exp(", "abs(", "sinh(",  "cosh(", "tanh(", "asinh(", "acosh(", "atanh(",
-    "ncr(", "npr(", "mod(", "round(", "floor(", "ceil(", "deg(",  "rad(",  "!",      "%",      ","};
-constexpr int catalog_count = sizeof(function_catalog) / sizeof(function_catalog[0]);
-const char *catalog_group(int i) {
-    if (i < 6) return "TRIG";
-    if (i < 12) return "FUNCTIONS";
-    if (i < 18) return "HYPERBOLIC";
-    if (i < 20) return "PROBABILITY";
-    if (i < 24) return "ARITHMETIC";
-    if (i < 26) return "CONVERSION";
-    return "SYMBOLS";
-}
-const char *page_name(Page p) {
+const char *page_name_impl(Page p) {
     switch (p) {
     case Page::Home:
         return "home";
@@ -48,50 +38,118 @@ const char *page_name(Page p) {
     case Page::Camera: return "camera";
     case Page::Photos: return "photos";
     case Page::Table: return "table";
+    case Page::Distribution: return "distribution";
+    case Page::Spreadsheet: return "spreadsheet";
+    case Page::Dyna: return "dyna";
+    case Page::Conic: return "conic";
+    case Page::Graph3D: return "graph3d";
+    case Page::Recursion: return "recursion";
+    case Page::NumIneq: return "numineq";
+    case Page::Python: return "python";
+    case Page::BaseN: return "basen";
+    case Page::Financial: return "financial";
+    case Page::Geometry: return "geometry";
+    case Page::Database: return "database";
+    case Page::ProbSim: return "probsim";
+    case Page::ECon5: return "econ5";
+    case Page::ExamMode: return "exammode";
+    case Page::GetStarted: return "getstarted";
+    case Page::FormatMenu: return "formatmenu";
+    case Page::Converter: return "converter";
+    case Page::Help: return "help";
+    case Page::Vector: return "vector";
+    case Page::CellFormat: return "cellformat";
     default:
         return "diagnostics";
     }
 }
-// Casio fx-CG100-style display titles; page_name() above stays the stable JSON id.
-const char *title_name(Page p) {
+// Casio fx-CG100-style mixed-case blue display titles; page_name() above stays the stable JSON id.
+const char *title_name_impl(Page p) {
     switch (p) {
-    case Page::Home: return "RUN-MAT";
-    case Page::Graph: return "GRAPH";
-    case Page::Table: return "TABLE";
-    case Page::Settings: return "SETUP";
-    case Page::Keyboard: return "KEY TEST";
-    case Page::Apps: return "MAIN MENU";
-    case Page::History: return "HISTORY";
-    case Page::Functions: return "CATALOG";
-    case Page::Equations: return "EQUATION SOLVER";
-    case Page::Matrices: return "MATRIX";
-    case Page::Statistics: return "STATISTICS";
-    case Page::Tools: return "TOOLS";
-    case Page::Variables: return "MEMORY";
-    case Page::Camera: return "CAMERA";
-    case Page::Photos: return "PHOTOS";
-    default: return "SYSTEM";
+    case Page::Home: return "Calculate";
+    case Page::Graph: return "Graph & Table";
+    case Page::Table: return "Table";
+    case Page::Settings: return "Settings";
+    case Page::Keyboard: return "Key Test";
+    case Page::Apps: return "Main Menu";
+    case Page::History: return "History";
+    case Page::Functions: return "Catalog";
+    case Page::Equations: return "Equation";
+    case Page::Matrices: return "Matrix";
+    case Page::Statistics: return "Statistics";
+    case Page::Tools: return "Tools";
+    case Page::Variables: return "Memory";
+    case Page::Camera: return "Camera";
+    case Page::Photos: return "Photos";
+    case Page::Distribution: return "Distribution";
+    case Page::Spreadsheet: return "Spreadsheet";
+    case Page::Dyna: return "Dyna Graph";
+    case Page::Conic: return "Conic Graphs";
+    case Page::Graph3D: return "3D Graph";
+    case Page::Recursion: return "Recursion";
+    case Page::NumIneq: return "Number Ineq";
+    case Page::Python: return "Python";
+    case Page::BaseN: return "Base-N";
+    case Page::Financial: return "Financial";
+    case Page::Geometry: return "Geometry";
+    case Page::Database: return "Database";
+    case Page::ProbSim: return "Probability Sim";
+    case Page::ECon5: return "E-CON5";
+    case Page::ExamMode: return "Exam Mode";
+    case Page::GetStarted: return "Get Started";
+    case Page::FormatMenu: return "Format";
+    case Page::Converter: return "Unit Converter";
+    case Page::Help: return "Key Help";
+    case Page::Vector: return "Vector";
+    case Page::CellFormat: return "Format Cells";
+    default: return "System";
     }
 }
-std::string quote(std::string_view s) {
-    std::string r = "\"";
-    for (unsigned char c : s) {
+inline void jesc(std::string &s, std::string_view v) {
+    s.push_back('"');
+    for (unsigned char c : v) {
         if (c == '"' || c == '\\') {
-            r += '\\';
-            r += char(c);
+            s.push_back('\\');
+            s.push_back(char(c));
         } else if (c == '\n')
-            r += "\\n";
+            s += "\\n";
         else if (c < 32)
-            r += ' ';
+            s.push_back(' ');
         else
-            r += char(c);
+            s.push_back(char(c));
     }
-    return r + '"';
+    s.push_back('"');
 }
+inline void jkey(std::string &s, const char *k) {
+    s.push_back(',');
+    s.push_back('"');
+    s += k;
+    s += "\":";
+}
+template <typename T>
+inline void jnum(std::string &s, T v) {
+    char b[24];
+    int n = 0;
+    const bool neg = std::is_signed_v<T> && v < 0;
+    unsigned long long u = neg ? 0ULL - static_cast<unsigned long long>(v)
+                               : static_cast<unsigned long long>(v);
+    do {
+        b[n++] = char('0' + (u % 10));
+        u /= 10;
+    } while (u);
+    if (neg) s.push_back('-');
+    while (n) s.push_back(b[--n]);
+}
+inline void jbool(std::string &s, bool v) { s += v ? "true" : "false"; }
+inline void jdbl(std::string &s, double v, int digits = 17) { s += format_number(v, digits); }
 } // namespace
+const char *page_name(Page p) { return page_name_impl(p); }
+const char *title_name(Page p) { return title_name_impl(p); }
 bool Application::set_expression(std::string_view s) {
     if (s.size() > 256)
         return false;
+    home_history_browse_ = false;
+    home_history_selected_ = -1;
     if (s != expr_) remember_edit();
     expr_ = s;
     cursor_ = expr_.size();
@@ -101,6 +159,21 @@ bool Application::set_expression(std::string_view s) {
     return true;
 }
 bool Application::insert(std::string_view s) {
+    home_history_browse_ = false;
+    home_history_selected_ = -1;
+    if (overwrite_ && cursor_ == anchor_ && cursor_ < expr_.size() && !s.empty()) {
+        const std::size_t n = std::min(s.size(), expr_.size() - cursor_);
+        if (expr_.size() - n + s.size() > 256) {
+            message_ = "Expression limit";
+            return false;
+        }
+        remember_edit();
+        expr_.replace(cursor_, n, s);
+        cursor_ = anchor_ = cursor_ + s.size();
+        result_.clear();
+        message_ = "Edited / press =";
+        return true;
+    }
     ExpressionEditor editor;
     editor.source = expr_;
     editor.cursor = cursor_;
@@ -184,6 +257,22 @@ Result Application::calculate() {
     auto start = std::chrono::steady_clock::now();
     auto r = evaluate(expr_);
     if (!r) {
+        // CG100 Calculate supports complex arithmetic; fall back to the bounded
+        // complex evaluator when the real evaluator cannot represent the result.
+        auto cr = evaluate_complex(expr_, env_, env_.degrees);
+        if (cr.ok) {
+            result_ = format_complex(cr.value, precision_, number_format_, complex_mode_ == 2, env_.degrees);
+            message_ = complex_mode_ == 2 ? "Complex polar result" : "Complex result";
+            evaluation_ms_ = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count();
+            if (std::abs(cr.value.imag()) < 1e-12) env_.ans = cr.value.real();
+            if (history_count_ == history_.size()) {
+                std::move(history_.begin() + 1, history_.end(), history_.begin());
+                --history_count_;
+            }
+            history_[history_count_++] = {expr_, result_};
+            history_selected_ = history_count_ - 1;
+            return Result{cr.value.real(), MathError::None, 0};
+        }
         message_ = math_error_name(r.error);
         result_.clear();
         return r;
@@ -205,6 +294,8 @@ Result Application::calculate() {
     evaluation_ms_ =
         std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count();
     env_.ans = r.value;
+    home_history_browse_ = false;
+    home_history_selected_ = -1;
     if (history_count_ == history_.size()) {
         std::move(history_.begin() + 1, history_.end(), history_.begin());
         --history_count_;
@@ -219,30 +310,34 @@ void Application::key(const KeyEvent &e) {
     last_key_ = e.key;
     last_type_ = e.type;
     if (page_ == Page::Keyboard) {
-        if (e.type == KeyType::Long && e.key == 2) page_ = Page::Home;
+        if (e.type == KeyType::Long && e.key == 0) page_ = Page::Home;
         return;
     }
-    if (e.type == KeyType::Long && e.key == 2) {
+    if (e.type == KeyType::Long && e.key == 0) {
         photo_delete_pending_ = false; photo_delete_id_ = 0;
         clear_photo_preview();
+        modal_open_ = false;
+        app_page_ = 0;
         page_ = Page::Apps;
         return;
     }
     if (e.type == KeyType::Release || e.type == KeyType::Long)
         return;
-    if (e.key == 1 && (shift_ || e.shift)) {
+    if (e.key == 8 && (shift_ || e.shift)) {
         clear_photo_preview();
         if (page_ != Page::Tools) tools_origin_ = page_;
-        page_ = Page::Tools; tool_field_ = -1; tool_selected_ = 0;
+        open_modal(Page::Tools);
+        tool_field_ = -1; tool_selected_ = 0;
         shift_ = alpha_ = false; return;
     }
+    const auto &k = keymap_[e.key];
+    std::string a = (alpha_ || (e.alpha && e.key != 8)) ? k.alpha : (shift_ || e.shift) ? k.shifted : k.action;
     if (power_.state() != PowerState::Active && power_.transition(PowerState::Active) != Status::Ok)
         return;
-    const auto &k = keymap_[e.key];
-    std::string a = (alpha_ || (e.alpha && e.key!=1)) ? k.alpha : (shift_ || e.shift) ? k.shifted : k.action;
-    if (page_ != Page::Settings || (a != ":EQUALS" && a != ":OK")) exam_armed_ = false;
+    if ((page_ != Page::Settings && page_ != Page::ExamMode) || (a != ":EQUALS" && a != ":OK")) exam_armed_ = false;
     if (e.type == KeyType::Repeat && a.size() && a[0] == ':' && a != ":BACK" && a != ":LEFT" &&
-        a != ":RIGHT" && a != ":UP" && a != ":DOWN")
+        a != ":RIGHT" && a != ":UP" && a != ":DOWN" && a != ":DELETE" &&
+        a != ":PAGEUP" && a != ":PAGEDOWN" && a != ":TABPREV" && a != ":TABNEXT")
         return;
     if (a == ":SHIFT") {
         if (photo_delete_pending_) {photo_delete_pending_ = false;photo_delete_id_ = 0;message_ = "Photo deletion cancelled";}
@@ -256,31 +351,179 @@ void Application::key(const KeyEvent &e) {
     }
     bool selecting=shift_ || e.shift;
     shift_ = alpha_ = false;
-    if (a == ":HOME" && page_ == Page::Home) { page_ = Page::Apps; return; }
+    if (a == ":NOOP") return;
+    if ((a == ":HOME" || a == ":APPS") && page_ != Page::Apps) {
+        photo_delete_pending_ = false;
+        photo_delete_id_ = 0;
+        clear_photo_preview();
+        modal_open_ = false;
+        store_pending_ = clear_pending_ = false;
+        page_ = Page::Apps;
+        app_page_ = app_selected_ = 0;
+        return;
+    }
+    if (selecting && a == ":EXACT") { open_modal(Page::FormatMenu); return; }
+    if (a == ":SETTINGS" && page_ == Page::Apps) {
+        open_modal(Page::Settings);
+        settings_selected_ = 0;
+        return;
+    }
+    if (a == ":TOOLS") {
+        clear_photo_preview();
+        if (page_ != Page::Tools) tools_origin_ = page_;
+        open_modal(Page::Tools);
+        tool_field_ = -1; tool_selected_ = 0;
+        return;
+    }
+    if (a == ":VARIABLE") {
+        clear_photo_preview();
+        if (page_ != Page::Tools) tools_origin_ = page_;
+        open_modal(Page::Variables);
+        return;
+    }
+    if (a == ":CATALOG") {
+        clear_photo_preview();
+        modal_open_ = false;
+        page_ = Page::Functions;
+        function_query_.clear();
+        return;
+    }
+    if (a == ":CONVERT") { open_modal(Page::Converter); return; }
+    if (a == ":APPROX") { command("approx"); return; }
+    if (a == ":INSERT") {
+        overwrite_ = !overwrite_;
+        message_ = overwrite_ ? "Insert: overwrite" : "Insert: insert";
+        return;
+    }
+    if (a == ":ANGLE") { cycle_angle(1); message_ = "Angle mode changed"; return; }
+    if (a == ":DMS") { format_view_ = 4; message_ = "DMS format"; return; }
+    if (a == ":SELECT") {
+        if (expr_.empty()) message_ = "Nothing to select";
+        else { anchor_ = 0; cursor_ = expr_.size(); message_ = "Selected all"; }
+        return;
+    }
+    if (a == ":COPY") {
+        auto lo = std::min(cursor_, anchor_), hi = std::max(cursor_, anchor_);
+        if (lo == hi) { lo = 0; hi = expr_.size(); }
+        clipboard_ = expr_.substr(lo, hi - lo);
+        message_ = clipboard_.empty() ? "Nothing to copy" : "Copied";
+        return;
+    }
+    if (a == ":CAPTURE") {
+        capture_format_ = capture_format_ == "G4P" ? "BMP" : "G4P";
+        message_ = "Capture format " + capture_format_;
+        return;
+    }
+    if (a == ":MIXED") {
+        insert("(0)+(0)/(1)");
+        message_ = "Mixed fraction template";
+        return;
+    }
+    if (a == ":TABPREV" || a == ":TABNEXT") {
+        if (page_ == Page::Apps) {
+            const int pages = std::max(1, app_page_count());
+            app_page_ = (app_page_ + (a == ":TABPREV" ? pages - 1 : 1)) % pages;
+            app_selected_ = std::min(app_selected_, app_page_size(app_page_) - 1);
+            return;
+        }
+        if (page_ == Page::Home) return;
+        if (extra_key(a == ":TABPREV" ? ":LEFT" : ":RIGHT", e.type == KeyType::Repeat, true)) return;
+        return;
+    }
+    if (a == ":PAGEUP" || a == ":PAGEDOWN") {
+        const bool up = a == ":PAGEUP";
+        if (page_ == Page::Apps) {
+            const int pages = std::max(1, app_page_count());
+            app_page_ = (app_page_ + (up ? pages - 1 : 1)) % pages;
+            app_selected_ = std::min(app_selected_, app_page_size(app_page_) - 1);
+            return;
+        }
+        if (page_ == Page::Table) {
+            table_offset_ = std::max(0, table_offset_ + (up ? -10 : 10));
+            return;
+        }
+        a = up ? ":UP" : ":DOWN";
+    }
+    if (extra_key(a, e.type==KeyType::Repeat, selecting)) return;
     if(page_==Page::Home && selecting && (a==":LEFT" || a==":RIGHT")) {edit(a==":LEFT"?"select-left":"select-right");return;}
     if (context_key(a)) return;
+    if (page_ == Page::Home) {
+        if ((home_history_browse_ || expr_.empty()) && history_count_ &&
+            (a == ":UP" || a == ":DOWN")) {
+            home_history_browse_ = true;
+            if (home_history_selected_ < 0) home_history_selected_ = int(history_count_) - 1;
+            else if (a == ":UP") home_history_selected_ = (home_history_selected_ + int(history_count_) - 1) % int(history_count_);
+            else home_history_selected_ = (home_history_selected_ + 1) % int(history_count_);
+            return;
+        }
+        if (home_history_browse_ && home_history_selected_ >= 0 &&
+            home_history_selected_ < int(history_count_)) {
+            if (a == ":OK" || a == ":EQUALS") {
+                const auto idx = static_cast<std::size_t>(home_history_selected_);
+                expr_ = history_[idx].expression;
+                cursor_ = expr_.size(); anchor_ = cursor_;
+                result_ = history_[idx].result;
+                home_history_browse_ = false; home_history_selected_ = -1;
+                message_ = "History recalled";
+                return;
+            }
+            if (a == ":EXACT") {
+                expr_ = history_[static_cast<std::size_t>(home_history_selected_)].result;
+                cursor_ = expr_.size(); anchor_ = cursor_;
+                result_.clear();
+                home_history_browse_ = false; home_history_selected_ = -1;
+                message_ = "Result copied";
+                return;
+            }
+        }
+        if (a == ":CLEAR") { home_history_browse_ = false; home_history_selected_ = -1; }
+    }
     if (page_ == Page::Apps) {
-        // Main Menu tiles fill column-major (4 rows x 3 cols): UP/DOWN step
-        // within a column, LEFT/RIGHT jump a whole column.
-        if (a == ":UP")
-            app_selected_ = (app_selected_ + 11) % 12;
-        else if (a == ":DOWN")
-            app_selected_ = (app_selected_ + 1) % 12;
-        else if (a == ":LEFT")
-            app_selected_ = (app_selected_ + 8) % 12;
-        else if (a == ":RIGHT")
-            app_selected_ = (app_selected_ + 4) % 12;
-        else if ((a == ":EQUALS" || a == ":OK")) {
-            const Page pages[] = {Page::Home,       Page::Graph,     Page::History,
-                                  Page::Functions,  Page::Equations, Page::Matrices,
-                                  Page::Statistics, Page::Settings,  Page::Keyboard,
-                                  Page::Diagnostics, Page::Camera, Page::Photos};
-            app_selected_ = std::clamp(app_selected_, 0, 11);
-            page_ = pages[app_selected_];
-            photo_delete_pending_ = false;
-            photo_delete_id_ = 0;
-        } else if (a == ":HOME")
+        int count = std::max(1, app_page_size(app_page_));
+        app_selected_ = std::clamp(app_selected_, 0, count - 1);
+        auto launch = [&](int slot) {
+            if (slot < 0 || slot >= app_count()) return;
+            const auto &entry = app_entry(slot);
+            if (exam_page_blocked(entry.page)) {
+                message_ = "App blocked in Exam Mode: " + std::string(entry.label);
+                return;
+            }
+            if (entry.page != Page::Photos) clear_photo_preview();
+            if (entry.page != Page::Home) {
+                expr_.clear(); cursor_ = anchor_ = 0; result_.clear(); message_.clear();
+            }
+            if (entry.page == Page::Photos) {
+                photo_delete_pending_ = false;
+                photo_delete_id_ = 0;
+            }
+            if (entry.page == Page::Settings) {
+                open_modal(Page::Settings);
+                settings_selected_ = 0;
+            } else if (entry.page == Page::Variables) {
+                if (page_ != Page::Tools) tools_origin_ = page_;
+                open_modal(Page::Variables);
+            } else {
+                modal_open_ = false;
+                page_ = entry.page;
+            }
+        };
+        if (selecting && (a == ":UP" || a == ":DOWN" || a == ":ZOOMIN" || a == ":ZOOMOUT")) {
+            const int pages = std::max(1, app_page_count());
+            const bool forward = a == ":DOWN" || a == ":ZOOMOUT";
+            app_page_ = (app_page_ + (forward ? 1 : pages - 1)) % pages;
+            app_selected_ = std::min(app_selected_, app_page_size(app_page_) - 1);
+        } else if (a == ":UP" || a == ":DOWN") {
+            app_selected_ = (app_selected_ + count + (a == ":UP" ? -4 : 4)) % count;
+        } else if (a == ":LEFT" || a == ":RIGHT") {
+            app_selected_ = (app_selected_ + count + (a == ":LEFT" ? -1 : 1)) % count;
+        } else if (a == ":EQUALS" || a == ":OK")
+            launch(app_page_*12 + app_selected_);
+        else if (a == ":HOME" || a == ":APPS" || a == ":BACK")
             page_ = Page::Home;
+        else if (a.size() == 1 && a[0] >= '1' && a[0] <= '9')
+            launch(a[0] - '1');
+        else if (a.size() == 1 && a[0] >= 'A' && a[0] <= 'Z')
+            launch(9 + a[0] - 'A');
         return;
     }
     if (page_ == Page::History) {
@@ -304,20 +547,51 @@ void Application::key(const KeyEvent &e) {
         return;
     }
     if (page_ == Page::Functions) {
-        if (a == ":UP")
-            function_selected_ = (function_selected_ + catalog_count - 1) % catalog_count;
-        else if (a == ":DOWN")
-            function_selected_ = (function_selected_ + 1) % catalog_count;
-        else if ((a == ":EQUALS" || a == ":OK")) {
-            insert(function_catalog[function_selected_]);
+        if (a == ":UP" || a == ":DOWN") {
+            if (catalog_view_ == 1) {
+                const int total = std::max(1, catalog_history_count());
+                catalog_history_sel_ = (catalog_history_sel_ + (a == ":UP" ? total - 1 : 1)) % total;
+                if (catalog_history_sel_ >= catalog_history_count()) catalog_history_sel_ = 0;
+            } else {
+                function_selected_ = (function_selected_ + (a == ":UP" ? catalog_count - 1 : 1)) % catalog_count;
+            }
+        } else if (a == ":EXACT") {
+            catalog_view_ = catalog_view_ ? 0 : 1;
+            catalog_history_sel_ = 0;
+            message_ = catalog_view_ ? "Catalog history / pinned" : "Catalog all functions";
+        } else if (a == ":STORE") {
+            const int idx = catalog_view_ ? catalog_history_at(catalog_history_sel_) : function_selected_;
+            if (idx >= 0 && idx < catalog_count) {
+                catalog_pins_ ^= (1u << idx);
+                message_ = ((catalog_pins_ >> idx) & 1u) ? "Pinned in History" : "Unpinned";
+                const int total = catalog_history_count();
+                if (catalog_history_sel_ >= total) catalog_history_sel_ = std::max(0, total - 1);
+            }
+        } else if ((a == ":EQUALS" || a == ":OK")) {
+            const int idx = catalog_view_ ? catalog_history_at(catalog_history_sel_) : function_selected_;
+            if (idx >= 0 && idx < catalog_count) {
+                catalog_record_use(idx);
+                insert(function_catalog[idx]);
+            }
             page_ = Page::Home;
         } else if (a == ":HOME") page_ = Page::Home;
-        else if (a == ":BACK") function_query_.clear();
-        else if (a.size() == 1 && std::isalpha(static_cast<unsigned char>(a[0]))) {
+        else if (a == ":BACK") {
+            if (catalog_view_) catalog_view_ = 0;
+            else function_query_.clear();
+        } else if (catalog_view_ == 0 && a.size() == 1 && std::isalpha(static_cast<unsigned char>(a[0]))) {
             function_query_ += char(std::tolower(static_cast<unsigned char>(a[0])));
             bool found = false;
             for (int i=0;i<catalog_count;++i) if (std::string(function_catalog[i]).find(function_query_) == 0) { function_selected_=i; found=true; break; }
             if (!found) function_query_.clear();
+        } else if (catalog_view_ == 0 && show_option_numbers_ && a.size() == 1 && a[0] >= '1' && a[0] <= '9') {
+            const int begin = std::max(0, function_selected_ - 3);
+            const int target = begin + (a[0] - '1');
+            if (target < catalog_count) function_selected_ = target;
+        } else if (catalog_view_ == 1 && show_option_numbers_ && a.size() == 1 && a[0] >= '1' && a[0] <= '7') {
+            const int total = catalog_history_count();
+            const int begin = std::max(0, std::min(catalog_history_sel_ - 3, std::max(0, total - 7)));
+            const int target = begin + (a[0] - '1');
+            if (target < total) catalog_history_sel_ = target;
         }
         return;
     }
@@ -356,18 +630,20 @@ void Application::key(const KeyEvent &e) {
                     tool_output_ = "Cell saved";
                 } else
                     tool_output_ = math_error_name(r.error);
-            } else if (page_ == Page::Statistics)
-                command("data add " + expr_);
-            else
+            } else if (page_ == Page::Statistics) {
+                if (stats_list_ == 0) command("data add " + expr_);
+                else command("list add " + std::to_string(stats_list_ + 1) + " " + expr_);
+            } else
                 pending_job_="root -10 10 " + expr_;
             return;
         }
         if (a == ":EXACT") {
             if (page_ == Page::Matrices)
                 pending_job_="matrix inverse";
-            else if (page_ == Page::Statistics)
-                pending_job_="stats";
-            else
+            else if (page_ == Page::Statistics) {
+                if (stats_setup_type_ == 1) command("stats 2var " + std::to_string(stats_field_ >= 0 ? 0 : 0));
+                else pending_job_="stats";
+            } else
                 pending_job_="simplify " + expr_;
             return;
         }
@@ -386,22 +662,41 @@ void Application::key(const KeyEvent &e) {
         return;
     }
     if (page_ == Page::Graph && a == ":STORE") {
-        graph_selected_ = (graph_selected_ + 1) % 4;
-        function_ = functions_[graph_selected_];
+        graph_selected_ = (graph_selected_ + 1) % 20;
+        function_ = graph_expr_ref(graph_selected_);
         set_expression(function_);
         return;
     }
     if (page_ == Page::Graph && a == ":EXACT") {
-        visible_[graph_selected_] = !visible_[graph_selected_];
+        graph_set_visible(graph_selected_, !graph_visible_at(graph_selected_));
+        graph_dirty_ = true;
         return;
     }
     if (page_ == Page::Graph && trace_mode_ && (a == ":LEFT" || a == ":RIGHT")) {
         trace_x_ += (viewport_.xmax-viewport_.xmin)/100 * (a == ":LEFT" ? -1 : 1);
         command("trace " + format_number(trace_x_,17)); return;
     }
+    if (page_ == Page::Table && graph_split_ && graph_active_window_ == 0 &&
+        (a == ":LEFT" || a == ":RIGHT" || a == ":UP" || a == ":DOWN")) {
+        graph_dirty_ = true;
+        if (a == ":LEFT") viewport_.pan(-(viewport_.xmax - viewport_.xmin) / 10, 0);
+        else if (a == ":RIGHT") viewport_.pan((viewport_.xmax - viewport_.xmin) / 10, 0);
+        else viewport_.pan(0, (viewport_.ymax - viewport_.ymin) / 10 * (a == ":UP" ? 1 : -1));
+        return;
+    }
+    if (page_ == Page::Graph && graph_tab_ == 1 && graph_split_ && graph_active_window_ == 1) {
+        if (a == ":UP" || a == ":DOWN") {
+            const int maxOffset = std::max(0, table_row_limit() - 1);
+            if (a == ":UP") { if (table_offset_ > 0) --table_offset_; }
+            else table_offset_ = std::min(maxOffset, table_offset_ + 1);
+            return;
+        }
+        if (a == ":LEFT" || a == ":RIGHT") return;
+    }
     if (page_ == Page::Table) {
+        const int maxOffset = std::max(0, table_row_limit() - 1);
         if (a == ":UP") { if (table_offset_ > 0) --table_offset_; }
-        else if (a == ":DOWN") ++table_offset_;
+        else if (a == ":DOWN") table_offset_ = std::min(maxOffset, table_offset_ + 1);
         else if (a == ":GRAPH" || a == ":BACK" || a == ":EQUALS" || a == ":OK") page_ = Page::Graph;
         else if (a == ":HOME") page_ = Page::Home;
         else if (a == ":APPS") page_ = Page::Apps;
@@ -410,29 +705,36 @@ void Application::key(const KeyEvent &e) {
     graph_dirty_ = true;
     if ((a == ":EQUALS" || a == ":OK")) {
         if (page_ == Page::Graph) {
-            function_ = expr_.empty() ? "sin(x)" : expr_;
-            functions_[graph_selected_] = function_;
+            const std::string &saved = graph_expr_ref(graph_selected_);
+            function_ = expr_.empty() ? (saved.empty() ? std::string("sin(x)") : saved) : expr_;
+            graph_expr_ref(graph_selected_) = function_;
         } else
             calculate();
-    } else if (a == ":HOME")
+    } else if (a == ":HOME") {
+        modal_open_ = false;
         page_ = Page::Home;
-    else if (a == ":APPS")
+    } else if (a == ":APPS") {
+        modal_open_ = false;
         page_ = Page::Apps;
-    else if (a == ":HISTORY")
+    } else if (a == ":HISTORY")
         page_ = Page::History;
     else if (a == ":GRAPH") {
         if (page_ == Page::Graph) {
             if (!table_spec_set_) sync_table_from_viewport();
             page_ = Page::Table;
         } else {
-            function_ = expr_.empty() ? "sin(x)" : expr_;
-            functions_[graph_selected_] = function_;
+            const std::string &saved = graph_expr_ref(graph_selected_);
+            function_ = expr_.empty() ? (saved.empty() ? std::string("sin(x)") : saved) : expr_;
+            graph_expr_ref(graph_selected_) = function_;
             page_ = Page::Graph;
         }
-    } else if (a == ":SETTINGS")
-        page_ = Page::Settings;
-    else if (a == ":POWER")
-        page_ = Page::Diagnostics;
+    } else if (a == ":SETTINGS") {
+        open_modal(Page::Settings);
+        settings_selected_ = 0;
+    } else if (a == ":POWER") {
+        if (page_ == Page::Home) open_modal(Page::GetStarted);
+        else page_ = Page::Diagnostics;
+    }
     else if (a == ":BACK" || a == ":DELETE") {
         edit("back");
     } else if (a == ":CLEAR") {
@@ -441,8 +743,9 @@ void Application::key(const KeyEvent &e) {
         anchor_ = 0;
         result_.clear();
         message_.clear();
-    } else if (a == ":EXACT")
-        command("toggle exact");
+    } else if (a == ":EXACT") {
+        command("format key");
+    }
     else if (a == ":FRACTION")
         edit("fraction");
     else if (a == ":POWER")
@@ -496,15 +799,29 @@ Status Application::command(std::string_view cmd) {
         message_ = "Unavailable in exam lock";
         return Status::Blocked;
     }
+    if (cmd == "theme dark" || cmd == "theme light") {
+        dark_theme_ = cmd == "theme dark";
+        return Status::Ok;
+    }
     if (cmd == "camera" || cmd == "photos") {
         clear_photo_preview();
+        modal_open_ = false;
+        message_.clear();
         page_ = cmd == "camera" ? Page::Camera : Page::Photos;
         photo_delete_pending_ = false;
         photo_delete_id_ = 0;
         return Status::Ok;
     }
-    if (cmd == "variables") { page_ = Page::Variables; return Status::Ok; }
-    if (cmd == "tools") { if(page_!=Page::Tools)tools_origin_=page_; page_=Page::Tools; tool_field_=-1; tool_selected_=0; return Status::Ok; }
+    if (cmd == "variables") {
+        if (page_ != Page::Tools) tools_origin_ = page_;
+        open_modal(Page::Variables);
+        return Status::Ok;
+    }
+    if (cmd == "tools") {
+        if(page_!=Page::Tools)tools_origin_=page_;
+        open_modal(Page::Tools);
+        tool_field_=-1; tool_selected_=0; return Status::Ok;
+    }
     if (cmd == "save graph")
         return restricted_ ? Status::Blocked : Status::Ok;
     if(cmd=="solution next") {
@@ -520,31 +837,35 @@ Status Application::command(std::string_view cmd) {
         return set_variable(variable-'A',root.real())?Status::Ok:Status::Invalid;
     }
     if (cmd.substr(0, 10) == "quadratic ") {
-        std::istringstream in{std::string(cmd.substr(10))};
+        FastIn in{std::string(cmd.substr(10))};
         double a, b, c;
         if (!(in >> a >> b >> c))
             return Status::Invalid;
         auto r = solve_quadratic(a, b, c);
         equation_result_=r;solution_selected_=0;
-        tool_output_ = r.ok ? "" : "";
-        for (int i = 0; r.ok && i < r.count; ++i)
+        tool_output_ = r.ok ? ("DISC = " + format_number(b * b - 4 * a * c, precision_, number_format_) + "\n") : "";
+        const bool repeated = r.ok && r.count == 2 && r.roots[0] == r.roots[1];
+        for (int i = 0; r.ok && i < r.count; ++i) {
+            if (repeated && i == 1) continue;
             tool_output_ +=
                 "X" + std::to_string(i + 1) + " = " + format_number(r.roots[i].real()) +
                 (r.roots[i].imag() == 0 ? "" : " + (" + format_number(r.roots[i].imag()) + ")*i") +
-                "\n";
+                (repeated ? " (MULT 2)" : "") + "\n";
+        }
         tool_conditions_ = r.message;
         if (!r.ok)
             tool_output_ = r.message;
+        eq_mode_ = 1; eq_tab_ = 3;
         page_ = Page::Equations;
         return r.ok ? Status::Ok : Status::Invalid;
     }
     if (cmd.substr(0, 8) == "minimum " || cmd.substr(0, 8) == "maximum ") {
-        std::istringstream in{std::string(cmd.substr(8))};
+        FastIn in{std::string(cmd.substr(8))};
         double a, b;
         std::string expression;
         if (!(in >> a >> b))
             return Status::Invalid;
-        std::getline(in, expression);
+        getline(in, expression);
         auto r = find_extremum(expression, a, b, cmd.substr(0, 7) == "maximum", env_);
         tool_output_ = r.ok ? "x = " + format_number(r.value) : r.message;
         tool_conditions_ = r.message;
@@ -556,19 +877,93 @@ Status Application::command(std::string_view cmd) {
         page_ = Page::Table;
         return Status::Ok;
     }
-    if (cmd.substr(0, 6) == "table ") {
-        std::istringstream in{std::string(cmd.substr(6))};
+    if (cmd == "table range") {
+        table_list_ = 0; table_custom_on_ = false; table_custom_x_.clear(); table_offset_ = 0;
+        page_ = Page::Table;
+        return Status::Ok;
+    }
+    if (cmd == "table list" || cmd.substr(0, 11) == "table list ") {
+        FastIn in{std::string(cmd.size() > 10 ? cmd.substr(11) : "")};
+        int listNo = 0;
+        if (!(in >> listNo) || listNo < 1 || listNo > kStatsListCount)
+            return Status::Invalid;
+        if (stats_list_size(listNo - 1) == 0) {
+            message_ = "List " + std::to_string(listNo) + " is empty";
+            return Status::Invalid;
+        }
+        table_list_ = listNo; table_offset_ = 0; table_spec_set_ = true;
+        tool_output_.clear();
+        page_ = Page::Table;
+        return Status::Ok;
+    }
+    if (cmd == "table delete") {
+        table_list_ = 0; table_custom_on_ = true; table_custom_x_.clear();
+        table_offset_ = 0; table_spec_set_ = true;
+        message_ = "Table deleted"; page_ = Page::Table; return Status::Ok;
+    }
+    if (cmd.rfind("table row ", 0) == 0) {
+        FastIn in{std::string(cmd.substr(10))};
+        std::string op;
+        int row = 0;
+        double x = 0;
+        if (!(in >> op)) return Status::Invalid;
+        const bool isAdd = op == "add", isIns = op == "insert", isDel = op == "delete", isEdit = op == "edit";
+        if ((!isAdd && !isIns && !isDel && !isEdit) || (isAdd && !(in >> x)) ||
+            ((isIns || isEdit) && !(in >> row >> x)) || (isDel && !(in >> row)) ||
+            ((isAdd || isIns || isEdit) && !std::isfinite(x)))
+            return Status::Invalid;
+        const bool inList = table_list_ >= 1 && table_list_ <= kStatsListCount;
+        if (inList) {
+            if (isAdd) {
+                if (!stats_list_append(table_list_ - 1, x)) return Status::Blocked;
+            } else {
+                auto &lst = stats_list_mut(table_list_ - 1);
+                if (row < 1 || row > static_cast<int>(lst.size()) + (isIns ? 1 : 0)) return Status::Invalid;
+                if (isIns) {
+                    if (static_cast<int>(lst.size()) >= kStatsListMax ||
+                        stats_total_values() >= kStatsTotalValueBudget) return Status::Blocked;
+                    lst.insert(lst.begin() + (row - 1), x);
+                } else if (isDel) lst.erase(lst.begin() + (row - 1));
+                else lst[static_cast<std::size_t>(row - 1)] = x;
+            }
+        } else {
+            if (!table_custom_on_) table_materialize_rows();
+            const int n = static_cast<int>(table_custom_x_.size());
+            if (isAdd) {
+                if (n >= kTableCustomMax) return Status::Blocked;
+                table_custom_x_.push_back(x);
+            } else {
+                if (row < 1 || row > n + (isIns ? 1 : 0)) return Status::Invalid;
+                if (isIns) {
+                    if (n >= kTableCustomMax) return Status::Blocked;
+                    table_custom_x_.insert(table_custom_x_.begin() + (row - 1), x);
+                } else if (isDel) table_custom_x_.erase(table_custom_x_.begin() + (row - 1));
+                else table_custom_x_[static_cast<std::size_t>(row - 1)] = x;
+            }
+        }
+        if (isDel && table_offset_ > 0 && table_offset_ >= table_row_limit())
+            table_offset_ = std::max(0, table_row_limit() - 1);
+        message_ = isAdd ? "Table row added" : isIns ? "Table row inserted" :
+                   isDel ? "Table row deleted" : "Table row x updated";
+        table_spec_set_ = true;
+        page_ = Page::Table;
+        return Status::Ok;
+    }
+    if (cmd.substr(0, 6) == "table " && cmd.rfind("table store", 0) != 0 &&
+        cmd.rfind("table list", 0) != 0 && cmd.rfind("table row", 0) != 0) {
+        FastIn in{std::string(cmd.substr(6))};
         double x, step;
         int n;
         if (!(in >> x >> step >> n) || !std::isfinite(x) || !std::isfinite(step) || n < 1 || n > 12)
             return Status::Invalid;
         table_start_ = x; table_step_ = step; table_rows_ = n;
+        table_list_ = 0; table_custom_on_ = false; table_custom_x_.clear();
         table_offset_ = 0; table_spec_set_ = true;
         tool_output_.clear();
         auto env = env_;
         for (int i = 0; i < n; ++i) {
             env.x = x + i * step;
-            auto r = calc_.evaluate(functions_[graph_selected_], env);
+            auto r = calc_.evaluate(graph_expr_ref(graph_selected_), env);
             tool_output_ += format_number(env.x, 6) + " : " +
                             (r ? format_number(r.value, 8) : math_error_name(r.error)) + "\n";
         }
@@ -577,6 +972,7 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd == "equations" || cmd == "matrices" || cmd == "statistics") {
+        if (cmd == "equations") eq_tab_ = 0;
         page_ = cmd == "equations"  ? Page::Equations
                 : cmd == "matrices" ? Page::Matrices
                                     : Page::Statistics;
@@ -587,6 +983,7 @@ Status Application::command(std::string_view cmd) {
         if (cmd.substr(0, prefix.size()) == prefix) {
             auto s = symbolic(op, cmd.substr(prefix.size()));
             page_ = Page::Equations;
+            eq_mode_ = 2; eq_tab_ = 2;
             tool_output_ = s.ok ? s.expression : s.error;
             tool_conditions_ = s.conditions;
             return s.ok ? Status::Ok : Status::Invalid;
@@ -594,7 +991,7 @@ Status Application::command(std::string_view cmd) {
     }
     if (cmd.substr(0, 5) == "root " || cmd.substr(0, 9) == "integral " ||
         cmd.substr(0, 11) == "derivative ") {
-        std::istringstream in{std::string(cmd)};
+        FastIn in{std::string(cmd)};
         std::string op, expression;
         double a, b = 0;
         in >> op;
@@ -602,7 +999,7 @@ Status Application::command(std::string_view cmd) {
             return Status::Invalid;
         if (op != "derivative" && !(in >> b))
             return Status::Invalid;
-        std::getline(in, expression);
+        getline(in, expression);
         AnalysisResult result = op == "root"       ? find_root(expression, a, b, env_)
                                 : op == "integral" ? numerical_integral(expression, a, b, env_)
                                                    : numerical_derivative(expression, a, env_);
@@ -612,17 +1009,19 @@ Status Application::command(std::string_view cmd) {
         tool_conditions_ = result.message + " / evaluations " + std::to_string(result.evaluations) +
                            " / estimate " + format_number(result.error, 5);
         page_ = Page::Equations;
+        eq_mode_ = 2; eq_tab_ = 2;
         return result.ok ? Status::Ok : Status::Invalid;
     }
     if (cmd.substr(0, 9) == "function ") {
-        std::istringstream in{std::string(cmd.substr(9))};
+        FastIn in{std::string(cmd.substr(9))};
         int n;
         if (!(in >> n) || n < 1 || n > 4)
             return Status::Invalid;
         std::string expression;
-        std::getline(in, expression);
+        getline(in, expression);
         if (!expression.empty() && expression[0] == ' ')
             expression.erase(0, 1);
+        graph_apply_suffix(n - 1, expression);
         if (expression.size() > 256)
             return Status::Invalid;
         functions_[n - 1] = expression;
@@ -633,7 +1032,7 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd.substr(0, 5) == "show ") {
-        std::istringstream in{std::string(cmd.substr(5))};
+        FastIn in{std::string(cmd.substr(5))};
         int n, value;
         if (!(in >> n >> value) || n < 1 || n > 4 || (value != 0 && value != 1))
             return Status::Invalid;
@@ -650,7 +1049,7 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd.substr(0, 9) == "viewport ") {
-        std::istringstream in{std::string(cmd.substr(9))};
+        FastIn in{std::string(cmd.substr(9))};
         Viewport v;
         if (!(in >> v.xmin >> v.xmax >> v.ymin >> v.ymax) || !std::isfinite(v.xmin) ||
             !std::isfinite(v.xmax) || !std::isfinite(v.ymin) || !std::isfinite(v.ymax) ||
@@ -662,12 +1061,12 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd.substr(0, 6) == "trace ") {
-        std::istringstream in{std::string(cmd.substr(6))};
+        FastIn in{std::string(cmd.substr(6))};
         if (!(in >> trace_x_) || !std::isfinite(trace_x_) || std::abs(trace_x_) > 1e9)
             return Status::Invalid;
         auto e = env_;
         e.x = trace_x_;
-        auto r = calc_.evaluate(functions_[graph_selected_], e);
+        auto r = calc_.evaluate(graph_expr_ref(graph_selected_), e);
         tool_output_ = r ? "x=" + format_number(trace_x_) + " y=" + format_number(r.value)
                          : math_error_name(r.error);
         page_ = Page::Graph;
@@ -701,7 +1100,7 @@ Status Application::command(std::string_view cmd) {
             matrix_cell_ = 0;
             return Status::Ok;
         }
-        std::istringstream in{std::string(op)};
+        FastIn in{std::string(op)};
         std::string verb;
         in >> verb;
         int r, c;
@@ -724,56 +1123,99 @@ Status Application::command(std::string_view cmd) {
     }
     if (cmd.substr(0,9)=="data set " || cmd.substr(0,12)=="data delete ") {
         bool remove=cmd.substr(0,12)=="data delete ";
-        std::istringstream in{std::string(cmd.substr(remove?12:9))};
+        FastIn in{std::string(cmd.substr(remove?12:9))};
         unsigned index; double value=0;
-        if(!(in>>index) || index<1 || index>stats_count_ || (!remove && (!(in>>value)||!std::isfinite(value)))) return Status::Invalid;
-        if(remove) {for(unsigned i=index;i<stats_count_;++i)stats_data_[i-1]=stats_data_[i];stats_data_[--stats_count_]=0;}
-        else stats_data_[index-1]=value;
+        const unsigned n0=stats_list_size(0);
+        if(!(in>>index) || index<1 || index>n0 || (!remove && (!(in>>value)||!std::isfinite(value)))) return Status::Invalid;
+        auto &list=stats_list_mut(0);
+        if(remove) list.erase(list.begin()+static_cast<std::ptrdiff_t>(index-1));
+        else list[index-1]=value;
         tool_output_="Dataset updated";return Status::Ok;
     }
     if (cmd.substr(0, 9) == "data add ") {
-        if (stats_count_ == 256)
-            return Status::Blocked;
         auto r = calc_.evaluate(cmd.substr(9), env_);
         if (!r)
             return Status::Invalid;
-        stats_data_[stats_count_++] = r.value;
+        if (!stats_list_append(0, r.value)) {
+            message_ = stats_list_size(0) >= static_cast<unsigned>(kStatsListMax)
+                           ? "List 1 full (999 values)"
+                           : "Statistics storage budget full (2048 values)";
+            return Status::Blocked;
+        }
         tool_output_ = "Added " + format_number(r.value);
         page_ = Page::Statistics;
         return Status::Ok;
     }
     if (cmd == "data clear confirm") {
-        stats_count_ = 0;
+        stats_list_clear_index(0);
         tool_output_.clear();
         return Status::Ok;
     }
     if (cmd == "stats") {
         double sum = 0, sumsq = 0;
-        for (unsigned i = 0; i < stats_count_; ++i) {
-            sum += stats_data_[i];
-            sumsq += stats_data_[i] * stats_data_[i];
+        const double *values = stats_list_data(0);
+        const unsigned count = stats_list_size(0);
+        for (unsigned i = 0; i < count; ++i) {
+            sum += values[i];
+            sumsq += values[i] * values[i];
         }
-        auto s = statistics(stats_data_.data(), stats_count_);
+        auto s = statistics(values, count);
         page_ = Page::Statistics;
+        stats_tab_ = 3;
         tool_output_ = s.ok ? "MEAN " + format_number(s.mean) + "\nMEDIAN " +
                                   format_number(s.median) + "\nSAMPLE VAR " +
                                   format_number(s.sample_variance) + "\nPOP VAR " +
                                   format_number(s.population_variance) + "\nQ1 " +
-                                  format_number(s.q1) + "  Q3 " + format_number(s.q3) + "\nMIN " + format_number(s.min) + "  MAX " + format_number(s.max) + "\nSAMPLE SD " + format_number(std::sqrt(s.sample_variance)) + "\nPOP SD " + format_number(std::sqrt(s.population_variance)) + "\nN " + std::to_string(stats_count_) + "  SUM " + format_number(sum) + "  SUMSQ " + format_number(sumsq)
+                                  format_number(s.q1) + "  Q3 " + format_number(s.q3) + "\nMIN " + format_number(s.min) + "  MAX " + format_number(s.max) + "\nSAMPLE SD " + format_number(std::sqrt(s.sample_variance)) + "\nPOP SD " + format_number(std::sqrt(s.population_variance)) + "\nN " + std::to_string(count) + "  SUM " + format_number(sum) + "  SUMSQ " + format_number(sumsq)
                             : s.error;
         tool_conditions_ = "Welford variance; quartiles exclude odd median";
         return s.ok ? Status::Ok : Status::Invalid;
     }
     if (cmd == "apps") {
+        app_page_ = app_selected_ = 0;
+        modal_open_ = false;
         page_ = Page::Apps;
         return Status::Ok;
     }
     if (cmd == "history") {
+        modal_open_ = false;
         page_ = Page::History;
         return Status::Ok;
     }
-    if (cmd == "functions") {
+    if (cmd == "functions" || cmd == "catalog") {
+        modal_open_ = false;
         page_ = Page::Functions;
+        catalog_view_ = 0;
+        return Status::Ok;
+    }
+    if (cmd == "catalog history") {
+        modal_open_ = false; page_ = Page::Functions; catalog_view_ = 1; catalog_history_sel_ = 0;
+        return Status::Ok;
+    }
+    if (cmd == "catalog all") {
+        modal_open_ = false; page_ = Page::Functions; catalog_view_ = 0;
+        return Status::Ok;
+    }
+    if (cmd == "catalog pin") {
+        const int idx = catalog_view_ ? catalog_history_at(catalog_history_sel_) : function_selected_;
+        if (idx < 0 || idx >= catalog_count) return Status::Invalid;
+        catalog_pins_ ^= (1u << idx);
+        message_ = ((catalog_pins_ >> idx) & 1u) ? "Pinned in History" : "Unpinned";
+        return Status::Ok;
+    }
+    if (cmd == "catalog clear") {
+        catalog_history_ = {};
+        catalog_history_count_ = 0;
+        catalog_pins_ = 0;
+        catalog_view_ = 0;
+        catalog_history_sel_ = 0;
+        return Status::Ok;
+    }
+    if (cmd == "catalog use") {
+        const int idx = function_selected_;
+        if (idx < 0 || idx >= catalog_count) return Status::Invalid;
+        catalog_record_use(idx);
+        insert(function_catalog[idx]);
         return Status::Ok;
     }
     if (cmd == "save session") { pending_job_="save session";return restricted_?Status::Blocked:Status::Ok; }
@@ -785,6 +1227,12 @@ Status Application::command(std::string_view cmd) {
         return edit(cmd.substr(5)) ? Status::Ok : Status::Invalid;
     if (cmd.substr(0, 7) == "insert ")
         return insert(cmd.substr(7)) ? Status::Ok : Status::Invalid;
+    if (cmd == "format key" && format_key_menu_) {
+        open_modal(Page::FormatMenu);
+        format_menu_selected_ = format_view_;
+        return Status::Ok;
+    }
+    if (cmd == "format key") cmd = exact_mode_ ? "approx" : "exact";
     if (cmd == "toggle exact" || cmd == "exact" || cmd == "approx") {
         if (exam_guard_ && cmd != "approx") {
             message_ = "Exact tools unavailable in exam lock";
@@ -803,7 +1251,7 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd.substr(0, 10) == "precision ") {
-        std::istringstream in(std::string(cmd.substr(10)));
+        FastIn in(std::string(cmd.substr(10)));
         int n;
         std::string tail;
         if (!(in >> n) || n < 1 || n > 17 || (in >> tail))
@@ -813,6 +1261,7 @@ Status Application::command(std::string_view cmd) {
     }
     if (cmd.substr(0, 7) == "format ") {
         auto v = cmd.substr(7);
+        if (v == "menu") { open_modal(Page::FormatMenu); format_menu_selected_ = format_view_; return Status::Ok; }
         if (v != "general" && v != "scientific" && v != "engineering")
             return Status::Invalid;
         number_format_ = v == "general"      ? NumberFormat::General
@@ -820,9 +1269,29 @@ Status Application::command(std::string_view cmd) {
                                              : NumberFormat::Engineering;
         return Status::Ok;
     }
+    if (cmd.substr(0, 7) == "result ") {
+        auto v = cmd.substr(7);
+        if (v == "auto") format_view_ = 0;
+        else if (v == "decimal") format_view_ = 1;
+        else if (v == "mixed") format_view_ = 2;
+        else if (v == "improper") format_view_ = 3;
+        else if (v == "dms" || v == "sexagesimal") format_view_ = 4;
+        else if (v == "eng" || v == "engineering") format_view_ = 5;
+        else if (v == "reng" || v == "reverse") format_view_ = 6;
+        else return Status::Invalid;
+        return Status::Ok;
+    }
+    if (cmd.substr(0, 12) == "complexmode " || cmd.substr(0, 12) == "complex mode") {
+        auto v = cmd.size() > 12 ? cmd.substr(12) : std::string_view{};
+        if (v == "real") complex_mode_ = 0;
+        else if (v == "rect" || v == "a+bi") complex_mode_ = 1;
+        else if (v == "polar") complex_mode_ = 2;
+        else return Status::Invalid;
+        return Status::Ok;
+    }
     if (cmd.substr(0,10)=="store ans " && cmd.size()==11 && cmd[10]>='A' && cmd[10]<='Z') {store_answer(cmd[10]-'A');return Status::Ok;}
     if (cmd.substr(0, 6) == "store ") {
-        std::istringstream in(std::string(cmd.substr(6)));
+        FastIn in(std::string(cmd.substr(6)));
         char name;
         double value;
         std::string tail;
@@ -866,11 +1335,22 @@ Status Application::command(std::string_view cmd) {
         page_ = Page::Home;
         return calculate() ? Status::Ok : Status::Invalid;
     }
-    if (cmd.substr(0, 6) == "graph ") {
-        if (!set_expression(cmd.substr(6)))
+    if (cmd.substr(0, 6) == "graph " && cmd.rfind("graph solve", 0) != 0 &&
+        cmd.rfind("graph type", 0) != 0 && cmd.rfind("graph split", 0) != 0 &&
+        cmd.rfind("graph ineq", 0) != 0 && cmd.rfind("graph modify", 0) != 0 &&
+        cmd.rfind("graph sketch", 0) != 0 && cmd.rfind("graph select", 0) != 0 &&
+        cmd.rfind("graph view", 0) != 0 && cmd.rfind("graph draw", 0) != 0 &&
+        cmd.rfind("graph template", 0) != 0 && cmd.rfind("graph domain", 0) != 0 &&
+        cmd.rfind("graph sweep", 0) != 0 && cmd.rfind("graph plist", 0) != 0 &&
+        cmd.rfind("graph style", 0) != 0 && cmd.rfind("graph color", 0) != 0 &&
+        cmd.rfind("graph link", 0) != 0 && cmd.rfind("graph preset", 0) != 0 &&
+        cmd.rfind("graph active", 0) != 0 && cmd.rfind("graph window", 0) != 0) {
+        std::string pending = std::string(cmd.substr(6));
+        graph_apply_suffix(graph_selected_, pending);
+        if (!set_expression(pending))
             return Status::Invalid;
         function_ = expr_;
-        functions_[graph_selected_] = function_;
+        graph_expr_ref(graph_selected_) = function_;
         graph_dirty_ = true;
         page_ = Page::Graph;
         return Status::Ok;
@@ -882,7 +1362,8 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd == "settings") {
-        page_ = Page::Settings;
+        open_modal(Page::Settings);
+        settings_selected_ = 0;
         return Status::Ok;
     }
     if (cmd == "keyboard") {
@@ -890,6 +1371,7 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     }
     if (cmd == "diagnostics") {
+        modal_open_ = false;
         page_ = Page::Diagnostics;
         return Status::Ok;
     }
@@ -908,14 +1390,39 @@ Status Application::command(std::string_view cmd) {
         graph_dirty_ = true;
         return Status::Ok;
     }
+    if (cmd.substr(0, 12) == "sim battery ") {
+        auto arg = cmd.substr(12);
+        if (arg == "off" || arg == "none") {
+            sim_battery_mv_ = -1;
+            sim_charging_ = false;
+            return Status::Ok;
+        }
+        FastIn in{std::string(arg)};
+        int mv = -1;
+        if (!(in >> mv) || mv < 2500 || mv > 4500)
+            return Status::Invalid;
+        sim_battery_mv_ = mv;
+        return Status::Ok;
+    }
+    if (cmd.substr(0, 13) == "sim charging ") {
+        FastIn in{std::string(cmd.substr(13))};
+        int on = 0;
+        if (!(in >> on) || (on != 0 && on != 1))
+            return Status::Invalid;
+        sim_charging_ = on != 0;
+        return Status::Ok;
+    }
     if (cmd == "status")
         return Status::Ok;
     if (cmd == "exam") {
+        modal_open_ = false;
         restricted_ = true;
         exam_guard_ = true;
         exam_requested_ = true;
         exam_armed_ = false;
         exact_mode_ = false;
+        sim_battery_mv_ = -1;
+        sim_charging_ = false;
         clear_photo_preview();
         photo_catalog_ = {}; photo_capacity_ = {}; photo_selected_ = 0;
         photo_delete_id_ = 0;
@@ -927,7 +1434,11 @@ Status Application::command(std::string_view cmd) {
         keymap_ = default_keymap();
         exact_variables_ = {}; undo_ = {}; redo_ = {}; undo_count_ = redo_count_ = 0;
         tool_entry_.clear();tool_fields_={};pending_job_.clear();function_query_.clear();graph_note_="Sampling / input remains active";
+        catalog_history_={};catalog_history_count_=0;catalog_pins_=0;catalog_view_=0;catalog_history_sel_=0;
+        clipboard_.clear(); overwrite_=false;
         store_pending_=clear_pending_=trace_mode_=false;tool_field_=-1;page_=Page::Home;
+        app_page_=0;app_selected_=0;modal_open_=false;format_view_=0;complex_mode_=0;
+        home_history_browse_=false;home_history_selected_=-1;
         functions_ = {{"sin(x)", "", "", ""}};
         visible_.fill(true);
         viewport_ = {};
@@ -942,8 +1453,9 @@ Status Application::command(std::string_view cmd) {
         ast_.count=0;ast_.root=-1;ast_.source.clear();ast_.error.clear();
         for(auto &node:ast_.nodes)node={};
         ast_source_.clear();
-        stats_data_ = {};
-        stats_count_ = 0;
+        for (auto &file : stats_files_)
+            for (auto &list : file) StatsList().swap(list);
+        stats_row_ = 0;
         matrix_ = Matrix(2, 2);
         matrix_operand_=Matrix(2,2);equation_result_={};
         tool_output_.clear();
@@ -968,15 +1480,19 @@ Status Application::command(std::string_view cmd) {
         return power_.request_charge(true);
     if (cmd.substr(0, 5) == "zoom ") {
         graph_dirty_ = true;
-        std::istringstream in(std::string(cmd.substr(5)));
+        FastIn in(std::string(cmd.substr(5)));
         double n;
         return in >> n && viewport_.zoom(n) ? Status::Ok : Status::Invalid;
     }
     if (cmd.substr(0, 4) == "pan ") {
         graph_dirty_ = true;
-        std::istringstream in(std::string(cmd.substr(4)));
+        FastIn in(std::string(cmd.substr(4)));
         double x, y;
         return in >> x >> y && viewport_.pan(x, y) ? Status::Ok : Status::Invalid;
+    }
+    {
+        Status extra = extra_command(cmd);
+        if (extra != Status::Invalid) return extra;
     }
     return Status::Invalid;
 }
@@ -996,6 +1512,55 @@ bool Application::set_photo_preview(std::shared_ptr<const JpegPreview> preview, 
     photo_delete_id_ = 0;
     return true;
 }
+void Application::advance_time(uint64_t now_ms) {
+    if (!realtime_clock_init_) {
+        realtime_clock_init_ = true;
+        realtime_last_ms_ = now_ms;
+        return;
+    }
+    if (now_ms <= realtime_last_ms_) {
+        realtime_last_ms_ = now_ms;
+        return;
+    }
+    uint64_t elapsed = now_ms - realtime_last_ms_;
+    realtime_last_ms_ = now_ms;
+    if (elapsed > 500) elapsed = 500; // cap catch-up after stalls / wake
+    if (power_.state() != PowerState::Active || modal_open_) {
+        realtime_accum_ms_ = 0;
+        return;
+    }
+    int interval_ms = 0, mode = 0;
+    if (page_ == Page::Dyna && dyna_playing_ && dyna_tab_ == 2) {
+        interval_ms = 220 / std::clamp(dyna_speed_, 1, 4);
+        mode = 1;
+    } else if (page_ == Page::Graph3D && graph3d_auto_ && graph3d_tab_ == 1) {
+        interval_ms = 80;
+        mode = 2;
+    } else if (page_ == Page::Geometry && geom_anim_active_ && !geom_anim_paused_) {
+        interval_ms = 140 / std::clamp(geom_anim_speed_, 1, 8);
+        mode = 3;
+    }
+    if (!mode) {
+        realtime_accum_ms_ = 0;
+        return;
+    }
+    realtime_accum_ms_ += static_cast<uint32_t>(elapsed);
+    int steps = 0;
+    while (realtime_accum_ms_ >= static_cast<uint32_t>(interval_ms) && steps < 6) {
+        realtime_accum_ms_ -= static_cast<uint32_t>(interval_ms);
+        ++steps;
+        Status status = Status::Ok;
+        if (mode == 1) status = extra_command("dyna tick");
+        else if (mode == 2) status = extra_command("graph3d tick");
+        else status = extra_command("geom anim tick");
+        if (status != Status::Ok) {
+            realtime_accum_ms_ = 0;
+            break;
+        }
+        ++realtime_ticks_;
+    }
+    if (realtime_accum_ms_ > 1000) realtime_accum_ms_ = 0;
+}
 void Application::cycle_angle(int delta) {
     int mode = env_.gradian ? 2 : env_.degrees ? 1 : 0;
     mode = (mode + delta) % 3;
@@ -1008,437 +1573,528 @@ void Application::sync_table_from_viewport() {
     table_start_ = viewport_.xmin;
     table_step_ = (viewport_.xmax - viewport_.xmin) / 10;
     table_rows_ = 11;
+    table_list_ = 0;
+    table_custom_on_ = false;
+    table_custom_x_.clear();
     table_offset_ = 0;
     table_spec_set_ = false;
 }
 void Application::render(Framebuffer &f) {
-    auto start = std::chrono::steady_clock::now();
-    if (!f.ready())
-        return;
-    f.logical_size(854, 480);
-    constexpr uint16_t bg = 0xef7d, ink = 0x10e5, accent = 0x25b8, muted = 0x5b4e, white = 0xffff;
-    if (power_.state() != PowerState::Active) {
-        f.clear(0);
-        f.text(30, 200, "HOST POWER STATE / NO HARDWARE TRANSITION", white, 2);
-        return;
-    }
-    f.clear(bg);
-    f.rect(0, 0, 854, 34, ink);
-    f.text(16, 9, "pop!calc", white, 2);
-    f.text(340, 9, env_.gradian ? "GRA" : env_.degrees ? "DEG" : "RAD", white, 2);
-    if (exam_confirmed_)
-        f.text(430, 9, "EXAM LOCK", white, 2);
-    else if (restricted_)
-        f.text(430, 9, "RESTRICTED", white, 2);
-    if (shift_ || alpha_)
-        f.text(267, 9, shift_ ? "SHIFT" : "ALPHA", white, 2);
-    f.text(600, 9, "BAT --  OFFLINE", white, 2);
-    f.text(20, 50, title_name(page_), accent, 3);
-    if (page_ == Page::Tools || page_ == Page::Variables) {
-        render_context(f);
-    } else if (page_ == Page::Home) {
-        auto view = expr_.empty() ? std::string("ENTER AN EXPRESSION")
-                                  : expr_.substr(cursor_ > 40 ? cursor_ - 40 : 0, 80);
-        if (ast_source_ != expr_) {
-            ast_.parse(expr_);
-            ast_source_ = expr_;
-        }
-        MathLayout layout(ast_);
-        auto box = layout.measure(2);
-        if (ast_.root >= 0 && box.width <= 750 && box.ascent + box.descent <= 100)
-            layout.draw(f, 24, 100 + box.ascent / 2, 2, ink, cursor_,anchor_);
-        else {
-            auto offset=cursor_>40?cursor_-40:0;
-            auto left=std::max(offset,std::min(cursor_,anchor_)),right=std::min(offset+41,std::max(cursor_,anchor_));
-            if(right>left)f.rect(24+int(left-offset)*18,94,int(right-left)*18,25,0xcebb);
-            f.text(24, 96, view.substr(0, 41), ink, 3, false);
-            int cx = 24 + int(cursor_ > 40 ? 40 : cursor_) * 18;
-            f.line(cx, 119, cx, 124, accent);
-        }
-        f.line(24, 181, 776, 181, muted);
-        f.text(24, 196, "= " + result_.substr(0, 39), accent, 3, false);
-        f.text(24, 239, message_.substr(0, 62), muted, 2, false);
-        f.text(20, 275, "HISTORY", muted, 2);
-        auto begin = history_count_ > 4 ? history_count_ - 4 : 0;
-        int y = 305;
-        for (auto i = begin; i < history_count_; ++i) {
-            f.text(20, y, history_[i].expression.substr(0, 36) + " = " + history_[i].result, ink,
-                   2);
-            y += 28;
-        }
-    } else if (page_ == Page::Apps) {
-        const char *names[] = {
-            "RUN-MAT", "GRAPH/TABLE", "HISTORY", "CATALOG",
-            "EQUATION", "MATRIX", "STATISTICS", "SETUP",
-            "KEY TEST", "SYSTEM", "CAMERA", "PHOTOS"};
-        app_selected_ = std::clamp(app_selected_, 0, 11);
-        // Tiles fill column-major (4 rows x 3 cols), matching key navigation.
-        for (int i = 0; i < 12; ++i) {
-            const int x = 24 + (i / 4) * 256, y = 84 + (i % 4) * 80;
-            if (i == app_selected_)
-                f.rect(x - 4, y - 6, 244, 62, 0xdedb);
-            f.text(x + 10, y + 12, names[i], i == app_selected_ ? accent : ink, 2, false);
-            f.text(x + 10, y + 40, std::to_string(i + 1), muted, 1, false);
-        }
-        f.text(24, 414, "ARROWS SELECT / OK OPEN / HOME = RUN-MAT", muted, 1, false);
-    } else if (page_ == Page::Camera || page_ == Page::Photos) {
-        if (restricted_) {
-            f.text(24, 112, "BLOCKED IN RESTRICTED MODE", ink, 2, false);
-            f.text(24, 158, "CAMERA AND STORED PHOTOS ARE INACCESSIBLE", muted, 2, false);
-            f.text(24, 410, "HOME RETURN / SHIFT+HOME APPS", muted, 1, false);
-        } else if (page_ == Page::Camera) {
-            f.text(24, 96, "LIVE PREVIEW AND SENSOR CAPTURE: UNAVAILABLE", muted, 2, false);
-            f.text(24, 132, ("MOTION: " + camera_status_).substr(0, 61), accent, 2, false);
-            const char *items[] = {"EXTEND CAMERA", "RETRACT CAMERA", "STOP MOTION",
-                                   "CAPTURE / SENSOR HARDWARE UNAVAILABLE"};
-            camera_selected_ = std::clamp(camera_selected_, 0, 3);
-            for (int i = 0; i < 4; ++i) {
-                const int y = 190 + i * 40;
-                if (i == camera_selected_) f.rect(18, y - 6, 760, 32, 0xdedb);
-                f.text(28, y, items[i], i == camera_selected_ ? accent : ink, 2, false);
-            }
-            f.text(24, 365, "NO SYNTHETIC CAMERA IMAGE IS DISPLAYED", muted, 1, false);
-            f.text(24, 394, message_.substr(0, 95), muted, 1, false);
-            f.text(24, 422, "UP/DOWN CHOOSE / = REQUEST / AC STOP / HOME RETURN", muted, 1, false);
-        } else if (photo_viewing_ && photo_preview_ && photo_preview_->pixels) {
-            const auto &image = *photo_preview_;
-            // Fit inside the same logical canvas at every display resolution.
-            // Integer destination boundaries partition the image without holes.
-            constexpr int left = 24, top = 92, box_width = 752, box_height = 288;
-            // The supported screens have slightly different aspect ratios.
-            // Compensate for logical-to-physical scaling so photos are not
-            // stretched when the surrounding UI uses its 800 x 480 canvas.
-            const uint64_t ratio_width = uint64_t(image.width) * f.height() * uint64_t(f.logical_width());
-            const uint64_t ratio_height = uint64_t(image.height) * f.width() * uint64_t(f.logical_height());
-            int width = box_width, height = int((uint64_t(box_width) * ratio_height + ratio_width / 2) / ratio_width);
-            if (height > box_height) {
-                height = box_height;
-                width = int((uint64_t(box_height) * ratio_width + ratio_height / 2) / ratio_height);
-            }
-            width = std::max(width, 1); height = std::max(height, 1);
-            const int x = left + (box_width - width) / 2, y = top + (box_height - height) / 2;
-            f.rect(left, top, box_width, box_height, 0);
-            f.blit_rgb565(image.pixels.get(), image.pixel_count, image.width,
-                          image.height, x, y, width, height);
-            std::string name = "PHOTO ID " + std::to_string(photo_preview_id_);
-            const auto count = std::min(photo_catalog_.count, photo_catalog_.entries.size());
-            for (std::size_t i = 0; i < count; ++i)
-                if (photo_catalog_.entries[i].id == photo_preview_id_) name = photo_catalog_.entries[i].name;
-            for (char &c : name) if (static_cast<unsigned char>(c) < 32 || static_cast<unsigned char>(c) >= 127) c = '?';
-            f.text(24, 389, name.substr(0, 100), ink, 1, false);
-            f.text(24, 405, "SOURCE " + std::to_string(image.source_width) + " X " + std::to_string(image.source_height) +
-                " / PREVIEW " + std::to_string(image.width) + " X " + std::to_string(image.height), muted, 1, false);
-            f.text(24, 422, photo_status_.substr(0, 100), accent, 1, false);
-            f.text(24, 439, "BACK / EXACT CATALOG / UP DOWN SELECT / HOME RETURN", muted, 1, false);
-        } else {
-            const auto count = std::min(photo_catalog_.count, photo_catalog_.entries.size());
-            if (count) photo_selected_ = std::min(photo_selected_, count - 1);
-            else photo_selected_ = 0;
-            f.text(24, 93, "FILE CATALOG / EXACT VIEW / = VERIFY", muted, 2, false);
-            f.text(24, 122, "FILES " + std::to_string(count) + "/" + std::to_string(photo_capacity_.max_files) +
-                "   BYTES " + std::to_string(photo_capacity_.used_bytes) + "/" + std::to_string(photo_capacity_.capacity_bytes), muted, 1, false);
-            if (!count) f.text(24, 182, "NO CATALOG ENTRIES / AC REFRESH", ink, 2, false);
-            const auto begin = photo_selected_ > 2 ? photo_selected_ - 2 : 0;
-            for (auto i = begin; i < count && i < begin + 5; ++i) {
-                const auto &photo = photo_catalog_.entries[i];
-                const int y = 160 + int(i - begin) * 44;
-                if (i == photo_selected_) f.rect(18, y - 5, 760, 38, 0xdedb);
-                auto name = photo.name.substr(0, 44);
-                for (char &c : name) if (static_cast<unsigned char>(c) < 32 || static_cast<unsigned char>(c) >= 127) c = '?';
-                f.text(28, y, std::to_string(i + 1) + ". " + name, i == photo_selected_ ? accent : ink, 2, false);
-                f.text(44, y + 19, std::to_string(photo.width) + " X " + std::to_string(photo.height) +
-                    " / " + std::to_string(photo.bytes) + " BYTES / ID " + std::to_string(photo.id), muted, 1, false);
-            }
-            f.text(24, 392, ((photo_busy_ ? "BUSY / " : "") + photo_status_).substr(0, 61), accent, 2, false);
-            f.text(24, 420, photo_delete_pending_ ? "DELETE SELECTED FILE? = CONFIRM / OTHER KEY CANCELS" :
-                "UP/DOWN SELECT / EXACT VIEW / = VERIFY / DEL DELETE / AC REFRESH", muted, 1, false);
-            f.text(24, 439, message_.substr(0, 100), muted, 1, false);
-        }
-    } else if (page_ == Page::History) {
-        if (!history_count_)
-            f.text(24, 105, "NO HISTORY YET", muted, 2);
-        auto begin = history_selected_ > 4 ? history_selected_ - 4 : 0;
-        for (auto i = begin; i < history_count_ && i < begin + 6; ++i) {
-            int y = 100 + int(i - begin) * 48;
-            if (i == history_selected_)
-                f.rect(18, y - 6, 760, 38, 0xdedb);
-            f.text(28, y, (history_[i].expression + " = " + history_[i].result).substr(0, 60), ink,
-                   2, false);
-        }
-        f.text(24,420,message_.substr(0,90),accent,1,false);
-    } else if (page_ == Page::Functions) {
-        f.text(24, 90, std::string(catalog_group(function_selected_)) + "  ALPHA SEARCH " + function_query_ + " / OK INSERT", muted, 2);
-        int begin = std::max(0, function_selected_ - 3);
-        for (int i = begin; i < catalog_count && i < begin + 7; ++i) {
-            int y = 130 + (i - begin) * 38;
-            if (i == function_selected_)
-                f.rect(20, y - 6, 756, 30, 0xdedb);
-            f.text(30, y, function_catalog[i], ink, 2, false);
-        }
-    } else if (page_ == Page::Equations) {
-        f.text(24, 95, "SOLVE f(x)=0 BELOW / SHIFT+ALPHA ALL TOOLS", muted, 2);
-        if (ast_source_ != "tool:" + tool_output_) {
-            ast_.parse(tool_output_);
-            ast_source_ = "tool:" + tool_output_;
-        }
-        {
-            MathLayout math(ast_);
-            auto box = math.measure();
-            if (ast_.root >= 0 && box.width < 740 && box.ascent + box.descent < 100)
-                math.draw(f, 28, 140 + box.ascent, 2, ink);
-            else
-                f.text(24, 135, tool_output_.substr(0, 240), ink, 2);
-        }
-        f.text(24, 285, tool_conditions_.substr(0, 180), muted, 1);
-        f.text(24,325,"SELECTED ROOT X"+std::to_string(solution_selected_+1)+" / TOOLS NEXT OR STORE",accent,1,false);
-        f.text(24, 355,
-               "STO: DERIVATIVE   GRAPH: INTEGRAL   EXACT: SIMPLIFY\n=: NUMERIC ROOT IN [-10,10] / "
-               "NOT ALL ROOTS",
-               muted, 1);
-        f.text(24, 400, "ENTRY: " + expr_.substr(0, 58), accent, 2, false);
-    } else if (page_ == Page::Matrices) {
-        f.text(24, 72, "MAT A   (MAT B VIA SHIFT+ALPHA TOOLS)", muted, 2, false);
-        for (int r = 0; r < matrix_.rows; ++r)
-            for (int c = 0; c < matrix_.cols; ++c) {
-                int scale = matrix_.cols <= 4 ? 2 : 1;
-                int x = 24 + c * (matrix_.cols <= 4 ? 180 : 94),
-                    y = 110 + r * (matrix_.rows <= 4 ? 48 : 30);
-                if (r * matrix_.cols + c == matrix_cell_)
-                    f.rect(x - 4, y - 4, 90, 25, 0xdedb);
-                f.text(x, y, format_number(matrix_.at(r, c), 6).substr(0, 13), ink, scale, false);
-            }
-        f.text(24, 365, tool_output_.substr(0, 60), accent, 2, false);
-        f.text(24, 400, "ENTRY " + expr_.substr(0, 28) + "   OK SAVE CELL / EXACT INVERSE", ink, 1,
-               false);
-    } else if (page_ == Page::Statistics) {
-        f.text(24, 95, "LIST 1  DATA COUNT " + std::to_string(stats_count_) + " / 256", muted, 2);
-        {
-            std::string preview = "LIST1:";
-            for (unsigned i = 0; i < stats_count_ && i < 6; ++i)
-                preview += " " + format_number(stats_data_[i], 6);
-            if (stats_count_ > 6) preview += " ...";
-            f.text(24, 114, preview.substr(0, 72), ink, 1, false);
-        }
-        f.text(24, 130, tool_output_.substr(0,420), ink, 2);
-        f.text(24, 335, tool_conditions_.substr(0, 100), muted, 1);
-        f.text(24, 400, "ENTRY " + expr_.substr(0, 30) + "   OK ADD / EXACT 1VAR CALC", ink, 1,
-               false);
-    } else if (page_ == Page::Table) {
-        f.text(540, 52, "GRAPH", muted, 2, false);
-        f.text(636, 52, "| TABLE", accent, 2, false);
-        std::array<int, 4> cols{};
-        int ncols = 0;
-        for (int i = 0; i < 4; ++i)
-            if (!functions_[i].empty() && visible_[i]) cols[ncols++] = i;
-        if (!ncols) {
-            f.text(24, 130, "NO VISIBLE FUNCTIONS / GRAPH KEY TO EDIT", ink, 2, false);
-        } else {
-            f.text(30, 92, "x", ink, 2, false);
-            for (int c = 0; c < ncols; ++c)
-                f.text(190 + c * 160, 92, "Y" + std::to_string(cols[c] + 1), ink, 2, false);
-            f.line(24, 116, 776, 116, muted);
-            auto env = env_;
-            for (int r = 0; r < table_rows_; ++r) {
-                const int y = 126 + r * 27;
-                const double x = table_start_ + (r + table_offset_) * table_step_;
-                env.x = x;
-                f.text(30, y, format_number(x, 6).substr(0, 12), ink, 2, false);
-                for (int c = 0; c < ncols; ++c) {
-                    auto v = calc_.evaluate(functions_[cols[c]], env);
-                    f.text(190 + c * 160, y,
-                           (v ? format_number(v.value, 8) : std::string("ERR")).substr(0, 13),
-                           ink, 2, false);
-                }
-            }
-            f.text(24, 428,
-                   "START " + format_number(table_start_, 6) + " STEP " + format_number(table_step_, 6) +
-                       " / UP DOWN SCROLL / GRAPH KEY = GRAPH",
-                   muted, 1, false);
-        }
-    } else if (page_ == Page::Graph) {
-        f.text(540, 52, "GRAPH", accent, 2, false);
-        f.text(636, 52, "| TABLE", muted, 2, false);
-        constexpr uint16_t colors[] = {0x25b8, 0xd263, 0x7292, 0x6485};
-        for (int i = 0; i < 4; ++i)
-            if (!functions_[i].empty())
-                f.text(160 + i * 154, 54,
-                       "Y" + std::to_string(i + 1) + (visible_[i] ? " " : " OFF ") +
-                           functions_[i].substr(0, 9),
-                       colors[i], 1, false);
-        constexpr int x0 = 50, y0 = 85, w = 720, h = 335;
-        f.rect(x0, y0, w, h, white);
-        for (int i = 0; grid_ && i <= 10; ++i) {
-            f.line(x0 + i * (w - 1) / 10, y0, x0 + i * (w - 1) / 10, y0 + h - 1, 0xdedb);
-            f.line(x0, y0 + i * (h - 1) / 10, x0 + w - 1, y0 + i * (h - 1) / 10, 0xdedb);
-        }
-        auto mapx = [&](double x) {
-            return x0 + int((x - viewport_.xmin) / (viewport_.xmax - viewport_.xmin) * (w - 1));
-        };
-        auto mapy = [&](double y) {
-            return y0 + int((viewport_.ymax - y) / (viewport_.ymax - viewport_.ymin) * (h - 1));
-        };
-        if (viewport_.xmin <= 0 && viewport_.xmax >= 0)
-            f.line(mapx(0), y0, mapx(0), y0 + h - 1, muted);
-        if (viewport_.ymin <= 0 && viewport_.ymax >= 0)
-            f.line(x0, mapy(0), x0 + w - 1, mapy(0), muted);
-        int errors = 0;
-        for (int curve = 0; curve < 4; ++curve) {
-            if (functions_[curve].empty())
-                continue;
-            if (graph_dirty_ && !async_graph_)
-                sample_graph_into(graph_cache_[curve],calc_,functions_[curve],env_,viewport_);
-            if (!visible_[curve] || (async_graph_ && !graph_samples_ready_))
-                continue;
-            const auto &data = graph_cache_[curve];
-            errors += data.errors;
-            bool previous = false;
-            int px = 0, py = 0;
-            for (int i = 0; i < data.count; ++i) {
-                auto &p = data.points[i];
-                bool visible = p.valid && p.y >= viewport_.ymin && p.y <= viewport_.ymax;
-                if (visible) {
-                    int x = mapx(p.x), y = mapy(p.y);
-                    if (previous && p.join)
-                        f.line(px, py, x, y, colors[curve]);
-                    else
-                        f.pixel(x, y, colors[curve]);
-                    px = x;
-                    py = y;
-                }
-                previous = visible;
-            }
-        }
-        if(!async_graph_)graph_dirty_ = false;
-        if(async_graph_ && !graph_samples_ready_)f.text(70,100,graph_note_.substr(0,85),muted,1,false);
-        f.text(50, 430,
-               "X " + format_number(viewport_.xmin, 5) + " TO " + format_number(viewport_.xmax, 5) +
-                   "  Y " + format_number(viewport_.ymin, 5) + " TO " +
-                   format_number(viewport_.ymax, 5),
-               muted, 2);
-        if (errors)
-            f.text(50, 405, "UNDEFINED SAMPLES: " + std::to_string(errors), ink, 1);
-        f.text(100, 70,
-               "SELECTED Y" + std::to_string(graph_selected_ + 1) +
-                   "   STO NEXT / EXACT SHOW-HIDE   " + tool_output_.substr(0, 40),
-               muted, 1, false);
-    } else if (page_ == Page::Settings) {
-        const std::string rows[] = {"ANGLE MODE " + std::string(env_.gradian ? "GRA" : env_.degrees ? "DEG" : "RAD"),
-            "DISPLAY FORMAT " + std::string(number_format_==NumberFormat::General?"GENERAL":number_format_==NumberFormat::Scientific?"SCIENTIFIC":"ENGINEERING"), "SIG. FIGURES " + std::to_string(precision_),
-            exam_guard_ ? "EXACT LOCKED" : "EXACT MODE " + std::string(exact_mode_ ? "ON" : "OFF"),
-            "SAVE SESSION", "RESET ALL",
-            exam_confirmed_ ? (exam_led_healthy_ ? "EXAM LOCK ACTIVE" : "EXAM LOCK / INDICATOR OFFLINE")
-                            : exam_armed_ ? "CONFIRM EXAM LOCK" : "START EXAM LOCK"};
-        for (int i=0;i<settings_count_;++i) {
-            if (i==settings_selected_) f.rect(18,95+i*41,760,33,0xdedb);
-            f.text(28,104+i*41,rows[i],ink,2,false);
-        }
-        f.text(24,400,"UP/DOWN SELECT / LEFT RIGHT CHANGE / = APPLY",muted,1);
-        f.text(24,420,message_.substr(0,100),muted,1,false);
-    } else if (page_ == Page::Keyboard) {
-        f.text(20, 115,
-               last_key_ < 0 ? "PRESS A PHYSICAL KEY"
-                             : "LAST PHYSICAL KEY: SW" + std::to_string(last_key_ + 1),
-               ink, 3);
-        f.text(20, 175,
-               "ROW " + std::to_string(last_key_ < 0 ? 0 : last_key_ / 7 + 1) + "  COLUMN " +
-                   std::to_string(last_key_ < 0 ? 0 : last_key_ % 7 + 1),
-               ink, 3);
-        f.text(20, 245, "HOST EVENTS ARE SIMULATED\nTARGET SCANNER REQUIRES QUALIFIED MATRIX",
-               muted, 2);
-    } else {
-        f.text(20, 110,
-               "BATTERY MV: UNAVAILABLE\nCHARGER STATUS: UNAVAILABLE\nCHARGING: BLOCKED / JP1 "
-               "OPEN\nCAMERA AND DISPLAY RAILS: BLOCKED\nC6 TRANSPORT: NOT CONNECTED\nPHYSICAL "
-               "POWER TRANSITIONS: UNVERIFIED",
-               ink, 2);
-    }
-    f.rect(0, 454, 854, 26, ink);
-    f.text(12, 461, "MENU: HOME   APPS: SHIFT+HOME   TOOLS: SHIFT+ALPHA   HISTORY: SHIFT+ANS",
-           white, 1);
-    frame_ms_ =
-        std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count();
+    render_overhauled(f);
 }
 std::string Application::json() const {
-    std::string s =
-        "{\"page\":" + quote(page_name(page_)) + ",\"expression\":" + quote(expr_) +
-        ",\"result\":" + quote(result_) + ",\"message\":" + quote(message_) +
-        ",\"degrees\":" + (env_.degrees ? "true" : "false") +
-        ",\"gradian\":" + (env_.gradian ? "true" : "false") +
-        ",\"restricted\":" + (restricted_ ? "true" : "false") +
-        ",\"exam_confirmed\":" + (exam_confirmed_ ? "true" : "false") +
-        ",\"exam_indicator_healthy\":" + (exam_led_healthy_ ? "true" : "false") +
-        ",\"exact_mode\":" + (exact_mode_ ? "true" : "false") +
-        ",\"precision\":" + std::to_string(precision_) + ",\"number_format\":" +
-        quote(number_format_ == NumberFormat::General      ? "general"
-              : number_format_ == NumberFormat::Scientific ? "scientific"
-                                                           : "engineering") +
-        ",\"shift\":" + (shift_ ? "true" : "false") + ",\"alpha\":" + (alpha_ ? "true" : "false") +
-        ",\"app_selected\":" + std::to_string(app_selected_) + ",\"history_selected\":" + std::to_string(history_selected_) +
-        ",\"function_selected\":" + std::to_string(function_selected_) + ",\"function_query\":" + quote(function_query_) +
-        ",\"tool_selected\":" + std::to_string(tool_selected_) + ",\"tool_field\":" + std::to_string(tool_field_) + ",\"tool_entry\":" + quote(tool_entry_) +
-        ",\"settings_selected\":" + std::to_string(settings_selected_) + ",\"variable_selected\":" + std::to_string(variable_selected_) +
-        ",\"store_pending\":" + (store_pending_?"true":"false") + ",\"clear_pending\":" + (clear_pending_?"true":"false") +
-        ",\"matrix_cell\":" + std::to_string(matrix_cell_) + ",\"matrix_rows\":" + std::to_string(matrix_.rows) + ",\"matrix_cols\":" + std::to_string(matrix_.cols) +
-        ",\"stats_count\":" + std::to_string(stats_count_) +
-        ",\"cursor\":" + std::to_string(cursor_) + ",\"anchor\":" + std::to_string(anchor_) +
-        ",\"ast_nodes\":" + std::to_string(ast_.count) +
-        ",\"ast_valid\":" + (ast_.root >= 0 ? "true" : "false") +
-        ",\"evaluation_ms\":" + format_number(evaluation_ms_, 8) +
-        ",\"tool_output\":" + quote(tool_output_) +
-        ",\"tool_conditions\":" + quote(tool_conditions_) +
-        ",\"table_start\":" + format_number(table_start_, 17) + ",\"table_step\":" +
-        format_number(table_step_, 17) + ",\"table_rows\":" + std::to_string(table_rows_) +
-        ",\"graph_selected\":" + std::to_string(graph_selected_ + 1) +
-        ",\"graph_note\":" + quote(graph_note_) +
-        ",\"graph_samples_ready\":" + (graph_samples_ready_ ? "true" : "false") +
-        ",\"graph_cache_bytes\":" + std::to_string(sizeof(graph_cache_)) +
-        ",\"application_object_bytes\":" + std::to_string(sizeof(*this)) +
-        ",\"last_key\":" + std::to_string(last_key_ + 1) +
-        ",\"key_event\":" + std::to_string(int(last_type_)) +
-        ",\"battery_mv\":null,\"charging\":false,\"physical_testing\":false,\"frame_ms\":" +
-        format_number(frame_ms_, 8) + ",\"history\":[";
+    std::string s;
+    s.reserve(4096);
+    s += "{\"page\":";
+    jesc(s, page_name(page_));
+    jkey(s, "expression"); jesc(s, expr_);
+    jkey(s, "result"); jesc(s, result_);
+    jkey(s, "message"); jesc(s, message_);
+    jkey(s, "degrees"); jbool(s, env_.degrees);
+    jkey(s, "gradian"); jbool(s, env_.gradian);
+    jkey(s, "restricted"); jbool(s, restricted_);
+    jkey(s, "exam_confirmed"); jbool(s, exam_confirmed_);
+    jkey(s, "exam_indicator_healthy"); jbool(s, exam_led_healthy_);
+    jkey(s, "exact_mode"); jbool(s, exact_mode_);
+    jkey(s, "precision"); jnum(s, precision_);
+    jkey(s, "number_format");
+    jesc(s, number_format_ == NumberFormat::General ? "general"
+            : number_format_ == NumberFormat::Scientific ? "scientific" : "engineering");
+    jkey(s, "shift"); jbool(s, shift_);
+    jkey(s, "alpha"); jbool(s, alpha_);
+    jkey(s, "app_selected"); jnum(s, app_selected_);
+    jkey(s, "history_selected"); jnum(s, history_selected_);
+    jkey(s, "function_selected"); jnum(s, function_selected_);
+    jkey(s, "function_query"); jesc(s, function_query_);
+    jkey(s, "catalog_view"); jnum(s, catalog_view_);
+    jkey(s, "catalog_history"); s.push_back('[');
+    for (int i = 0; i < catalog_history_count_; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, catalog_history_[static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "catalog_pins"); jnum(s, catalog_pins_);
+    jkey(s, "tool_selected"); jnum(s, tool_selected_);
+    jkey(s, "tool_field"); jnum(s, tool_field_);
+    jkey(s, "tool_entry"); jesc(s, tool_entry_);
+    jkey(s, "settings_selected"); jnum(s, settings_selected_);
+    jkey(s, "variable_selected"); jnum(s, variable_selected_);
+    jkey(s, "store_pending"); jbool(s, store_pending_);
+    jkey(s, "clear_pending"); jbool(s, clear_pending_);
+    jkey(s, "matrix_cell"); jnum(s, matrix_cell_);
+    jkey(s, "matrix_rows"); jnum(s, matrix_.rows);
+    jkey(s, "matrix_cols"); jnum(s, matrix_.cols);
+    jkey(s, "stats_count"); jnum(s, stats_list_size(0));
+    jkey(s, "stats_total_values"); jnum(s, stats_total_values());
+    jkey(s, "cursor"); jnum(s, cursor_);
+    jkey(s, "anchor"); jnum(s, anchor_);
+    jkey(s, "ast_nodes"); jnum(s, ast_.count);
+    jkey(s, "ast_valid"); jbool(s, ast_.root >= 0);
+    jkey(s, "evaluation_ms"); jdbl(s, evaluation_ms_, 8);
+    jkey(s, "tool_output"); jesc(s, tool_output_);
+    jkey(s, "tool_conditions"); jesc(s, tool_conditions_);
+    jkey(s, "table_start"); jdbl(s, table_start_, 17);
+    jkey(s, "table_step"); jdbl(s, table_step_, 17);
+    jkey(s, "table_rows"); jnum(s, table_rows_);
+    jkey(s, "table_row_count"); jnum(s, table_row_limit());
+    jkey(s, "table_custom"); jbool(s, table_custom_on_);
+    jkey(s, "graph_selected"); jnum(s, graph_selected_ + 1);
+    jkey(s, "graph_note"); jesc(s, graph_note_);
+    jkey(s, "graph_samples_ready"); jbool(s, graph_samples_ready_);
+    jkey(s, "graph_cache_bytes"); jnum(s, sizeof(graph_cache_));
+    jkey(s, "application_object_bytes"); jnum(s, sizeof(*this));
+    jkey(s, "last_key"); jnum(s, last_key_ + 1);
+    jkey(s, "key_event"); jnum(s, int(last_type_));
+    jkey(s, "battery_mv");
+    if (sim_battery_mv_ >= 0) jnum(s, sim_battery_mv_); else s += "null";
+    jkey(s, "charging"); jbool(s, sim_battery_mv_ >= 0 && sim_charging_);
+    jkey(s, "physical_testing"); jbool(s, false);
+    jkey(s, "frame_ms"); jdbl(s, frame_ms_, 8);
+    jkey(s, "realtime_ticks"); jnum(s, realtime_ticks_);
+    jkey(s, "history"); s.push_back('[');
     for (std::size_t i = 0; i < history_count_; ++i) {
-        if (i)
-            s += ',';
-        s += "{\"expression\":" + quote(history_[i].expression) +
-             ",\"result\":" + quote(history_[i].result) + "}";
+        if (i) s.push_back(',');
+        s += "{\"expression\":"; jesc(s, history_[i].expression);
+        jkey(s, "result"); jesc(s, history_[i].result);
+        s.push_back('}');
     }
     const auto photo_count = restricted_ ? 0 : std::min(photo_catalog_.count, photo_catalog_.entries.size());
     const bool preview_visible = !restricted_ && page_ == Page::Photos && photo_viewing_ && photo_preview_;
-    s += "],\"photo_selected\":" + std::to_string(restricted_ ? 0 : photo_selected_) +
-        ",\"camera_selected\":" + std::to_string(restricted_ ? 0 : camera_selected_) +
-        ",\"photo_count\":" + std::to_string(photo_count) +
-        ",\"photo_busy\":" + (!restricted_ && photo_busy_ ? "true" : "false") +
-        ",\"photo_delete_pending\":" + (!restricted_ && photo_delete_pending_ ? "true" : "false") +
-        ",\"photo_status\":" + quote(restricted_ ? "BLOCKED" : photo_status_) +
-        ",\"camera_status\":" + quote(restricted_ ? "BLOCKED" : camera_status_) +
-        ",\"photo_used_bytes\":" + std::to_string(restricted_ ? 0 : photo_capacity_.used_bytes) +
-        ",\"photo_capacity_bytes\":" + std::to_string(restricted_ ? 0 : photo_capacity_.capacity_bytes) +
-        ",\"photo_preview_visible\":" + (preview_visible ? "true" : "false") +
-        ",\"photo_preview_id\":" + std::to_string(preview_visible ? photo_preview_id_ : 0) +
-        ",\"photo_preview_width\":" + std::to_string(preview_visible ? photo_preview_->width : 0) +
-        ",\"photo_preview_height\":" + std::to_string(preview_visible ? photo_preview_->height : 0) +
-        ",\"photos\":[";
+    s.push_back(']');
+    jkey(s, "photo_selected"); jnum(s, restricted_ ? 0 : photo_selected_);
+    jkey(s, "camera_selected"); jnum(s, restricted_ ? 0 : camera_selected_);
+    jkey(s, "photo_count"); jnum(s, photo_count);
+    jkey(s, "photo_busy"); jbool(s, !restricted_ && photo_busy_);
+    jkey(s, "photo_delete_pending"); jbool(s, !restricted_ && photo_delete_pending_);
+    jkey(s, "photo_status"); jesc(s, restricted_ ? "BLOCKED" : photo_status_);
+    jkey(s, "camera_status"); jesc(s, restricted_ ? "BLOCKED" : camera_status_);
+    jkey(s, "photo_used_bytes"); jnum(s, restricted_ ? 0 : photo_capacity_.used_bytes);
+    jkey(s, "photo_capacity_bytes"); jnum(s, restricted_ ? 0 : photo_capacity_.capacity_bytes);
+    jkey(s, "photo_preview_visible"); jbool(s, preview_visible);
+    jkey(s, "photo_preview_id"); jnum(s, preview_visible ? photo_preview_id_ : 0);
+    jkey(s, "photo_preview_width"); jnum(s, preview_visible ? photo_preview_->width : 0);
+    jkey(s, "photo_preview_height"); jnum(s, preview_visible ? photo_preview_->height : 0);
+    jkey(s, "photos"); s.push_back('[');
     for (std::size_t i = 0; i < photo_count; ++i) {
         const auto &photo = photo_catalog_.entries[i];
-        if (i) s += ',';
-        s += "{\"id\":" + std::to_string(photo.id) + ",\"name\":" + quote(photo.name) +
-            ",\"bytes\":" + std::to_string(photo.bytes) + ",\"width\":" + std::to_string(photo.width) +
-            ",\"height\":" + std::to_string(photo.height) + ",\"crc32\":" + std::to_string(photo.crc32) + "}";
+        if (i) s.push_back(',');
+        s += "{\"id\":"; jnum(s, photo.id);
+        jkey(s, "name"); jesc(s, photo.name);
+        jkey(s, "bytes"); jnum(s, photo.bytes);
+        jkey(s, "width"); jnum(s, photo.width);
+        jkey(s, "height"); jnum(s, photo.height);
+        jkey(s, "crc32"); jnum(s, photo.crc32);
+        s.push_back('}');
     }
-    s += "],\"matrix_values\":[";
-    for(int i=0;i<matrix_.rows*matrix_.cols;++i) {if(i)s+=',';s+=format_number(matrix_.at(i/matrix_.cols,i%matrix_.cols),17);}
-    s += "],\"variables\":[";
-    for(int i=0;i<26;++i) {if(i)s+=',';s+="{\"value\":"+format_number(env_.variables[i],17)+",\"exact\":"+quote(exact_variables_[i])+"}";}
-    s += "],\"functions\":[";
+    s.push_back(']');
+    jkey(s, "matrix_values"); s.push_back('[');
+    for (int i = 0; i < matrix_.rows * matrix_.cols; ++i) {
+        if (i) s.push_back(',');
+        jdbl(s, matrix_.at(i / matrix_.cols, i % matrix_.cols), 17);
+    }
+    s.push_back(']');
+    jkey(s, "variables"); s.push_back('[');
+    for (int i = 0; i < 26; ++i) {
+        if (i) s.push_back(',');
+        s += "{\"value\":"; jdbl(s, env_.variables[i], 17);
+        jkey(s, "exact"); jesc(s, exact_variables_[i]);
+        s.push_back('}');
+    }
+    s.push_back(']');
+    jkey(s, "functions"); s.push_back('[');
     for (int i = 0; i < 4; ++i) {
-        if (i)
-            s += ",";
-        s += "{\"expression\":" + quote(functions_[i]) +
-             ",\"visible\":" + (visible_[i] ? "true" : "false") + "}";
+        if (i) s.push_back(',');
+        s += "{\"expression\":"; jesc(s, functions_[i]);
+        jkey(s, "visible"); jbool(s, visible_[i]);
+        s.push_back('}');
     }
-    return s + "],\"viewport\":[" + format_number(viewport_.xmin, 17) + "," +
-           format_number(viewport_.xmax, 17) + "," + format_number(viewport_.ymin, 17) + "," +
-           format_number(viewport_.ymax, 17) + "],\"grid\":" + (grid_ ? "true" : "false") + "}";
+    s.push_back(']');
+    jkey(s, "graph_slots"); s.push_back('[');
+    for (int i = 0; i < 20; ++i) {
+        if (i) s.push_back(',');
+        s += "{\"expression\":"; jesc(s, graph_expr_ref(i));
+        jkey(s, "visible"); jbool(s, graph_visible_at(i));
+        jkey(s, "type"); jnum(s, graph_type_at(i));
+        s.push_back('}');
+    }
+    s.push_back(']');
+    jkey(s, "graph_split"); jbool(s, graph_split_);
+    jkey(s, "graph_ineq_mode"); jnum(s, graph_ineq_mode_);
+    jkey(s, "graph_sketch_count"); jnum(s, graph_sketch_count_);
+    jkey(s, "graph_solve_result"); jesc(s, graph_solve_result_);
+    jkey(s, "graph_style"); jnum(s, graph_styles_[static_cast<std::size_t>(std::clamp(graph_selected_, 0, 19))]);
+    jkey(s, "graph_color"); jnum(s, graph_color_at(std::clamp(graph_selected_, 0, 19)));
+    jkey(s, "graph_link"); jbool(s, graph_link_);
+    jkey(s, "graph_active_window"); jnum(s, graph_active_window_);
+    jkey(s, "viewport"); s.push_back('[');
+    jdbl(s, viewport_.xmin, 17); s.push_back(',');
+    jdbl(s, viewport_.xmax, 17); s.push_back(',');
+    jdbl(s, viewport_.ymin, 17); s.push_back(',');
+    jdbl(s, viewport_.ymax, 17); s.push_back(']');
+    jkey(s, "grid"); jbool(s, grid_);
+    jkey(s, "app_page"); jnum(s, app_page_);
+    jkey(s, "modal_open"); jbool(s, modal_open_);
+    jkey(s, "graph_tab"); jnum(s, graph_tab_);
+    jkey(s, "format_view"); jnum(s, format_view_);
+    jkey(s, "format_key_menu"); jbool(s, format_key_menu_);
+    jkey(s, "show_option_numbers"); jbool(s, show_option_numbers_);
+    jkey(s, "complex_mode"); jnum(s, complex_mode_);
+    jkey(s, "language"); jesc(s, language_);
+    jkey(s, "country"); jesc(s, country_);
+    jkey(s, "brightness"); jnum(s, brightness_);
+    jkey(s, "auto_power_off"); jnum(s, auto_power_off_);
+    jkey(s, "backlight"); jnum(s, backlight_);
+    jkey(s, "theme"); jesc(s, dark_theme_ ? "dark" : "light");
+    jkey(s, "battery_type"); jnum(s, battery_type_);
+    jkey(s, "wizard_done"); jbool(s, wizard_done_);
+    jkey(s, "wizard_active"); jbool(s, wizard_active_);
+    jkey(s, "wizard_step"); jnum(s, wizard_step_);
+    jkey(s, "eq_mode"); jnum(s, eq_mode_);
+    jkey(s, "eq_tab"); jnum(s, eq_tab_);
+    jkey(s, "eq_selected"); jnum(s, eq_selected_);
+    jkey(s, "eq_dim"); jnum(s, eq_dim_);
+    jkey(s, "eq_lo"); jdbl(s, eq_lo_, 17);
+    jkey(s, "eq_hi"); jdbl(s, eq_hi_, 17);
+    jkey(s, "eq_guess"); jdbl(s, eq_guess_, 17);
+    jkey(s, "stats_tab"); jnum(s, stats_tab_);
+    jkey(s, "stats_list"); jnum(s, stats_list_);
+    jkey(s, "stats_setup_type"); jnum(s, stats_setup_type_);
+    jkey(s, "stats_field"); jnum(s, stats_field_);
+    jkey(s, "stats_list_file"); jnum(s, stats_list_file_);
+    jkey(s, "stats_graph_type"); jnum(s, stats_graph_type_);
+    jkey(s, "stats_graph_setup"); jnum(s, stats_graph_setup_);
+    jkey(s, "stats_graph_setups"); s.push_back('[');
+    jnum(s, stats_graph_setups_[0]); s.push_back(',');
+    jnum(s, stats_graph_setups_[1]); s.push_back(',');
+    jnum(s, stats_graph_setups_[2]); s.push_back(']');
+    jkey(s, "stats_reg_model"); jnum(s, stats_reg_model_);
+    jkey(s, "stats_subnames"); s.push_back('[');
+    for (int i = 0; i < 6; ++i) {
+        if (i) s.push_back(',');
+        jesc(s, stats_subnames_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "stats_colors"); s.push_back('[');
+    for (int i = 0; i < 6; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, stats_list_colors_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "dist_kind"); jnum(s, dist_kind_);
+    jkey(s, "dist_tab"); jnum(s, dist_tab_);
+    jkey(s, "dist_selected"); jnum(s, dist_selected_);
+    jkey(s, "dist_source"); jnum(s, dist_source_);
+    jkey(s, "dist_tail"); jnum(s, dist_tail_);
+    jkey(s, "dist_x"); jdbl(s, dist_x_, 17);
+    jkey(s, "dist_result"); jesc(s, dist_result_);
+    jkey(s, "sheet_row"); jnum(s, sheet_row_);
+    jkey(s, "sheet_col"); jnum(s, sheet_col_);
+    jkey(s, "sheet_tab"); jnum(s, sheet_tab_);
+    jkey(s, "sheet_edit"); jbool(s, sheet_edit_);
+    jkey(s, "sheet_entry"); jesc(s, sheet_entry_);
+    jkey(s, "sheet_name"); jesc(s, sheet_name_);
+    jkey(s, "sheet_csv"); jesc(s, sheet_csv_);
+    jkey(s, "sheet_style"); jnum(s, sheet_style_at(sheet_row_, sheet_col_));
+    jkey(s, "sheet_cell_count"); jnum(s, sheet_cell_count_);
+    jkey(s, "sheet_rows"); jnum(s, kSheetRows);
+    jkey(s, "sheet_cols"); jnum(s, kSheetCols);
+    jkey(s, "sheet_max_cells"); jnum(s, kSheetMaxCells);
+    jkey(s, "sheet_clip_max_cells"); jnum(s, kSheetClipMaxCells);
+    jkey(s, "sheet_text_budget"); jnum(s, kSheetTextBudget);
+    jkey(s, "sheet_text_used"); jnum(s, sheet_text_used());
+    jkey(s, "sheet_session_bytes"); jnum(s, sheet_session_bytes());
+    jkey(s, "sheet_selection"); s.push_back('[');
+    jnum(s, sheet_sel_r1_); s.push_back(',');
+    jnum(s, sheet_sel_c1_); s.push_back(',');
+    jnum(s, sheet_sel_r2_); s.push_back(',');
+    jnum(s, sheet_sel_c2_); s.push_back(']');
+    jkey(s, "sheet_show_formula"); jbool(s, sheet_show_formula_);
+    jkey(s, "sheet_auto_recalc"); jbool(s, sheet_auto_recalc_);
+    jkey(s, "sheet_cursor_move"); jbool(s, sheet_cursor_move_);
+    jkey(s, "sheet_cache_count"); jnum(s, sheet_calc_cache_.size());
+    jkey(s, "sheet_clip_empty"); jbool(s, sheet_clip_row_ < 0);
+    jkey(s, "sheet_clip_count"); jnum(s, sheet_clip_count_);
+    jkey(s, "sheet_clip_size"); s.push_back('[');
+    jnum(s, sheet_clip_rows_); s.push_back(',');
+    jnum(s, sheet_clip_cols_); s.push_back(']');
+    jkey(s, "memory_tab"); jnum(s, memory_tab_);
+    jkey(s, "storage_selected"); jnum(s, storage_selected_);
+    jkey(s, "storage_count"); jnum(s, storage_count_);
+    jkey(s, "storage_used_bytes"); jnum(s, storage_used_bytes());
+    jkey(s, "storage_message"); jesc(s, storage_message_);
+    jkey(s, "storage_files"); s.push_back('[');
+    for (int i = 0; i < storage_count_; ++i) {
+        if (i) s.push_back(',');
+        const auto &file = storage_files_[static_cast<std::size_t>(i)];
+        s += "{\"name\":"; jesc(s, file.name);
+        jkey(s, "kind"); jesc(s, file.kind);
+        jkey(s, "bytes"); jnum(s, file.content.size());
+        s.push_back('}');
+    }
+    s.push_back(']');
+    jkey(s, "dyna_tab"); jnum(s, dyna_tab_);
+    jkey(s, "dyna_expr"); jesc(s, dyna_expr_);
+    jkey(s, "dyna_current"); jdbl(s, dyna_current_, 17);
+    jkey(s, "dyna_playing"); jbool(s, dyna_playing_);
+    jkey(s, "dyna_loop"); jbool(s, dyna_loop_);
+    jkey(s, "dyna_speed"); jnum(s, dyna_speed_);
+    jkey(s, "dyna_var"); jnum(s, dyna_var_);
+    jkey(s, "conic_type"); jnum(s, conic_type_);
+    jkey(s, "conic_tab"); jnum(s, conic_tab_);
+    jkey(s, "conic_selected"); jnum(s, conic_selected_);
+    jkey(s, "conic_solve"); jesc(s, conic_solve_);
+    jkey(s, "graph3d_tab"); jnum(s, graph3d_tab_);
+    jkey(s, "graph3d_template"); jnum(s, graph3d_template_);
+    jkey(s, "graph3d_expr"); jesc(s, graph3d_expr_);
+    jkey(s, "graph3d_rot"); s.push_back('[');
+    jdbl(s, graph3d_rot_[0], 17); s.push_back(',');
+    jdbl(s, graph3d_rot_[1], 17); s.push_back(']');
+    jkey(s, "graph3d_auto"); jbool(s, graph3d_auto_);
+    jkey(s, "graph3d_section_axis"); jnum(s, graph3d_section_axis_);
+    jkey(s, "graph3d_section_value"); jdbl(s, graph3d_section_value_, 17);
+    jkey(s, "graph3d_trace_on"); jbool(s, graph3d_trace_on_);
+    jkey(s, "graph3d_style"); jnum(s, graph3d_style_);
+    jkey(s, "graph3d_light"); jnum(s, graph3d_light_);
+    jkey(s, "graph3d_shadow"); jbool(s, graph3d_shadow_);
+    jkey(s, "graph3d_self_shadow"); jbool(s, graph3d_self_shadow_);
+    jkey(s, "graph3d_texture"); jnum(s, graph3d_texture_);
+    jkey(s, "graph3d_alpha"); jnum(s, graph3d_alpha_);
+    jkey(s, "graph3d_curve_count"); jnum(s, graph3d_curve_count_);
+    jkey(s, "graph3d_result"); jesc(s, graph3d_result_);
+    jkey(s, "rec_type"); jnum(s, rec_type_);
+    jkey(s, "rec_tab"); jnum(s, rec_tab_);
+    jkey(s, "rec_selected"); jnum(s, rec_selected_);
+    jkey(s, "rec_terms"); jnum(s, rec_terms_);
+    jkey(s, "rec_graph_mode"); jnum(s, rec_graph_mode_);
+    jkey(s, "rec_sum"); jbool(s, rec_sum_);
+    jkey(s, "ineq_degree"); jnum(s, ineq_degree_);
+    jkey(s, "ineq_relation"); jnum(s, ineq_relation_);
+    jkey(s, "ineq_tab"); jnum(s, ineq_tab_);
+    jkey(s, "ineq_result"); jesc(s, ineq_result_);
+    jkey(s, "py_tab"); jnum(s, py_tab_);
+    jkey(s, "py_output"); jesc(s, py_output_);
+    jkey(s, "py_error"); jesc(s, py_error_);
+    jkey(s, "py_steps"); jnum(s, py_steps_);
+    jkey(s, "py_draw_count"); jnum(s, py_draw_.size());
+    jkey(s, "base_entry"); jesc(s, base_entry_);
+    jkey(s, "base_value"); jnum(s, base_value_);
+    jkey(s, "base_input"); jnum(s, base_input_);
+    jkey(s, "base_error"); jesc(s, base_error_);
+    jkey(s, "fin_mode"); jnum(s, fin_mode_);
+    jkey(s, "fin_tab"); jnum(s, fin_tab_);
+    jkey(s, "fin_selected"); jnum(s, fin_selected_);
+    jkey(s, "fin_result"); jesc(s, fin_result_);
+    jkey(s, "fin_params"); s.push_back('[');
+    jdbl(s, fin_params_[0], 17); s.push_back(',');
+    jdbl(s, fin_params_[1], 17); s.push_back(',');
+    jdbl(s, fin_params_[2], 17); s.push_back(',');
+    jdbl(s, fin_params_[3], 17); s.push_back(']');
+    jkey(s, "fin_solve_field"); jnum(s, fin_solve_field_);
+    jkey(s, "fin_target"); jdbl(s, fin_target_, 17);
+    jkey(s, "fin_table_page"); jnum(s, fin_table_page_);
+    jkey(s, "geom_shape"); jnum(s, geom_shape_);
+    jkey(s, "geom_measure"); jbool(s, geom_measure_);
+    s += ",\"geom_measure_icons\":18";
+    jkey(s, "geom_measure_icon_mask"); jnum(s, geom_measure_icon_mask());
+    jkey(s, "geom_scene_count"); jnum(s, geom_scene_.count);
+    jkey(s, "geom_selected"); jnum(s, geom_selected_);
+    jkey(s, "geom_cursor"); s.push_back('[');
+    jdbl(s, geom_cursor_x_, 17); s.push_back(',');
+    jdbl(s, geom_cursor_y_, 17); s.push_back(']');
+    jkey(s, "geom_undo_count"); jnum(s, geom_undo_count_);
+    jkey(s, "geom_redo_count"); jnum(s, geom_redo_count_);
+    const bool gsel = geom_scene_.count > 0 && geom_selected_ >= 0 && geom_selected_ < geom_scene_.count;
+    jkey(s, "geom_selected_label");
+    jesc(s, gsel ? geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)].label : std::string());
+    jkey(s, "geom_selected_locked");
+    jbool(s, gsel && geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)].locked);
+    jkey(s, "geom_selected_hidden");
+    jbool(s, gsel && geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)].hidden);
+    jkey(s, "geom_selected_color");
+    jnum(s, gsel ? int(geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)].color) : 0);
+    jkey(s, "geom_selected_expr");
+    jesc(s, gsel ? geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)].expr : std::string());
+    jkey(s, "geom_selected_display");
+    jesc(s, gsel ? geom_label_display(geom_scene_.shapes[static_cast<std::size_t>(geom_selected_)]) : std::string());
+    jkey(s, "geom_bg_mode"); jnum(s, geom_bg_mode_);
+    jkey(s, "geom_bg_tone"); jnum(s, geom_bg_tone_);
+    jkey(s, "geom_bg_size"); s.push_back('[');
+    jnum(s, geom_bg_w_); s.push_back(',');
+    jnum(s, geom_bg_h_); s.push_back(']');
+    jkey(s, "geom_bg_name"); jesc(s, geom_bg_name_);
+    jkey(s, "geom_bg_crop"); s.push_back('[');
+    jdbl(s, geom_bg_crop_[0], 6); s.push_back(',');
+    jdbl(s, geom_bg_crop_[1], 6); s.push_back(',');
+    jdbl(s, geom_bg_crop_[2], 6); s.push_back(',');
+    jdbl(s, geom_bg_crop_[3], 6); s.push_back(']');
+    jkey(s, "geom_bg_rot"); jnum(s, geom_bg_rot_ * 90);
+    jkey(s, "geom_bg_angle"); jdbl(s, geom_bg_angle_, 6);
+    jkey(s, "geom_bg_scale"); jdbl(s, geom_bg_scale_x_, 6);
+    jkey(s, "geom_bg_scale_x"); jdbl(s, geom_bg_scale_x_, 6);
+    jkey(s, "geom_bg_scale_y"); jdbl(s, geom_bg_scale_y_, 6);
+    jkey(s, "geom_bg_shear_x"); jdbl(s, geom_bg_shear_x_, 6);
+    jkey(s, "geom_bg_shear_y"); jdbl(s, geom_bg_shear_y_, 6);
+    jkey(s, "geom_bg_pan_x"); jdbl(s, geom_bg_pan_x_, 6);
+    jkey(s, "geom_bg_pan_y"); jdbl(s, geom_bg_pan_y_, 6);
+    jkey(s, "geom_bg_flip_h"); jbool(s, geom_bg_flip_h_);
+    jkey(s, "geom_bg_flip_v"); jbool(s, geom_bg_flip_v_);
+    jkey(s, "geom_track_count"); jnum(s, geom_track_count_);
+    jkey(s, "geom_track_sel"); jnum(s, geom_track_sel_);
+    jkey(s, "geom_slider_on"); jbool(s, geom_slider_on_);
+    jkey(s, "geom_slider"); s.push_back('[');
+    jdbl(s, geom_slider_min_, 17); s.push_back(',');
+    jdbl(s, geom_slider_max_, 17); s.push_back(',');
+    jdbl(s, geom_slider_value_, 17); s.push_back(',');
+    jdbl(s, geom_slider_step_, 17); s.push_back(']');
+    jkey(s, "geom_anim_active"); jbool(s, geom_anim_active_);
+    jkey(s, "geom_anim_paused"); jbool(s, geom_anim_paused_);
+    jkey(s, "geom_anim_loop"); jbool(s, geom_anim_loop_);
+    jkey(s, "geom_anim_speed"); jnum(s, geom_anim_speed_);
+    jkey(s, "geom_anim"); s.push_back('[');
+    jnum(s, geom_anim_shape_); s.push_back(',');
+    jnum(s, geom_anim_steps_); s.push_back(',');
+    jnum(s, geom_anim_frame_); s.push_back(',');
+    jdbl(s, geom_anim_dx_, 17); s.push_back(',');
+    jdbl(s, geom_anim_dy_, 17); s.push_back(']');
+    jkey(s, "geom_message"); jesc(s, geom_message_);
+    jkey(s, "db_tab"); jnum(s, db_tab_);
+    jkey(s, "db_z"); jnum(s, db_z_);
+    jkey(s, "db_const_sel"); jnum(s, db_const_sel_);
+    jkey(s, "db_message"); jesc(s, db_message_);
+    jkey(s, "prob_type"); jnum(s, prob_type_);
+    jkey(s, "prob_tab"); jnum(s, prob_tab_);
+    jkey(s, "prob_trials"); jnum(s, prob_trials_);
+    jkey(s, "prob_message"); jesc(s, prob_message_);
+    jkey(s, "prob_params"); s.push_back('[');
+    jdbl(s, prob_params_[0], 17); s.push_back(',');
+    jdbl(s, prob_params_[1], 17); s.push_back(',');
+    jdbl(s, prob_params_[2], 17); s.push_back(']');
+    jkey(s, "prob_seed"); jnum(s, prob_seed_);
+    jkey(s, "prob_refresh"); jnum(s, prob_refresh_);
+    jkey(s, "prob_bins"); jnum(s, prob_type_ == 0 ? 2 :
+        prob_type_ == 1 ? std::clamp(int(prob_params_[1]), 2, 12) :
+        prob_type_ == 2 ? std::clamp(int(prob_params_[1]), 3, 12) :
+        prob_type_ == 3 ? std::clamp(int(prob_params_[1]), 2, 8) :
+        prob_type_ == 4 ? 4 : std::clamp(int(prob_params_[2]), 2, 12));
+    jkey(s, "prob_counts"); s.push_back('[');
+    for (int i = 0; i < 12; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, prob_counts_[static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "econ_tab"); jnum(s, econ_tab_);
+    jkey(s, "econ_mode"); jnum(s, econ_mode_);
+    jkey(s, "econ_samples"); jnum(s, econ_samples_);
+    jkey(s, "econ_message"); jesc(s, econ_message_);
+    jkey(s, "exam_mode"); jesc(s, exam_mode_);
+    jkey(s, "exam_mode_selected"); jnum(s, exam_mode_selected_);
+    jkey(s, "unit_cat"); jnum(s, unit_cat_);
+    jkey(s, "unit_from"); jnum(s, unit_from_);
+    jkey(s, "unit_to"); jnum(s, unit_to_);
+    jkey(s, "unit_entry"); jesc(s, unit_entry_);
+    jkey(s, "unit_result"); jesc(s, unit_result_);
+    jkey(s, "vector_result"); jesc(s, vector_result_);
+    jkey(s, "stats_list_count"); jnum(s, kStatsListCount);
+    jkey(s, "stats_list_max"); jnum(s, kStatsListMax);
+    jkey(s, "stats_total_value_budget"); jnum(s, kStatsTotalValueBudget);
+    jkey(s, "stats_row"); jnum(s, stats_row_);
+    jkey(s, "stats_list_page"); jnum(s, stats_page_for_list(stats_list_));
+    jkey(s, "stats_view_start"); jnum(s, stats_page_start(stats_page_for_list(stats_list_)));
+    jkey(s, "stats_x_list"); jnum(s, stats_x_list_);
+    jkey(s, "stats_y_list"); jnum(s, stats_y_list_);
+    jkey(s, "stats_selected_subname");
+    jesc(s, stats_subnames_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(stats_list_)]);
+    jkey(s, "stats_selected_color");
+    jnum(s, stats_list_colors_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(stats_list_)]);
+    jkey(s, "stats_list_sizes"); s.push_back('[');
+    for (int i = 0; i < kStatsListCount; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, stats_list_size(i));
+    }
+    s.push_back(']');
+    jkey(s, "stats_subnames_all"); s.push_back('[');
+    for (int i = 0; i < kStatsListCount; ++i) {
+        if (i) s.push_back(',');
+        jesc(s, stats_subnames_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "stats_colors_all"); s.push_back('[');
+    for (int i = 0; i < kStatsListCount; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, stats_list_colors_[static_cast<std::size_t>(stats_list_file_)][static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "db_search"); jesc(s, db_search_);
+    jkey(s, "db_category"); jesc(s, db_category_);
+    jkey(s, "db_series"); jesc(s, db_series_);
+    jkey(s, "db_zoom"); jnum(s, db_zoom_);
+    jkey(s, "db_bracket"); jbool(s, db_bracket_);
+    {
+        const auto *dbJsonCur = find_element(db_z_);
+        int dbShells[7] = {};
+        const int dbShellCount = dbJsonCur ? element_shell_counts(dbJsonCur->z, dbShells) : 0;
+        const std::string dbCfg = dbJsonCur ? element_electron_configuration(dbJsonCur->z) : std::string();
+        jkey(s, "db_electron_config"); jesc(s, dbCfg);
+        jkey(s, "db_shells"); s.push_back('[');
+        for (int i = 0; i < dbShellCount; ++i) {
+            if (i) s.push_back(',');
+            jnum(s, dbShells[i]);
+        }
+        s.push_back(']');
+    }
+    jkey(s, "db_weight_count"); jnum(s, db_weight_override_count_);
+    jkey(s, "db_const_count"); jnum(s, db_const_override_count_);
+    jkey(s, "db_drawer_sel"); jnum(s, db_drawer_sel_);
+    jkey(s, "db_drawer_count"); jnum(s, db_drawer_count_);
+    jkey(s, "db_drawer"); s.push_back('[');
+    for (int i = 0; i < db_drawer_count_; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, db_drawer_[static_cast<std::size_t>(i)]);
+    }
+    s.push_back(']');
+    jkey(s, "db_weight_overrides"); s.push_back('[');
+    for (int i = 0; i < db_weight_override_count_; ++i) {
+        if (i) s.push_back(',');
+        const auto &o = db_weight_overrides_[static_cast<std::size_t>(i)];
+        s.push_back('['); jnum(s, o.index); s.push_back(','); jdbl(s, o.value, 17); s.push_back(']');
+    }
+    s.push_back(']');
+    jkey(s, "db_const_overrides"); s.push_back('[');
+    for (int i = 0; i < db_const_override_count_; ++i) {
+        if (i) s.push_back(',');
+        const auto &o = db_const_overrides_[static_cast<std::size_t>(i)];
+        s.push_back('['); jnum(s, o.index); s.push_back(','); jdbl(s, o.value, 17); s.push_back(']');
+    }
+    s.push_back(']');
+    jkey(s, "geom_tracks"); s.push_back('[');
+    for (int i = 0; i < geom_track_count_; ++i) {
+        if (i) s.push_back(',');
+        const auto &t = geom_tracks_[static_cast<std::size_t>(i)];
+        s.push_back('['); jnum(s, t.shape); s.push_back(','); jnum(s, t.keyCount); s.push_back(',');
+        jdbl(s, t.curDx, 8); s.push_back(','); jdbl(s, t.curDy, 8); s.push_back(']');
+    }
+    s.push_back(']');
+    jkey(s, "geom_track_easing"); s.push_back('[');
+    for (int i = 0; i < geom_track_count_; ++i) {
+        if (i) s.push_back(',');
+        jnum(s, geom_tracks_[static_cast<std::size_t>(i)].easing);
+    }
+    s.push_back(']');
+    jkey(s, "geom_keyframes"); s.push_back('[');
+    for (int i = 0; i < geom_track_count_; ++i) {
+        if (i) s.push_back(',');
+        const auto &t = geom_tracks_[static_cast<std::size_t>(i)];
+        s.push_back('[');
+        for (int k = 0; k < t.keyCount; ++k) {
+            if (k) s.push_back(',');
+            const auto &key = t.keys[static_cast<std::size_t>(k)];
+            s.push_back('['); jnum(s, key.frame); s.push_back(',');
+            jdbl(s, key.dx, 8); s.push_back(','); jdbl(s, key.dy, 8); s.push_back(']');
+        }
+        s.push_back(']');
+    }
+    s.push_back(']');
+    s.push_back('}');
+    return s;
 }
 } // namespace pc

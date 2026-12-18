@@ -61,9 +61,23 @@ def main():
             conflicts.append(row['Designator'])
     positions_ok = (hand == {'U1'} and pose_refs == machines and len(poses) == len(machines)
                     and all(p['Side'] == 'top' for p in poses))
+    socket_poses = [p for p in poses if p['Ref'] == 'J60']
+    socket_ok = (codes.get('C52722651') == '0510-GX-15PWB-GF-RB'
+                 and any(r['Designator'] == 'J60' and r['Exact JLCPCB part'] == 'C52722651' for r in rows)
+                 and len(socket_poses) == 1
+                 and tuple(float(socket_poses[0][key]) for key in ('PosX', 'PosY', 'Rot')) == (109.6, -69.58, 0))
     scan = '''import json, pcbnew as k, sys
 b=k.LoadBoard(sys.argv[1]); fs=list(b.GetFootprints()); vs=[v for v in b.GetTracks() if isinstance(v,k.PCB_VIA)]
 pads=list(b.FindFootprintByReference('U1').Pads())
+j=b.FindFootprintByReference('J60')
+jp=list(j.Pads())
+expected=['GND','CSI_DATAN0','CSI_DATAP0','GND','CSI_DATAN1','CSI_DATAP1','GND','CSI_CLKN','CSI_CLKP','GND','CAM_ENABLE','unconnected-(J60-Pin_4-Pad4)','CAM_I2C_SCL','CAM_I2C_SDA','CAM_3V3']
+pinmap={int(p.GetNumber()): (p.GetNetname().split('/')[-1],p.GetPosition().x,p.GetPosition().y) for p in jp if p.GetNumber()}
+socket=(j.GetValue()=='0510-GX-15PWB-GF-RB' and len(jp)==17
+ and pinmap=={n:(net,105600000+n*500000,67980000) for n,net in enumerate(reversed(expected),1)}
+ and sorted((p.GetPosition().x,p.GetPosition().y) for p in jp if not p.GetNumber())==[(105155000,70480000),(114045000,70480000)]
+ and all((p.GetSize().x,p.GetSize().y)==((300000,800000) if p.GetNumber() else (350000,800000)) for p in jp)
+ and all(all(p.GetLayerSet().Contains(layer) for layer in (k.F_Cu,k.F_Mask,k.F_Paste)) for p in jp))
 coverage={}
 for f in fs:
  if f.GetAttributes() & k.FP_DNP: continue
@@ -73,7 +87,7 @@ for f in fs:
  paste=any(p.GetLayerSet().Contains(k.F_Paste) for p in fpads) or any(i.GetLayer()==k.F_Paste for i in f.GraphicalItems())
  mask=any(p.GetLayerSet().Contains(k.F_Mask) for p in fpads) or any(i.GetLayer()==k.F_Mask for i in f.GraphicalItems())
  coverage[f.GetReference()]=bool(paste and mask)
-print(json.dumps(dict(u1_hand_lands=len(pads)==88 and all(p.GetLayerSet().Contains(k.F_Cu) and p.GetLayerSet().Contains(k.F_Mask) and not p.GetLayerSet().Contains(k.F_Paste) for p in pads), layers=b.GetCopperLayerCount(), footprints=len(fs), rear=sum(f.IsFlipped() for f in fs), via_count=len(vs),
+print(json.dumps(dict(j60_socket=socket, u1_hand_lands=len(pads)==88 and all(p.GetLayerSet().Contains(k.F_Cu) and p.GetLayerSet().Contains(k.F_Mask) and not p.GetLayerSet().Contains(k.F_Paste) for p in pads), layers=b.GetCopperLayerCount(), footprints=len(fs), rear=sum(f.IsFlipped() for f in fs), via_count=len(vs),
  through_only=all(v.GetViaType()==k.VIATYPE_THROUGH for v in vs),
  paste_mask_coverage=coverage,
  dnp=[f.GetReference() for f in fs if f.GetAttributes() & k.FP_DNP])))'''
@@ -95,6 +109,7 @@ print(json.dumps(dict(u1_hand_lands=len(pads)==88 and all(p.GetLayerSet().Contai
         'machine_placements': len(poses),
         'hand_fitted_references': sorted(hand),
         'machine_positions_match': positions_ok,
+        'j60_order_code_and_pose': socket_ok,
         'machine_paste_mask_coverage_ok': all(facts.get('paste_mask_coverage', {}).get(ref, False) for ref in machines),
         'exact_catalogue_count_not_live_stock': sum(bool(r['Exact JLCPCB part']) for r in rows),
         'catalogue_conflicts': conflicts,
@@ -103,7 +118,7 @@ print(json.dumps(dict(u1_hand_lands=len(pads)==88 and all(p.GetLayerSet().Contai
         'scope': 'Native DRC/ERC, schematic, actual source and catalogue mapping only. Stack/CAM, allocation, placement preview, dynamic flex and physical tests are separate.'
     }
     passed = (result['board_unchanged_during_check'] and not any(result[k] for k in ('native_violations','native_unconnected','native_parity','native_erc','ignored_board_checks','ignored_schematic_checks'))
-              and not conflicts and positions_ok and result['machine_paste_mask_coverage_ok'] and facts['u1_hand_lands'] and facts['layers'] == 4 and facts['rear'] == 0 and facts['through_only'] and facts['dnp'] == ['J60'] and result['sourcing_reference_and_mpn_match'])
+              and not conflicts and positions_ok and socket_ok and result['machine_paste_mask_coverage_ok'] and facts['u1_hand_lands'] and facts['layers'] == 4 and facts['rear'] == 0 and facts['through_only'] and facts['dnp'] == [] and facts['j60_socket'] and result['sourcing_reference_and_mpn_match'])
     result['local_checks_pass'] = passed
     (out/'summary.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(result, indent=2))

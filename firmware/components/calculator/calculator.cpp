@@ -1,4 +1,5 @@
 #include "pc/calculator.hpp"
+#include "pc/math_helpers.hpp"
 #include <algorithm>
 #include <cctype>
 #include <cerrno>
@@ -44,7 +45,7 @@ std::string format_number(double v, int digits, NumberFormat mode) {
         std::snprintf(b, sizeof(b), "%.*e", digits - 1, v == 0 ? 0 : v);
         return b;
     }
-    int e = v == 0 ? 0 : 3 * static_cast<int>(std::floor(std::log10(std::abs(v)) / 3));
+    int e = v == 0 ? 0 : 3 * static_cast<int>(floor_calc(log10_calc(std::abs(v)) / 3));
     double mantissa = v;
     // Repeated bounded scaling avoids 10^-324 underflow.
     int remain = e;
@@ -57,7 +58,7 @@ std::string format_number(double v, int digits, NumberFormat mode) {
         remain += 3;
     }
     auto text = format_number(mantissa, digits);
-    if (std::abs(std::strtod(text.c_str(), nullptr)) >= 1000) {
+    if (std::abs(parse_double_calc(text.c_str(), nullptr)) >= 1000) {
         mantissa /= 1000;
         e += 3;
         text = format_number(mantissa, digits);
@@ -150,7 +151,7 @@ struct Parser {
         double a = primary();
         while (true) {
             if (take('!')) {
-                if (a < 0 || a != std::floor(a)) {
+                if (a < 0 || a != floor_calc(a)) {
                     fail(MathError::Domain);
                     return 0;
                 }
@@ -172,7 +173,7 @@ struct Parser {
             if (a == 0 && b == 0)
                 fail(MathError::Domain);
             errno = 0;
-            double v = std::pow(a, b);
+            double v = pow_calc(a, b);
             if (v == 0 && a != 0)
                 fail(MathError::Underflow);
             a = checked(v);
@@ -197,7 +198,7 @@ struct Parser {
             char *end = nullptr;
             const char *start = s.c_str() + pos;
             errno = 0;
-            double a = std::strtod(start, &end);
+            double a = parse_double_calc(start, &end);
             if (end == start) {
                 fail(MathError::Syntax);
                 ++pos;
@@ -228,19 +229,26 @@ struct Parser {
                             fail(MathError::DivideByZero);
                             return 0;
                         }
-                        return checked(std::fmod(a, b));
+                        return checked(fmod_calc(a, b));
                     }
                     if (name == "root") {
                         if (b == 0) {
                             fail(MathError::Domain);
                             return 0;
                         }
-                        if (a < 0 && b == std::floor(b) && std::fmod(std::abs(b), 2) == 1)
-                            return checked(-std::pow(-a, 1 / b));
-                        return checked(std::pow(a, 1 / b));
+                        if (a < 0 && b == floor_calc(b) && fmod_calc(std::abs(b), 2) == 1)
+                            return checked(-pow_calc(-a, 1 / b));
+                        return checked(pow_calc(a, 1 / b));
+                    }
+                    if (name == "logb") {
+                        if (a <= 0 || b <= 0 || b == 1) {
+                            fail(MathError::Domain);
+                            return 0;
+                        }
+                        return checked(log_calc(a) / log_calc(b));
                     }
                     if (name == "ncr" || name == "npr") {
-                        if (a < 0 || b < 0 || a != std::floor(a) || b != std::floor(b) || b > a ||
+                        if (a < 0 || b < 0 || a != floor_calc(a) || b != floor_calc(b) || b > a ||
                             a > 10000) {
                             fail(MathError::Domain);
                             return 0;
@@ -266,43 +274,43 @@ struct Parser {
                 if (name == "tan")
                     return checked(std::tan(radians));
                 if (name == "asin" || name == "acos" || name == "atan") {
-                    double b = name == "asin"   ? std::asin(a)
-                               : name == "acos" ? std::acos(a)
-                                                : std::atan(a);
+                    double b = name == "asin"   ? asin_calc(a)
+                               : name == "acos" ? acos_calc(a)
+                                                : atan_calc(a);
                     return checked(env.gradian ? b * 200 / pi : env.degrees ? b * 180 / pi : b);
                 }
                 if (name == "sqrt")
                     return checked(std::sqrt(a));
                 if (name == "ln")
-                    return checked(std::log(a));
+                    return checked(log_calc(a));
                 if (name == "log")
-                    return checked(std::log10(a));
+                    return checked(log10_calc(a));
                 if (name == "abs")
                     return std::abs(a);
                 if (name == "exp") {
-                    double v = std::exp(a);
+                    double v = exp_calc(a);
                     if (v == 0)
                         fail(MathError::Underflow);
                     return checked(v);
                 }
                 if (name == "floor")
-                    return std::floor(a);
+                    return floor_calc(a);
                 if (name == "ceil")
-                    return std::ceil(a);
+                    return ceil_calc(a);
                 if (name == "round")
-                    return std::round(a);
+                    return round_calc(a);
                 if (name == "sinh")
-                    return checked(std::sinh(a));
+                    return checked(sinh_calc(a));
                 if (name == "cosh")
-                    return checked(std::cosh(a));
+                    return checked(cosh_calc(a));
                 if (name == "tanh")
-                    return checked(std::tanh(a));
+                    return checked(tanh_calc(a));
                 if (name == "asinh")
-                    return checked(std::asinh(a));
+                    return checked(asinh_calc(a));
                 if (name == "acosh")
-                    return checked(std::acosh(a));
+                    return checked(acosh_calc(a));
                 if (name == "atanh")
-                    return checked(std::atanh(a));
+                    return checked(atanh_calc(a));
                 if (name == "deg")
                     return checked(a * 180 / pi);
                 if (name == "rad")
@@ -313,9 +321,15 @@ struct Parser {
             if (name == "pi")
                 return pi;
             if (name == "e")
-                return std::exp(1.0);
+                return exp_calc(1.0);
             if (name == "x")
                 return env.x;
+            if (name == "theta")
+                return env.variables[19];
+            if (name == "y")
+                return env.variables[24]; // 3D / two-variable f(x,y) uses Y
+            if (name == "z")
+                return env.variables[25]; // 3D implicit F(x,y,z) uses Z
             if (name == "ans")
                 return env.ans;
             if (name.size() == 1 && name[0] >= 'A' && name[0] <= 'Z')

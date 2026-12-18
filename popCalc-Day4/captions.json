@@ -1,0 +1,14 @@
+[
+ {"start": 0.0, "end": 1.33, "text": "This is a calculator."},
+ {"start": 1.36, "end": 3.78, "text": "It can do the maths —\nbut I still have to type it in."},
+ {"start": 3.86, "end": 5.56, "text": "So I gave it a camera."},
+ {"start": 5.76, "end": 7.93, "text": "No typing — it's a photo."},
+ {"start": 7.98, "end": 8.93, "text": "Now it's got a photo."},
+ {"start": 8.95, "end": 10.43, "text": "It still doesn't know\nwhat it says."},
+ {"start": 10.47, "end": 11.55, "text": "Faster chip + AI,\nto read the handwriting."},
+ {"start": 11.73, "end": 13.57, "text": "Now it's editable text."},
+ {"start": 13.67, "end": 15.37, "text": "Except I can barely see\nwhat it read."},
+ {"start": 15.48, "end": 18.14, "text": "High-res display.\nRoom for both."},
+ {"start": 18.25, "end": 19.57, "text": "Same test. Same page."},
+ {"start": 20.36, "end": 22.96, "text": "One hint: Multiply first.\n4 × 2 = 8."}
+]

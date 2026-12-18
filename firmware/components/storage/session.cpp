@@ -1,6 +1,6 @@
 #include "pc/storage.hpp"
+#include "pc/fast_stream.hpp"
 #include <limits>
-#include <sstream>
 namespace pc {
 namespace {
 uint32_t checksum(std::string_view s) {
@@ -9,7 +9,7 @@ uint32_t checksum(std::string_view s) {
 bool decode(std::string_view bytes,uint64_t &generation,std::string &payload) {
     if(bytes.size()>SessionStore::max_bytes)return false;
     auto end=bytes.find('\n');if(end==std::string_view::npos)return false;
-    std::istringstream in{std::string(bytes.substr(0,end))};
+    FastIn in{std::string(bytes.substr(0,end))};
     std::string magic,tail;unsigned version;std::size_t size;uint32_t hash;
     if(!(in>>magic>>version>>generation>>size>>hash) || (in>>tail) || magic!="POPCALC" || version!=1 || !generation)return false;
     payload=bytes.substr(end+1);
@@ -47,6 +47,7 @@ Status SessionJournal::save(std::string_view payload) {
 #include <windows.h>
 #else
 #include <unistd.h>
+#include "pc/fast_stream.hpp"
 #endif
 namespace pc {
 Status FileSessionStore::read(unsigned slot,std::string &out) {

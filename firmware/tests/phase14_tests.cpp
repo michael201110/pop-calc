@@ -65,14 +65,79 @@ void run_phase14_tests() {
         pc::Runtime simulated(true), physical(false);
         pc::Status result=pc::Status::Invalid;
         check(!simulated.side_button_sample(false,0,result),"held side button at startup does not trigger");
-        check(!simulated.side_button_sample(true,1,result) && !simulated.side_button_sample(true,21,result),"side button release arms input");
-        check(!simulated.side_button_sample(false,22,result),"side press waits for debounce");
-        check(simulated.side_button_sample(false,42,result) && result==pc::Status::Ok && simulated.power_state()==pc::PowerState::DisplaySleep,"side button sleeps simulated display");
-        check(!simulated.side_button_sample(true,43,result) && !simulated.side_button_sample(true,63,result),"side release rearms");
-        check(!simulated.side_button_sample(false,64,result),"second side press waits for debounce");
-        check(simulated.side_button_sample(false,84,result) && result==pc::Status::Ok && simulated.power_state()==pc::PowerState::Active,"side button wakes simulated display");
-        check(!physical.side_button_sample(true,0,result) && !physical.side_button_sample(false,1,result),"physical side input starts released");
-        check(physical.side_button_sample(false,21,result) && result==pc::Status::Blocked && physical.power_state()==pc::PowerState::Active,"unqualified hardware sleep remains blocked");
+        check(!simulated.side_button_sample(false,1000,result),"startup hold cannot open menu");
+        check(!simulated.side_button_sample(true,1001,result) && !simulated.side_button_sample(true,1021,result),"side button release arms input");
+        uint64_t now=1100;
+        auto gesture=[&](pc::Runtime &rt,bool hold) {
+            rt.side_button_sample(false,++now,result);
+            rt.side_button_sample(false,now+=20,result);
+            const bool long_event=hold&&rt.side_button_sample(false,now+=650,result);
+            rt.side_button_sample(true,++now,result);
+            const bool tap=rt.side_button_sample(true,now+=20,result);
+            return hold?(long_event&&!tap):tap;
+        };
+        check(gesture(simulated,false)&&simulated.power_state()==pc::PowerState::DisplaySleep,"tap sleeps display");
+        simulated.key({40,pc::KeyType::Press,now});
+        check(simulated.power_state()==pc::PowerState::DisplaySleep,"keypad does not wake side-managed sleep");
+        check(gesture(simulated,false)&&simulated.power_state()==pc::PowerState::Active,"tap wakes display");
+        check(gesture(simulated,true)&&simulated.json().find("\"power_menu\":0")!=std::string::npos,"hold opens safe power menu");
+        check(gesture(simulated,true)&&simulated.power_state()==pc::PowerState::Active,"confirming default cancels");
+        gesture(simulated,true);gesture(simulated,false);gesture(simulated,false);
+        check(gesture(simulated,true)&&simulated.power_state()==pc::PowerState::Idle,"side-only route enters idle");
+        check(gesture(simulated,false)&&simulated.power_state()==pc::PowerState::Active,"tap wakes idle");
+        gesture(simulated,true);gesture(simulated,false);gesture(simulated,false);gesture(simulated,false);
+        check(gesture(simulated,true)&&simulated.power_state()==pc::PowerState::Shutdown,"side-only route enters soft shutdown");
+        check(gesture(simulated,false)&&simulated.power_state()==pc::PowerState::Active,"side-only wake from soft shutdown");
+        check(simulated.command("shutdown")==pc::Status::Ok,"diagnostic shutdown remains terminal");
+        check(gesture(simulated,false)&&simulated.power_state()==pc::PowerState::Shutdown,"terminal diagnostic shutdown cannot be woken");
+        physical.side_button_sample(true,++now,result);
+        check(gesture(physical,false)&&result==pc::Status::Blocked&&physical.power_state()==pc::PowerState::Active,"unqualified hardware sleep remains blocked");
+        physical.qualify_side_power();
+        check(gesture(physical,false)&&physical.power_state()==pc::PowerState::DisplaySleep,"qualified backend accepts side gestures");
+        check(gesture(physical,false)&&physical.power_state()==pc::PowerState::Active,"qualified backend can wake");
+
+    }
+    {
+        pc::Runtime rt(true);
+        pc::Framebuffer screen;
+        screen.allocate(427,240);
+        auto lit=[&] {
+            unsigned count=0;
+            for (int y=0;y<screen.height();++y) for (int x=0;x<screen.width();++x)
+                if (screen.at(x,y)) ++count;
+            return count;
+        };
+        auto draw=[&](uint64_t t){rt.update(t);rt.render(screen);return lit();};
+        rt.begin_startup();
+        check(draw(2000)==0 && rt.ui_motion_active(),"startup begins from an unlit frame");
+        const auto forming=draw(2350);
+        unsigned scattered=0;
+        for (int y=0;y<screen.height();++y)
+            for (int x=0;x<140;++x) if (screen.at(x,y)) ++scattered;
+        check(forming>0 && scattered>0,"startup pixels move in from outside the logo");
+        unsigned logo=draw(3240);
+        check(logo>forming && logo>500 && logo<20000,"individual pixels assemble the full pop wordmark");
+        unsigned revealed=draw(4040);
+        check(revealed>logo && rt.ui_motion_active(),"startup crossfades into the launcher");
+        check(draw(4320)>=revealed && !rt.ui_motion_active() &&
+              rt.json().find("\"page\":\"apps\"")!=std::string::npos,"startup settles at Apps");
+        pc::Status result=pc::Status::Invalid;
+        auto tap=[&](uint64_t t) {
+            rt.side_button_sample(false,t,result);rt.side_button_sample(false,t+20,result);
+            rt.side_button_sample(true,t+70,result);rt.side_button_sample(true,t+90,result);
+        };
+        rt.side_button_sample(true,4350,result);
+        tap(4400);
+        check(rt.power_state()==pc::PowerState::DisplaySleep && draw(4500)>0 &&
+              rt.display_fading(4500),"sleep fades instead of hard blanking");
+        check(draw(4660)==0 && !rt.ui_motion_active(),"sleep settles at black");
+        tap(4750);
+        check(draw(4840)==0 && rt.display_fading(4840),"sleep wake fades from black without the logo");
+        check(draw(5020)>logo && !rt.ui_motion_active(),"wake settles into the retained page");
+        rt.set_ui_motion(false);rt.begin_startup();
+        check(draw(5100)>logo && !rt.ui_motion_active(),"reduced motion skips the logo animation");
+        tap(5180);
+        check(draw(5270)==0 && !rt.ui_motion_active(),"reduced motion skips the sleep fade");
     }
     std::atomic<bool> deadline_cancel{false};std::atomic<unsigned> deadline_units{0};
     {pc::WorkScope scope(deadline_cancel,deadline_units,nullptr,0);auto integral=pc::numerical_integral("sin(100000*x)",0,1);

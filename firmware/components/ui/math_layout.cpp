@@ -6,7 +6,7 @@ MathBox MathLayout::measure_node(int i, int s) const {
         return {};
     const auto &n = expression_.nodes[i];
     if (n.kind == NodeKind::Number || n.kind == NodeKind::Name)
-        return {int(n.text.size()) * 6 * s, 7 * s, 2 * s};
+        return {(n.text=="pi" ? 1 : int(n.text.size())) * 6 * s, 7 * s, 2 * s};
     auto a = measure_node(n.a, s), b = measure_node(n.b, s);
     if (n.kind == NodeKind::Div)
         return {std::max(a.width, b.width) + 8 * s, a.ascent + a.descent + 4 * s,
@@ -23,7 +23,7 @@ MathBox MathLayout::measure_node(int i, int s) const {
         return {int(n.text.size() + 2) * 6 * s + a.width + (n.b >= 0 ? b.width + 6 * s : 0),
                 std::max(a.ascent, b.ascent), std::max(a.descent, b.descent)};
     }
-    return {a.width + b.width + 18 * s, std::max(a.ascent, b.ascent) + s,
+    return {a.width + b.width + (i == expression_.root ? 10 : 18) * s, std::max(a.ascent, b.ascent) + s,
             std::max(a.descent, b.descent) + s};
 }
 MathBox MathLayout::measure(int s) const {
@@ -39,17 +39,21 @@ void MathLayout::draw_node(Framebuffer &f, int i, int x, int y, int s, uint16_t 
     }
     auto a = measure_node(n.a, s), b = measure_node(n.b, s);
     if (n.kind == NodeKind::Number || n.kind == NodeKind::Name) {
+        auto advance = [&](std::size_t pos) {
+            const int distance = int(pos - n.begin);
+            return distance * (n.text=="pi" ? 3 : 6) * s;
+        };
         if(cursor!=999) {
             auto position=std::clamp(cursor,std::size_t(n.begin),std::size_t(n.end));
             auto distance=position>cursor?position-cursor:cursor-position;
-            if(distance<caret_distance_) {caret_distance_=distance;caret_x_=x+int(position-n.begin)*6*s;caret_y_=y;caret_scale_=s;}
+            if(distance<caret_distance_) {caret_distance_=distance;caret_x_=x+advance(position);caret_y_=y;caret_scale_=s;}
         }
         auto left=std::max(std::size_t(n.begin),selection_begin_),right=std::min(std::size_t(n.end),selection_end_);
-        if(right>left)f.rect(x+int(left-n.begin)*6*s,y-7*s,int(right-left)*6*s,9*s,0xcebb);
+        if(right>left)f.rect(x+advance(left),y-7*s,advance(right)-advance(left),9*s,0xcebb);
         f.text(x, y - 7 * s, n.text == "pi" ? "π" : n.text, color, s, false);
         if (cursor >= n.begin && cursor <= n.end) {
-            int cx = x + int(cursor - n.begin) * 6 * s;
-            f.line(cx, y - 8 * s, cx, y + 2 * s, 0x2596);caret_drawn_=true;
+            int cx = x + advance(cursor);
+            f.rect(cx,y-8*s,2,10*s,0x21bd);caret_drawn_=true;
         }
         return;
     }
@@ -96,6 +100,14 @@ void MathLayout::draw_node(Framebuffer &f, int i, int x, int y, int s, uint16_t 
         f.text(left, y - 7 * s, ")", color, s, false);
         return;
     }
+    // Group nested operations only. The root already owns the whole expression.
+    if (i == expression_.root) {
+        draw_node(f,n.a,x,y,s,color,cursor);
+        auto op = n.kind == NodeKind::Add ? "+" : n.kind == NodeKind::Sub ? "-" : "*";
+        f.text(x+a.width+2*s,y-7*s,op,color,s,false);
+        draw_node(f,n.b,x+a.width+10*s,y,s,color,cursor);
+        return;
+    }
     // Parenthesis strokes scale vertically to nested fractions.
     auto box = measure_node(i, s);
     int top = y - box.ascent, bottom = y + box.descent;
@@ -119,7 +131,7 @@ void MathLayout::draw(Framebuffer &f, int x, int y, int s, uint16_t color,
     draw_node(f, expression_.root, x, y, std::clamp(s, 1, 4), color, cursor);
     if(cursor!=999 && !caret_drawn_ && expression_.root>=0) {
         if(cursor>=expression_.source.size()) {caret_x_=x+measure(s).width+2;caret_y_=y;caret_scale_=s;}
-        f.line(caret_x_,caret_y_-8*caret_scale_,caret_x_,caret_y_+2*caret_scale_,0x2596);
+        f.rect(caret_x_,caret_y_-8*caret_scale_,2,10*caret_scale_,0x21bd);
     }
 }
 } // namespace pc

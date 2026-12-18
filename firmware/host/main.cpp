@@ -1,9 +1,11 @@
+#include "sim_motor.hpp"
 #include "pc/input.hpp"
 #include "pc/runtime.hpp"
 #include "allocation.hpp"
 #include "command_input.hpp"
 #include <cstdio>
 #include <cstdlib>
+#include <algorithm>
 #include <atomic>
 #include <thread>
 #include <array>
@@ -12,6 +14,7 @@
 #include <iostream>
 #include <sstream>
 #include <string>
+#include <vector>
 namespace {
 bool ppm(const pc::Framebuffer &f, const std::string &path) {
     auto temporary=path+".tmp";
@@ -19,14 +22,18 @@ bool ppm(const pc::Framebuffer &f, const std::string &path) {
     if (!out)
         return false;
     out << "P6\n" << f.width() << ' ' << f.height() << "\n255\n";
+    // One buffered write avoids hundreds of thousands of tiny stream writes
+    // (which are very slow on some drives and would delay input servicing).
+    std::vector<unsigned char> pixels(static_cast<std::size_t>(f.width()) * f.height() * 3);
+    std::size_t pos = 0;
     for (int y = 0; y < f.height(); ++y)
         for (int x = 0; x < f.width(); ++x) {
             auto c = f.at(x, y);
-            unsigned char rgb[3] = {static_cast<unsigned char>(((c >> 11) & 31) * 255 / 31),
-                                    static_cast<unsigned char>(((c >> 5) & 63) * 255 / 63),
-                                    static_cast<unsigned char>((c & 31) * 255 / 31)};
-            out.write(reinterpret_cast<const char *>(rgb), 3);
+            pixels[pos++] = static_cast<unsigned char>(((c >> 11) & 31) * 255 / 31);
+            pixels[pos++] = static_cast<unsigned char>(((c >> 5) & 63) * 255 / 63);
+            pixels[pos++] = static_cast<unsigned char>((c & 31) * 255 / 31);
         }
+    out.write(reinterpret_cast<const char *>(pixels.data()), static_cast<std::streamsize>(pixels.size()));
     out.close();if(!out)return false;
 #ifdef _WIN32
     return MoveFileExA(temporary.c_str(),path.c_str(),MOVEFILE_REPLACE_EXISTING)!=0;
@@ -42,7 +49,12 @@ int main(int argc, char **argv) {
     const char *photo_setting=std::getenv("POPCALC_PHOTO_DIR");
     pc::FilePhotoStore photo_store(photo_setting?photo_setting:(argc>4?std::string(argv[4]):file+".session")+".photos");
     pc::PhotoRepository photos(photo_store);
-    pc::Runtime runtime(true,&journal,false,nullptr,&photos);
+    SimulatedCameraMotor simulated_camera;
+    // The simulated carriage still runs the firmware CameraMotion state machine,
+    // with a wider service gap so a host scheduling stall is not reported as a motor timeout.
+    pc::CameraMotionLimits camera_limits;
+    camera_limits.service_gap_ms = 500;
+    pc::Runtime runtime(true,&journal,false,&simulated_camera,&photos,camera_limits);
     runtime.start();
     std::atomic<bool> stop{false},storage_stop{false};
     pc::Framebuffer frame;
@@ -70,6 +82,21 @@ int main(int argc, char **argv) {
         now += pc::Keyboard::debounce_ms;
         keyboard.update(raw, now);
         drain();
+    };
+    bool side_low = false;
+    auto side_release = [&]() {
+        if (!side_low) return false;
+        side_low = false;
+        runtime.side_button_sample(true,++now,side_status);
+        now += pc::SideButton::debounce_ms;
+        return runtime.side_button_sample(true,now,side_status);
+    };
+    auto side_press = [&]() {
+        side_release();
+        side_low = true;
+        runtime.side_button_sample(false,++now,side_status);
+        now += pc::SideButton::debounce_ms;
+        return runtime.side_button_sample(false,now,side_status);
     };
     double dispatch_ms = 0;
     bool delivery_failed=false;
@@ -129,15 +156,14 @@ int main(int argc, char **argv) {
                 }
                 status = pc::Status::Ok;
             }
-        } else if (line == "side tap") {
+        } else if (line == "side tap" || line == "side down" || line == "side up") {
             // Host-only simulated input, with the same active-low debounce path.
-            runtime.side_button_sample(false,++now,side_status);
-            now+=pc::SideButton::debounce_ms;
-            const bool handled=runtime.side_button_sample(false,now,side_status);
-            runtime.side_button_sample(true,++now,side_status);
-            now+=pc::SideButton::debounce_ms;
-            runtime.side_button_sample(true,now,side_status);
-            status=handled?side_status:pc::Status::Invalid;
+            if (line == "side up") {
+                status = side_release() ? side_status : pc::Status::Ok;
+            } else {
+                side_press();
+                status = line=="side tap" && side_release() ? side_status : pc::Status::Ok;
+            }
         } else if (line.rfind("tick ", 0) == 0) {
             std::istringstream in(line.substr(5));
             uint64_t ms;

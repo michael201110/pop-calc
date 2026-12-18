@@ -4,6 +4,7 @@
 #include <array>
 #include <cctype>
 #include <cstdlib>
+#include <cstring>
 #include <limits>
 #include <new>
 namespace pc {
@@ -31,6 +32,45 @@ void Framebuffer::clear(uint16_t c) {
     if (pixels_)
         std::fill_n(pixels_.get(), std::size_t(width_) * height_, c);
 }
+void Framebuffer::scale_to_black(unsigned level) {
+    if (!pixels_ || level>=255) return;
+    if (level==0) { clear(0);return; }
+    uint8_t by5[32],by6[64];
+    for (unsigned i=0;i<32;++i) by5[i]=uint8_t((i*level+127)/255);
+    for (unsigned i=0;i<64;++i) by6[i]=uint8_t((i*level+127)/255);
+    const auto count=std::size_t(width_)*height_;
+    for (std::size_t i=0;i<count;++i) {
+        const unsigned p=pixels_[i];
+        pixels_[i]=uint16_t(by5[p>>11]<<11 | by6[p>>5&63]<<5 | by5[p&31]);
+    }
+}
+void Framebuffer::blend_mask4(const uint8_t *mask,int sw,int sh,int x,int y,int w,int h,
+                              uint16_t color,unsigned opacity) {
+    if (!pixels_ || !mask || sw<=0 || sh<=0 || w<=0 || h<=0 || !opacity) return;
+    opacity=std::min(opacity,255u);
+    const auto scale=[](int v,int dim,int logical){return int(int64_t(v)*dim/logical);};
+    const int left=scale(x,width_,logical_width()),top=scale(y,height_,logical_height());
+    const int right=scale(x+w,width_,logical_width()),bottom=scale(y+h,height_,logical_height());
+    const int cw=right-left,ch=bottom-top;
+    if (cw<=0 || ch<=0) return;
+    const unsigned r=color>>11,g=color>>5&63,b=color&31;
+    const int min_x=std::max(0,left),max_x=std::min(width_,right);
+    const int min_y=std::max(0,top),max_y=std::min(height_,bottom);
+    for (int yy=min_y;yy<max_y;++yy) {
+        const int offset=(yy-top)*sh/ch*sw;
+        auto *row=pixels_.get()+std::size_t(yy)*width_;
+        for (int xx=min_x;xx<max_x;++xx) {
+            const int index=offset+(xx-left)*sw/cw;
+            const unsigned packed=mask[index/2];
+            const unsigned nibble=(index&1)?packed&15:packed>>4;
+            if (!nibble) continue;
+            const unsigned a=(nibble*opacity+7)/15,i=255-a,prev=row[xx];
+            row[xx]=uint16_t(((r*a+(prev>>11)*i+127)/255)<<11 |
+                             ((g*a+(prev>>5&63)*i+127)/255)<<5 |
+                             (b*a+(prev&31)*i+127)/255);
+        }
+    }
+}
 void Framebuffer::pixel(int x, int y, uint16_t c) {
     if(x<clip_x_ || y<clip_y_ || x>=clip_x_+clip_w_ || y>=clip_y_+clip_h_)return;
     if (pixels_ && logical_width() == width_ && logical_height() == height_) {
@@ -52,6 +92,41 @@ uint16_t Framebuffer::at(int x, int y) const {
     return pixels_ && x >= 0 && y >= 0 && x < width_ && y < height_
                ? pixels_[std::size_t(y) * width_ + x]
                : 0;
+}
+void Framebuffer::slide_band(int top,int bottom,int dx,int dy,uint16_t background) {
+    if(!pixels_ || logical_width()<=0 || logical_height()<=0) return;
+    const auto sy=[&](int y){return int(int64_t(y)*height_/logical_height());};
+    const int y0=sy(std::clamp(top,0,logical_height()));
+    const int y1=sy(std::clamp(bottom,0,logical_height()));
+    if(y1<=y0) return;
+    const int span=y1-y0;
+    const auto area=std::size_t(width_)*span;
+    auto *dst=pixels_.get()+std::size_t(y0)*width_;
+    const int vy=int(std::clamp(int64_t(dy)*height_/logical_height(),-int64_t(span),int64_t(span)));
+    const int vx=int(std::clamp(int64_t(dx)*width_/logical_width(),-int64_t(width_),int64_t(width_)));
+    if(vy!=0) {
+        const auto gap=std::size_t(vy>0?vy:-vy)*width_;
+        if(vy>0) {
+            std::memmove(dst+gap,dst,(area-gap)*sizeof(uint16_t));
+            std::fill_n(dst,gap,background);
+        } else {
+            std::memmove(dst,dst+gap,(area-gap)*sizeof(uint16_t));
+            std::fill_n(dst+area-gap,gap,background);
+        }
+    }
+    if(vx!=0) {
+        const int gap=vx>0?vx:-vx;
+        for(int y=0;y<span;++y) {
+            auto *row=dst+std::size_t(y)*width_;
+            if(vx>0) {
+                std::memmove(row+gap,row,std::size_t(width_-gap)*sizeof(uint16_t));
+                std::fill_n(row,gap,background);
+            } else {
+                std::memmove(row,row+gap,std::size_t(width_-gap)*sizeof(uint16_t));
+                std::fill_n(row+width_-gap,gap,background);
+            }
+        }
+    }
 }
 void Framebuffer::rect(int x,int y,int w,int h,uint16_t color) {
     if(!pixels_||w<=0||h<=0)return;
@@ -263,9 +338,10 @@ void Framebuffer::text(int x, int y, std::string_view s, uint16_t color, int sca
             }
             i += 2;
         } else if (scale <= 3) {
-            const unsigned char up = static_cast<unsigned char>(std::toupper(c));
-            if (up >= 32 && up <= 126)
-                draw_atlas(up - 32, x, y);
+            // Preserve the atlas' mixed-case glyphs (CG100-style UI labels);
+            // only the legacy supersampled scale>3 bitmap font is uppercase-only.
+            if (c >= 32 && c <= 126)
+                draw_atlas(c - 32, x, y);
         } else {
             // Coverage-anti-aliased glyphs: supersample each destination pixel
             // 3x3 against the 5x7 bitmap and blend RGB565 edges instead of

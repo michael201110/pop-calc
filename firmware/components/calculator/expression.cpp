@@ -206,7 +206,7 @@ ExactResult exact_node(const Expression &e, int i, int depth) {
         if (a.rational.numerator < 0)
             return {"", "Negative real square root", bad()};
         auto root = [](int64_t v) {
-            int64_t q = static_cast<int64_t>(std::sqrt(static_cast<long double>(v)));
+            int64_t q = static_cast<int64_t>(std::sqrt(static_cast<double>(v)));
             while (q > 0 && q > v / q)
                 --q;
             while (q < 3037000499LL && (q + 1) <= v / (q + 1))

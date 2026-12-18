@@ -6,7 +6,7 @@ void Keyboard::emit(int k, KeyType type, uint64_t now) {
         overflow_ = true;
         return;
     }
-    events_[head_] = {k, type, now, keys_[0].stable, keys_[1].stable};
+    events_[head_] = {k, type, now, keys_[7].stable, keys_[8].stable};
     head_ = next;
 }
 bool Keyboard::pop(KeyEvent &e) {
