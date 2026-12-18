@@ -240,12 +240,12 @@ scene.environmentIntensity = 0.84;
 const keyLight = new THREE.DirectionalLight(0xfff8ee, 1.04);
 keyLight.position.set(-0.29, 0.45, 0.57);
 keyLight.castShadow = true;
-keyLight.shadow.mapSize.set(1024, 1024);
+keyLight.shadow.mapSize.set(2048, 2048);
 Object.assign(keyLight.shadow.camera, { left:-0.112, right:0.112, top:0.125, bottom:-0.125, near:0.54, far:0.96 });
 keyLight.shadow.camera.updateProjectionMatrix();
 keyLight.shadow.bias = -0.00010;
 keyLight.shadow.normalBias = 0.00018;
-keyLight.shadow.intensity = 0.32;
+keyLight.shadow.intensity = 0.54;
 scene.add(keyLight);
 const rimLight = new THREE.DirectionalLight(0xe6efff, 0.67);
 rimLight.position.set(0.58, 0.23, -0.13);
@@ -378,10 +378,33 @@ gltfLoader.load('./popcalc.glb?v=fusion74keys', gltf => {
       if (!o.isMesh) return;
       const mats = Array.isArray(o.material) ? o.material : [o.material];
       // Don't add the rubber stems, fine lettering or LCD to the shadow pass.
-      const casts = isKey && mats.some(m => m?.name === 'ABS (White)' || m?.name.startsWith('Keycap - '));
+      const casts = isKey && mats.some(m => m?.name === 'ABS (White)' || m?.name === 'CG100 SHIFT turquoise' || m?.name.startsWith('Keycap - '));
       o.castShadow = casts;
-      o.receiveShadow = receives;
-      if (casts || receives) studioShadowMeshes.push({o, casts, receives});
+      // The recessed Shift glyph needs the cap to receive its own shadow.
+      const receivesShadow = receives || (casts && n.name === 'key_08');
+      // Bake a little cavity occlusion into the existing Shift recess floor.
+      // A 0.28 mm recess is too small for a full-board shadow map alone.
+      if (n.name === 'key_08' && o.material.name === 'CG100 SHIFT turquoise') {
+        const p = o.geometry.getAttribute('position');
+        const colors = new Float32Array(p.count * 3).fill(1);
+        let shaded = 0;
+        for (let i=0;i<p.count;++i) {
+          if (Math.abs(p.getZ(i)-0.00953)<0.000025 &&
+              Math.abs(p.getX(i)+0.035)<0.0018 &&
+              Math.abs(p.getY(i)-0.001715)<0.00185) {
+            colors.fill(0.57, i*3, i*3+3);
+            shaded++;
+          }
+        }
+        if (shaded) {
+          o.geometry.setAttribute('color',new THREE.BufferAttribute(colors,3));
+          o.material = o.material.clone();
+          o.material.vertexColors = true;
+          o.material.needsUpdate = true;
+        }
+      }
+      o.receiveShadow = receivesShadow;
+      if (casts || receivesShadow) studioShadowMeshes.push({o, casts, receives:receivesShadow});
     });
     const isOuter = isKey || ['enclosure', 'display', 'display_surround', 'cg100_alt_legends'].includes(n.name);
     if (!isOuter) continue;
