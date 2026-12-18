@@ -158,6 +158,10 @@ renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth < 860 ?
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 0.82;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+// One reusable shadow map; the live LCD and orbiting do not invalidate it.
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = false;
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 6);
@@ -178,6 +182,13 @@ scene.environmentIntensity = 0.54;
 
 const keyLight = new THREE.DirectionalLight(0xfff6eb, 1.25);
 keyLight.position.set(0.28, 0.42, 0.55);
+keyLight.castShadow = true;
+keyLight.shadow.mapSize.set(1024, 1024);
+Object.assign(keyLight.shadow.camera, { left:-0.112, right:0.112, top:0.125, bottom:-0.125, near:0.54, far:0.96 });
+keyLight.shadow.camera.updateProjectionMatrix();
+keyLight.shadow.bias = -0.00010;
+keyLight.shadow.normalBias = 0.00018;
+keyLight.shadow.intensity = 0.44;
 scene.add(keyLight);
 const rimLight = new THREE.DirectionalLight(0xd7e7ff, 0.48);
 rimLight.position.set(-0.5, 0.1, 0.25);
@@ -246,6 +257,12 @@ window.addEventListener('blur', () => { for (const code of keyboardHeld.keys()) 
 const loadingBar = $('loadingBar'), loadingText = $('loadingText');
 import { MeshoptDecoder } from './decoder.js';
 const gltfLoader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const studioRoughness = new Map([
+  ['Case - satin charcoal', 0.48], ['Case - carbon black', 0.51],
+  ['Keycap - special grey', 0.46], ['Keycap - OK ice blue', 0.46],
+  ['Keycap - white', 0.44], ['ABS (White)', 0.36], ['Service caps - graphite', 0.49]
+]);
+const studioShadowMeshes = [];
 gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   model = gltf.scene;
   model.traverse(o => {
@@ -255,6 +272,8 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
         if (!m) continue;
         m.envMapIntensity = 0.54;
         if ('metalness' in m) m.metalness = Math.min(m.metalness ?? 0, 0.85);
+        if (m.isMeshStandardMaterial && studioRoughness.has(m.name))
+          m.roughness = studioRoughness.get(m.name);
       }
     }
   });
@@ -266,6 +285,16 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   for (const n of model.children) {
     const isKey = /^key_\d+$/.test(n.name);
     if (isKey) keyNodes[parseInt(n.name.slice(4), 10)] = n;
+    const receives = n.name === 'enclosure' || n.name === 'display_surround';
+    if (isKey || receives) n.traverse(o => {
+      if (!o.isMesh) return;
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      // Don't add the rubber stems, fine lettering or LCD to the shadow pass.
+      const casts = isKey && mats.some(m => m?.name === 'ABS (White)' || m?.name.startsWith('Keycap - '));
+      o.castShadow = casts;
+      o.receiveShadow = receives;
+      if (casts || receives) studioShadowMeshes.push({o, casts, receives});
+    });
     const isOuter = isKey || ['enclosure', 'display', 'display_surround', 'cg100_alt_legends'].includes(n.name);
     if (!isOuter) continue;
     n.traverse(o => {
@@ -283,6 +312,7 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
       outerMeshes.push(o);
     });
   }
+  renderer.shadowMap.needsUpdate = true;
   const box = new THREE.Box3().setFromObject(model);
   const size = box.getSize(new THREE.Vector3());
   viewCenter = box.getCenter(new THREE.Vector3());
@@ -672,6 +702,11 @@ setInterval(() => {
 let camCurrent = 0;
 $('xray').addEventListener('change', () => {
   const on = $('xray').checked;
+  for (const {o, casts, receives} of studioShadowMeshes) {
+    o.castShadow = !on && casts;
+    o.receiveShadow = !on && receives;
+  }
+  renderer.shadowMap.needsUpdate = !on;
   for (const o of outerMeshes) {
     const normal = o.material;
     if (!o.userData.normalMats) o.userData.normalMats = normal;
@@ -740,6 +775,11 @@ function animate(now) {
     if (node.position.z !== -0.0014 * cur) dirty = true;
     keyAnim[nStr] = cur;
     node.position.z = -0.0014 * cur;
+    const shadowPose = node.userData.shadowPose ?? 0;
+    if (Math.abs(shadowPose-cur)>0.11 || (cur===target && shadowPose!==cur)) {
+      node.userData.shadowPose = cur;
+      if (!$('xray').checked) renderer.shadowMap.needsUpdate = true;
+    }
   }
   if (sideButton) {
     const target = (sideHeld || performance.now() < sidePulseUntil) ? 1 : 0;
