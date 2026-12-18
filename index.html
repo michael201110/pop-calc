@@ -18,11 +18,7 @@ header.top .spacer { flex: 1; }
 .pill b { color: var(--ink); font-weight: 600; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #279b62; box-shadow: 0 0 0 3px #279b6229; }
 main { flex: 1; display: flex; min-height: 0; }
-#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(120% 95% at 50% 42%, #f8fbfa 0%, #e6edeb 52%, #cddbd8 100%); }
-#stage-wrap.studio-look {
-  background: radial-gradient(112% 100% at 32% 21%, #c8d0d8 0%, #a6b3c1 48%, #74869a 100%);
-}
-.stage-foot .btn[aria-pressed="true"] { background:#182b42; color:#fff; border-color:#182b42; }
+#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(112% 100% at 32% 21%, #c8d0d8 0%, #a6b3c1 48%, #74869a 100%); }
 #view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
 #ring { position: absolute; display: none; border: 2.5px solid #16a6b8; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #ffffffcc, 0 0 16px #16a6b899; z-index: 5; transition: border-color .08s, box-shadow .08s; }
 #ring.pressed { border-color: #ffffff; box-shadow: 0 0 0 3px #16a6b8, 0 0 22px #16a6b8cc; background: #16a6b822; }
@@ -90,10 +86,7 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
     <div id="keytip"></div>
     <div id="loading"><div id="loadingText">Loading 3D model…</div><div class="bar"><i id="loadingBar"></i></div></div>
     <div class="stage-foot">
-      <button class="btn" id="viewReset" title="Reset camera">Reset view</button>
-      <button class="btn" id="viewFront" title="Front view">Front</button>
-      <button class="btn" id="viewAngle" title="Three-quarter view">Angle</button>
-      <button class="btn" id="viewStudio" title="Studio lighting and backdrop" aria-pressed="false">Studio</button>
+      <button class="btn" id="viewReset" title="Reset to the upright front view">Reset view</button>
     </div>
     <div class="hint">drag to orbit · scroll to zoom · press or hold keys</div>
   </section>
@@ -147,7 +140,6 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const $ = id => document.getElementById(id);
 const canvas = $('view');
@@ -182,9 +174,7 @@ controls.zoomSpeed = 0.9;
 controls.target.set(0, 0, 0.004);
 
 const pmrem = new THREE.PMREMGenerator(renderer);
-const orbitEnvironment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-scene.environment = orbitEnvironment;
-let studioEnvironment = null, studioPlate = null;
+let studioPlate = null;
 function makeStudioEnvironment() {
   // Broad, rectangular reflections rather than harder (or brighter) direct lights.
   const rig = new THREE.Scene();
@@ -228,9 +218,10 @@ function makeStudioPlate(box) {
   scene.add(plate);
   return plate;
 }
-scene.environmentIntensity = 0.54;
+scene.environment = makeStudioEnvironment();
+scene.environmentIntensity = 0.62;
 
-const keyLight = new THREE.DirectionalLight(0xfff6eb, 1.25);
+const keyLight = new THREE.DirectionalLight(0xfff6eb, 1.13);
 keyLight.position.set(0.28, 0.42, 0.55);
 keyLight.castShadow = true;
 keyLight.shadow.mapSize.set(1024, 1024);
@@ -240,7 +231,7 @@ keyLight.shadow.bias = -0.00010;
 keyLight.shadow.normalBias = 0.00018;
 keyLight.shadow.intensity = 0.44;
 scene.add(keyLight);
-const rimLight = new THREE.DirectionalLight(0xd7e7ff, 0.48);
+const rimLight = new THREE.DirectionalLight(0xd7e7ff, 0.56);
 rimLight.position.set(-0.5, 0.1, 0.25);
 scene.add(rimLight);
 const fillLight = new THREE.DirectionalLight(0xffffff, 0.42);
@@ -263,30 +254,19 @@ const keyNodes = {}, keyHeld = {}, keyAnim = {};
 let sideHeld = false, sidePulseUntil = 0, sidePress = 0;
 let viewCenter = new THREE.Vector3(0, 0, 0.004);
 let fitDist = 0.42;
-let viewMode=new URLSearchParams(location.search).get('view')==='studio'?'studio':'reset';
-function setView(mode) {
-  viewMode=mode;
-  const studio=mode==='studio', d=fitDist*(studio ? Math.max(1,0.75/camera.aspect) : 1);
-  if (studio && !studioEnvironment) studioEnvironment=makeStudioEnvironment();
-  scene.environment=studio?studioEnvironment:orbitEnvironment;
-  scene.environmentIntensity=studio?0.62:0.54;
-  keyLight.intensity=studio?1.13:1.25;
-  rimLight.intensity=studio?0.56:0.48;
-  stage.classList.toggle('studio-look',studio);
-  $('viewStudio').setAttribute('aria-pressed',String(studio));
-  camera.up.set(studio?-0.32:0,studio?0.9474:1,0);
-  if (studio) camera.position.set(viewCenter.x+d*0.25,viewCenter.y-d*0.24,viewCenter.z+d*1.04);
-  else if (mode === 'front') camera.position.set(viewCenter.x, viewCenter.y, viewCenter.z + d);
-  else if (mode === 'angle') camera.position.set(viewCenter.x + d * 0.26, viewCenter.y + d * 0.06, viewCenter.z + d * 0.965);
-  else camera.position.set(viewCenter.x + d * 0.27, viewCenter.y + d * 0.04, viewCenter.z + d * 0.96);
+function resetView() {
+  // Clear any residual orbit inertia before framing the upright shot.
+  const damping=controls.enableDamping;
+  controls.enableDamping=false;
+  controls.update();
+  const d=fitDist*Math.max(1,0.68/camera.aspect);
+  camera.position.set(viewCenter.x, viewCenter.y, viewCenter.z+d);
   controls.target.copy(viewCenter);
   controls.update();
+  controls.enableDamping=damping;
   dirty=true;
 }
-$('viewReset').onclick = () => setView('reset');
-$('viewFront').onclick = () => setView('front');
-$('viewAngle').onclick = () => setView('angle');
-$('viewStudio').onclick = () => setView(viewMode==='studio'?'reset':'studio');
+$('viewReset').onclick=resetView;
 
 // Desktop and external mobile keyboards share the same physical switch numbers.
 const keyCodes = {
@@ -383,7 +363,7 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   // Use the outer skin for the contact plate, not protruding internals or keys.
   const skin=model.getObjectByName('enclosure');
   studioPlate=makeStudioPlate(skin?new THREE.Box3().setFromObject(skin):box);
-  setView(viewMode);
+  resetView();
   $('loading').style.display = 'none';
   startScreen();
 }, ev => {
@@ -855,7 +835,7 @@ function animate(now) {
   controls.update();
   if (studioPlate) {
     const frontal=(camera.position.z-viewCenter.z)/Math.max(0.001,camera.position.distanceTo(viewCenter));
-    const opacity=viewMode==='studio' && !$('xray').checked ? 0.49*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
+    const opacity=!$('xray').checked ? 0.49*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
     if (studioPlate.material.opacity !== opacity) dirty=true;
     studioPlate.material.opacity=opacity;
     studioPlate.visible=opacity>0.001;
