@@ -528,17 +528,26 @@ sideBtn.addEventListener('lostpointercapture', panelSideRelease);
 sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
 
 // ---------------- firmware bridge ----------------
-import createCalculator from './calculator.js?v=motion1';
+import createCalculator from './calculator.js?v=theme1';
 let lastState, run, wasm;
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 function syncMotionPreference() { if (wasm?._set_ui_motion) wasm._set_ui_motion(reducedMotion.matches ? 0 : 1); }
 const image = lcdCtx.createImageData(854,480);
 const pending = [];
+const themeKey = 'popcalc.appearance';
+function readTheme() {
+  try { return localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark'; }
+  catch { return 'dark'; }
+}
+function rememberTheme(theme) {
+  try { localStorage.setItem(themeKey, theme); } catch { /* private storage may be unavailable */ }
+}
 function sendCommand(cmd) {
   if (!run) { pending.push(cmd); return; }
   const state = run(cmd);
   const next = JSON.parse(state);
+  if ((next.theme === 'dark' || next.theme === 'light') && next.theme !== lastState?.theme) rememberTheme(next.theme);
   if (!lastState || next.page !== lastState.page || next.message !== lastState.message ||
       next.expression !== lastState.expression || next.camera_motion !== lastState.camera_motion ||
       next.camera_position_mm !== lastState.camera_position_mm) pollState(next);
@@ -564,12 +573,12 @@ function sendCommand(cmd) {
 }
 async function startScreen() {
   try {
-    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=motion1':'')});
+    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=theme1':'')});
     wasm._boot();
     syncMotionPreference();
     reducedMotion.addEventListener('change', () => { syncMotionPreference(); sendCommand(''); });
     run = wasm.cwrap('dispatch','string',['string']);
-    sendCommand('');
+    sendCommand('theme ' + readTheme());
     for (const cmd of pending.splice(0)) sendCommand(cmd);
     setInterval(() => { if (!document.hidden && !motionFrame) sendCommand(''); }, 80);
   } catch (error) {
