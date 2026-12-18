@@ -4,6 +4,7 @@ A pocket scientific calculator with 49 keys, a Focus display, USB-C and a pop-up
 
 | I want to… | Start here |
 |---|---|
+| [Try the 3D calculator](https://michael201110.github.io/pop-calc/) | Runs in your browser with WebGL 2 and WebAssembly |
 | Run the calculator on my computer | [Firmware quick start](firmware/README.md) |
 | Open the main board | [KiCad project](hardware/popcalc.kicad_pro) |
 | Open the full calculator | Autodesk Fusion → Admin Project → **pop!calc V7 - Complete Parametric Calculator** |

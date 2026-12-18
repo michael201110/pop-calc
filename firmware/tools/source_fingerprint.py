@@ -45,8 +45,7 @@ def project_inputs(firmware,profile=None,diagnostics=False,focus=False,target_va
         # C++-only fingerprint beside results from an older test implementation.
         paths.update((firmware/'tests').glob('*.py'))
         paths.update((firmware/'tools').glob('*.py'))
-        for name in ('tools/preview.py','tools/benchmark.py','host/index.html'):
-            paths.add(firmware/name)
+        paths.update((firmware/'model3d').glob('*.html'))
     missing=[str(path) for path in paths if not path.is_file()]
     if missing:
         raise FileNotFoundError('Missing required build fingerprint input: '+', '.join(missing))
@@ -61,7 +60,7 @@ def source_scope(profile=None,diagnostics=False,focus=False):
         'profile':profile,
         'diagnostics':diagnostics,
         'excludes':'Validation/baseline copies, CAD and unrelated build directories; external ESP-IDF/toolchain sources are identified separately by the documented pinned environment',
-        'native_validation_inputs':'All tests/*.py, actual preview/benchmark tools and host/index.html; target scope retains only target/build inputs',
+        'native_validation_inputs':'All tests/*.py, actual preview/benchmark tools and model3d/index.html; target scope retains only target/build inputs',
     }
     if focus:
         scope['focus_vendor_generated_table'] = True

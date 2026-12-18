@@ -61,7 +61,11 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.allowed():return self.send(b'Forbidden','text/plain',403)
         path=self.path.split('?')[0]
-        if path=='/':return self.send((F/'host/index.html').read_bytes(),'text/html; charset=utf-8')
+        if path=='/':
+            self.send_response(302)
+            self.send_header('Location','https://michael201110.github.io/pop-calc/')
+            self.end_headers()
+            return
         if path=='/keymap.json':return self.send((F/'keymap.json').read_bytes(),'application/json')
         if path=='/api/state':return self.send(json.dumps(self.session.command('status')).encode(),'application/json')
         if path=='/frame.png':return self.send(ppm_png(self.session.frame.read_bytes()),'image/png')
@@ -76,6 +80,11 @@ class Handler(BaseHTTPRequestHandler):
             data=json.loads(self.rfile.read(n));state=self.session.command(data['command']);self.send(json.dumps(state).encode(),'application/json')
         except (ValueError,KeyError,TypeError):self.send(b'Invalid command','text/plain',400)
 if __name__=='__main__':
+    # Use the native 3D development viewer when its local assets are installed.
+    if (F/'tools/model_preview.py').is_file() and (F/'model3d/popcalc.glb').is_file():
+        import runpy
+        runpy.run_path(str(F/'tools/model_preview.py'), run_name='__main__')
+        raise SystemExit(0)
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=8765)
     parser.add_argument('--resolution', choices=[f'{width}x{height}' for width, height in RESOLUTIONS], default='800x480')
