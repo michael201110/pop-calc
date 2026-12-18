@@ -672,7 +672,7 @@ sideBtn.addEventListener('lostpointercapture', panelSideRelease);
 sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
 
 // ---------------- firmware bridge ----------------
-import createCalculator from './calculator.js?v=inter1';
+import createCalculator from './calculator.js?v=alock1';
 let lastState, run, wasm;
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -717,7 +717,7 @@ function sendCommand(cmd) {
 }
 async function startScreen() {
   try {
-    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=inter1':'')});
+    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=alock1':'')});
     wasm._boot();
     syncMotionPreference();
     reducedMotion.addEventListener('change', () => { syncMotionPreference(); sendCommand(''); });
