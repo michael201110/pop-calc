@@ -19,6 +19,10 @@ header.top .spacer { flex: 1; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #279b62; box-shadow: 0 0 0 3px #279b6229; }
 main { flex: 1; display: flex; min-height: 0; }
 #stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(120% 95% at 50% 42%, #f8fbfa 0%, #e6edeb 52%, #cddbd8 100%); }
+#stage-wrap.studio-look {
+  background: radial-gradient(112% 100% at 32% 21%, #c8d0d8 0%, #a6b3c1 48%, #74869a 100%);
+}
+.stage-foot .btn[aria-pressed="true"] { background:#182b42; color:#fff; border-color:#182b42; }
 #view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
 #ring { position: absolute; display: none; border: 2.5px solid #16a6b8; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #ffffffcc, 0 0 16px #16a6b899; z-index: 5; transition: border-color .08s, box-shadow .08s; }
 #ring.pressed { border-color: #ffffff; box-shadow: 0 0 0 3px #16a6b8, 0 0 22px #16a6b8cc; background: #16a6b822; }
@@ -89,6 +93,7 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
       <button class="btn" id="viewReset" title="Reset camera">Reset view</button>
       <button class="btn" id="viewFront" title="Front view">Front</button>
       <button class="btn" id="viewAngle" title="Three-quarter view">Angle</button>
+      <button class="btn" id="viewStudio" title="Studio lighting and backdrop" aria-pressed="false">Studio</button>
     </div>
     <div class="hint">drag to orbit · scroll to zoom · press or hold keys</div>
   </section>
@@ -177,7 +182,52 @@ controls.zoomSpeed = 0.9;
 controls.target.set(0, 0, 0.004);
 
 const pmrem = new THREE.PMREMGenerator(renderer);
-scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const orbitEnvironment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environment = orbitEnvironment;
+let studioEnvironment = null, studioPlate = null;
+function makeStudioEnvironment() {
+  // Broad, rectangular reflections rather than harder (or brighter) direct lights.
+  const rig = new THREE.Scene();
+  rig.background = new THREE.Color().setRGB(0.32, 0.37, 0.45);
+  const cards = [];
+  function softbox(x,y,z,w,h,r,g,b) {
+    const card = new THREE.Mesh(new THREE.PlaneGeometry(w,h),
+      new THREE.MeshBasicMaterial({ color:new THREE.Color().setRGB(r,g,b), toneMapped:false, side:THREE.DoubleSide }));
+    card.position.set(x,y,z);
+    card.lookAt(0,0,0);
+    rig.add(card); cards.push(card);
+  }
+  softbox(-1.15,1.1,1.82,2.65,1.45,2.7,2.51,2.34);
+  softbox(1.86,0.28,0.57,0.82,2.3,1.31,1.65,2.30);
+  softbox(0.14,-1.48,0.95,1.58,0.81,0.64,0.77,0.95);
+  const target = pmrem.fromScene(rig, 0.08);
+  for (const card of cards) { card.geometry.dispose(); card.material.dispose(); }
+  return target.texture;
+}
+function makeStudioPlate(box) {
+  // One small static opacity texture provides the portrait's grounding shadow
+  // without another shadow pass, postprocessing, or an occluder in orbit view.
+  const texCanvas = document.createElement('canvas');
+  texCanvas.width=192; texCanvas.height=256;
+  const g=texCanvas.getContext('2d');
+  for (let r=29;r>=0;--r) {
+    g.fillStyle='rgba(255,255,255,'+(0.029+(29-r)*0.0017)+')';
+    g.beginPath();
+    if (g.roundRect) g.roundRect(34-r,26-r*.72,124+2*r,204+r*1.44,13+r*.69);
+    else g.rect(34-r,26-r*.72,124+2*r,204+r*1.44);
+    g.fill();
+  }
+  const tex = new THREE.CanvasTexture(texCanvas);
+  const size=box.getSize(new THREE.Vector3());
+  const center=box.getCenter(new THREE.Vector3());
+  const plate=new THREE.Mesh(new THREE.PlaneGeometry(size.x*1.47,size.y*1.20),
+    new THREE.MeshBasicMaterial({ color:0x243a55, map:tex, transparent:true, depthWrite:false, toneMapped:false }));
+  plate.position.set(center.x+0.008,center.y-0.007,box.min.z-0.0015);
+  plate.renderOrder=1;
+  plate.visible=false;
+  scene.add(plate);
+  return plate;
+}
 scene.environmentIntensity = 0.54;
 
 const keyLight = new THREE.DirectionalLight(0xfff6eb, 1.25);
@@ -213,18 +263,30 @@ const keyNodes = {}, keyHeld = {}, keyAnim = {};
 let sideHeld = false, sidePulseUntil = 0, sidePress = 0;
 let viewCenter = new THREE.Vector3(0, 0, 0.004);
 let fitDist = 0.42;
-
+let viewMode=new URLSearchParams(location.search).get('view')==='studio'?'studio':'reset';
 function setView(mode) {
-  const d = fitDist;
-  if (mode === 'front') camera.position.set(viewCenter.x, viewCenter.y, viewCenter.z + d);
+  viewMode=mode;
+  const studio=mode==='studio', d=fitDist*(studio ? Math.max(1,0.75/camera.aspect) : 1);
+  if (studio && !studioEnvironment) studioEnvironment=makeStudioEnvironment();
+  scene.environment=studio?studioEnvironment:orbitEnvironment;
+  scene.environmentIntensity=studio?0.62:0.54;
+  keyLight.intensity=studio?1.13:1.25;
+  rimLight.intensity=studio?0.56:0.48;
+  stage.classList.toggle('studio-look',studio);
+  $('viewStudio').setAttribute('aria-pressed',String(studio));
+  camera.up.set(studio?-0.32:0,studio?0.9474:1,0);
+  if (studio) camera.position.set(viewCenter.x+d*0.25,viewCenter.y-d*0.24,viewCenter.z+d*1.04);
+  else if (mode === 'front') camera.position.set(viewCenter.x, viewCenter.y, viewCenter.z + d);
   else if (mode === 'angle') camera.position.set(viewCenter.x + d * 0.26, viewCenter.y + d * 0.06, viewCenter.z + d * 0.965);
   else camera.position.set(viewCenter.x + d * 0.27, viewCenter.y + d * 0.04, viewCenter.z + d * 0.96);
   controls.target.copy(viewCenter);
   controls.update();
+  dirty=true;
 }
 $('viewReset').onclick = () => setView('reset');
 $('viewFront').onclick = () => setView('front');
 $('viewAngle').onclick = () => setView('angle');
+$('viewStudio').onclick = () => setView(viewMode==='studio'?'reset':'studio');
 
 // Desktop and external mobile keyboards share the same physical switch numbers.
 const keyCodes = {
@@ -318,7 +380,10 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   viewCenter = box.getCenter(new THREE.Vector3());
   viewCenter.z = 0.004;
   fitDist = (size.y * 1.16) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
-  setView('reset');
+  // Use the outer skin for the contact plate, not protruding internals or keys.
+  const skin=model.getObjectByName('enclosure');
+  studioPlate=makeStudioPlate(skin?new THREE.Box3().setFromObject(skin):box);
+  setView(viewMode);
   $('loading').style.display = 'none';
   startScreen();
 }, ev => {
@@ -558,7 +623,7 @@ sideBtn.addEventListener('lostpointercapture', panelSideRelease);
 sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
 
 // ---------------- firmware bridge ----------------
-import createCalculator from './calculator.js?v=tiles1';
+import createCalculator from './calculator.js?v=camclock1';
 let lastState, run, wasm;
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -583,7 +648,7 @@ function sendCommand(cmd) {
       next.camera_position_mm !== lastState.camera_position_mm) pollState(next);
   else lastState = next;
   const ptr = wasm._pixels();
-  if (wasm._ui_motion_active?.() && !document.hidden && !motionFrame) {
+  if ((wasm._ui_motion_active?.() || next.camera_moving) && !document.hidden && !motionFrame) {
     motionFrame = requestAnimationFrame(() => {
       motionFrame = 0;
       if (!document.hidden) sendCommand('');
@@ -603,7 +668,7 @@ function sendCommand(cmd) {
 }
 async function startScreen() {
   try {
-    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=tiles1':'')});
+    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=camclock1':'')});
     wasm._boot();
     syncMotionPreference();
     reducedMotion.addEventListener('change', () => { syncMotionPreference(); sendCommand(''); });
@@ -788,6 +853,13 @@ function animate(now) {
     sideButton.position.x = -0.0012 * sidePress;
   }
   controls.update();
+  if (studioPlate) {
+    const frontal=(camera.position.z-viewCenter.z)/Math.max(0.001,camera.position.distanceTo(viewCenter));
+    const opacity=viewMode==='studio' && !$('xray').checked ? 0.49*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
+    if (studioPlate.material.opacity !== opacity) dirty=true;
+    studioPlate.material.opacity=opacity;
+    studioPlate.visible=opacity>0.001;
+  }
   updateHover();
   if (dirty || screenTex.version !== drawnVersion) {
     renderer.render(scene, camera);
