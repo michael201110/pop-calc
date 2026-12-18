@@ -160,7 +160,7 @@
   "switch": "SW13",
   "x_mm": -35.904,
   "y_mm": -9.906,
-  "label": "XθT",
+  "label": "x",
   "action": "x",
   "shifted": ":CONVERT",
   "alpha": "A",
