@@ -246,7 +246,7 @@ window.addEventListener('blur', () => { for (const code of keyboardHeld.keys()) 
 const loadingBar = $('loadingBar'), loadingText = $('loadingText');
 import { MeshoptDecoder } from './decoder.js';
 const gltfLoader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-gltfLoader.load('./popcalc.glb', gltf => {
+gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   model = gltf.scene;
   model.traverse(o => {
     if (o.isMesh) {
@@ -317,7 +317,7 @@ screenTex.magFilter = THREE.LinearFilter;
 let screenMesh = null;
 let screenMeta = null;
 
-fetch('./model_meta.json').then(r => r.json()).then(meta => {
+fetch('./model_meta.json?v=fusion69').then(r => r.json()).then(meta => {
   const s = meta.screen;
   const w = (s.xmax_mm - s.xmin_mm) / 1000, h = (s.ymax_mm - s.ymin_mm) / 1000;
   const cx = (s.xmax_mm + s.xmin_mm) / 2000, cy = (s.ymax_mm + s.ymin_mm) / 2000;
