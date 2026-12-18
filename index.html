@@ -18,7 +18,7 @@ header.top .spacer { flex: 1; }
 .pill b { color: var(--ink); font-weight: 600; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #279b62; box-shadow: 0 0 0 3px #279b6229; }
 main { flex: 1; display: flex; min-height: 0; }
-#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(115% 109% at 29% 19%, #d8dade 0%, #adb3bc 52%, #7a8491 100%); }
+#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(115% 109% at 29% 19%, #aeb4be 0%, #85909d 52%, #596675 100%); }
 #view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
 #ring { position: absolute; display: none; border: 2.5px solid #16a6b8; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #ffffffcc, 0 0 16px #16a6b899; z-index: 5; transition: border-color .08s, box-shadow .08s; }
 #ring.pressed { border-color: #ffffff; box-shadow: 0 0 0 3px #16a6b8, 0 0 22px #16a6b8cc; background: #16a6b822; }
@@ -153,7 +153,7 @@ if (!canvas.getContext('webgl2',{antialias:true,alpha:true})) {
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth < 860 ? 1.5 : 2));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 0.86;
+renderer.toneMappingExposure = 0.74;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 // One reusable shadow map; the live LCD and orbiting do not invalidate it.
 renderer.shadowMap.enabled = true;
@@ -235,9 +235,9 @@ function makeStudioPlate(box) {
   return plate;
 }
 scene.environment = makeStudioEnvironment();
-scene.environmentIntensity = 0.91;
+scene.environmentIntensity = 0.76;
 
-const keyLight = new THREE.DirectionalLight(0xfff8ee, 1.22);
+const keyLight = new THREE.DirectionalLight(0xfff8ee, 0.88);
 keyLight.position.set(-0.29, 0.45, 0.57);
 keyLight.castShadow = true;
 keyLight.shadow.mapSize.set(1024, 1024);
@@ -247,10 +247,10 @@ keyLight.shadow.bias = -0.00010;
 keyLight.shadow.normalBias = 0.00018;
 keyLight.shadow.intensity = 0.32;
 scene.add(keyLight);
-const rimLight = new THREE.DirectionalLight(0xe6efff, 0.68);
+const rimLight = new THREE.DirectionalLight(0xe6efff, 0.67);
 rimLight.position.set(0.58, 0.23, -0.13);
 scene.add(rimLight);
-const fillLight = new THREE.DirectionalLight(0xf2f6ff, 0.40);
+const fillLight = new THREE.DirectionalLight(0xf2f6ff, 0.30);
 fillLight.position.set(0.36, -0.22, 0.48);
 scene.add(fillLight);
 
@@ -333,7 +333,7 @@ gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
         // Compensate for the browser rig's weaker diffuse bounce on charcoal.
         // Leave the GLB, LCD, screen surround and keycap colors untouched.
         if (m.name === 'Case - satin charcoal' || m.name === 'M_Case - matte charcoal')
-          m.color.multiplyScalar(1.51);
+          m.color.multiplyScalar(1.38);
         if (m.name === 'Case - carbon black') m.color.multiplyScalar(1.18);
         m.envMapIntensity = 0.74;
         if ('metalness' in m) m.metalness = Math.min(m.metalness ?? 0, 0.85);
@@ -858,7 +858,7 @@ function animate(now) {
   controls.update();
   if (studioPlate) {
     const frontal=(camera.position.z-viewCenter.z)/Math.max(0.001,camera.position.distanceTo(viewCenter));
-    const opacity=!$('xray').checked ? 0.45*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
+    const opacity=!$('xray').checked ? 0.40*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
     if (studioPlate.material.opacity !== opacity) dirty=true;
     studioPlate.material.opacity=opacity;
     studioPlate.visible=opacity>0.001;
