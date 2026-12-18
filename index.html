@@ -18,7 +18,7 @@ header.top .spacer { flex: 1; }
 .pill b { color: var(--ink); font-weight: 600; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #279b62; box-shadow: 0 0 0 3px #279b6229; }
 main { flex: 1; display: flex; min-height: 0; }
-#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(112% 100% at 32% 21%, #c8d0d8 0%, #a6b3c1 48%, #74869a 100%); }
+#stage-wrap { position: relative; flex: 1; min-width: 0; min-height: 420px; overflow: hidden; background: radial-gradient(115% 109% at 29% 19%, #d8dade 0%, #adb3bc 52%, #7a8491 100%); }
 #view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
 #ring { position: absolute; display: none; border: 2.5px solid #16a6b8; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px #ffffffcc, 0 0 16px #16a6b899; z-index: 5; transition: border-color .08s, box-shadow .08s; }
 #ring.pressed { border-color: #ffffff; box-shadow: 0 0 0 3px #16a6b8, 0 0 22px #16a6b8cc; background: #16a6b822; }
@@ -153,7 +153,7 @@ if (!canvas.getContext('webgl2',{antialias:true,alpha:true})) {
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth < 860 ? 1.5 : 2));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 0.82;
+renderer.toneMappingExposure = 0.86;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 // One reusable shadow map; the live LCD and orbiting do not invalidate it.
 renderer.shadowMap.enabled = true;
@@ -178,19 +178,28 @@ let studioPlate = null;
 function makeStudioEnvironment() {
   // Broad, rectangular reflections rather than harder (or brighter) direct lights.
   const rig = new THREE.Scene();
-  rig.background = new THREE.Color().setRGB(0.32, 0.37, 0.45);
+  rig.background = new THREE.Color().setRGB(0.24, 0.26, 0.30);
   const cards = [];
   function softbox(x,y,z,w,h,r,g,b) {
+    // Feather the emitter edges in linear HDR so they reflect like diffusion
+    // panels instead of clipped white rectangles. Used only by the PMREM bake.
     const card = new THREE.Mesh(new THREE.PlaneGeometry(w,h),
-      new THREE.MeshBasicMaterial({ color:new THREE.Color().setRGB(r,g,b), toneMapped:false, side:THREE.DoubleSide }));
+      new THREE.ShaderMaterial({
+        uniforms:{ emission:{value:new THREE.Vector3(r,g,b)} },
+        vertexShader:'varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+        fragmentShader:'uniform vec3 emission; varying vec2 vUv; void main(){ vec2 e=1.0-abs(vUv*2.0-1.0); float f=smoothstep(0.0,0.55,e.x)*smoothstep(0.0,0.48,e.y); gl_FragColor=vec4(mix(vec3(0.24,0.26,0.30),emission,f),1.0); }',
+        toneMapped:false, side:THREE.DoubleSide
+      }));
     card.position.set(x,y,z);
     card.lookAt(0,0,0);
     rig.add(card); cards.push(card);
   }
-  softbox(-1.15,1.1,1.82,2.65,1.45,2.7,2.51,2.34);
-  softbox(1.86,0.28,0.57,0.82,2.3,1.31,1.65,2.30);
-  softbox(0.14,-1.48,0.95,1.58,0.81,0.64,0.77,0.95);
-  const target = pmrem.fromScene(rig, 0.08);
+  softbox(-1.17,1.40,1.82,2.6,2.0,3.65,3.50,3.26);
+  softbox(1.88,0.67,0.17,0.96,2.9,1.68,1.92,2.30);
+  softbox(0.40,-1.30,1.42,2.2,1.3,0.79,0.85,0.94);
+  softbox(0.0,1.5,-1.60,2.2,1.72,1.62,1.72,1.91);
+  const target = pmrem.fromScene(rig, 0.045);
+  pmrem.dispose();
   for (const card of cards) { card.geometry.dispose(); card.material.dispose(); }
   return target.texture;
 }
@@ -200,42 +209,49 @@ function makeStudioPlate(box) {
   const texCanvas = document.createElement('canvas');
   texCanvas.width=192; texCanvas.height=256;
   const g=texCanvas.getContext('2d');
-  for (let r=29;r>=0;--r) {
-    g.fillStyle='rgba(255,255,255,'+(0.029+(29-r)*0.0017)+')';
-    g.beginPath();
-    if (g.roundRect) g.roundRect(34-r,26-r*.72,124+2*r,204+r*1.44,13+r*.69);
-    else g.rect(34-r,26-r*.72,124+2*r,204+r*1.44);
-    g.fill();
+  const alpha=g.createImageData(192,256);
+  for (let y=0;y<256;++y) for (let x=0;x<192;++x) {
+    // Two soft lobes: tight contact and a wider, slightly down/right penumbra.
+    const boxDistance=(cx,cy,hx,hy) => {
+      const dx=Math.max(Math.abs(x-cx)-hx,0), dy=Math.max(Math.abs(y-cy)-hy,0);
+      return dx*dx+dy*dy;
+    };
+    const contact=Math.exp(-boxDistance(91,124,52,89)/93);
+    const spread=Math.exp(-boxDistance(101,133,51,89)/424);
+    const i=(y*192+x)*4;
+    alpha.data[i]=alpha.data[i+1]=alpha.data[i+2]=255;
+    alpha.data[i+3]=Math.round(255*(0.50*contact+0.41*spread));
   }
+  g.putImageData(alpha,0,0);
   const tex = new THREE.CanvasTexture(texCanvas);
   const size=box.getSize(new THREE.Vector3());
   const center=box.getCenter(new THREE.Vector3());
-  const plate=new THREE.Mesh(new THREE.PlaneGeometry(size.x*1.47,size.y*1.20),
-    new THREE.MeshBasicMaterial({ color:0x243a55, map:tex, transparent:true, depthWrite:false, toneMapped:false }));
-  plate.position.set(center.x+0.008,center.y-0.007,box.min.z-0.0015);
+  const plate=new THREE.Mesh(new THREE.PlaneGeometry(size.x*1.55,size.y*1.28),
+    new THREE.MeshBasicMaterial({ color:0x222a36, map:tex, transparent:true, depthWrite:false, toneMapped:false }));
+  plate.position.set(center.x+0.004,center.y-0.005,box.min.z-0.0015);
   plate.renderOrder=1;
   plate.visible=false;
   scene.add(plate);
   return plate;
 }
 scene.environment = makeStudioEnvironment();
-scene.environmentIntensity = 0.62;
+scene.environmentIntensity = 0.91;
 
-const keyLight = new THREE.DirectionalLight(0xfff6eb, 1.13);
-keyLight.position.set(0.28, 0.42, 0.55);
+const keyLight = new THREE.DirectionalLight(0xfff8ee, 1.22);
+keyLight.position.set(-0.29, 0.45, 0.57);
 keyLight.castShadow = true;
 keyLight.shadow.mapSize.set(1024, 1024);
 Object.assign(keyLight.shadow.camera, { left:-0.112, right:0.112, top:0.125, bottom:-0.125, near:0.54, far:0.96 });
 keyLight.shadow.camera.updateProjectionMatrix();
 keyLight.shadow.bias = -0.00010;
 keyLight.shadow.normalBias = 0.00018;
-keyLight.shadow.intensity = 0.44;
+keyLight.shadow.intensity = 0.32;
 scene.add(keyLight);
-const rimLight = new THREE.DirectionalLight(0xd7e7ff, 0.56);
-rimLight.position.set(-0.5, 0.1, 0.25);
+const rimLight = new THREE.DirectionalLight(0xe6efff, 0.68);
+rimLight.position.set(0.58, 0.23, -0.13);
 scene.add(rimLight);
-const fillLight = new THREE.DirectionalLight(0xffffff, 0.42);
-fillLight.position.set(0.0, -0.4, 0.4);
+const fillLight = new THREE.DirectionalLight(0xf2f6ff, 0.40);
+fillLight.position.set(0.36, -0.22, 0.48);
 scene.add(fillLight);
 
 function resize() {
@@ -300,19 +316,26 @@ const loadingBar = $('loadingBar'), loadingText = $('loadingText');
 import { MeshoptDecoder } from './decoder.js';
 const gltfLoader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
 const studioRoughness = new Map([
-  ['Case - satin charcoal', 0.48], ['Case - carbon black', 0.51],
-  ['Keycap - special grey', 0.46], ['Keycap - OK ice blue', 0.46],
+  ['Case - satin charcoal', 0.39], ['Case - carbon black', 0.42],
+  ['Keycap - special grey', 0.43], ['Keycap - OK ice blue', 0.42],
   ['Keycap - white', 0.44], ['ABS (White)', 0.36], ['Service caps - graphite', 0.49]
 ]);
 const studioShadowMeshes = [];
 gltfLoader.load('./popcalc.glb?v=fusion69', gltf => {
   model = gltf.scene;
+  const tunedMaterials = new Set();
   model.traverse(o => {
     if (o.isMesh) {
       const mats = Array.isArray(o.material) ? o.material : [o.material];
       for (const m of mats) {
-        if (!m) continue;
-        m.envMapIntensity = 0.54;
+        if (!m || tunedMaterials.has(m)) continue;
+        tunedMaterials.add(m);
+        // Compensate for the browser rig's weaker diffuse bounce on charcoal.
+        // Leave the GLB, LCD, screen surround and keycap colors untouched.
+        if (m.name === 'Case - satin charcoal' || m.name === 'M_Case - matte charcoal')
+          m.color.multiplyScalar(1.51);
+        if (m.name === 'Case - carbon black') m.color.multiplyScalar(1.18);
+        m.envMapIntensity = 0.74;
         if ('metalness' in m) m.metalness = Math.min(m.metalness ?? 0, 0.85);
         if (m.isMeshStandardMaterial && studioRoughness.has(m.name))
           m.roughness = studioRoughness.get(m.name);
@@ -835,7 +858,7 @@ function animate(now) {
   controls.update();
   if (studioPlate) {
     const frontal=(camera.position.z-viewCenter.z)/Math.max(0.001,camera.position.distanceTo(viewCenter));
-    const opacity=!$('xray').checked ? 0.49*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
+    const opacity=!$('xray').checked ? 0.45*THREE.MathUtils.smoothstep(frontal,0.17,0.65) : 0;
     if (studioPlate.material.opacity !== opacity) dirty=true;
     studioPlate.material.opacity=opacity;
     studioPlate.visible=opacity>0.001;
