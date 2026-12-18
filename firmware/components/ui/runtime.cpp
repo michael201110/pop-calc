@@ -43,6 +43,7 @@ Status Runtime::apply_side_power(PowerState next,uint64_t now) {
     const auto status=app_.power_.side_transition(next,side_power_qualified_);
     if (status!=Status::Ok) return status;
     side_managed_=next!=PowerState::Active;
+    if (side_managed_) app_.shift_=app_.alpha_=app_.alpha_locked_=false;
     if (next==PowerState::DisplaySleep ||
         (next==PowerState::Active && (before==PowerState::DisplaySleep || before==PowerState::Idle)))
         screen_fade_={level,next==PowerState::Active?255u:0u,now};
@@ -359,7 +360,7 @@ void Runtime::key(const KeyEvent &event) {
         std::lock_guard<std::mutex> lock(mutex_);
         if(photo_job_&&photo_job_->operation==PhotoJob::Operation::View)cancel_photos_locked();
     }
-    if(page!=app_.page_)cancel();
+    if(page!=app_.page_) {app_.alpha_locked_=false;cancel();}
     if(app_.page_!=Page::Photos)app_.clear_photo_preview();
     if(page!=app_.page_&&app_.page_==Page::Photos)request_photo("photo list");
     requests();schedule_graph();key_ms_=elapsed(begin);
@@ -416,7 +417,7 @@ Status Runtime::command(std::string_view cmd) {
                                                 : "Lock active / mode record failed / indicator off";
         }
         camera_policy();photo_policy();
-        if(page!=app_.page_)cancel();
+        if(page!=app_.page_) {app_.alpha_locked_=false;cancel();}
         if(app_.page_!=Page::Photos)app_.clear_photo_preview();
         if(page!=app_.page_&&app_.page_==Page::Photos)request_photo("photo list");
         requests();schedule_graph();return status;
@@ -590,7 +591,7 @@ bool Runtime::render(Framebuffer &frame,bool force) {
     {std::lock_guard<std::mutex> lock(mutex_);diagnostics="JOB "+job_status_+" / STORE "+storage_status_;}
     if(app_.page_==Page::Diagnostics)state+=diagnostics;
     if(app_.page_==Page::Keyboard)state+=std::to_string(app_.last_key_)+std::to_string(int(app_.last_type_));
-    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.env_.gradian)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()))+":"+std::to_string(app_.sim_battery_mv_)+":"+std::to_string(app_.sim_charging_)+":"+std::to_string(app_.exact_mode_)+":"+std::to_string(int(app_.number_format_))+":"+std::to_string(app_.precision_)+":"+std::to_string(app_.complex_mode_)+":"+std::to_string(app_.format_view_)+":"+std::to_string(app_.show_option_numbers_)+":"+std::to_string(app_.home_history_browse_)+":"+std::to_string(app_.home_history_selected_)+":"+std::to_string(app_.dark_theme_)+":"+std::to_string(power_menu_)+":"+std::to_string(startup_frame)+":"+std::to_string(luminance);
+    std::string header=std::to_string(int(app_.page_))+std::to_string(app_.env_.degrees)+std::to_string(app_.env_.gradian)+std::to_string(app_.shift_)+std::to_string(app_.alpha_)+std::to_string(app_.alpha_locked_)+std::to_string(app_.restricted_)+std::to_string(app_.exam_confirmed_)+std::to_string(int(app_.power_.state()))+":"+std::to_string(app_.sim_battery_mv_)+":"+std::to_string(app_.sim_charging_)+":"+std::to_string(app_.exact_mode_)+":"+std::to_string(int(app_.number_format_))+":"+std::to_string(app_.precision_)+":"+std::to_string(app_.complex_mode_)+":"+std::to_string(app_.format_view_)+":"+std::to_string(app_.show_option_numbers_)+":"+std::to_string(app_.home_history_browse_)+":"+std::to_string(app_.home_history_selected_)+":"+std::to_string(app_.dark_theme_)+":"+std::to_string(power_menu_)+":"+std::to_string(startup_frame)+":"+std::to_string(luminance);
     bool same_buffer=frame.data()==previous_buffer_ && frame.width()==previous_width_ && frame.height()==previous_height_;
     if(!force && same_buffer && state==previous_visual_) {
         app_.frame_ms_=0;++skipped_;

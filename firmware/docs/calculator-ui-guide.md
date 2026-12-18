@@ -1,6 +1,6 @@
 > **Current revision:** see [CG100-familiar UI overhaul](cg100-ui-overhaul.md) for the current CG100-style chrome, HOME grid, tab/popup grammar, option numbers, and 28 apps (Distribution, Spreadsheet, Dyna, Conic, 3D Graph, Recursion, Num Ineq, Python-lite, Base-N, Financial, Geometry, Database, Prob Sim, E-CON5 simulated, Memory file manager, Exam Mode, Vector, Unit Converter, Get Started/Wizard). The [feature-gap audit](cg100-feature-gap-audit.md) records implemented status and honest remaining limits per CG100 app. Sections below describe earlier phases and remain useful for legacy command/API details.
 >
-> Phase 13 supersedes the earlier RAM-only/session and keyboard limitations below where implemented. Use [popcalc-keymap.md](popcalc-keymap.md), [persistence.md](persistence.md) and [embedded-runtime.md](embedded-runtime.md) for current runtime behaviour. SHIFT+ALPHA opens contextual tools; keyed long calculations run through a worker; hold HOME exits key diagnostics.
+> Phase 13 supersedes the earlier RAM-only/session and keyboard limitations below where implemented. Use [popcalc-keymap.md](popcalc-keymap.md), [persistence.md](persistence.md) and [embedded-runtime.md](embedded-runtime.md) for current runtime behaviour. TOOLS opens contextual tools; SHIFT+ALPHA toggles A-LOCK; keyed long calculations run through a worker; hold HOME exits key diagnostics.
 
 # Calculator UI and developer commands
 

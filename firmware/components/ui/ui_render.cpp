@@ -25,7 +25,7 @@ std::string format_mode_label(NumberFormat nf) {
 }
 std::string hint_for_page(Page p, int graph_tab) {
     switch (p) {
-    case Page::Home: return "EXE CALC  FORMAT  SHIFT+ALPHA TOOLS";
+    case Page::Home: return "EXE CALC  FORMAT  TOOLS";
     case Page::Apps: return "ARROWS OK OPEN  SHIFT+UP/DN PAGE";
     case Page::Graph:
         if (graph_tab == 0) return "Up / Down   Select function";
@@ -51,7 +51,7 @@ std::string hint_for_page(Page p, int graph_tab) {
     case Page::Python: return "SHIFT+LEFT/RIGHT RUN/SHELL  TOOLS FILE";
     case Page::BaseN: return "TYPE HEX/DEC  FORMAT BASE  OK EVAL";
     case Page::Financial: return "SHIFT+LEFT/RIGHT TAB  OK SOLVE";
-    case Page::Geometry: return "ARROWS SELECT  SHIFT+ALPHA TOOLS";
+    case Page::Geometry: return "ARROWS SELECT  TOOLS";
     case Page::Database: return "ARROWS BROWSE  OK DETAILS  TOOLS STORE";
     case Page::ProbSim: return "UP/DN TYPE  SHIFT+LEFT/RIGHT TAB";
     case Page::ECon5: return "UP/DN SETUP  SHIFT+LEFT/RIGHT ANALYSIS";
@@ -454,6 +454,7 @@ void Application::render_scene(Framebuffer &f, bool modal) {
     // ----- status bar -----
     std::string center = std::string(angle_label(env_)) + "    " + format_mode_label(number_format_);
     if (shift_) center += " SHIFT";
+    else if (alpha_locked_) center += " A-LOCK";
     else if (alpha_) center += " ALPHA";
     if (exact_mode_) center += " EXACT";
     if (complex_mode_ == 1) center += " a+bi";
@@ -674,7 +675,7 @@ void Application::render_scene(Framebuffer &f, bool modal) {
             shortcut(f,460,441,"Exact","Copy result");
             shortcut(f,691,441,"AC","Clear");
         } else {
-            shortcut(f,234,441,"Shift + Alpha","Tools");
+            shortcut(f,234,441,"Shift + Alpha","A-LOCK");
             shortcut(f,470,441,"Exact","Format");
             shortcut(f,671,441,"EXE","Calculate");
         }
@@ -749,7 +750,7 @@ void Application::render_scene(Framebuffer &f, bool modal) {
         }
         text_clipped(f, 24, 334, ("ENTRY: " + expr_).substr(0, 90), 72, blue(), 2);
         hint_line(f, 24, 362, "UP/DN SLOT  LEFT/RIGHT TYPE  STO NEXT  OK SAVE/DRAW  EXACT SHOW/HIDE  GRAPH DRAW", muted());
-        hint_line(f, 24, 382, "SHIFT+ALPHA TOOLS: solve/modify/sketch/split/ineq/grid/view window", muted());
+        hint_line(f, 24, 382, "TOOLS: solve/modify/sketch/split/ineq/grid/view window", muted());
         text_clipped(f, 24, 404, ("SLOT " + std::to_string(slot + 1) + "/20  TYPE " + graph_type_label(graph_type_at(slot)) +
                                   "  SPLIT " + (graph_split_ ? "ON" : "OFF") + "  INEQ " +
                                   (graph_ineq_mode_ ? "INTERSECTION" : "UNION")).c_str(), 90, muted(), 1);

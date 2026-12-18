@@ -323,15 +323,14 @@ void Application::key(const KeyEvent &e) {
     }
     if (e.type == KeyType::Release || e.type == KeyType::Long)
         return;
-    if (e.key == 8 && (shift_ || e.shift)) {
-        clear_photo_preview();
-        if (page_ != Page::Tools) tools_origin_ = page_;
-        open_modal(Page::Tools);
-        tool_field_ = -1; tool_selected_ = 0;
-        shift_ = alpha_ = false; return;
-    }
     const auto &k = keymap_[e.key];
-    std::string a = (alpha_ || (e.alpha && e.key != 8)) ? k.alpha : (shift_ || e.shift) ? k.shifted : k.action;
+    const bool shifted = shift_ || e.shift;
+    const bool modifier = k.action == ":SHIFT" || k.action == ":ALPHA";
+    // A lock affects letter mappings, not navigation, delete, clear or equals.
+    // An explicit Shift takes priority over the latched layer.
+    const bool alpha = !modifier && (alpha_ || e.alpha ||
+                       (alpha_locked_ && !shifted && k.alpha != ":NOOP"));
+    std::string a = modifier ? k.action : alpha ? k.alpha : shifted ? k.shifted : k.action;
     if (power_.state() != PowerState::Active && power_.transition(PowerState::Active) != Status::Ok)
         return;
     if ((page_ != Page::Settings && page_ != Page::ExamMode) || (a != ":EQUALS" && a != ":OK")) exam_armed_ = false;
@@ -346,10 +345,17 @@ void Application::key(const KeyEvent &e) {
     }
     if (a == ":ALPHA") {
         if (photo_delete_pending_) {photo_delete_pending_ = false;photo_delete_id_ = 0;message_ = "Photo deletion cancelled";}
-        alpha_ = !alpha_;
+        if (shifted) {
+            alpha_locked_ = !alpha_locked_;
+            shift_ = alpha_ = false;
+        } else if (alpha_locked_) {
+            alpha_locked_ = false;
+        } else {
+            alpha_ = !alpha_;
+        }
         return;
     }
-    bool selecting=shift_ || e.shift;
+    bool selecting=shifted;
     shift_ = alpha_ = false;
     if (a == ":NOOP") return;
     if ((a == ":HOME" || a == ":APPS") && page_ != Page::Apps) {
@@ -1464,7 +1470,7 @@ Status Application::command(std::string_view cmd) {
         cursor_ = 0;
         anchor_ = 0;
         result_.clear();
-        shift_ = alpha_ = false;
+        shift_ = alpha_ = alpha_locked_ = false;
         message_ = "Restricted software policy active";
         return Status::Ok;
     }
@@ -1601,7 +1607,8 @@ std::string Application::json() const {
     jesc(s, number_format_ == NumberFormat::General ? "general"
             : number_format_ == NumberFormat::Scientific ? "scientific" : "engineering");
     jkey(s, "shift"); jbool(s, shift_);
-    jkey(s, "alpha"); jbool(s, alpha_);
+    jkey(s, "alpha"); jbool(s, alpha_ || alpha_locked_);
+    jkey(s, "alpha_lock"); jbool(s, alpha_locked_);
     jkey(s, "app_selected"); jnum(s, app_selected_);
     jkey(s, "history_selected"); jnum(s, history_selected_);
     jkey(s, "function_selected"); jnum(s, function_selected_);

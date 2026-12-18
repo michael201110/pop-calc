@@ -15,7 +15,7 @@ struct Keys {
     pc::Runtime &runtime;pc::Keyboard keyboard;std::array<bool,49> raw{};uint64_t time=0;
     void drain() {pc::KeyEvent e;while(keyboard.pop(e))runtime.key(e);}
     void tap(int sw) {raw[sw-1]=true;keyboard.update(raw,time+=25);keyboard.update(raw,time+=25);drain();raw[sw-1]=false;keyboard.update(raw,++time);keyboard.update(raw,time+=25);drain();}
-    void tools() {tap(8);tap(9);}
+    void tools() {tap(12);}
     void app(int index) {tap(8);tap(1);for(int i=0;i<index/12;++i)tap(7);for(int i=0;i<index%12;++i)tap(29);tap(27);}
 };
 bool same(const pc::Framebuffer &a,const pc::Framebuffer &b) {
@@ -27,6 +27,16 @@ bool same(const pc::Framebuffer &a,const pc::Framebuffer &b) {
 void run_phase13_tests() {
     pc::Runtime alpha_input(true);Keys alpha_keys{alpha_input};alpha_keys.tap(9);alpha_keys.tap(30);
     check(alpha_input.application().expression()=="M","physical ALPHA selects the printed alternate on the next key");
+    alpha_keys.tap(31);
+    check(alpha_input.application().expression()=="M8","plain ALPHA clears after one key");
+    alpha_keys.tap(8);alpha_keys.tap(9);alpha_keys.tap(30);alpha_keys.tap(31);
+    check(alpha_input.application().expression()=="M8MN","SHIFT then ALPHA latches multiple letters");
+    alpha_keys.tap(33);
+    check(alpha_input.application().expression()=="M8M","delete works while A-LOCK is active");
+    alpha_keys.tap(8);alpha_keys.tap(9);alpha_keys.tap(31);
+    check(alpha_input.application().expression()=="M8M8","SHIFT then ALPHA unlocks");
+    alpha_keys.tap(8);alpha_keys.tap(9);alpha_keys.tap(9);alpha_keys.tap(31);
+    check(alpha_input.application().expression()=="M8M88","plain ALPHA exits A-LOCK");
     MemoryStore store;pc::SessionJournal journal(store);
     std::string payload;
     check(journal.load(payload)==pc::Status::Unavailable,"missing storage is recoverable");

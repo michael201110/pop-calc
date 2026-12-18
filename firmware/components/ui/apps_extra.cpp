@@ -7820,7 +7820,7 @@ void Application::render_modal(Framebuffer &f) {
             "HOME: Calculate / top screen",
             "SHIFT+HOME: Main Menu anywhere",
             "Hold HOME: Main Menu any page",
-            "SHIFT+ALPHA: contextual TOOLS",
+            "TOOLS: contextual actions",
             "SETTINGS: modal (1-9/A-H rows)",
             "SHIFT+LEFT/RIGHT: prev/next tab",
             "UP/DOWN (empty input): history",
@@ -7838,7 +7838,7 @@ void Application::render_modal(Framebuffer &f) {
             text_clipped(f, x + 22, y0, ln, 48, ink(), 2);
             y0 += 20;
         }
-        hint_line(f, x + 22, y + h - 22, "OK / BACK: close   SHIFT+ALPHA: Tools", muted());
+        hint_line(f, x + 22, y + h - 22, "OK / BACK: close   TOOLS: contextual actions", muted());
     } else if (page_ == Page::Converter) {
         const int x = 156, y = 88, w = 542, h = 364;
         popup_frame(f, x, y, w, h, "Unit Converter");
@@ -7872,9 +7872,9 @@ void Application::render_modal(Framebuffer &f) {
         }
         text_clipped(f, x + 24, y + 262, ("ENTRY: " + expr_ + "_").c_str(), 66, blue(), 2);
         f.line(x + 20, y + 292, x + w - 20, y + 292, gray());
-        text_clipped(f, x + 24, y + 302, ("RESULT: " + (vector_result_.empty() ? "use SHIFT+ALPHA TOOLS (dot/cross/angle/norm)" : vector_result_)).c_str(),
+        text_clipped(f, x + 24, y + 302, ("RESULT: " + (vector_result_.empty() ? "use TOOLS (dot/cross/angle/norm)" : vector_result_)).c_str(),
                      66, ink(), 2);
-        hint_line(f, x + 22, y + h - 22, "UP/DN field  type value + OK  DEL delete  SHIFT+ALPHA TOOLS ops  BACK close", muted());
+        hint_line(f, x + 22, y + h - 22, "UP/DN field  type value + OK  DEL delete  TOOLS ops  BACK close", muted());
     }
 }
 

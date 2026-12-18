@@ -84,7 +84,7 @@ class Application {
     std::array<HistoryEntry, 32> history_{};
     std::size_t history_count_ = 0;
     Page page_ = Page::Home;
-    bool shift_ = false, alpha_ = false, restricted_ = true;
+    bool shift_ = false, alpha_ = false, alpha_locked_ = false, restricted_ = true;
     bool exam_guard_ = false;
     bool exam_requested_ = false;
     bool exam_confirmed_ = false;
