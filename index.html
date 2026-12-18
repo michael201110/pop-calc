@@ -100,7 +100,7 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
         <div id="screenExpr" class="dim">—</div>
       </div>
       <div class="lastkey">Last key: <b id="lastKey">—</b></div>
-      <p class="note" style="margin-top:8px">Tap 1 to open Calculate from Home. You can also type using a keyboard. Drag to rotate, pinch or scroll to zoom. Hold a key to repeat. The side button wakes the calculator or puts it to sleep.</p>
+      <p class="note" style="margin-top:8px">Tap 1 to open Calculate from Home. You can also type using a keyboard. Drag to rotate, pinch or scroll to zoom. Hold a key to repeat. Tap the side button to sleep or wake. Hold it for the power menu.</p>
     </div>
 
     <div class="card">
@@ -112,7 +112,7 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
       </div>
       <div class="row" style="justify-content:space-between">
         <label class="switch" style="color:var(--muted)"><input type="checkbox" id="autoSim" autocomplete="off"><span class="track"></span>Auto drain / charge</label>
-        <button class="btn" id="sideBtn" title="Press and hold the simulated side wake button">Side button</button>
+        <button class="btn" id="sideBtn" style="touch-action:none;user-select:none" title="Tap to sleep or wake; hold for the power menu">Side button</button>
       </div>
       <p class="note" style="margin-top:8px">Battery voltage maps 3.00–4.20 V across 0–100%. Green indicates charging and red indicates low battery.</p>
     </div>
@@ -125,7 +125,7 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
     <div class="card">
       <h2>PCB &amp; internals <span class="val">inside the shell</span></h2>
       <label class="switch"><input type="checkbox" id="xray"><span class="track"></span>Ghost shell (reveal PCB)</label>
-      <p class="note" style="margin-top:8px">The KiCad PCB assembly sits inside the sleeve beneath the keypad and display. Enable the ghost shell to see the board, components and camera mechanism through the housing; the pill side button stays solid and clickable for sleep / wake.</p>
+      <p class="note" style="margin-top:8px">The KiCad PCB assembly sits inside the sleeve beneath the keypad and display. Enable the ghost shell to see the board, components and camera mechanism through the housing; the pill side button stays solid and clickable for sleep, wake and the power menu.</p>
     </div>
 
     <div class="card">
@@ -528,7 +528,7 @@ sideBtn.addEventListener('lostpointercapture', panelSideRelease);
 sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
 
 // ---------------- firmware bridge ----------------
-import createCalculator from './calculator.js?v=theme1';
+import createCalculator from './calculator.js?v=power1';
 let lastState, run, wasm;
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -573,7 +573,7 @@ function sendCommand(cmd) {
 }
 async function startScreen() {
   try {
-    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=theme1':'')});
+    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=power1':'')});
     wasm._boot();
     syncMotionPreference();
     reducedMotion.addEventListener('change', () => { syncMotionPreference(); sendCommand(''); });
