@@ -30,7 +30,7 @@ int next_glyph(std::string_view &s) {
         s.remove_prefix(1);
         return c >= 32 && c < 127 ? c - 32 : 0;
     }
-    constexpr std::string_view special[] = {"π","√","−","×","÷","…"};
+    constexpr std::string_view special[] = {"\xcf\x80","\xe2\x88\x9a","\xe2\x88\x92","\xc3\x97","\xc3\xb7","\xe2\x80\xa6"};
     for (int i = 0; i < 6; ++i) {
         if (s.substr(0, special[i].size()) == special[i]) {
             s.remove_prefix(special[i].size());
@@ -125,6 +125,25 @@ void rounded_rect(Framebuffer &f, int x, int y, int w, int h, int r, uint16_t fi
     if (border) rounded_rect(f,x+1,y+1,w-2,h-2,r-1,fill);
 }
 
+void gradient_card(Framebuffer &f, int x, int y, int w, int h, int r,
+                   uint16_t top, uint16_t bottom) {
+    if (w <= 0 || h <= 0) return;
+    r = std::clamp(r,0,std::min(w,h)/2);
+    const int steps=std::max(1,h-1);
+    for (int row=0; row<h; ++row) {
+        const int corner = std::min(row,h-1-row);
+        if (corner >= r) {
+            f.gradient_row(x,y+row,w,top,bottom,row,steps);
+            continue;
+        }
+        const float dy=r-corner-.5f, inset=r-std::sqrt(r*r-dy*dy);
+        const int n=int(inset), alpha=int((1-(inset-n))*15+.5f);
+        const auto edge=blend(top,bottom,(row*15+steps/2)/steps);
+        f.gradient_row(x+n+1,y+row,w-2*n-2,top,bottom,row,steps);
+        shade(f,x+n,y+row,edge,alpha);
+        shade(f,x+w-1-n,y+row,edge,alpha);
+    }
+}
 void circle(Framebuffer &f, int x, int y, int r, uint16_t color, bool filled) {
     if (r < 1) return;
     if (filled) {

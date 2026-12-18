@@ -88,6 +88,40 @@ void Framebuffer::pixel(int x, int y, uint16_t c) {
                 pixels_[std::size_t(yy) * width_ + xx] = c;
     }
 }
+void Framebuffer::gradient_row(int x, int y, int w, uint16_t top, uint16_t bottom,
+                              int step, int steps) {
+    if (!pixels_ || w <= 0 || y < clip_y_ || y >= clip_y_ + clip_h_ ||
+        y < 0 || y >= logical_height()) return;
+    if (steps <= 0 || step <= 0 || step >= steps || top == bottom) {
+        rect(x,y,w,1,(steps > 0 && step >= steps) ? bottom : top);
+        return;
+    }
+    const int left = std::max({0, x, clip_x_});
+    const int right = std::min({logical_width(), x+w, clip_x_+clip_w_});
+    if (left >= right) return;
+    const int x0 = int(int64_t(left)*width_/logical_width());
+    const int x1 = int(int64_t(right)*width_/logical_width());
+    const int y0 = int(int64_t(y)*height_/logical_height());
+    const int y1 = int(int64_t(y+1)*height_/logical_height());
+    // Interpolate at 1/16th-channel precision, then distribute the remainder
+    // with phase-shifted Bayer rows so flat gradients don't form visible bands.
+    auto mix = [&](int shift, int mask) {
+        const int a = (top >> shift) & mask, b = (bottom >> shift) & mask;
+        return ((a*(steps-step) + b*step)*16 + steps/2)/steps;
+    };
+    const int r=mix(11,31), g=mix(5,63), b=mix(0,31);
+    constexpr uint8_t bayer[4][4] = {{0,8,2,10},{12,4,14,6},{3,11,1,9},{15,7,13,5}};
+    for (int yy=y0; yy<y1; ++yy) {
+        uint16_t colors[4];
+        for (int i=0; i<4; ++i) {
+            const auto &row=bayer[yy&3];
+            colors[i]=uint16_t(((r+row[i])>>4)<<11 | ((g+row[(i+2)&3])>>4)<<5 |
+                               ((b+row[(i+1)&3])>>4));
+        }
+        auto *line=pixels_.get()+std::size_t(yy)*width_;
+        for (int xx=x0; xx<x1; ++xx) line[xx]=colors[xx&3];
+    }
+}
 uint16_t Framebuffer::at(int x, int y) const {
     return pixels_ && x >= 0 && y >= 0 && x < width_ && y < height_
                ? pixels_[std::size_t(y) * width_ + x]

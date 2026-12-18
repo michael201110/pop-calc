@@ -78,7 +78,9 @@ void text_clipped(Framebuffer &f, int x, int y, std::string_view s, int maxChars
 void text_right(Framebuffer &f, int right, int y, std::string_view s, uint16_t color, int scale = 2);
 void rounded_rect(Framebuffer &f, int x, int y, int w, int h, int radius, uint16_t fill,
                   bool border = false, uint16_t borderColor = ink());
-void circle(Framebuffer &f, int cx, int cy, int r, uint16_t color, bool filled = true);
+void gradient_card(Framebuffer &f, int x, int y, int w, int h, int radius,
+                   uint16_t top, uint16_t bottom);
+void circle(Framebuffer &f, int x, int y, int r, uint16_t color, bool filled = true);
 void checker_scrim(Framebuffer &f, int x, int y, int w, int h, int cell = 8);
 void status_bar(Framebuffer &f, std::string_view center, std::string_view right,
                 int batteryPct, bool charging, bool batteryOnline, bool examLock, bool restricted,

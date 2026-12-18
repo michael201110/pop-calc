@@ -17,7 +17,8 @@ for source, target in [
     (deps/"three/LICENSE","LICENSE-three.txt"),
     (deps/"meshoptimizer/LICENSE.md","LICENSE-meshoptimizer.txt"),
     (deps/"meshoptimizer/meshopt_decoder.mjs","decoder.js"),
-    (Path("docs/LICENSE_DEJAVU"),"LICENSE-font.txt")]:
+    (Path("docs/LICENSE_DEJAVU"),"LICENSE-font.txt"),
+    (Path("docs/LICENSE_INTER"),"LICENSE_INTER")]:
     copyfile(source,out/target)
 (out/".nojekyll").touch()
 run(["node",deps/"gltfpack/cli.js","-i",src/"popcalc.glb","-o",out/"popcalc.glb",

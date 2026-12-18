@@ -29,6 +29,8 @@ class Framebuffer {
     // Move already-drawn pixels within a logical band. No second framebuffer is needed.
     void slide_band(int top, int bottom, int dx, int dy, uint16_t background);
     void rect(int, int, int, int, uint16_t);
+    // One logical row of an RGB565 gradient; dither at native pixel resolution.
+    void gradient_row(int x, int y, int w, uint16_t top, uint16_t bottom, int step, int steps);
     // Bounded software previews: source at most320x240, no temporary framebuffer.
     // Nearest-cell scaling follows rect()'s logical/physical clipping exactly.
     bool blit_rgb565(const uint16_t *source, std::size_t count, int source_width,

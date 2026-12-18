@@ -627,7 +627,7 @@ void Application::render_scene(Framebuffer &f, bool modal) {
             ast_.parse(expr_);
             ast_source_ = expr_;
         }
-        rounded_rect(f,22,96,810,151,20,panel());
+        gradient_card(f,22,96,810,151,20,panel(),dark_palette ? rgb565(23,28,41) : rgb565(234,241,249));
         MathLayout layout(ast_);
         int scale = 3;
         auto box = layout.measure(scale);
@@ -698,7 +698,18 @@ void Application::render_scene(Framebuffer &f, bool modal) {
             const auto &entry=app_entry(app_page_*12+slot);
             bool sel=slot==app_selected_, locked=exam_page_blocked(entry.page);
             int cx=x+99;
-            rounded_rect(f,cx-29,y+12,58,58,16,locked ? muted() : colors[entry.icon]);
+            const auto tint = colors[entry.icon];
+            if (locked) rounded_rect(f,cx-29,y+12,58,58,16,muted());
+            else {
+                // Preserve the app's accent; add a restrained highlight and deeper base.
+                auto tone = [tint](int lift) {
+                    const int r=std::clamp(int(tint>>11)+lift,0,31);
+                    const int g=std::clamp(int(tint>>5&63)+lift*2,0,63);
+                    const int b=std::clamp(int(tint&31)+lift,0,31);
+                    return uint16_t(r<<11|g<<5|b);
+                };
+                gradient_card(f,cx-29,y+12,58,58,16,tone(3),tone(-3));
+            }
             app_icon(f,entry.icon,cx,y+41,40,kWhite);
             if (show_option_numbers_) badge(f,x+155,y+13,app_page_*12+slot+1,sel,locked);
             std::string_view name=entry.label;
