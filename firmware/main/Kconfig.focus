@@ -1,0 +1,28 @@
+menu "pop!calc display bring-up"
+config POPCALC_FOCUS_BRINGUP
+    bool "Build the physical Focus E30RA-I-MS550-N bench driver"
+    depends on IDF_TARGET_ESP32P4 && SPIRAM && POPCALC_SERIAL_DIAGNOSTICS
+    default n
+    help
+        Adds explicit staged serial commands for verified rails, DSI and backlight.
+        Neither display rail nor backlight is driven automatically at boot.
+config POPCALC_FOCUS_QUALIFIED
+    bool "Auto-start the physically qualified Focus display"
+    depends on IDF_TARGET_ESP32P4 && SPIRAM && POPCALC_MATRIX_QUALIFIED && !POPCALC_SERIAL_DIAGNOSTICS && ESP_CONSOLE_NONE
+    default n
+    help
+        Use only after qualifying the assembled board, exact interconnect,
+        GPIO47, DCS packets, panel rotation, and current at the chosen PWM duty.
+config POPCALC_FOCUS_COUNTERCLOCKWISE
+    bool "Use the measured counterclockwise panel orientation"
+    depends on POPCALC_FOCUS_QUALIFIED
+    default n
+config POPCALC_FOCUS_START_DUTY
+    int "Verified startup backlight duty in percent"
+    depends on POPCALC_FOCUS_QUALIFIED
+    range 5 20
+    default 5
+config POPCALC_FOCUS_DRIVER
+    bool
+    default y if POPCALC_FOCUS_BRINGUP || POPCALC_FOCUS_QUALIFIED
+endmenu

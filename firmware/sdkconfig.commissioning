@@ -1,0 +1,2 @@
+# Deliberate first-unit USB commissioning. Use a separate headless build.
+CONFIG_POPCALC_FIRST_UNIT_COMMISSIONING=y

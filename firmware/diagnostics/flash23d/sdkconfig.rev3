@@ -1,0 +1,2 @@
+# Build-only profile for NRW32X / P4 rev>=3 class; actual module not identified.
+CONFIG_ESP32P4_SELECTS_REV_LESS_V3=n

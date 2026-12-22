@@ -1,0 +1,34 @@
+{
+  "upstream_repository": "https://github.com/espressif/idf-extra-components",
+  "commit": "e853ea7317f92b33435efd6b13ab92677895c1ec",
+  "original_files": {
+    "tjpgd.c": {
+      "url": "https://raw.githubusercontent.com/espressif/idf-extra-components/e853ea7317f92b33435efd6b13ab92677895c1ec/esp_jpeg/tjpgd/tjpgd.c",
+      "sha256": "789f62d6c5e7ddc1e09599a67c3686d840a2b27e44c4a33317d59d93b279ce1a"
+    },
+    "tjpgd.h": {
+      "url": "https://raw.githubusercontent.com/espressif/idf-extra-components/e853ea7317f92b33435efd6b13ab92677895c1ec/esp_jpeg/tjpgd/tjpgd.h",
+      "sha256": "3b242db7108427fd64792bb9fa139a59404787385bb94fb1e569695ba84a8b81"
+    },
+    "tjpgdcnf.h": {
+      "url": "https://raw.githubusercontent.com/espressif/idf-extra-components/e853ea7317f92b33435efd6b13ab92677895c1ec/esp_jpeg/tjpgd/tjpgdcnf.h",
+      "sha256": "c70fffd7fbd6a95d5aff7513cf01073a7cecb4b61b4b4a860be5c3780a604be9"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/espressif/idf-extra-components/e853ea7317f92b33435efd6b13ab92677895c1ec/esp_jpeg/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "modifications": [
+    "tjpgd.c: explicit casts on nine pool allocations allow inclusion by the C++17 translation unit.",
+    "tjpgd.c: dequantization products and IDCT intermediate arithmetic widened to int64_t; DC accumulation and IDCT narrowing checked, invalid ranges rejected.",
+    "tjpgd.h: standard stdint.h replaces legacy Windows integer typedefs.",
+    "tjpgdcnf.h: fixed 1 KiB input buffer, RGB565, arithmetic clipping, software scaling, FASTDECODE=1, no default Huffman or ROM decoder, prefixed public names."
+  ],
+  "local_sha256": {
+    "tjpgd.c": "665084cf1bb449d945a2d67587bef901c38c9f9830de3f8d38decb6288489f52",
+    "tjpgd.h": "5459ed400d03922cebeb3a671c56b7d4399a58cc181f883f93689a987dc59687",
+    "tjpgdcnf.h": "8f618a5017acc25ac95868edb796204913306120811662164771a3f6d6a0b94b",
+    "LICENSE-ESPRESSIF.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}

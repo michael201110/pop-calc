@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,  Size, Flags
+# Offsets match IDF's default single-app table; factory is sized 2M (not 1M)
+# because the CG100-overhaul app image outgrew 1 MiB and the board has 16 MB flash.
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 2M,
