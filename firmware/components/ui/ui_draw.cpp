@@ -277,6 +277,12 @@ void hint_line(Framebuffer &f,int x,int y,std::string_view text,uint16_t color) 
 }
 
 void app_icon(Framebuffer &f,int id,int cx,int cy,int,uint16_t color) {
+    if (id==28) {
+        rounded_rect(f,cx-18,cy-14,36,26,7,color);
+        for(int i=0;i<7;++i) f.rect(cx-11,cy+11+i,8-i,1,color);
+        for(int i=-1;i<=1;++i) rounded_rect(f,cx+9*i-2,cy-3,5,5,2,0x0473);
+        return;
+    }
     if (id<0 || id>=28) return;
     mask(f,cx-20,cy-20,assets::icons+id*800,40,40,color);
 }

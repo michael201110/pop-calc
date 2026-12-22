@@ -1,5 +1,7 @@
 import createCalculator from './calculator.js';
 let lastState, run, wasm;
+import { createTutor } from './tutor.js';
+const updateTutor = createTutor(sendCommand);
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 function syncMotionPreference() { if (wasm?._set_ui_motion) wasm._set_ui_motion(reducedMotion.matches ? 0 : 1); }
@@ -22,6 +24,7 @@ function sendCommand(cmd) {
       next.expression !== lastState.expression || next.camera_motion !== lastState.camera_motion ||
       next.camera_position_mm !== lastState.camera_position_mm) pollState(next);
   else lastState = next;
+  updateTutor(next);
   const ptr = wasm._pixels();
   if ((wasm._ui_motion_active?.() || next.camera_moving) && !document.hidden && !motionFrame) {
     motionFrame = requestAnimationFrame(() => {

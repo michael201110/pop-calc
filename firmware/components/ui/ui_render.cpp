@@ -488,6 +488,12 @@ void Application::render_scene(Framebuffer &f, bool modal) {
     const char *ttl = title_name(page_);
     title(f, page_ == Page::Apps ? "Home" : ttl);
 
+#ifdef __EMSCRIPTEN__
+    if (page_ == Page::Tutor) {
+        if (!exam_page_blocked(page_)) render_tutor(f);
+        return;
+    }
+#endif
     // ----- tab chrome metadata (also drawn after the page body) -----
     Chrome chrome;
     if (page_ == Page::Graph || page_ == Page::Table) {
@@ -684,7 +690,7 @@ void Application::render_scene(Framebuffer &f, bool modal) {
             0x223e,0x03f1,0xc24b,0x685a,0x489b,0x0339,0x0471,0x428c,
             0x4aaf,0x3359,0x1064,0xb1d2,0x22da,0x042e,0x099d,0x71da,
             0x02f5,0x5a19,0xb929,0x19d4,0x220b,0x03ae,0xd2c5,0x4a39,
-            0x813a,0x0472,0x2197,0xb1c8
+            0x813a,0x0472,0x2197,0xb1c8,0x0473
         };
         const int count = std::max(1,app_page_size(app_page_));
         app_selected_ = std::clamp(app_selected_,0,count-1);

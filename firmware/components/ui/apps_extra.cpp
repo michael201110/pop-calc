@@ -57,6 +57,9 @@ const AppEntry kApps[] = {
     {Page::Keyboard, "keyboard", "Key Test", "Key Test", "Diagnostic", 8},
     {Page::Camera, "camera", "Camera", "Camera", "pop!calc", 10},
     {Page::Photos, "photos", "Photos", "Photos", "pop!calc", 11},
+#ifdef __EMSCRIPTEN__
+    {Page::Tutor, "tutor", "AI Tutor", "AI Tutor", "Learn", 28},
+#endif
 };
 constexpr int kAppCount = sizeof(kApps) / sizeof(kApps[0]);
 
@@ -404,6 +407,7 @@ const AppEntry *app_entry_for_page(Page p) {
 }
 
 bool Application::exam_page_blocked(Page p) const {
+    if (p == Page::Tutor) return restricted_ || exam_guard_ || exam_confirmed_;
     if (!exam_guard_ && !exam_confirmed_) return false;
     if (p == Page::ECon5) return true;
     const std::string &mode = exam_mode_;

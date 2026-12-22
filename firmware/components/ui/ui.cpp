@@ -58,6 +58,7 @@ const char *page_name_impl(Page p) {
     case Page::Converter: return "converter";
     case Page::Help: return "help";
     case Page::Vector: return "vector";
+    case Page::Tutor: return "tutor";
     case Page::CellFormat: return "cellformat";
     default:
         return "diagnostics";
@@ -101,6 +102,7 @@ const char *title_name_impl(Page p) {
     case Page::Converter: return "Unit Converter";
     case Page::Help: return "Key Help";
     case Page::Vector: return "Vector";
+    case Page::Tutor: return "AI Tutor";
     case Page::CellFormat: return "Format Cells";
     default: return "System";
     }
@@ -357,6 +359,12 @@ void Application::key(const KeyEvent &e) {
     }
     bool selecting=shifted;
     shift_ = alpha_ = false;
+#ifdef __EMSCRIPTEN__
+    if (page_ == Page::Tutor && a != ":HOME" && a != ":APPS") {
+        if (!exam_page_blocked(page_)) tutor_key(a);
+        return;
+    }
+#endif
     if (a == ":NOOP") return;
     if ((a == ":HOME" || a == ":APPS") && page_ != Page::Apps) {
         photo_delete_pending_ = false;
@@ -494,6 +502,9 @@ void Application::key(const KeyEvent &e) {
                 message_ = "App blocked in Exam Mode: " + std::string(entry.label);
                 return;
             }
+#ifdef __EMSCRIPTEN__
+            if (entry.page == Page::Tutor) { tutor_command("tutor"); return; }
+#endif
             if (entry.page != Page::Photos) clear_photo_preview();
             if (entry.page != Page::Home) {
                 expr_.clear(); cursor_ = anchor_ = 0; result_.clear(); message_.clear();
@@ -805,6 +816,9 @@ Status Application::command(std::string_view cmd) {
         message_ = "Unavailable in exam lock";
         return Status::Blocked;
     }
+#ifdef __EMSCRIPTEN__
+    if (cmd == "tutor" || cmd.substr(0,6) == "tutor ") return tutor_command(cmd);
+#endif
     if (cmd == "theme dark" || cmd == "theme light") {
         dark_theme_ = cmd == "theme dark";
         return Status::Ok;
@@ -1422,6 +1436,9 @@ Status Application::command(std::string_view cmd) {
         return Status::Ok;
     if (cmd == "exam") {
         modal_open_ = false;
+#ifdef __EMSCRIPTEN__
+        tutor_ = {};
+#endif
         restricted_ = true;
         exam_guard_ = true;
         exam_requested_ = true;
@@ -1593,6 +1610,22 @@ std::string Application::json() const {
     s.reserve(4096);
     s += "{\"page\":";
     jesc(s, page_name(page_));
+#ifdef __EMSCRIPTEN__
+    if (page_ == Page::Tutor && !exam_page_blocked(page_)) {
+        const auto &t = tutor_;
+        jkey(s, "tutor_view"); jnum(s, int(t.view));
+        jkey(s, "tutor_item"); jnum(s, t.item);
+        jkey(s, "tutor_mode"); jnum(s, t.mode);
+        jkey(s, "tutor_scroll"); jnum(s, t.scroll);
+        jkey(s, "tutor_selected"); jnum(s, t.selected);
+        jkey(s, "tutor_count"); jnum(s, t.turns.size());
+        jkey(s, "tutor_note"); jesc(s, t.note);
+        jkey(s, "tutor_draft"); jesc(s, t.draft);
+        jkey(s, "tutor_answer"); jesc(s, t.answer);
+        jkey(s, "tutor_request"); jnum(s, t.pending ? t.request : 0);
+        if (t.pending) { jkey(s, "tutor_context"); jesc(s, t.context); }
+    }
+#endif
     jkey(s, "expression"); jesc(s, expr_);
     jkey(s, "result"); jesc(s, result_);
     jkey(s, "message"); jesc(s, message_);

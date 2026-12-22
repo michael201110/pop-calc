@@ -51,7 +51,8 @@ enum class Page {
     Converter,
     Help,
     Vector,
-    CellFormat
+    CellFormat,
+    Tutor
 };
 struct HistoryEntry {
     std::string expression, result;
@@ -59,6 +60,20 @@ struct HistoryEntry {
 class Application {
     friend class Runtime;
     Calculator calc_;
+#ifdef __EMSCRIPTEN__
+    struct Tutor {
+        enum View { Menu, Edit, Reply, History } view = Menu;
+        struct Turn { std::string question, answer; };
+        std::vector<Turn> turns;
+        std::string draft, answer, note, context, check;
+        int item = 0, mode = 1, scroll = 0, selected = 0;
+        bool pending = false;
+        unsigned request = 0;
+    } tutor_;
+    void tutor_key(std::string_view);
+    Status tutor_command(std::string_view);
+    void render_tutor(Framebuffer &);
+#endif
     Environment env_;
     std::string expr_, result_, message_;
     std::size_t cursor_ = 0;

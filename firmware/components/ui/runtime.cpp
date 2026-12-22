@@ -43,6 +43,9 @@ Status Runtime::apply_side_power(PowerState next,uint64_t now) {
     const auto status=app_.power_.side_transition(next,side_power_qualified_);
     if (status!=Status::Ok) return status;
     side_managed_=next!=PowerState::Active;
+#ifdef __EMSCRIPTEN__
+    if (side_managed_ && app_.tutor_.pending) app_.tutor_key(":CLEAR");
+#endif
     if (side_managed_) app_.shift_=app_.alpha_=app_.alpha_locked_=false;
     if (next==PowerState::DisplaySleep ||
         (next==PowerState::Active && (before==PowerState::DisplaySleep || before==PowerState::Idle)))

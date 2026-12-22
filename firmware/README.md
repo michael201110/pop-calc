@@ -22,3 +22,22 @@ Open [the local preview](http://127.0.0.1:8765). The same C++ calculator core ru
 
 Do not flash a target until its exact silicon revision and safe power setup are known. Native tests do not qualify the physical hardware.
 
+
+## GitHub Pages preview
+
+With Python 3, Node.js 22.12+ and Emscripten 4.0.23 activated, run these commands from the repository root.
+
+```sh
+python firmware/tools/build_pages.py
+node firmware/tools/test_tutor.mjs
+```
+
+The static site is written to `firmware/build-pages/`. Publish the contents together, including the WebAssembly binary, `tutor.js`, and the model. The Pages shell and assets in `firmware/pages/` are based on the archived Pages revision `335a14d`. Its model has corrected triangle geometry for nine broken SHIFT and ALPHA letters. The desktop preview uses an older model with a different enclosure and key legends.
+
+### AI Tutor
+
+Open **AI Tutor** on the third Home page or select **Open tutor** in the preview sidebar. Choose an activity, enter a question and use left/right to choose Hint, Steps or Answer. Enter sends, AC cancels and Back returns to the menu. Select OK after a reply to ask a follow-up about that exchange. Explain uses the last completed calculation. Scan accepts a PNG, JPEG or WebP file up to 5 MiB.
+
+Select **Enable Puter** and sign in before sending. The preview loads the [Puter SDK](https://docs.puter.com/AI/chat/) on demand. Your Puter account covers usage and charges may apply. The browser sends the question, angle mode, chosen activity and response style, plus any selected image or previous exchange used for a follow-up. No shared API key or local inference service is required. Disconnect disables requests for this preview and leaves the Puter login intact.
+
+The calculator keeps up to six exchanges in memory. Reloading or entering exam mode clears them. This does not erase anything already sent to the provider. Exam mode also blocks tutor entry and cancels pending requests. The LCD supports plain ASCII replies and basic math expressions. For supported numeric input the calculator shows its own result alongside the reply, except in Hint mode.
