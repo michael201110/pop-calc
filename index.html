@@ -69,6 +69,10 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
   #stage-wrap { height: min(78svh, 166vw); min-height:380px; flex:none; }
   aside { width: 100%; border-left: 0; border-top: 1px solid var(--line); overflow: visible; }
 }
+#tutorCard .row { flex-wrap:wrap; margin-bottom:8px; }
+#tutorControls .note { margin:8px 0; }
+#tutorInput { border:1px solid var(--line); border-radius:8px; resize:vertical; }
+#tutorText:empty { display:none; }
 </style>
 </head>
 <body>
@@ -101,6 +105,30 @@ kbd { background: #eef3f2; border: 1px solid var(--line); border-bottom-width: 2
       <p class="note" style="margin-top:8px">Tap 1 to open Calculate from Home. You can also type using a keyboard. Drag to rotate, pinch or scroll to zoom. Hold a key to repeat. Tap the side button to sleep or wake. Hold it for the power menu.</p>
     </div>
 
+    <div class="card" id="tutorCard" hidden>
+      <h2>AI Tutor <span class="val" id="tutorStatus" role="status">Disconnected</span></h2>
+      <div class="row">
+        <button class="btn primary" id="openTutor">Open tutor</button>
+        <button class="btn" id="connectTutor">Enable Puter</button>
+      </div>
+      <p class="note">Optional cloud AI. Sending shares your question, selected photo and follow-up context with Puter and its model provider. Your Puter account may be charged.</p>
+      <div id="tutorControls" hidden>
+        <p class="note">Use 1–6 to choose. Type a question, use ← → for the response style and Enter to send. Escape goes back.</p>
+        <select id="tutorMenu" aria-label="Tutor activity" class="btn" style="width:100%">
+          <option>Ask a question</option><option>Solve step by step</option>
+          <option>Explain last calculation</option><option>Scan a question</option>
+          <option>Practice a topic</option><option>Conversation history</option>
+        </select>
+        <input id="tutorPhoto" hidden type="file" accept="image/png,image/jpeg,image/webp" aria-label="Question photo" style="max-width:100%;margin:8px 0">
+        <textarea id="tutorInput" hidden maxlength="360" rows="3" placeholder="Type your question" aria-label="Tutor question" style="width:100%;font:inherit;padding:8px"></textarea>
+        <div class="row">
+          <button class="btn" id="tutorBack">Back</button>
+          <button class="btn" id="tutorMode">Steps</button>
+          <button class="btn primary" id="tutorOK">OK</button>
+        </div>
+        <p id="tutorText" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:14rem;overflow:auto"></p>
+      </div>
+    </div>
     <div class="card">
       <h2>Battery <span class="val" id="batteryLabel">76% · 3.91 V</span></h2>
       <input type="range" id="battery" min="0" max="100" step="1" value="76" aria-label="Battery level" autocomplete="off">
@@ -307,6 +335,11 @@ const keyCodes = {
 const keyboardHeld = new Map();
 window.addEventListener('keydown', ev => {
   if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.matches('input,textarea,select,button')) return;
+  if (lastState?.tutor_view === 1 && /^[ -~]$/.test(ev.key)) {
+    ev.preventDefault();
+    sendCommand('tutor type ' + ev.key);
+    return;
+  }
   const n = keyCodes[ev.key];
   if (!Number.isInteger(n) || !model) return;
   ev.preventDefault();
@@ -336,7 +369,7 @@ const studioRoughness = new Map([
 const studioShadowMeshes = [];
 const rollingMeshPositions = [];
 let rollingLastMm = NaN;
-gltfLoader.load('./popcalc.glb?v=fusion86-y30-wired-speaker', gltf => {
+gltfLoader.load('./popcalc.glb?v=legend-repair-1', gltf => {
   model = gltf.scene;
   const tunedMaterials = new Set();
   model.traverse(o => {
@@ -684,8 +717,10 @@ sideBtn.addEventListener('lostpointercapture', panelSideRelease);
 sideBtn.addEventListener('click', ev => { if (ev.detail === 0) tapSideButton(); });
 
 // ---------------- firmware bridge ----------------
-import createCalculator from './calculator.js?v=boot3d3s';
+import createCalculator from './calculator.js';
 let lastState, run, wasm;
+import { createTutor } from './tutor.js';
+const updateTutor = createTutor(sendCommand);
 let motionFrame = 0;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 function syncMotionPreference() { if (wasm?._set_ui_motion) wasm._set_ui_motion(reducedMotion.matches ? 0 : 1); }
@@ -708,6 +743,7 @@ function sendCommand(cmd) {
       next.expression !== lastState.expression || next.camera_motion !== lastState.camera_motion ||
       next.camera_position_mm !== lastState.camera_position_mm) pollState(next);
   else lastState = next;
+  updateTutor(next);
   const ptr = wasm._pixels();
   if ((wasm._ui_motion_active?.() || next.camera_moving) && !document.hidden && !motionFrame) {
     motionFrame = requestAnimationFrame(() => {
@@ -729,7 +765,7 @@ function sendCommand(cmd) {
 }
 async function startScreen() {
   try {
-    wasm = await createCalculator({locateFile:(file,prefix)=>prefix+file+(file.endsWith('.wasm')?'?v=boot3d3s':'')});
+    wasm = await createCalculator();
     wasm._boot();
     syncMotionPreference();
     reducedMotion.addEventListener('change', () => { syncMotionPreference(); sendCommand(''); });
@@ -743,7 +779,7 @@ async function startScreen() {
   }
 }
 
-const PAGE_NAMES = { home: 'Calculate', graph: 'Graph & Table', settings: 'Settings', keyboard: 'Key Test', apps: 'Home', history: 'History', functions: 'Catalog', equations: 'Equation', matrices: 'Matrix', statistics: 'Statistics', tools: 'Tools', variables: 'Memory', camera: 'Camera', photos: 'Photos', diagnostics: 'System', table: 'Table', distribution: 'Distribution', spreadsheet: 'Spreadsheet', dyna: 'Dyna Graph', conic: 'Conic Graphs', graph3d: '3D Graph', recursion: 'Recursion', numineq: 'Number Ineq', python: 'Python', basen: 'Base-N', financial: 'Financial', geometry: 'Geometry', database: 'Database', probsim: 'Probability Sim', econ5: 'E-CON5', exammode: 'Exam Mode', getstarted: 'Get Started', formatmenu: 'Format', converter: 'Unit Converter', help: 'Key Help', vector: 'Vector' };
+const PAGE_NAMES = { tutor: 'AI Tutor', home: 'Calculate', graph: 'Graph & Table', settings: 'Settings', keyboard: 'Key Test', apps: 'Home', history: 'History', functions: 'Catalog', equations: 'Equation', matrices: 'Matrix', statistics: 'Statistics', tools: 'Tools', variables: 'Memory', camera: 'Camera', photos: 'Photos', diagnostics: 'System', table: 'Table', distribution: 'Distribution', spreadsheet: 'Spreadsheet', dyna: 'Dyna Graph', conic: 'Conic Graphs', graph3d: '3D Graph', recursion: 'Recursion', numineq: 'Number Ineq', python: 'Python', basen: 'Base-N', financial: 'Financial', geometry: 'Geometry', database: 'Database', probsim: 'Probability Sim', econ5: 'E-CON5', exammode: 'Exam Mode', getstarted: 'Get Started', formatmenu: 'Format', converter: 'Unit Converter', help: 'Key Help', vector: 'Vector' };
 let camFromFirmware = 0;
 function pollState(s=lastState) {
   if (!s) return;
@@ -855,7 +891,7 @@ setTimeout(async () => {
   sendCommand('sim battery ' + batteryMv(batteryPct));
   setTimeout(() => sendCommand('sim charging 0'), 80);
   pollState();
-  
+
 }, 600);
 
 // small hook for hovering/clicking keys and debugging from the console
