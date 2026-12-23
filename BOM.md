@@ -1,6 +1,6 @@
 # pop!calc prototype BOM
 
-One complete battery-powered prototype, Rev2 Direct **JST-PH** mainboard + **Y30** camera adapter. Quantities below are for one calculator unless marked as an order minimum. A chosen part is a design choice, not a stock, fit, or purchase confirmation. **The complete order is on hold. No pack has been approved and no delivered total is confirmed.**
+One complete battery-powered prototype, Rev2 Direct **JST-PH** mainboard + **Y30** camera adapter. Quantities below are for one calculator unless marked as an order minimum. A chosen part is a design choice, not a stock, fit, or purchase confirmation. **The complete order is on hold. Battery selection is provisional pending fit and safety qualification and no delivered total is confirmed.**
 
 ## Chosen parts
 
@@ -8,6 +8,9 @@ One complete battery-powered prototype, Rev2 Direct **JST-PH** mainboard + **Y30
 |---|---:|---|
 | Mainboard PCBA | 1 used; quote 2 assembled | [Rev2 Direct JST-PH](hardware/popcalc.kicad_pro), 1.0 mm, 4 layers, leaded HASL, top-side Economic assembly, no paid impedance control. Get a fresh quote and placement preview. Do not order old ADH/Y29. Fit U1 and the exact J2 header by hand for the fallback quote; exclude both from machine placements and the corresponding stencil apertures. |
 | Mainboard J2 header | 1 | [JST S2B-PH-SM4-TB(LF)(SN)](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/S2B-PH-SM4-TB/926655), JLC C295747. Last JLC stock check was unavailable; recheck or use the exact hand-fit part. |
+| Battery (selected, qualification pending) | 1 | [Liter Energy / BIHUADE 306090](https://www.bihuade.com/products/306090-37v-3000mah-liter-energy-battery-lithium-polymer-battery-with-plate-for-gps-tablet-computer-digital-products). Selected candidate: protected 1S LiPo, advertised 3.7 V / 4.20 V charge, 3000 mAh, nominal 90 × 60 × 3 mm, supplied without connector; listed US$5.09 before shipping/tax. Confirm maximum finished thickness ≤3.1 mm including protection/wrap, discharge rating, lead exit and supplier delivery before ordering. No in-case charging until independently qualified. |
+| Battery connector housing | 1 | [JST PHR-2](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/PHR-2/608607). Genuine 2-position 2.0 mm-pitch mating receptacle; fit with two pre-crimped 24 AWG leads. Prefer supplier-terminated pack; have a competent technician terminate the protected pack leads if supplied bare. Verify pin 1 positive, polarity and strain relief before connection; do not modify pouch or protection circuit. |
+| Battery connector pre-crimped leads | 2 | [JST ASPHSPH24K51](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/ASPHSPH24K51/6009457). 24 AWG, 50.8 mm pre-crimped PH contact lead. Two leads to populate the PHR-2 housing. Verify connector assembly, polarity, insulation and routing. |
 | Camera adapter PCBA | 1 used; prior quote 2 assembled | [Y30 rigid adapter](hardware/camera-interconnect/camera-flex/camera-flex.kicad_pro), 0.8 mm, 2 layers, 1 oz, leaded HASL, top-side Economic. Both sockets fitted: [J1 C52722651](https://jlcpcb.com/partdetail/C52722651) and [J2 C49166884](https://jlcpcb.com/partdetail/C49166884). Do not order the old bare Y27 or custom flex. |
 | ESP32 module (U1) | 1 | [Waveshare ESP32-P4-Module SKU 28101](https://www.waveshare.com/esp32-p4-module.htm), 16 MB, 25 × 25 mm, 88 pads. Verify the actual silicon revision (v3.1 or later in the v3 series for the current target) before flashing. |
 | Camera | 1 | [Waveshare RPi FPC Camera (B), SKU 20869, OV5647](https://www.waveshare.com/rpi-fpc-camera-b.htm); retain its factory tail. |
@@ -29,8 +32,6 @@ Use the [mainboard assembly part map](hardware/tools/assembly-sourcing-review.cs
 
 | Decision | Required |
 |---|---|
-| **Battery pack** | Protected 1S 3.7 V nominal / 4.20 V charge, **over 2,000 mAh target**, documented discharge rating and two-wire JST-PH 2.0 mm (PHR-2), cavity 1 positive verified with a meter. **3.1 mm max finished thickness including protection and wrap; 63.5 mm max width.** Prefer 90–110 mm length; 110 mm only cleared a CAD dummy. 120 mm is provisional and requires revised stops/routing. No thicker case, obsolete Molex 51146, or live squeezing of the pouch. Confirm lead exit, slack and retention with an inert pack. |
-| Battery candidate, not selected | [UK eBay 306090](https://www.ebay.co.uk/itm/377310339925): title says 3,000 mAh; description says 303030 / 500 mAh, with no plug. Verify exact finished pack and connector before considering it. |
 | RF antenna | No selected part. Verify module antenna/interface, clearance and keepout before adding to the cart or enabling RF. |
 | Manufacturing and delivered total | Fresh quote for the JST-PH mainboard, actual selected quantities, destination shipping and tax. Prior Y29 price does not quote this board. Check required tools/consumables already on hand before buying. |
 
