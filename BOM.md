@@ -13,6 +13,7 @@ One complete battery-powered prototype, Rev2 Direct **JST-PH** mainboard + **Y30
 | Battery connector pre-crimped leads | 2 | [JST ASPHSPH24K51](https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/ASPHSPH24K51/6009457). 24 AWG, 50.8 mm pre-crimped PH contact lead. Two leads to populate the PHR-2 housing. Verify connector assembly, polarity, insulation and routing. |
 | Camera adapter PCBA | 1 used; prior quote 2 assembled | [Y30 rigid adapter](hardware/camera-interconnect/camera-flex/camera-flex.kicad_pro), 0.8 mm, 2 layers, 1 oz, leaded HASL, top-side Economic. Both sockets fitted: [J1 C52722651](https://jlcpcb.com/partdetail/C52722651) and [J2 C49166884](https://jlcpcb.com/partdetail/C49166884). Do not order the old bare Y27 or custom flex. |
 | ESP32 module (U1) | 1 | [Waveshare ESP32-P4-Module SKU 28101](https://www.waveshare.com/esp32-p4-module.htm), 16 MB, 25 × 25 mm, 88 pads. Verify the actual silicon revision (v3.1 or later in the v3 series for the current target) before flashing. |
+| RF antenna | 1 | [Molex 1461530100](https://www.digikey.co.uk/en/products/detail/molex/1461530100/5455886). Molex 1461530100; 2.4/5 GHz balanced adhesive flex antenna, radiator 34.9 × 9 × 0.1 mm, 100 mm coax, U.FL/I-PEX MHF1 plug mating with carrier J59. Verify actual module RF link population, carrier RF feed, installed clearance from battery/metalwork, cable bend and RF performance before enabling wireless; listed indicative £2.33 incl. VAT, confirm quote. |
 | Camera | 1 | [Waveshare RPi FPC Camera (B), SKU 20869, OV5647](https://www.waveshare.com/rpi-fpc-camera-b.htm); retain its factory tail. |
 | Camera ribbon | 1 | [GCT 05-15-D-0030-A-4-06-4-T](https://www.digikey.co.uk/en/products/detail/gct/05-15-D-0030-A-4-06-4-T/21266800), 30 mm, 15-way, 0.5 mm pitch, opposite-face contacts. |
 | LCD | 1 | [Focus E30RA-I-MS550-N](https://www.digikey.co.uk/en/products/detail/focus-lcds/E30RA-I-MS550-N/28144101), non-touch. Check Marketplace delivery separately. |
@@ -28,11 +29,10 @@ One complete battery-powered prototype, Rev2 Direct **JST-PH** mainboard + **Y30
 
 Use the [mainboard assembly part map](hardware/tools/assembly-sourcing-review.csv) and the KiCad projects for board-level component values, placement, and manufacturer part numbers. Items already included in PCBA are not separate purchases. Verify live allocation and supplier charges for the final cart.
 
-## Yet to choose or qualify
+## Yet to qualify
 
 | Decision | Required |
 |---|---|
-| RF antenna | No selected part. Verify module antenna/interface, clearance and keepout before adding to the cart or enabling RF. |
 | Manufacturing and delivered total | Fresh quote for the JST-PH mainboard, actual selected quantities, destination shipping and tax. Prior Y29 price does not quote this board. Check required tools/consumables already on hand before buying. |
 
 ## Before ordering and powering
