@@ -10,3 +10,9 @@ It features a high resolution 480x854 display - higher than premium graphing cal
 Try the demo: https://michael201110.github.io/pop-calc/
 
 
+
+![Firmware preview](images/firmware-preview.png)
+
+![Mainboard PCB layout](images/mainboard-layout.png)
+
+![Mainboard 3D view](images/mainboard-3d.png)
