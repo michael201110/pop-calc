@@ -11,7 +11,7 @@ Try the demo: https://michael201110.github.io/pop-calc/
 
 
 
-![Firmware preview](images/firmware-preview.png)
+![Firmware preview](images/firmware-preview.gif)
 
 ![Mainboard PCB layout](images/mainboard-layout.png)
 
