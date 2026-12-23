@@ -32,7 +32,6 @@ Use the [mainboard assembly part map](hardware/tools/assembly-sourcing-review.cs
 | **Battery pack** | Protected 1S 3.7 V nominal / 4.20 V charge, **over 2,000 mAh target**, documented discharge rating and two-wire JST-PH 2.0 mm (PHR-2), cavity 1 positive verified with a meter. **3.1 mm max finished thickness including protection and wrap; 63.5 mm max width.** Prefer 90–110 mm length; 110 mm only cleared a CAD dummy. 120 mm is provisional and requires revised stops/routing. No thicker case, obsolete Molex 51146, or live squeezing of the pouch. Confirm lead exit, slack and retention with an inert pack. |
 | Battery candidate, not selected | [UK eBay 306090](https://www.ebay.co.uk/itm/377310339925): title says 3,000 mAh; description says 303030 / 500 mAh, with no plug. Verify exact finished pack and connector before considering it. |
 | RF antenna | No selected part. Verify module antenna/interface, clearance and keepout before adding to the cart or enabling RF. |
-| Speaker seal and consumables | Choose closed-cell foam to measured gap, thin adhesive film, insulated splice materials and wire restraint after dry-fit. Confirm the camera window and LED light pipe before cutting. |
 | Manufacturing and delivered total | Fresh quote for the JST-PH mainboard, actual selected quantities, destination shipping and tax. Prior Y29 price does not quote this board. Check required tools/consumables already on hand before buying. |
 
 ## Before ordering and powering
