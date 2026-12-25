@@ -17,7 +17,8 @@ class PowerManager {
         return Status::Ok;
     }
     PowerState state() const { return state_; }
-    bool charging_enabled() const { return false; }
+    // U2 operates autonomously. CHG and PGOOD are not routed to the MCU.
+    bool charge_control_available() const { return false; }
     bool physical_transition_verified() const { return false; }
     Status request_charge(bool) const { return Status::Blocked; }
 };

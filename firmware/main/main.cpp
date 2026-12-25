@@ -228,7 +228,7 @@ void diagnostics(pc::Runtime &runtime,Worker &compute,Worker &storage,pc::Frameb
 #else
     const char *profile="rev3";
 #endif
-    ESP_LOGI(tag,"firmware=0.1.0-phase14 profile=%s IDF=%s silicon_revision=%d cores=%d framebuffer=%dx%d keyboard=%s headless=%d physical_panel=%d charging=blocked",
+    ESP_LOGI(tag,"firmware=0.1.0-phase14 profile=%s IDF=%s silicon_revision=%d cores=%d framebuffer=%dx%d keyboard=%s headless=%d physical_panel=%d charging=hardware-controlled status=unknown",
         profile,esp_get_idf_version(),chip.revision,chip.cores,frame.width(),frame.height(),pc::status_name(keyboard),!panel_active,panel_active);
     ESP_LOGI(tag,"heap internal free=%u min=%u largest=%u PSRAM free=%u total=%u UI_stack_free=%u compute_stack_free=%u storage_stack_free=%u",
         unsigned(heap_caps_get_free_size(MALLOC_CAP_INTERNAL)),unsigned(heap_caps_get_minimum_free_size(MALLOC_CAP_INTERNAL)),unsigned(heap_caps_get_largest_free_block(MALLOC_CAP_INTERNAL)),
@@ -329,7 +329,7 @@ extern "C" void app_main() {
 #else
     ESP_LOGW(tag,"Camera motor backend unavailable; no motor pins, sensor driver or photo capture enabled");
 #endif
-    ESP_LOGW(tag,"Policy %s; development user data %d; no exam approval / qualified panel / charging",pc::status_name(policy.persistence()),development_user_data);
+    ESP_LOGW(tag,"Policy %s; development user data %d; no exam approval / qualified panel / charge telemetry",pc::status_name(policy.persistence()),development_user_data);
     static pc::Framebuffer framebuffer;
 #ifdef CONFIG_POPCALC_RENDER_DIAGNOSTIC
     if(!framebuffer.allocate(800,480))ESP_LOGW(tag,"RAM-only rendering unavailable; continuing headless");

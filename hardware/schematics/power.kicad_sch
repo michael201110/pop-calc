@@ -4133,7 +4133,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "U2 PGOOD7 and CHG9 are intentionally unused open-drain status outputs. Explicit NC markers; no status telemetry fitted. CE high, TS NC."
+	(text "U2 PGOOD7 and CHG9 are intentionally unused open-drain status outputs. Explicit NC markers; no status telemetry fitted. CE low, TS via R102 to GND."
 		(exclude_from_sim no)
 		(at 25.4 400.05 0)
 		(effects
@@ -4144,7 +4144,7 @@
 		)
 		(uuid "0e36c3af-aeff-4c62-9012-b3304cf1af18")
 	)
-	(text "PHASE 6: TP9 SYS_RAW / TP10 REG_3V3 / TP11 PACK_P / TP12 GND / TP13 +3V3.\nRead docs/power-qualification.md. Charging disabled in copper. No pack, loop or thermal approval."
+	(text "PHASE 6: TP9 SYS_RAW / TP10 REG_3V3 / TP11 PACK_P / TP12 GND / TP13 +3V3.\nRead docs/power-qualification.md. Hardware charging enabled. No pack, loop or thermal approval."
 		(exclude_from_sim no)
 		(at 400 285 0)
 		(effects
@@ -4166,7 +4166,7 @@
 		)
 		(uuid "39d6708d-95a8-5636-828e-2590ae75a3cb")
 	)
-	(text "PH discharge only: U2 CE strapped to SYS_RAW, TS open. No charge enable.\nR2: 890/1780 = 0.50A charge setting; input/system budget can reduce it.\nEN2 EN1: 00 USB100; 01 USB500; 10 resistor limit (~0.49-0.52A typ, up to0.562A tolerance); 11 suspend.\nR37 220k pulls EN2 toward +3V3 (ILIM mode default: EN2 high, EN1 low; ~1.86V at EN2 into the internal ~285k pulldown, above VIH 1.4V and within GPIO46 limits); R36 holds EN1 low. R1 3.6k sets ILIM to ~366-483mA. Firmware may drive GPIO46 low to return to USB100.\n68.1k TMR: ~9.08h nominal before adaptive slowing; ITERM open: 10% outside USB100; ~3.3% in USB100.\nNo Type-C current advertisement detector/PD. Do not force 1.5A USB input.\nF1 is a 2.5A fuse; pack protection and wire/fuse coordination still required."
+	(text "U2 CE low: automatic charging. R102 10k fixed TS bias per TI. NO cell temperature sensing.\nR2: 890/1780 = 0.50A charge setting; input/system budget can reduce it.\nEN2 EN1: 00 USB100; 01 USB500; 10 resistor limit (see R1 below); 11 suspend.\nR37 220k pulls EN2 toward +3V3 (ILIM mode default: EN2 high, EN1 low; ~1.86V at EN2 into the internal ~285k pulldown, above VIH 1.4V and within GPIO46 limits); R36 holds EN1 low. R1 3.6k sets ILIM to ~366-483mA. Firmware may drive GPIO46 low to return to USB100.\n68.1k TMR: ~9.08h nominal before adaptive slowing; ITERM open: 10% outside USB100; ~3.3% in USB100.\nNo Type-C current advertisement detector/PD. Do not force 1.5A USB input.\nF1 is a 2.5A fuse; pack protection and wire/fuse coordination still required."
 		(exclude_from_sim no)
 		(at 25.4 210.82 0)
 		(effects
@@ -4221,7 +4221,7 @@
 		)
 		(uuid "fd1c0dc2-ff4f-53dc-b990-6d9261a69cde")
 	)
-	(text "PHASE 2 - INITIAL BATTERY POWER CIRCUIT | READ docs/power-budget.md\nPHR-2 keyed mate: 1 protected 1S positive, 2 return. Verify polarity before connection. 2 A maximum with AWG24.\nNo unprotected cell connection. USB powers OUT; battery may supplement peaks. Use an approved external charger only."
+	(text "PHASE 2 - INITIAL BATTERY POWER CIRCUIT | READ docs/power-budget.md\nPHR-2 keyed mate: 1 protected 1S positive, 2 return. Verify polarity before connection. 2 A maximum with AWG24.\nNo unprotected cell connection. USB powers OUT; battery may supplement peaks. USB can charge even with SW53 off. Require independent pack thermal protection."
 		(exclude_from_sim no)
 		(at 25.4 15.24 0)
 		(effects
@@ -4244,9 +4244,105 @@
 		(at 99.06 71.12)
 		(uuid "0cb209ea-3368-5625-be08-20aceb231d32")
 	)
-	(no_connect
-		(at 124.46 83.82)
-		(uuid "1570e60f-06d9-4382-9ada-85eae2532647")
+	(symbol
+		(lib_id "Device:R")
+		(at 144.78 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26a0e761-1258-4bbb-b39b-5ac441b4ff0a")
+		(property "Reference" "R102"
+			(at 152.78 80.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 152.78 82.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 144.78 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 144.78 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 144.78 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b08de96-6e9d-4945-bb24-cbc29c4fe421")
+		)
+		(pin "2"
+			(uuid "571887b2-5534-4c5a-81b2-2f3a5c9531f3")
+		)
+		(instances
+			(project "popcalc"
+				(path "/bbab4028-6164-514e-b3df-68ecb5e535bb/321643b4-10e4-57ea-a8a9-435b0251ce51"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 124.46 88.9)
@@ -4397,6 +4493,26 @@
 			(type default)
 		)
 		(uuid "15e4a68f-b0c0-56b2-9a0d-ea380a625f73")
+	)
+	(wire
+		(pts
+			(xy 124.46 83.82) (xy 144.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc350c11-3d86-4a93-be2f-d643bd67f2e6")
+	)
+	(label "GND"
+		(at 144.78 91.44 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ce197bf-0550-4b1d-87d4-7b2354b570c6")
 	)
 	(wire
 		(pts
@@ -6158,15 +6274,16 @@
 		)
 		(uuid "97f8f922-d993-5fd1-85a1-69cee8e4c898")
 	)
-	(label "SYS_RAW"
+	(hierarchical_label "SYS_RAW"
+		(shape passive)
 		(at 129.54 71.12 0)
 		(effects
 			(font
-				(size 0.95 0.95)
+				(size 1 1)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "986d6741-6a54-56de-8ef0-cd7885b0c14e")
+		(uuid "ce8d9ed1-9d60-4fec-9c83-bdbb0b231426")
 	)
 	(label "GND"
 		(at 129.54 321.31 0)
@@ -6662,16 +6779,15 @@
 		)
 		(uuid "b63317da-f4c8-51d0-95db-3de64ebd0a96")
 	)
-	(hierarchical_label "SYS_RAW"
-		(shape passive)
+	(label "GND"
 		(at 93.98 76.2 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.95 0.95)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "ce8d9ed1-9d60-4fec-9c83-bdbb0b231426")
+		(uuid "6a6cb907-99c2-463a-ae65-99ba2402b8eb")
 	)
 	(symbol
 		(lib_id "Device:C")
